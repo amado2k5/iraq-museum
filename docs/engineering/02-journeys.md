@@ -38,7 +38,7 @@ gives:
 3. The years, where the record has them.
 4. The opening line: one sentence that answers "what is this?".
 5. The closed block "Where am I?". Open, it lists the series, the city and the seat of this page.
-6. For a thing: "From Samarra. Held by <holder>, <city>."
+6. For a thing: "From Samarra. Today at <holder>, <city>."
 
 At the foot stands the way on. The visitor does not need the header to continue. A catchline is enough.
 
@@ -120,7 +120,7 @@ margin shows which line was meant. The name of the page is one move up, and "Whe
 4. The teacher follows *Next in this series* when the class has answered. One press is one step.
 5. `/series/a-wall-in-pieces/<n>/`. On a tablet with a text, the class looks at the script first. Then the
    teacher uses **Turn over**.
-6. `/object/<a wall fragment>/`. The teacher opens one thing from the tablet. The line "From Samarra. Held by
+6. `/object/<a wall fragment>/`. The teacher opens one thing from the tablet. The line "From Samarra. Today at
    <holder>, <city>." starts the talk about where things are kept.
 7. `/series/a-wall-in-pieces/`. The teacher gives the class this address.
 
