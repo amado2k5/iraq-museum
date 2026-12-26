@@ -96,10 +96,10 @@ editorial method's (section 4).
 of the years since 2003 is named, on any side. Thirteen harvested rows that would name one are left out; the list is
 in the report to the founder and not in this repository.
 
-**Why.** islam.museum's hard block, and the naming test of the editorial method (section 6). A name that the frames
-put to the founder stays out until he answers.
+**Why.** islam.museum's hard block, and the naming test of the editorial method (section 6). The founder decided the
+open names on 26 December 2026; `05-editorial-frames.md` records each one.
 
-**To reverse.** The founder's answer; then one line in `05-editorial-frames.md`.
+**To reverse.** A decision of the founder; then one line in `05-editorial-frames.md`.
 
 ## D9 · Plain words in titles
 
