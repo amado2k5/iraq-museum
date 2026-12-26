@@ -371,7 +371,7 @@ use it.
 ### 2.11 A thing
 
 - **Address:** `/object/<slug>/`. **For:** the thing, the city it comes from, and where it is kept.
-- **Blocks:** (1) the top, with one line after the opening line: "From `<city>`. Held by `<holder>`, `<city>`."
+- **Blocks:** (1) the top, with one line after the opening line: "From `<city>`. Today at `<holder>`, `<city>`."
   A missing half is said: "Where it was found is not known."; (2) the lead picture, or the notice in its place;
   (3) the text on it, with Turn over; (4) the main text; (5) "How it left": the provenance as the holder states
   it, labelled "As the holder states it"; (6) what it is made of, its size, its dates, its number (`dates`,
