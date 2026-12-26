@@ -85,7 +85,7 @@ places and counts.
 | Who built Babylon's walls for whom: the king's inscription and the workers' rations | the royal inscriptions; the ration tablets; Academic consensus |
 | Where was Akkad | each proposed site, with its evidence |
 | The Flood: one story on many tablets and in three scriptures | the tablets; as each tradition tells it |
-| Who succeeded the Prophet | Sunni sources; Shi'i account; Academic consensus |
+| Who succeeded the Prophet | Sunni sources; Academic consensus; Shi'i account |
 | The division of finds: law or loss | the antiquities laws of the time; Official position of Iraq; holders' statements |
 
 ## 6. What the check says, and what the writer does
