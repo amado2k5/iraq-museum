@@ -10046,16 +10046,12 @@
     "born": 1942
    },
    {
-    "id": "Q5703447",
-    "en": "Hassan Danaeifar",
-    "desc": "Iranian politician and diplomat",
-    "sitelinks": 3,
-    "wiki_en": "Hassan Danaeifar",
     "position": "ambassador of Iran to Iraq",
     "position_id": "Q115764180",
     "start": "+2010-07-31T00:00:00Z",
     "end": "+2017-04-18T00:00:00Z",
-    "born": 1962
+    "en": "ambassador of Iran to Iraq",
+    "note": "by office only (E25)"
    },
    {
     "id": "Q382314",
@@ -10729,18 +10725,12 @@
     "born": 1964
    },
    {
-    "id": "Q31067266",
-    "en": "Iraj Masjedi",
-    "ar": "إيرج مسجدي",
-    "fr": "Iraj Masjedi",
-    "desc": "Iranian military personnel",
-    "sitelinks": 7,
-    "wiki_en": "Iraj Masjedi",
     "position": "ambassador of Iran to Iraq",
     "position_id": "Q115764180",
     "start": "+2017-04-18T00:00:00Z",
     "end": "+2022-04-11T00:00:00Z",
-    "born": 1956
+    "en": "ambassador of Iran to Iraq",
+    "note": "by office only (E25)"
    },
    {
     "id": "Q47008930",
