@@ -48,7 +48,7 @@ The closed list for `schema/perspectives.json`:
 More listed organisations took part in Iraq's recent history than in any other of the eight countries. The rule is
 applied the same way to all of them, whatever side they fought on:
 
-- 2014 to 2017: "an armed group". The founder decided this in his own words.
+- 2014 to 2017: "an armed group". The founder decided this in the founder's own words.
 - 2003 and after: "armed groups" and "militias". None is named, on any side.
 - The war of 1980 to 1988: "Iran's forces". No corps of them is named.
 - The mountain groups of the north before 2003, and the groups of 2004 to 2011: "an armed group".
@@ -59,7 +59,7 @@ applied the same way to all of them, whatever side they fought on:
 - The place of a mass grave is not given more closely than its district, and a site that stands unguarded is not
   described in a way that would help a looter.
 
-## 4. Sentences that the founder sees before phase B writes
+## 4. The sentences that phase B writes, as the founder decided them
 
 The founder has already decided the wording for 2014 to 2017. These forms follow it; the figures come from cited UN
 documents.
