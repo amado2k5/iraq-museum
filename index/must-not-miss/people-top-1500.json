@@ -651,21 +651,6 @@
   ]
  },
  {
-  "id": "Q181049",
-  "en": "Abu Musab al-Zarqawi",
-  "ar": "أبو مصعب الزرقاوي",
-  "fr": "Abou Moussab Al-Zarqaoui",
-  "desc": "Jordanian jihadist (1966–2006)",
-  "sitelinks": 63,
-  "wiki_en": "Abu Musab al-Zarqawi",
-  "born": 1966,
-  "died": 2006,
-  "occupation": [
-   "Q42759",
-   "Q82955"
-  ]
- },
- {
   "id": "Q57673",
   "en": "Nouri al-Maliki",
   "ar": "نوري كامل المالكي",
@@ -2446,22 +2431,6 @@
   ]
  },
  {
-  "id": "Q19609480",
-  "en": "Abu Mahdi al-Muhandis",
-  "ar": "أبو مهدي المهندس",
-  "fr": "Abou Mehdi al-Mouhandis",
-  "desc": "Iraqi politician and Army commander (1954-2020)",
-  "sitelinks": 39,
-  "wiki_en": "Abu Mahdi al-Muhandis",
-  "born": 1954,
-  "died": 2020,
-  "occupation": [
-   "Q82955",
-   "Q13582652",
-   "Q1402561"
-  ]
- },
- {
   "id": "Q317020",
   "en": "Phraates II of Parthia",
   "ar": "فراتس الثاني",
@@ -3523,20 +3492,6 @@
   "occupation": [
    "Q49757",
    "Q65997"
-  ]
- },
- {
-  "id": "Q316408",
-  "en": "Abu Nidal",
-  "ar": "صبري البنا",
-  "fr": "Sabri al Banna",
-  "desc": "Palestinian militant, founder of Fatah (1937–2002)",
-  "sitelinks": 33,
-  "wiki_en": "Abu Nidal",
-  "born": 1937,
-  "died": 2002,
-  "occupation": [
-   "Q82955"
   ]
  },
  {
@@ -4630,21 +4585,6 @@
    "Q82955",
    "Q39631",
    "Q34074720"
-  ]
- },
- {
-  "id": "Q15220604",
-  "en": "Abu Omar al-Shishani",
-  "ar": "أبو عمر الشيشاني",
-  "fr": "Abou Omar al-Chichani",
-  "desc": "Islamist warlord",
-  "sitelinks": 29,
-  "wiki_en": "Abu Omar al-Shishani",
-  "born": 1986,
-  "died": 2016,
-  "occupation": [
-   "Q47064",
-   "Q42759"
   ]
  },
  {
@@ -10213,20 +10153,6 @@
   "born": 1994,
   "occupation": [
    "Q937857"
-  ]
- },
- {
-  "id": "Q18193736",
-  "en": "Abu Ali al-Anbari",
-  "ar": "أبو علي الأنباري",
-  "fr": "Abu Ali al-Anbari",
-  "desc": "IS deputy leader (died 2016)",
-  "sitelinks": 17,
-  "wiki_en": "Abu Ali al-Anbari",
-  "born": 1959,
-  "died": 2016,
-  "occupation": [
-   "Q47064"
   ]
  },
  {
@@ -19045,21 +18971,6 @@
   "occupation": [
    "Q22336956",
    "Q2961580"
-  ]
- },
- {
-  "id": "Q19143966",
-  "en": "Abu Ahmad al-Alwani",
-  "ar": "أبو أحمد العلواني",
-  "fr": "Abu Ahmad al-'Alwani",
-  "desc": "Iraqi military personnel",
-  "sitelinks": 10,
-  "wiki_en": "Abu Ahmad al-Alwani",
-  "born": 1972,
-  "died": 2015,
-  "occupation": [
-   "Q47064",
-   "Q42759"
   ]
  },
  {
