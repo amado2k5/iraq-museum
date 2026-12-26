@@ -172,7 +172,7 @@ Running text (step 0) grows with the width of the screen, and every other size g
 - Lists by name stand under `/index/`, and the page that ties two records is `/path/`.
 - The header: Read, Cities, Seats, Peoples, Things, Writing, Where am I?. The field in it says "Find a name". The
   move words: Read on, Turn over.
-- The caption that says where a thing is kept: "Held by <holder>, <city>". It never has "From here." before it.
+- The caption that says where a thing is kept: "Today at <holder>, <city>". It never has "From here." before it.
 - The footer has this museum's own words: "Colophon of the museum", "The code and the records", "Sister museums".
 
 ## 4. Motion
@@ -180,7 +180,7 @@ Running text (step 0) grows with the width of the screen, and every other size g
 | Move | Time | Curve | What moves |
 |---|---|---|---|
 | readOn | 320 ms | `cubic-bezier(.3,0,.1,1)` | the catchline stays where it is, and the text under it is replaced by the next tablet, as a cross-fade |
-| turnOver | 120 ms | `linear` | a plain change of face, as a cross-fade |
+| turnOver | 140 ms | `linear` | a plain change of face, as a cross-fade |
 
 - These are the only movements of the museum. Nothing moves by itself: no carousel, no parallax, no film that starts
   alone.

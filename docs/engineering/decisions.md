@@ -34,7 +34,7 @@ writes the redirects the other way.
 ## D3 · Words and addresses that are this museum's own
 
 **Decided.** Lists by name stand under `/index/`, the page that ties two records is `/path/`, and the field in the
-header says "Find a name". The caption that says where a thing is kept: "Held by <holder>, <city>". After the
+header says "Find a name". The caption that says where a thing is kept: "Today at <holder>, <city>". After the
 comparison the header word "Scripts" became "Writing", because Turkey has "Scripts". The field says "Find a name".
 
 **Why.** The eight museums were compared pair by pair (`09-eight-designs-compared.md` in the engine). A word that
@@ -71,7 +71,7 @@ pass again.
 ## D6 · Motion
 
 **Decided.** The museum has 2 movements: the catchline stays where it is, and the text under it is replaced by the
-next tablet, as a cross-fade (320 ms); a plain change of face, as a cross-fade (120 ms). Nothing else moves, and
+next tablet, as a cross-fade (320 ms); a plain change of face, as a cross-fade (140 ms). Nothing else moves, and
 with reduced motion nothing moves.
 
 **Why.** A movement here says how the museum is travelled. More movement would be decoration, and would cost

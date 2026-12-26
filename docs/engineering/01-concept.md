@@ -87,7 +87,7 @@ Hatra beside Ctesiphon. Each entry gives the reason it is on the list and the so
 - Neighbouring lands appear where a seat's rule reached them. They are named and linked, and a subject whose home is
   a sister museum gets the link there.
 - **Things kept elsewhere come home to their city.** Each city page has a list, "From here, kept elsewhere", with the
-  holder and the provenance the holder states. An object page says both in one line: "From Samarra. Held by <holder>,
+  holder and the provenance the holder states. An object page says both in one line: "From Samarra. Today at <holder>,
   <city>."
 - The places of mass graves, and details that could put a damaged or unguarded site at risk, are not shown.
 
