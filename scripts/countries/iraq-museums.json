@@ -1,0 +1,27 @@
+{
+ "note": "Per-source settings of the Iraq open-museum harvest (26 December 2026). The record-level country test is in iraq-match.json. Images: none from the Rijksmuseum (iiif.micr.io's robots.txt names ClaudeBot), the ANS (numismatics.org's robots.txt names ClaudeBot) or the Smithsonian (ids.si.edu's robots.txt disallows every other agent). ikmk: Berlin's coins of Iraqi mints are found through Nomisma by mint (Babylon, Seleucia on the Tigris); its Islamic coins are not in Nomisma and its own search pages are disallowed by robots.txt.",
+ "met_departments_union": [3],
+ "aic_places": ["Iraq", "Mesopotamia", "Nimrud", "Nineveh", "Baghdad", "Mosul", "Basra", "Samarra", "Babylon", "Ur", "Assyria", "Sumer", "Khorsabad", "Kish", "Nippur", "Uruk", "Lagash", "Babylonia", "Kufa", "Iraq (Mesopotamia)"],
+ "smithsonian_units": ["fsg", "fsa", "nmaa", "nmnhanthro", "chndm", "nmah", "sil", "naa", "sia", "saam", "eepa"],
+ "smithsonian_images": false,
+ "rijksmuseum_images": false,
+ "rijksmuseum_terms": ["Irak", "Iraaks", "Iraakse", "Iraq", "Iraqi", "Mesopotamië", "Mesopotamia", "Mesopotamisch", "Bagdad", "Baghdad", "Basra", "Bassora", "Bassorah", "Mosul", "Mossoel", "Babylon", "Babylonië", "Babylonisch", "Babylonische", "Ninevé", "Nineve", "Ninive", "Nineveh", "Assyrië", "Assyrisch", "Assyrische", "Assyrian", "Sumerisch", "Sumerische", "Chaldea", "Chaldeeuwse", "Tigris", "Eufraat", "Euphraat", "Euphrates", "Samarra", "Koerdistan", "Kerbela", "Karbala", "Nadjaf", "Najaf", "Ktesifon", "Ctesiphon", "Seleucia", "Hatra", "Harun al-Rashid", "Haroen", "Nimrud", "Khorsabad", "Ur der Chaldeeën", "Kut-el-Amara", "Faisal", "Mesopotamian"],
+ "mia_queries": ["country:Iraq", "iraq", "iraqi", "mesopotamia", "mesopotamian", "sumerian", "akkadian", "babylonian", "assyrian", "nimrud", "nineveh", "baghdad", "mosul", "basra", "samarra", "abbasid", "kurdish", "kurdistan", "yazidi", "parthian", "sasanian", "hatra", "cuneiform"],
+ "princeton_queries": ["iraq", "iraqi", "mesopotamia", "mesopotamian", "sumerian", "akkadian", "babylonian", "assyrian", "nimrud", "nineveh", "khorsabad", "uruk", "nippur", "lagash", "girsu", "baghdad", "mosul", "basra", "samarra", "kufa", "abbasid", "parthian", "sasanian", "seleucia", "ctesiphon", "hatra", "kurdish", "cuneiform", "tigris", "euphrates"],
+ "nga_regex": "\\biraq|\\birak\\b|mesopotami|baghdad|bagdad|\\bbasra|bassora|\\bmosul\\b|nineveh|niniveh|nimrud|nimroud|babylon|assyri|sumer|akkad|chalde|tigris|euphrates|samarra|kurdistan|ctesiphon|harun al-rashid|haroun|nebuchadnezzar|belshazzar|semiramis|sardanapal|khorsabad|kerbela|karbala|najaf",
+ "ikmk_mints": ["http://nomisma.org/id/babylon", "http://nomisma.org/id/seleuceia_ad_tigrim"],
+ "ikmk_per_title": 400,
+ "ans_images": false,
+ "ans_queries": [
+  ["region_facet:\"Iraq\"", 1200],
+  ["region_facet:\"Mesopotamia\"", 300],
+  ["region_facet:\"Babylonia\"", 300],
+  ["al-Mawsil", 200],
+  ["Sinjar", 60],
+  ["Irbil", 60],
+  ["Characene", 10],
+  ["Hatra", 10],
+  ["Samarra", 5],
+  ["al-Hilla", 5]
+ ]
+}

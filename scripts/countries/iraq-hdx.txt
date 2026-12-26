@@ -1,0 +1,15 @@
+# HDX datasets for Iraq (26 Dec 2026): "<dataset name> <folder or path> [formats]". Licence is checked by scripts/hdx.py.
+# Settlements and boundaries (the gazetteer join)
+cod-ab-irq places/hdx/cod-ab-irq geojson,xlsx
+iraq-populated-places-2021 places/hdx/ocha-populated-places-2021
+settlements-villages-towns-cities places/hdx/ocha-settlements-2014
+hotosm_irq_populated_places places/hdx/hotosm-populated-places geojson,json,html
+whosonfirst-data-admin-irq places/hdx/whosonfirst-irq
+# Population and displacement (UN agencies, open licences only; IOM DTM is non-commercial/no-derivatives: listed, not fetched)
+unhcr-population-data-for-irq modern/population/unhcr-irq
+idmc-idp-data-irq modern/population/idmc-idp-irq
+irq-idmc-idu-events modern/population/idmc-idu-irq
+people-in-need-idps-refugees-and-returnees-in-2020 modern/population/ocha-pin-2020
+iraq-subnational-boundaries-and-tabular-data modern/population/us-census-irq
+kontur-population-iraq modern/population/kontur-population-irq
+# Listed only (hdx-other, non-commercial/no derivatives): iraq-idps-data-iom-dtm, iraq-returnee-data-iom-dtm, irq-iom-dtm-from-api, worldpop-* (WorldPop itself is CC BY 4.0: see worldpop.org)

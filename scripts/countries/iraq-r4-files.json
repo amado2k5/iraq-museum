@@ -1,0 +1,58 @@
+[
+ [
+  "noaa-ghcn",
+  "ghcnd-stations",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt",
+  "land/climate/ghcnd/ghcnd-stations.txt",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4)"
+ ],
+ [
+  "noaa-ghcn",
+  "ghcnd-inventory",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-inventory.txt",
+  "land/climate/ghcnd/ghcnd-inventory.txt",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4)"
+ ],
+ [
+  "noaa-ghcn",
+  "ghcnd-readme",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt",
+  "land/climate/ghcnd/readme.txt",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4)"
+ ],
+ [
+  "noaa-ghcn",
+  "IZ000040665",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IZ000040665.dly",
+  "land/climate/ghcnd/IZ000040665.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); Kut al-Hai, WMO 40665"
+ ],
+ [
+  "noaa-ghcn",
+  "ghcnm-v4-tavg-qcf",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/v4/ghcnm.tavg.latest.qcf.tar.gz",
+  "land/climate/ghcnm-v4/ghcnm.tavg.latest.qcf.tar.gz",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); GHCN-Monthly v4, global file (Iraq stations have ids IZ...)"
+ ],
+ [
+  "noaa-ghcn",
+  "ghcnm-v4-readme",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/v4/readme.txt",
+  "land/climate/ghcnm-v4/readme.txt",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4)"
+ ],
+ [
+  "noaa-ghcn",
+  "ghcnm-v4-countries",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/v4/ghcnm-countries.txt",
+  "land/climate/ghcnm-v4/ghcnm-countries.txt",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4)"
+ ],
+ [
+  "esa-worldcover",
+  "worldcover-grid",
+  "https://esa-worldcover.s3.eu-central-1.amazonaws.com/esa_worldcover_grid.geojson",
+  "land/esa-worldcover-2021/esa_worldcover_grid.geojson",
+  "CC BY 4.0 (ESA WorldCover 10 m 2021 v200, © ESA WorldCover project / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium)"
+ ]
+]

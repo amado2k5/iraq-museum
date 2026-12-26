@@ -1,0 +1,8040 @@
+[
+ {
+  "id": "Q12536",
+  "en": "Abbasid Caliphate",
+  "ar": "الدولة العباسية",
+  "fr": "califat abbasside",
+  "desc": "third Islamic caliphate (750–1517)",
+  "sitelinks": 127,
+  "wiki_en": "Abbasid Caliphate",
+  "kind": [
+   "caliphate",
+   "Q7275",
+   "Q3024240"
+  ],
+  "coord": {
+   "lat": 33.31527777777778,
+   "lon": 44.36611111111111
+  }
+ },
+ {
+  "id": "Q41137",
+  "en": "Assyrian Empire",
+  "ar": "آشور",
+  "fr": "Assyrie",
+  "desc": "major Mesopotamian East Semitic kingdom",
+  "sitelinks": 118,
+  "wiki_en": "Assyria",
+  "kind": [
+   "Q3024240",
+   "Q48349"
+  ],
+  "coord": {
+   "lat": 36,
+   "lon": 43.3
+  }
+ },
+ {
+  "id": "Q37643",
+  "en": "Gulf War",
+  "ar": "حرب الخليج الثانية",
+  "fr": "guerre du Golfe",
+  "desc": "1990–1991 conflict between Iraq and a 42-country coalition",
+  "sitelinks": 115,
+  "wiki_en": "Gulf War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q389688",
+  "en": "Achaemenid Empire",
+  "ar": "الإمبراطورية الأخمينية",
+  "fr": "Empire achéménide",
+  "desc": "Iranian (Persian) empire (550–330 BC)",
+  "sitelinks": 113,
+  "wiki_en": "Achaemenid Empire",
+  "kind": [
+   "Q3024240",
+   "Q11514315"
+  ],
+  "coord": {
+   "lat": 32.53638889,
+   "lon": 44.42083333
+  }
+ },
+ {
+  "id": "Q33761",
+  "en": "Arab Spring",
+  "ar": "الربيع العربي",
+  "fr": "printemps arabe",
+  "desc": "protests and revolutions in the Arab world in the 2010s",
+  "sitelinks": 112,
+  "wiki_en": "Arab Spring",
+  "kind": [
+   "Q273120",
+   "Q124734",
+   "Q8465"
+  ]
+ },
+ {
+  "id": "Q49077",
+  "en": "Six-Day War",
+  "ar": "حرب 1967",
+  "fr": "guerre des Six Jours",
+  "desc": "1967 war between Israel and Egypt, Jordan, and Syria",
+  "sitelinks": 111,
+  "wiki_en": "Six-Day War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q545449",
+  "en": "Iraq War",
+  "ar": "حرب العراق",
+  "fr": "guerre d'Irak",
+  "desc": "2003–2011 war after an American-led invasion",
+  "sitelinks": 111,
+  "wiki_en": "Iraq War",
+  "kind": [
+   "Q831663",
+   "Q2001676",
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q47690",
+  "en": "Babylonia",
+  "ar": "بلاد بابل",
+  "fr": "Babylonie",
+  "desc": "ancient Amorite-Akkadian state in Mesopotamia",
+  "sitelinks": 100,
+  "wiki_en": "Babylonia",
+  "kind": [
+   "Q7275",
+   "Q3024240",
+   "Q3502482"
+  ],
+  "coord": {
+   "lat": 32.5,
+   "lon": 44.5
+  }
+ },
+ {
+  "id": "Q1986139",
+  "en": "Parthian Empire",
+  "ar": "الإمبراطورية الفرثية",
+  "fr": "Empire parthe",
+  "desc": "second ancient Iranian Empire (247 BC–224 AD)",
+  "sitelinks": 99,
+  "wiki_en": "Parthian Empire",
+  "kind": [
+   "Q3024240",
+   "Q48349",
+   "Q816829"
+  ],
+  "coord": {
+   "lat": 33.09361111,
+   "lon": 44.58083333
+  }
+ },
+ {
+  "id": "Q49100",
+  "en": "Yom Kippur War",
+  "ar": "حرب أكتوبر",
+  "fr": "guerre du Kippour",
+  "desc": "October 1973 war between Egypt and Syria at one side and Israel on the other side",
+  "sitelinks": 97,
+  "wiki_en": "Yom Kippur War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q82664",
+  "en": "Iran–Iraq War",
+  "ar": "حرب الخليج الأولى",
+  "fr": "guerre Iran-Irak",
+  "desc": "1980-1988 war between Iran and Iraq",
+  "sitelinks": 96,
+  "wiki_en": "Iran–Iraq War",
+  "kind": [
+   "Q198",
+   "Q474138"
+  ]
+ },
+ {
+  "id": "Q93180",
+  "en": "Seleucid Empire",
+  "ar": "الإمبراطورية السلوقية",
+  "fr": "royaume séleucide",
+  "desc": "Hellenistic-era Greek state in Western Asia (312–63 BC)",
+  "sitelinks": 96,
+  "wiki_en": "Seleucid Empire",
+  "kind": [
+   "Q3932025",
+   "Q48349",
+   "Q1088391"
+  ],
+  "coord": {
+   "lat": 33.09444444444444,
+   "lon": 44.522222222222226
+  }
+ },
+ {
+  "id": "Q4461035",
+  "en": "Akkadian Empire",
+  "ar": "الإمبراطورية الأكدية",
+  "fr": "Empire akkadien",
+  "desc": "ancient empire in the Mesopotamia (2334–2154 BC)",
+  "sitelinks": 91,
+  "wiki_en": "Akkadian Empire",
+  "kind": [
+   "Q3024240"
+  ],
+  "coord": {
+   "lat": 33.1,
+   "lon": 44.1
+  }
+ },
+ {
+  "id": "Q8575586",
+  "en": "Umayyad Caliphate",
+  "ar": "الدولة الأموية",
+  "fr": "Califat omeyyade",
+  "zgh": "ⵜⴰⵅⴰⵍⴰⴼⵉⵜ ⵏ ⴰⵢⵜ ⵓⵎⴰⵢⵢⴰ",
+  "desc": "second Islamic caliphate (661–750 CE)",
+  "sitelinks": 91,
+  "wiki_en": "Umayyad Caliphate",
+  "kind": [
+   "Q1323642",
+   "caliphate",
+   "Q3024240"
+  ],
+  "coord": {
+   "lat": 33.31527777777778,
+   "lon": 44.36611111111111
+  }
+ },
+ {
+  "id": "Q183283",
+  "en": "Ashura",
+  "ar": "عاشوراء",
+  "fr": "Achoura",
+  "desc": "tenth day of the month of Muharram in Islamic calendar",
+  "sitelinks": 88,
+  "wiki_en": "Ashura",
+  "kind": [
+   "Q573",
+   "Q1656682",
+   "Q375011"
+  ]
+ },
+ {
+  "id": "Q486124",
+  "en": "Battle of Badr",
+  "ar": "غزوة بدر",
+  "fr": "bataille de Badr",
+  "desc": "624 battle between the Muslims and the Quraysh near Badr (present-day Saudi Arabia)",
+  "sitelinks": 81,
+  "wiki_en": "Battle of Badr",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 23.733333333333,
+   "lon": 38.766666666667
+  }
+ },
+ {
+  "id": "Q178665",
+  "en": "Mitanni",
+  "ar": "ميتاني",
+  "fr": "Mitanni",
+  "desc": "state in northern Syria and south-east Anatolia from ca. 1500 BC–1300 BC",
+  "sitelinks": 79,
+  "wiki_en": "Mitanni",
+  "kind": [
+   "Q3024240",
+   "Q417175"
+  ],
+  "coord": {
+   "lat": 37.649569,
+   "lon": 39.89186
+  }
+ },
+ {
+  "id": "Q134900605",
+  "en": "Twelve-Day War",
+  "ar": "حرب الاثني عشر يوما",
+  "fr": "guerre Iran-Israël",
+  "desc": "2025 armed conflict in the Middle East",
+  "sitelinks": 77,
+  "wiki_en": "Twelve-Day War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q49097",
+  "en": "1948 Palestine war",
+  "ar": "حرب فلسطين 1947–1949",
+  "fr": "guerre israélo-arabe de 1948",
+  "desc": "first war of the Arab–Israeli conflict",
+  "sitelinks": 68,
+  "wiki_en": "1948 Palestine war",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q179670",
+  "en": "Battle of Gaugamela",
+  "ar": "معركة غوغميلا",
+  "fr": "bataille de Gaugamèles",
+  "desc": "decisive battle of Alexander the Great's invasion of the Persian Achaemenid Empire",
+  "sitelinks": 64,
+  "wiki_en": "Battle of Gaugamela",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 36.36,
+   "lon": 43.25
+  }
+ },
+ {
+  "id": "Q488278",
+  "en": "Battle of Uhud",
+  "ar": "غزوة أحد",
+  "fr": "bataille de Uhud",
+  "desc": "early Islamic battle",
+  "sitelinks": 64,
+  "wiki_en": "Battle of Uhud",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 24.503333,
+   "lon": 39.611667
+  }
+ },
+ {
+  "id": "Q626058",
+  "en": "Battle of Karbala",
+  "ar": "معركة كربلاء",
+  "fr": "bataille de Kerbala",
+  "desc": "battle in October 680 between the army of Ubayd Allah ibn Ziyad and al-Husayn ibn Ali",
+  "sitelinks": 64,
+  "wiki_en": "Battle of Karbala",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 32.61527777777778,
+   "lon": 44.03138888888889
+  }
+ },
+ {
+  "id": "Q10914393",
+  "en": "Neo-Assyrian Empire",
+  "ar": "الإمبراطورية الآشورية الحديثة",
+  "fr": "empire néo-assyrien",
+  "desc": "historical state in Mesopotamia",
+  "sitelinks": 62,
+  "wiki_en": "Neo-Assyrian Empire",
+  "kind": [
+   "Q3024240",
+   "Q11514315",
+   "Q1292119"
+  ],
+  "coord": {
+   "lat": 35.45666666666666,
+   "lon": 43.2625
+  }
+ },
+ {
+  "id": "Q207330",
+  "en": "Lagash",
+  "ar": "لجش",
+  "fr": "Lagash",
+  "desc": "ancient Mesopotamian city-state",
+  "sitelinks": 61,
+  "wiki_en": "Lagash",
+  "kind": [
+   "Q3024240",
+   "Q133442"
+  ],
+  "coord": {
+   "lat": 31.411389,
+   "lon": 46.407222
+  }
+ },
+ {
+  "id": "Q887684",
+  "en": "Muslim conquest of Persia",
+  "ar": "الفتح الإسلامي لفارس",
+  "fr": "conquête musulmane de la Perse",
+  "desc": "historical event (633–651) during which the Rashidun caliphate conquered the Sasanian empire",
+  "sitelinks": 57,
+  "wiki_en": "Muslim conquest of Persia",
+  "kind": [
+   "Q198",
+   "Q1361229"
+  ]
+ },
+ {
+  "id": "Q369560",
+  "en": "Siege of Baghdad",
+  "ar": "سقوط بغداد",
+  "fr": "bataille de Bagdad",
+  "desc": "1258 Mongol conquest of the Abbasid Caliphate",
+  "sitelinks": 56,
+  "wiki_en": "Siege of Baghdad",
+  "kind": [
+   "Q188055",
+   "Q178561",
+   "Q19841484"
+  ],
+  "coord": {
+   "lat": 33.3475,
+   "lon": 44.335
+  }
+ },
+ {
+  "id": "Q273874",
+  "en": "Buyid dynasty",
+  "ar": "الدولة البويهية",
+  "fr": "Bouyides",
+  "desc": "Iranian dynasty ruling of central and western Iran (934–1062)",
+  "sitelinks": 52,
+  "wiki_en": "Buyid dynasty",
+  "kind": [
+   "Q164950",
+   "Q3024240",
+   "Q417175"
+  ]
+ },
+ {
+  "id": "Q107802",
+  "en": "2003 invasion of Iraq",
+  "ar": "غزو العراق",
+  "fr": "invasion de l'Irak de 2003",
+  "desc": "2003 military invasion led by the United States",
+  "sitelinks": 49,
+  "wiki_en": "2003 invasion of Iraq",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q149805",
+  "en": "Kingdom of Iraq",
+  "ar": "المملكة العراقية",
+  "fr": "royaume d'Irak",
+  "desc": "independent Iraqi monarchy (1932–1958)",
+  "sitelinks": 48,
+  "wiki_en": "Kingdom of Iraq",
+  "kind": [
+   "Q3024240",
+   "Q417175"
+  ],
+  "coord": {
+   "lat": 33.333333,
+   "lon": 44.383333
+  }
+ },
+ {
+  "id": "Q492415",
+  "en": "Battle of Talas",
+  "ar": "معركة نهر طلاس",
+  "fr": "bataille de Talas",
+  "desc": "751 battle between the Abbasid Caliphate and the Chinese Tang dynasty",
+  "sitelinks": 47,
+  "wiki_en": "Battle of Talas",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 42.525,
+   "lon": 72.233333333333
+  }
+ },
+ {
+  "id": "Q26749",
+  "en": "War of the Second Coalition",
+  "ar": "حرب التحالف الثاني",
+  "fr": "deuxième Coalition",
+  "desc": "1798–1802 set of battles between the French Republic and the neighbouring monarchies",
+  "sitelinks": 46,
+  "wiki_en": "War of the Second Coalition",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q836844",
+  "en": "Battle of al-Qadisiyyah",
+  "ar": "معركة القادسية",
+  "fr": "bataille d'al-Qadisiyya",
+  "desc": "636 AD battle between the Sasanian Empire and the Rashidun Caliphate",
+  "sitelinks": 43,
+  "wiki_en": "Battle of al-Qadisiyyah",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 31.583333,
+   "lon": 44.5
+  }
+ },
+ {
+  "id": "Q1133574",
+  "en": "Battle of the Camel",
+  "ar": "موقعة الجمل",
+  "fr": "bataille du chameau",
+  "desc": "656 battle of the First Fitna",
+  "sitelinks": 43,
+  "wiki_en": "Battle of the Camel",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 30.5,
+   "lon": 47.8167
+  }
+ },
+ {
+  "id": "Q1417059",
+  "en": "First Fitna",
+  "ar": "الفتنة الأولى",
+  "fr": "première fitna",
+  "desc": "Rashidun-era Muslim civil war (656 to 661)",
+  "sitelinks": 42,
+  "wiki_en": "First Fitna",
+  "kind": [
+   "Q8465"
+  ]
+ },
+ {
+  "id": "Q529723",
+  "en": "Anfal campaign",
+  "ar": "حملة الأنفال",
+  "fr": "génocide kurde",
+  "desc": "1986 genocidal campaign against the Kurdish people",
+  "sitelinks": 40,
+  "wiki_en": "Anfal campaign",
+  "kind": [
+   "Q831663"
+  ],
+  "coord": {
+   "lat": 33,
+   "lon": 43
+  }
+ },
+ {
+  "id": "Q696848",
+  "en": "Anglo-Iraqi War",
+  "ar": "الحرب الإنجليزية العراقية",
+  "fr": "guerre anglo-irakienne",
+  "desc": "British-led Allied military campaign against Iraq under Rashid Ali during World War II",
+  "sitelinks": 40,
+  "wiki_en": "Anglo-Iraqi War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q149747",
+  "en": "Adiabene",
+  "ar": "حدياب",
+  "fr": "Adiabène",
+  "desc": "kingdom in northern Mesopotamia (c.164 BC - c. 379 AD)",
+  "sitelinks": 39,
+  "wiki_en": "Adiabene",
+  "kind": [
+   "Q1371288",
+   "Q3024240"
+  ],
+  "coord": {
+   "lat": 36.191111,
+   "lon": 44.009167
+  }
+ },
+ {
+  "id": "Q146713",
+  "en": "Arab Federation",
+  "ar": "الاتحاد العربي",
+  "fr": "Fédération arabe d'Irak et de Jordanie",
+  "desc": "short-lived country that was formed in 1958 from the union of Iraq and Jordan",
+  "sitelinks": 37,
+  "wiki_en": "Arab Federation",
+  "kind": [
+   "Q3024240"
+  ],
+  "coord": {
+   "lat": 32.5,
+   "lon": 39
+  }
+ },
+ {
+  "id": "Q146720",
+  "en": "Mandatory Iraq",
+  "ar": "الانتداب البريطاني على العراق",
+  "fr": "mandat britannique de Mésopotamie",
+  "desc": "former country",
+  "sitelinks": 37,
+  "wiki_en": "Mandatory Iraq",
+  "kind": [
+   "Q3024240",
+   "Q164142"
+  ],
+  "coord": {
+   "lat": 33.33333333,
+   "lon": 44.38333333
+  }
+ },
+ {
+  "id": "Q1348630",
+  "en": "Ridda Wars",
+  "ar": "حروب الردة",
+  "fr": "guerres de Ridda",
+  "desc": "series of military campaigns (632–633 CE) launched by Abu Bakr against rebel Arabian tribes soon after Muhammad's death; ended with Muslim victory",
+  "sitelinks": 36,
+  "wiki_en": "Ridda Wars",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q755966",
+  "en": "Battle of Nineveh",
+  "ar": "معركة نينوى",
+  "fr": "bataille de Ninive",
+  "desc": "627 battle",
+  "sitelinks": 35,
+  "wiki_en": "Battle of Nineveh (627)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 36.359444,
+   "lon": 43.152778
+  }
+ },
+ {
+  "id": "Q3769089",
+  "en": "Second Fitna",
+  "ar": "الفتنة الثانية",
+  "fr": "Deuxième Fitna",
+  "desc": "period of general political and military disorder during the early Umayyad dynasty, following the death of the first Umayyad caliph Muawiyah I",
+  "sitelinks": 35,
+  "wiki_en": "Second Fitna",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q431205",
+  "en": "Battle of Cunaxa",
+  "ar": "معركة كوناكسا",
+  "fr": "bataille de Counaxa",
+  "desc": "battle",
+  "sitelinks": 32,
+  "wiki_en": "Battle of Cunaxa",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.325,
+   "lon": 44.08
+  }
+ },
+ {
+  "id": "Q17984356",
+  "en": "Iraqi Civil War of 2014–2017",
+  "ar": "الحرب الأهلية العراقية",
+  "fr": "seconde guerre civile irakienne",
+  "desc": "Armed conflict in the Middle East",
+  "sitelinks": 32,
+  "wiki_en": "War in Iraq (2013–2017)",
+  "kind": [
+   "Q8465"
+  ]
+ },
+ {
+  "id": "Q619749",
+  "en": "Kurdistan Workers' Party insurgency",
+  "ar": "الصراع الكردي التركي",
+  "fr": "Conflit kurde en Turquie",
+  "desc": "armed conflict between the Republic of Turkey and various Kurdish insurgent groups",
+  "sitelinks": 31,
+  "wiki_en": "Kurdistan Workers' Party insurgency",
+  "kind": [
+   "Q766875",
+   "Q350604",
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q759988",
+  "en": "Zanj Rebellion",
+  "ar": "ثورة الزنج",
+  "fr": "rébellion des Zanj",
+  "desc": "slave revolt against the Abbasid Caliphate",
+  "sitelinks": 30,
+  "wiki_en": "Zanj Rebellion",
+  "kind": [
+   "Q198",
+   "Q124734",
+   "Q1155622"
+  ]
+ },
+ {
+  "id": "Q3108185",
+  "en": "Ba'athist Iraq",
+  "ar": "الجمهورية العراقية",
+  "fr": "république d'Irak (1968-2003)",
+  "desc": "Republic of Iraq from 1968 to 2003 during the time of Ba'athism",
+  "sitelinks": 30,
+  "wiki_en": "Ba'athist Iraq",
+  "kind": [
+   "Q7270",
+   "Q7275",
+   "Q11514315"
+  ],
+  "coord": {
+   "lat": 33.333333,
+   "lon": 44.433333
+  }
+ },
+ {
+  "id": "Q289492",
+  "en": "Battle of the Zab",
+  "ar": "معركة الزاب",
+  "fr": "bataille du Grand Zab",
+  "desc": "750 battle in Iraq",
+  "sitelinks": 29,
+  "wiki_en": "Battle of the Zab",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 35.991111111111,
+   "lon": 43.343611111111
+  }
+ },
+ {
+  "id": "Q1809288",
+  "en": "Ottoman–Wahhabi war",
+  "ar": "الحرب العثمانية الوهابية",
+  "fr": "guerre saoudo-ottomane",
+  "desc": "conflict of 1811-1818",
+  "sitelinks": 29,
+  "wiki_en": "Ottoman–Wahhabi war",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q17512479",
+  "en": "Arab Winter",
+  "ar": "الأحداث ما بعد الربيع العربي",
+  "fr": "hiver islamiste",
+  "desc": "violence and instability after the 2010–12 Arab Spring",
+  "sitelinks": 29,
+  "wiki_en": "Arab Winter",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q385604",
+  "en": "Battle of Dara",
+  "ar": "معركة دارا",
+  "fr": "bataille de Dara",
+  "desc": "530 battle of the Iberian War",
+  "sitelinks": 29,
+  "wiki_en": "Battle of Dara",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 37.18,
+   "lon": 40.955
+  }
+ },
+ {
+  "id": "Q815166",
+  "en": "Siege of Kut",
+  "ar": "حصار الكوت",
+  "fr": "siège de Kut-el-Amara",
+  "desc": "1915 siege in the First World War",
+  "sitelinks": 28,
+  "wiki_en": "Siege of Kut",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 32.50555555555555,
+   "lon": 45.82472222222223
+  }
+ },
+ {
+  "id": "Q25300887",
+  "en": "July 2016 Baghdad bombings",
+  "ar": "تفجيرات الكرادة 2016",
+  "fr": "attentats du 3 juillet 2016 à Bagdad",
+  "desc": "2016 bombing in Karrada, Iraq",
+  "sitelinks": 28,
+  "wiki_en": "2016 Karrada bombing",
+  "kind": [
+   "Q2223653",
+   "Q891854"
+  ],
+  "coord": {
+   "lat": 33.298472,
+   "lon": 44.419889
+  }
+ },
+ {
+  "id": "Q149832",
+  "en": "Kingdom of Kurdistan",
+  "ar": "مملكة كردستان",
+  "fr": "Royaume du Kurdistan",
+  "desc": "former country",
+  "sitelinks": 27,
+  "wiki_en": "Kingdom of Kurdistan",
+  "kind": [
+   "Q3024240"
+  ],
+  "coord": {
+   "lat": 35.55,
+   "lon": 45.416667
+  }
+ },
+ {
+  "id": "Q797946",
+  "en": "Partition of Babylon",
+  "ar": "اتفاقية قسمة بابل",
+  "fr": "accords de Babylone",
+  "desc": "323 BC conference dividing the territories of Alexander the Great",
+  "sitelinks": 27,
+  "wiki_en": "Partition of Babylon",
+  "kind": [
+   "Q131569"
+  ]
+ },
+ {
+  "id": "Q1327861",
+  "en": "1998 bombing of Iraq",
+  "ar": "ثعلب الصحراء",
+  "fr": "Opération Desert Fox",
+  "desc": "bombardment of Iraq by the USA and the UK in December 1998",
+  "sitelinks": 26,
+  "wiki_en": "1998 bombing of Iraq",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q6445763",
+  "en": "Kurdish–Turkish conflict",
+  "ar": "الثورات الكردية في تركيا",
+  "fr": "conflit kurde en Turquie",
+  "desc": "Kurdish nationalist uprisings in Turkey",
+  "sitelinks": 26,
+  "wiki_en": "Kurdish–Turkish conflict",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q65920364",
+  "en": "Persian Gulf crisis (2019–2020)",
+  "ar": "أزمة الخليج العربي 2019–2022",
+  "fr": "crise américano-iranienne de 2019-2020",
+  "desc": "military tensions between Iran and the United States of America",
+  "sitelinks": 26,
+  "wiki_en": "Persian Gulf crisis (2019–present)",
+  "kind": [
+   "Q3002772",
+   "Q350604"
+  ]
+ },
+ {
+  "id": "Q965174",
+  "en": "Coalition Provisional Authority",
+  "ar": "سلطة الائتلاف المؤقتة",
+  "fr": "Autorité provisoire de la coalition",
+  "desc": "2003–2004 transitional government of Iraq",
+  "sitelinks": 25,
+  "wiki_en": "Coalition Provisional Authority",
+  "kind": [
+   "Q3024240",
+   "Q59281"
+  ],
+  "coord": {
+   "lat": 33.333333333333,
+   "lon": 44.383333333333
+  }
+ },
+ {
+  "id": "Q1330136",
+  "en": "Second Battle of Fallujah",
+  "ar": "معركة الفلوجة الثانية",
+  "fr": "deuxième bataille de Falloujah",
+  "desc": "Late 2004 battle of the Iraq War",
+  "sitelinks": 25,
+  "wiki_en": "Second Battle of Fallujah",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.35,
+   "lon": 43.78333333
+  }
+ },
+ {
+  "id": "Q1537159",
+  "en": "First Battle of Fallujah",
+  "ar": "معركة الفلوجة الأولى",
+  "fr": "première bataille de Falloujah",
+  "desc": "Early 2004 battle of the Iraq War",
+  "sitelinks": 25,
+  "wiki_en": "First Battle of Fallujah",
+  "kind": [
+   "Q178561",
+   "Q645883"
+  ],
+  "coord": {
+   "lat": 33.35,
+   "lon": 43.783333
+  }
+ },
+ {
+  "id": "Q2096441",
+  "en": "Subartu",
+  "ar": "سوبارتو",
+  "fr": "Subartu",
+  "desc": "Bronze age city-state mentioned in the Armana Letters",
+  "sitelinks": 25,
+  "wiki_en": "Subartu",
+  "kind": [
+   "Q3024240"
+  ]
+ },
+ {
+  "id": "Q2484843",
+  "en": "Battle of Nahrawan",
+  "ar": "معركة النهروان",
+  "fr": "bataille de Nahrawân",
+  "desc": "battle between Ali ibn Abi Talib and the Kharijites (658)",
+  "sitelinks": 25,
+  "wiki_en": "Battle of Nahrawan",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 34.521389,
+   "lon": 43.784167
+  }
+ },
+ {
+  "id": "Q612286",
+  "en": "Fall of Nineveh",
+  "ar": "معركة نينوى",
+  "desc": "612 BC battle that saw the fall of the Assyrian capital, and the climax of the Conquest of Assyria",
+  "sitelinks": 24,
+  "wiki_en": "Fall of Nineveh",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 36.35944444444445,
+   "lon": 43.15277777777778
+  }
+ },
+ {
+  "id": "Q738132",
+  "en": "Battle of Firaz",
+  "ar": "معركة الفراض",
+  "fr": "bataille de Firaz",
+  "desc": "battle",
+  "sitelinks": 23,
+  "wiki_en": "Battle of Firaz",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2067496",
+  "en": "Battle of the Bridge",
+  "ar": "موقعة الجسر",
+  "fr": "bataille du pont",
+  "desc": "battle between Sasanians and Arab Muslims",
+  "sitelinks": 23,
+  "wiki_en": "Battle of the Bridge",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2326066",
+  "en": "Iberian War",
+  "ar": "الحرب الإيبيرية",
+  "fr": "guerre d'Ibérie",
+  "desc": "526–532 war between the Eastern Roman Empire and the Sasanian Empire over the eastern Georgian kingdom of Iberia",
+  "sitelinks": 23,
+  "wiki_en": "Iberian War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q1669285",
+  "en": "Sack of Amorium",
+  "ar": "معركة عمورية",
+  "fr": "expédition d'Amorium",
+  "desc": "historical event",
+  "sitelinks": 23,
+  "wiki_en": "Sack of Amorium",
+  "kind": [
+   "Q188055",
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 39.0225,
+   "lon": 31.295
+  }
+ },
+ {
+  "id": "Q251600",
+  "en": "Unification of Saudi Arabia",
+  "ar": "حروب توحيد السعودية",
+  "fr": "Unification de l'Arabie saoudite",
+  "desc": "house of Saudi Arabia kingdom claim",
+  "sitelinks": 22,
+  "wiki_en": "Unification of Saudi Arabia",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q760002",
+  "en": "1991 Iraqi uprisings",
+  "ar": "الانتفاضة الشعبانية",
+  "fr": "insurrection en Irak de 1991",
+  "desc": "anti-government uprisings in Ba'athist Iraq",
+  "sitelinks": 21,
+  "wiki_en": "1991 Iraqi uprisings",
+  "kind": [
+   "Q124734",
+   "Q1753200"
+  ]
+ },
+ {
+  "id": "Q1231697",
+  "en": "Battle of Samarra",
+  "ar": "معركة سامراء (363)",
+  "fr": "bataille de Samarra",
+  "desc": "battle",
+  "sitelinks": 21,
+  "wiki_en": "Battle of Samarra (363)",
+  "kind": [
+   "Q178561",
+   "Q680838"
+  ]
+ },
+ {
+  "id": "Q2576016",
+  "en": "Anastasian War",
+  "ar": "الحرب الأناستازية",
+  "fr": "guerre d'Anastase",
+  "desc": "502–506 war between the Eastern Roman Empire and the Sasanian Empire",
+  "sitelinks": 21,
+  "wiki_en": "Anastasian War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q2888408",
+  "en": "Battle of Dhu Qar",
+  "ar": "يوم ذي قار",
+  "fr": "bataille de Dhi Qar",
+  "desc": "pre-Islamic battle fought between Arabs from bani wael  and a Sassanid Persian army",
+  "sitelinks": 21,
+  "wiki_en": "Battle of Dhu Qar",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 30.108,
+   "lon": 44.945
+  }
+ },
+ {
+  "id": "Q3041595",
+  "en": "First Republic of Iraq",
+  "ar": "الجمهورية العراقية",
+  "fr": "république d'Irak",
+  "desc": "state forged in 1958 in Iraq and ended in 1968",
+  "sitelinks": 21,
+  "wiki_en": "First Republic of Iraq",
+  "kind": [
+   "Q3024240",
+   "Q7275"
+  ],
+  "coord": {
+   "lat": 33,
+   "lon": 44
+  }
+ },
+ {
+  "id": "Q28169617",
+  "en": "Fall of Babylon",
+  "ar": "سقوط بابل",
+  "fr": "chute de Babylone de 539 av. J.-C.",
+  "desc": "end of the Neo-Babylonian Empire",
+  "sitelinks": 21,
+  "wiki_en": "Fall of Babylon",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 32.5425,
+   "lon": 44.42111111111111
+  }
+ },
+ {
+  "id": "Q1265750",
+  "en": "Battle of Callinicum",
+  "ar": "معركة كالينيكوم",
+  "fr": "bataille de Callinicum",
+  "desc": "531 battle",
+  "sitelinks": 21,
+  "wiki_en": "Battle of Callinicum",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 35.95,
+   "lon": 39.016666666667
+  }
+ },
+ {
+  "id": "Q1062946",
+  "en": "Characene",
+  "ar": "مملكة ميسان",
+  "fr": "Characène",
+  "desc": "state within the Parthian Empire (141 BC-222 AD)",
+  "sitelinks": 20,
+  "wiki_en": "Characene",
+  "kind": [
+   "Q3024240",
+   "Q417175",
+   "Q1371288"
+  ],
+  "coord": {
+   "lat": 30.894692,
+   "lon": 47.578031
+  }
+ },
+ {
+  "id": "Q1804983",
+  "en": "Battle of Baghdad",
+  "ar": "سقوط بغداد",
+  "fr": "bataille de Bagdad",
+  "desc": "2003 major battle of the Iraq War",
+  "sitelinks": 20,
+  "wiki_en": "Battle of Baghdad (2003)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.31472222222222,
+   "lon": 44.420833333333334
+  }
+ },
+ {
+  "id": "Q3780506",
+  "en": "Operation Red Dawn",
+  "ar": "عملية الفجر الأحمر",
+  "desc": "2003 U.S. military operation in the Iraq War",
+  "sitelinks": 20,
+  "wiki_en": "Capture of Saddam Hussein",
+  "kind": [
+   "Q645883"
+  ],
+  "coord": {
+   "lat": 34.47277777777778,
+   "lon": 43.78138888888889
+  }
+ },
+ {
+  "id": "Q2026308",
+  "en": "Operation Praying Mantis",
+  "ar": "عملية فرس النبي",
+  "fr": "bataille des plates-formes pétrolières Sassan et Sirri",
+  "desc": "1988 United States naval offensive against Iran during the Iran-Iraq War",
+  "sitelinks": 19,
+  "wiki_en": "Operation Praying Mantis",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2320020",
+  "en": "Byzantine–Sassanid War of 572–591",
+  "ar": "الحرب البيزنطية الساسانية 572–591",
+  "fr": "guerre perso-byzantine de 572-591",
+  "desc": "war between the Sasanian Empire of Persia and the Eastern Roman Empire",
+  "sitelinks": 19,
+  "wiki_en": "Byzantine–Sasanian War of 572–591",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q2585300",
+  "en": "Battle of Basra",
+  "ar": "معركة البصرة",
+  "fr": "bataille de Bassorah",
+  "desc": "one of the first battles of the 2003 invasion of Iraq",
+  "sitelinks": 19,
+  "wiki_en": "Battle of Basra (2003)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 30.5,
+   "lon": 47.8
+  }
+ },
+ {
+  "id": "Q2599625",
+  "en": "Battle of Hira",
+  "ar": "معركة الحيرة",
+  "fr": "bataille de Hira",
+  "desc": "633 battle",
+  "sitelinks": 19,
+  "wiki_en": "Battle of Hira",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q1109261",
+  "en": "Sack of Thessalonica",
+  "ar": "نهب ثيسالونيكا",
+  "fr": "sac de Thessalonique",
+  "desc": "904 sack",
+  "sitelinks": 19,
+  "wiki_en": "Sack of Thessalonica (904)",
+  "kind": [
+   "Q188055",
+   "Q19841484"
+  ],
+  "coord": {
+   "lat": 40.65,
+   "lon": 22.9
+  }
+ },
+ {
+  "id": "Q718851",
+  "en": "Battle of Nasiriyah",
+  "ar": "معركة الناصرية",
+  "fr": "bataille de Nassiriya",
+  "desc": "battle 23 March to 2 April 2003 during the US invasion of Iraq",
+  "sitelinks": 18,
+  "wiki_en": "Battle of Nasiriyah",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 31.05,
+   "lon": 46.26666667
+  }
+ },
+ {
+  "id": "Q2237268",
+  "en": "Battle of Umm Qasr",
+  "ar": "معركة أم قصر",
+  "fr": "bataille d'Umm Qasr",
+  "desc": "2003 first military confrontation in the Iraq War",
+  "sitelinks": 18,
+  "wiki_en": "Battle of Umm Qasr",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 30.0281,
+   "lon": 47.9369
+  }
+ },
+ {
+  "id": "Q2542813",
+  "en": "Battle of Ullais",
+  "ar": "معركة أليس",
+  "fr": "bataille d'Ullais",
+  "desc": "633 battle",
+  "sitelinks": 18,
+  "wiki_en": "Battle of Ullais",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 31.617778,
+   "lon": 44.569722
+  }
+ },
+ {
+  "id": "Q2665637",
+  "en": "Fall of Baghdad",
+  "ar": "سقوط بغداد 1917",
+  "fr": "chute de Bagdad",
+  "desc": "1917 battle of the Mesopotamian Campaign of WWI",
+  "sitelinks": 18,
+  "wiki_en": "Capture of Baghdad (1917)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4783165",
+  "en": "Arab Cold War",
+  "ar": "الحرب العربية الباردة",
+  "fr": "guerre froide arabe",
+  "desc": "period of political rivalry in the Arab world",
+  "sitelinks": 18,
+  "wiki_en": "Arab Cold War",
+  "kind": [
+   "Q4176199",
+   "Q350604"
+  ]
+ },
+ {
+  "id": "Q767124",
+  "en": "Battle of Ctesiphon",
+  "ar": "معركة قطسيفون",
+  "fr": "bataille de Ctésiphon",
+  "desc": "363 battle",
+  "sitelinks": 17,
+  "wiki_en": "Battle of Ctesiphon (363)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.1,
+   "lon": 44.583333
+  }
+ },
+ {
+  "id": "Q2570386",
+  "en": "Battle of al-Anbar",
+  "ar": "معركة ذات العيون",
+  "fr": "bataille d'Al-Anbar",
+  "desc": "633 battle",
+  "sitelinks": 17,
+  "wiki_en": "Battle of al-Anbar",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.9911,
+   "lon": 43.9394
+  }
+ },
+ {
+  "id": "Q3434300",
+  "en": "Battle of Opis",
+  "ar": "معركة أوبيس",
+  "desc": "final battle of the Persian conquest of Babylonia",
+  "sitelinks": 17,
+  "wiki_en": "Battle of Opis",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.18138888888889,
+   "lon": 44.7
+  }
+ },
+ {
+  "id": "Q80438042",
+  "en": "2019–20 attack on the United States embassy in Baghdad",
+  "ar": "اقتحام السفارة الأمريكية في بغداد 2019",
+  "fr": "attaque contre l'ambassade des États-Unis à Bagdad",
+  "desc": "storming of the United States embassy in Baghdad, beginning starting on 31 December 2019",
+  "sitelinks": 17,
+  "wiki_en": "Attack on the United States embassy in Baghdad",
+  "kind": [
+   "Q175331",
+   "Q327541",
+   "Q6160"
+  ],
+  "coord": {
+   "lat": 33.299,
+   "lon": 44.396
+  }
+ },
+ {
+  "id": "Q132555025",
+  "en": "Siege of Baghdad",
+  "ar": "جبهة بغداد (1821)",
+  "desc": "1821 siege",
+  "sitelinks": 17,
+  "wiki_en": "Siege of Baghdad (1821)",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q2026406",
+  "en": "Operation Southern Watch",
+  "ar": "عملية المراقبة الجنوبية",
+  "fr": "opération Southern Watch",
+  "desc": "1992–2003 U.S. military operation in southern Iraq",
+  "sitelinks": 16,
+  "wiki_en": "Operation Southern Watch",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q2430581",
+  "en": "2008 Turkish incursion into northern Iraq",
+  "ar": "الغزو التركي للعراق (2007–2008)",
+  "desc": "military operation",
+  "sitelinks": 16,
+  "wiki_en": "2008 Turkish incursion into northern Iraq",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q24205448",
+  "en": "Battle of Fallujah",
+  "ar": "عملية كسر الإرهاب",
+  "fr": "quatrième bataille de Falloujah",
+  "desc": "offensive which started on 22 May 2016",
+  "sitelinks": 16,
+  "wiki_en": "Third Battle of Fallujah",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.366666666667,
+   "lon": 43.766666666667
+  }
+ },
+ {
+  "id": "Q3153817",
+  "en": "Abbasid invasion of Asia Minor",
+  "ar": "الحملة العباسية على آسيا الصغرى (782)",
+  "fr": "invasion abbasside de l'Asie Mineure",
+  "desc": "782 Abbasid invasion of the Byzantine Empire",
+  "sitelinks": 16,
+  "wiki_en": "Abbasid invasion of Asia Minor (782)",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q797952",
+  "en": "Babylonian War",
+  "ar": "الحرب البابلية",
+  "fr": "guerre babylonienne",
+  "desc": "conflict fought between 311–309 BC between the Diadochi kings Antigonus I Monophthalmus and Seleucus I Nicator, ending in a victory for the latter",
+  "sitelinks": 15,
+  "wiki_en": "Babylonian War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q799040",
+  "en": "Bahdinan",
+  "ar": "بهدينانيون",
+  "fr": "Bahdinan",
+  "desc": "former country",
+  "sitelinks": 15,
+  "wiki_en": "Bahdinan",
+  "kind": [
+   "Q3024240",
+   "Q189898",
+   "Q782614"
+  ],
+  "coord": {
+   "lat": 37.05,
+   "lon": 43.15
+  }
+ },
+ {
+  "id": "Q1327145",
+  "en": "Battle of Basra",
+  "ar": "معركة البصرة",
+  "fr": "bataille de Bassorah",
+  "desc": "1914 a WWI battle in Iraq (British vs Ottoman)",
+  "sitelinks": 15,
+  "wiki_en": "Battle of Basra (1914)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 30.4167,
+   "lon": 48.0167
+  }
+ },
+ {
+  "id": "Q1583991",
+  "en": "Battle of Misiche",
+  "desc": "244 battle",
+  "sitelinks": 15,
+  "wiki_en": "Battle of Misiche",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.36388888888889,
+   "lon": 43.797222222222224
+  }
+ },
+ {
+  "id": "Q1687078",
+  "en": "Operation Earnest Will",
+  "ar": "عملية الإرادة الجادة",
+  "fr": "opération Earnest Will",
+  "desc": "American military protection of Kuwaiti-owned tankers from Iranian attacks in 1987 and 1988",
+  "sitelinks": 15,
+  "wiki_en": "Operation Earnest Will",
+  "kind": [
+   "Q645883",
+   "Q1261499"
+  ]
+ },
+ {
+  "id": "Q2576269",
+  "en": "Battle of Ayn al-Tamr",
+  "ar": "معركة عين التمر",
+  "fr": "bataille d'Ayn al-Tamr",
+  "desc": "633 battle",
+  "sitelinks": 15,
+  "wiki_en": "Battle of Ayn al-Tamr",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 32.566111111111105,
+   "lon": 43.49038888888889
+  }
+ },
+ {
+  "id": "Q6414580",
+  "en": "Tankers War",
+  "ar": "حرب الناقلات",
+  "fr": "guerre des pétroliers",
+  "desc": "protracted series of armed skirmishes against merchant vessels during the Iran–Iraq War",
+  "sitelinks": 15,
+  "wiki_en": "Tanker war",
+  "kind": [
+   "Q876274",
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q15553019",
+  "en": "Anbar clashes (2013–2014)",
+  "ar": "اشتباكات الأنبار",
+  "fr": "bataille de Falloujah",
+  "desc": "2014 campaign in Anbar province, Iraq",
+  "sitelinks": 15,
+  "wiki_en": "Anbar campaign (2013–2014)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q47015896",
+  "en": "Iraqi conflict",
+  "ar": "صراع العراق",
+  "fr": "Conflit en Irak",
+  "desc": "armed conflict in Iraq",
+  "sitelinks": 15,
+  "wiki_en": "Iraqi conflict",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q1154912",
+  "en": "Iraqi Kurdish Civil War",
+  "ar": "الحرب الأهلية في كردستان العراق",
+  "fr": "guerre civile kurde irakienne",
+  "desc": "Kurdish Internecine Conflict (1994–1997)",
+  "sitelinks": 14,
+  "wiki_en": "Iraqi Kurdish Civil War",
+  "kind": [
+   "Q8465"
+  ]
+ },
+ {
+  "id": "Q1765847",
+  "en": "Attack on H3",
+  "ar": "الهجوم على إتش 3",
+  "fr": "attaque sur H-3",
+  "desc": "successful operation by Iranian air force against Iraq's air base",
+  "sitelinks": 14,
+  "wiki_en": "H-3 airstrike",
+  "kind": [
+   "Q178561",
+   "Q645883"
+  ],
+  "coord": {
+   "lat": 32.930461,
+   "lon": 39.744417
+  }
+ },
+ {
+  "id": "Q1977088",
+  "en": "Sealand",
+  "fr": "Pays de la Mer",
+  "desc": "historic region of Mesopotamia",
+  "sitelinks": 14,
+  "wiki_en": "Sealand (Mesopotamia)",
+  "kind": [
+   "Q3024240"
+  ]
+ },
+ {
+  "id": "Q2570407",
+  "en": "Battle of Muzayyah",
+  "ar": "معركة المصيخ",
+  "fr": "bataille de Muzayyah",
+  "desc": "battle between Caliphate and Sassanids in 633",
+  "sitelinks": 14,
+  "wiki_en": "Battle of Muzayyah",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2700721",
+  "en": "Battle of Jalula",
+  "ar": "معركة جلولاء",
+  "fr": "bataille de Jalula",
+  "desc": "battle between Caliphate and Sassanids in 637",
+  "sitelinks": 14,
+  "wiki_en": "Battle of Jalula",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 34.2833,
+   "lon": 45.1667
+  }
+ },
+ {
+  "id": "Q2889462",
+  "en": "Battle of Najaf",
+  "ar": "معركة النجف",
+  "fr": "bataille de Nadjaf",
+  "desc": "battle during the Iraq war for the city of Najaf, during August 2004",
+  "sitelinks": 14,
+  "wiki_en": "Battle of Najaf (2004)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 31.99583333,
+   "lon": 44.31444444
+  }
+ },
+ {
+  "id": "Q3636337",
+  "en": "Alid revolt of 762–763",
+  "ar": "ثورة العلويين (762-763)",
+  "desc": "8th-century revolt against the Abbasid Caliphate",
+  "sitelinks": 14,
+  "wiki_en": "Alid revolt of 762–763",
+  "kind": [
+   "Q178561",
+   "Q124734"
+  ],
+  "coord": {
+   "lat": 32.13333333,
+   "lon": 45.35
+  }
+ },
+ {
+  "id": "Q5036981",
+  "en": "Capture of Baghdad (1638)",
+  "ar": "فتح بغداد",
+  "fr": "prise de Baghdad",
+  "desc": "part of the Ottoman–Safavid War (1623–1639)",
+  "sitelinks": 14,
+  "wiki_en": "Siege of Baghdad (1638)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 33.35,
+   "lon": 44.416666666667
+  }
+ },
+ {
+  "id": "Q5036982",
+  "en": "Capture of Baghdad",
+  "ar": "فتح بغداد",
+  "fr": "prise de Bagdad",
+  "desc": "part of the Ottoman–Safavid War (1532–1555)",
+  "sitelinks": 14,
+  "wiki_en": "Capture of Baghdad (1534)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 33.35,
+   "lon": 44.416666666667
+  }
+ },
+ {
+  "id": "Q6068230",
+  "en": "Iraqi–Kurdish conflict",
+  "ar": "النزاع العراقي الكردي",
+  "fr": "conflit kurde en Irak",
+  "desc": "wars and rebellions by Iraqi Kurds against the Iraqi government",
+  "sitelinks": 14,
+  "wiki_en": "Iraqi–Kurdish conflict",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q19996727",
+  "en": "Siege of Basra",
+  "ar": "عملية كربلاء 5",
+  "fr": "opération Kerbala 5",
+  "desc": "1987 battle of the Iran–Iraq War",
+  "sitelinks": 14,
+  "wiki_en": "Siege of Basra",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 30.5,
+   "lon": 47.8
+  }
+ },
+ {
+  "id": "Q42103453",
+  "en": "Battle of Kirkuk",
+  "ar": "عملية كركوك 2017",
+  "fr": "bataille de Kirkouk",
+  "desc": "2017 battle in War in Iraq (2013–2017)",
+  "sitelinks": 14,
+  "wiki_en": "Battle of Kirkuk (2017)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 35.47,
+   "lon": 44.39583
+  }
+ },
+ {
+  "id": "Q123124528",
+  "en": "attacks on US bases during the Gaza war",
+  "ar": "الهجمات على القواعد الامريكية في العراق وسوريا 2023",
+  "fr": "Attaques contre des bases américaines en Irak et en Syrie (2023-présent)",
+  "desc": "ongoing military conflict in Middle East",
+  "sitelinks": 14,
+  "wiki_en": "Attacks on US bases during the Middle Eastern crisis (2023–present)",
+  "kind": [
+   "Q350604"
+  ]
+ },
+ {
+  "id": "Q2237567",
+  "en": "Battle of Kopidnadon",
+  "ar": "معركة كوبيداندون",
+  "fr": "bataille de Kopidnadon",
+  "desc": "battle between the armies of the Abbasid Caliphate and the Byzantine Empire",
+  "sitelinks": 14,
+  "wiki_en": "Battle of Kopidnadon",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 37.4278,
+   "lon": 34.8711
+  }
+ },
+ {
+  "id": "Q2407716",
+  "en": "Roman–Sasanian War",
+  "ar": "الحرب الرومانية الساسانية 421–422",
+  "fr": "campagne sassanide de Théodose II",
+  "desc": "421–422 conflict between Eastern Roman Empire and Sasanians",
+  "sitelinks": 14,
+  "wiki_en": "Roman–Sasanian War of 421–422",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q4116897",
+  "en": "Second Kurdish–Iraqi War",
+  "ar": "الحرب الكردية العراقية الثانية",
+  "fr": "deuxième insurrection kurde irakienne",
+  "desc": "1974–1975 Kurdish rebellion in northern Iraq",
+  "sitelinks": 14,
+  "wiki_en": "Second Iraqi–Kurdish War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q83002",
+  "en": "First Battle of al-Faw",
+  "ar": "معركة الفاو الأولى",
+  "fr": "première bataille d'Al Faw",
+  "desc": "1986 battle",
+  "sitelinks": 13,
+  "wiki_en": "First Battle of al-Faw",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 29.975277777778,
+   "lon": 48.4725
+  }
+ },
+ {
+  "id": "Q1402530",
+  "en": "Battle of 73 Easting",
+  "ar": "معركة 73 للشرق",
+  "fr": "bataille de 73 Easting",
+  "desc": "tank battle fought on 26 February 1991, during the Gulf War",
+  "sitelinks": 13,
+  "wiki_en": "Battle of 73 Easting",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 29.544722222222,
+   "lon": 46.625833333333
+  }
+ },
+ {
+  "id": "Q1582511",
+  "en": "Battle of Ctesiphon",
+  "ar": "معركة المدائن",
+  "fr": "bataille de Ctésiphon",
+  "desc": "battle in 1915 during the First World War",
+  "sitelinks": 13,
+  "wiki_en": "Battle of Ctesiphon (1915)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.093611,
+   "lon": 44.566667
+  }
+ },
+ {
+  "id": "Q1930510",
+  "en": "Battle of Al Faw",
+  "ar": "معركة الفاو",
+  "fr": "bataille d'Al Faw",
+  "desc": "March 2003, one of the first battles of the Iraq War",
+  "sitelinks": 13,
+  "wiki_en": "Battle of Al Faw (2003)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 29.9753,
+   "lon": 48.4725
+  }
+ },
+ {
+  "id": "Q2666515",
+  "en": "Battle of Singara",
+  "fr": "siège de Singara",
+  "desc": "344 battle of the Roman–Persian Wars",
+  "sitelinks": 13,
+  "wiki_en": "Battle of Singara (344)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 36.3225,
+   "lon": 41.864167
+  }
+ },
+ {
+  "id": "Q2888122",
+  "en": "Battle of Basra",
+  "ar": "عملية صولة الفرسان",
+  "fr": "bataille de Bassorah",
+  "desc": "battle which began on March 25, 2008",
+  "sitelinks": 13,
+  "wiki_en": "Battle of Basra (2008)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 30.5,
+   "lon": 47.8
+  }
+ },
+ {
+  "id": "Q4465891",
+  "en": "Ottoman–Persian War of 1743–46",
+  "ar": "الحرب العثمانية الأفشارية",
+  "fr": "guerre ottomano-perse de 1743–46",
+  "desc": "war between the Ottoman Empire and the Afsharid Iran (1743-46)",
+  "sitelinks": 13,
+  "wiki_en": "Ottoman–Persian War (1743–1746)",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q5941438",
+  "en": "Iraqi invasion of Iran",
+  "ar": "الغزو العراقي لإيران",
+  "fr": "Invasion irakienne de l'Iran",
+  "desc": "part of Iran-Iraq War",
+  "sitelinks": 13,
+  "wiki_en": "Iraqi invasion of Iran",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q12203911",
+  "en": "1959 Mosul Uprising",
+  "ar": "حركة الشواف",
+  "fr": "insurrection de Mossoul de 1959",
+  "desc": "attempted coup in Iraq",
+  "sitelinks": 13,
+  "wiki_en": "1959 Mosul uprising",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q18639207",
+  "en": "Fall of Fallujah",
+  "ar": "سقوط الفلوجة",
+  "fr": "troisième bataille de Falloujah",
+  "desc": "battle that took place from late 2013 to early 2014",
+  "sitelinks": 13,
+  "wiki_en": "Fall of Fallujah",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.366666666667,
+   "lon": 43.766666666667
+  }
+ },
+ {
+  "id": "Q19407785",
+  "en": "Second Battle of Tikrit",
+  "ar": "معركة تكريت الثانية",
+  "desc": "2015 battle of the War in Iraq",
+  "sitelinks": 13,
+  "wiki_en": "Second Battle of Tikrit",
+  "kind": [
+   "Q350604"
+  ],
+  "coord": {
+   "lat": 34.6,
+   "lon": 43.68333333333333
+  }
+ },
+ {
+  "id": "Q2888966",
+  "en": "Battle of Krasos",
+  "ar": "معركة كراسوس",
+  "fr": "bataille de Krasos",
+  "desc": "battle in the Arab–Byzantine Wars",
+  "sitelinks": 13,
+  "wiki_en": "Battle of Krasos",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q3153818",
+  "en": "Abbasid invasion of Asia Minor",
+  "ar": "الحملة العباسية على آسيا الصغرى (806)",
+  "fr": "invasion abbasside de l'Asie Mineure",
+  "desc": "series of military operations launched by the Abbasid Caliphate in 806 against the Byzantine Empire",
+  "sitelinks": 13,
+  "wiki_en": "Abbasid invasion of Asia Minor (806)",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q191577",
+  "en": "Operation Morvarid",
+  "ar": "عملية مرواريد",
+  "fr": "opération Morvarid",
+  "desc": "1980 military operation",
+  "sitelinks": 12,
+  "wiki_en": "Operation Morvarid",
+  "kind": [
+   "Q645883",
+   "Q1261499",
+   "Q830494"
+  ]
+ },
+ {
+  "id": "Q1286106",
+  "en": "Fao Landing",
+  "ar": "إنزال الفاو",
+  "desc": "1914 battle in the first world war",
+  "sitelinks": 12,
+  "wiki_en": "Fao Landing",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 29.928,
+   "lon": 48.4661
+  }
+ },
+ {
+  "id": "Q1430929",
+  "en": "Battle of Wadi",
+  "ar": "معركة الوادي",
+  "desc": "1916 siege",
+  "sitelinks": 12,
+  "wiki_en": "Battle of Wadi (1916)",
+  "kind": [
+   "Q188055",
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 32.628771094865236,
+   "lon": 46.1863168294687
+  }
+ },
+ {
+  "id": "Q2068122",
+  "en": "Battle of Najaf",
+  "ar": "معركة النجف (2003)",
+  "fr": "bataille de Nadjaf",
+  "desc": "2003 battle of the Iraq War",
+  "sitelinks": 12,
+  "wiki_en": "Battle of Najaf (2003)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 32,
+   "lon": 44.3333
+  }
+ },
+ {
+  "id": "Q4118093",
+  "en": "Siege of Ctesiphon",
+  "ar": "فتح المدائن",
+  "fr": "siège de Ctésiphon",
+  "desc": "637 Arabian Rashidun army captures of the Sassanian capital",
+  "sitelinks": 12,
+  "wiki_en": "Siege of Ctesiphon (637)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 33.093611,
+   "lon": 44.580556
+  }
+ },
+ {
+  "id": "Q5432152",
+  "en": "Fall of Assur",
+  "ar": "سقوط آشور",
+  "fr": "chute d'Assur",
+  "desc": "when the first city and old capital of the Neo-Assyrian Empire fell to Median led forces",
+  "sitelinks": 12,
+  "wiki_en": "Fall of Assur",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q6067801",
+  "en": "Anbar campaign (2003–2011)",
+  "ar": "حرب العراق بمحافظة الأنبار",
+  "fr": "guerre d'Irak dans la province d'Al-Anbar",
+  "desc": "Campaign of the Iraq War, 2003–2011",
+  "sitelinks": 12,
+  "wiki_en": "Anbar campaign (2003–2011)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q17183365",
+  "en": "Iraqi Civil War of 2006–2008",
+  "ar": "الحرب الأهلية العراقية",
+  "fr": "Guerre civile en Irak (2006-2007)",
+  "desc": "multi-faceted civil war in Iraq between 2006 and 2008",
+  "sitelinks": 12,
+  "wiki_en": "Iraqi civil war (2006–2008)",
+  "kind": [
+   "Q8465"
+  ]
+ },
+ {
+  "id": "Q27940416",
+  "en": "Battle of Khazir",
+  "ar": "معركة الخازر",
+  "fr": "bataille de Khazir",
+  "desc": "battle of Khazir, took place in August 686 near the Khazir River in Mosul's eastern environs, in modern-day Iraq",
+  "sitelinks": 12,
+  "wiki_en": "Battle of Khazir",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 36.31,
+   "lon": 43.53
+  }
+ },
+ {
+  "id": "Q6403042",
+  "en": "Battle of Fakhkh",
+  "ar": "موقعة فخ",
+  "fr": "bataille de Fakh",
+  "desc": "battle in June 786 between Abbasids and Al-Husayn ibn Ali (Sahib Fakhkh)",
+  "sitelinks": 12,
+  "wiki_en": "Battle of Fakhkh",
+  "kind": [
+   "Q178561",
+   "Q124734"
+  ],
+  "coord": {
+   "lat": 21.4531,
+   "lon": 39.8068
+  }
+ },
+ {
+  "id": "Q82995",
+  "en": "Operation Ramadan ul-Mubarak",
+  "ar": "معركة تحرير الفاو",
+  "desc": "1988 Iraqi military operation",
+  "sitelinks": 11,
+  "wiki_en": "Second Battle of al-Faw",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q1149113",
+  "en": "Operation Kaman 99",
+  "ar": "عملية كمان 99",
+  "fr": "opération Kaman 99",
+  "desc": "1980 military operation",
+  "sitelinks": 11,
+  "wiki_en": "Operation Kaman 99",
+  "kind": [
+   "Q645883",
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q1302680",
+  "en": "Battle of Qurna",
+  "ar": "معركة القرنة",
+  "fr": "bataille de Qurna",
+  "desc": "1914 battle of World War I",
+  "sitelinks": 11,
+  "wiki_en": "Battle of Qurna",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 31.0167,
+   "lon": 47.4333
+  }
+ },
+ {
+  "id": "Q3491398",
+  "en": "Arab–Israeli Wars",
+  "desc": "series of armed conflicts between Israel and the Arab states",
+  "sitelinks": 11,
+  "wiki_en": "Arab–Israeli wars",
+  "kind": [
+   "Q104212151",
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q3636553",
+  "en": "Battle of Norfolk",
+  "ar": "معركة نورفولك",
+  "fr": "bataille de Norfolk",
+  "desc": "tank battle fought on February 27, 1991, during the Persian Gulf War",
+  "sitelinks": 11,
+  "wiki_en": "Battle of Norfolk",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q3636594",
+  "en": "Battles of Ramadi",
+  "ar": "معارك الرمادي (1917)",
+  "fr": "batailles de Ramadi",
+  "desc": "battle on 28-29 september 1917",
+  "sitelinks": 11,
+  "wiki_en": "Battles of Ramadi (1917)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.416667,
+   "lon": 43.3
+  }
+ },
+ {
+  "id": "Q4178089",
+  "en": "Battle of Karbala",
+  "ar": "معركة كربلاء",
+  "desc": "took place during the 2003 invasion of Iraq",
+  "sitelinks": 11,
+  "wiki_en": "Battle of Karbala (2003)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4871691",
+  "en": "Battle of Maskin",
+  "ar": "معركة دير الجثاليق",
+  "fr": "bataille de Maskin",
+  "desc": "battle of the Second Fitna (680s-690s). It was fought in mid-October 691 near present-day Baghdad",
+  "sitelinks": 11,
+  "wiki_en": "Battle of Maskin",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.823333,
+   "lon": 44.24
+  }
+ },
+ {
+  "id": "Q17286795",
+  "en": "First Battle of Tikrit",
+  "ar": "معركة تكريت الأولى",
+  "fr": "bataille de Tikrit",
+  "desc": "2014 battle of the War in Iraq and the Salahuddin campaign",
+  "sitelinks": 11,
+  "wiki_en": "First Battle of Tikrit",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 34.6025,
+   "lon": 43.683333333333
+  }
+ },
+ {
+  "id": "Q18162675",
+  "en": "Battle of Kirkuk",
+  "ar": "معركة كركوك",
+  "desc": "last battle in Nader Shah's Mesopotamian campaign (1733)",
+  "sitelinks": 11,
+  "wiki_en": "Battle of Kirkuk (1733)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 35.3358655478351,
+   "lon": 44.4534643736646
+  }
+ },
+ {
+  "id": "Q18378977",
+  "en": "Campaigns of Nader Shah",
+  "ar": "حملات نادر شاه",
+  "fr": "campagnes de Nader Shah",
+  "desc": "military campaigns of Iranian general and king Nader Shah",
+  "sitelinks": 11,
+  "wiki_en": "Campaigns of Nader Shah",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q18639122",
+  "en": "Battle of Ramadi",
+  "ar": "معركة الرمادي",
+  "fr": "bataille de Ramadi",
+  "desc": "battle in 2014-15",
+  "sitelinks": 11,
+  "wiki_en": "Battle of Ramadi (2014–2015)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.416666666667,
+   "lon": 43.3
+  }
+ },
+ {
+  "id": "Q48785359",
+  "en": "Battle of Kaskar",
+  "ar": "معركة كسكر",
+  "desc": "fought between the Rashidun Caliphate and the Sassanian Empire",
+  "sitelinks": 11,
+  "wiki_en": "Battle of Kaskar",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q69783941",
+  "en": "2018–19 Iraqi protests",
+  "ar": "احتجاجات جنوب العراق 2018",
+  "fr": "manifestations irakiennes de 2019",
+  "desc": "protests starting in July 2018",
+  "sitelinks": 11,
+  "wiki_en": "2015–2018 Iraqi protests",
+  "kind": [
+   "Q175331"
+  ]
+ },
+ {
+  "id": "Q105569309",
+  "en": "2021 Erbil missile attacks",
+  "ar": "هجمات أربيل الصاروخية 2021",
+  "fr": "attaques d'Erbil",
+  "desc": "Missile attacks on Erbil, Kurdistan Region, Iraq",
+  "sitelinks": 11,
+  "wiki_en": "2021 Erbil rocket attacks",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q113151289",
+  "en": "Mongol invasion of Persia and Mesopotamia",
+  "ar": "الغزو المغولي لخوارزم",
+  "sitelinks": 11,
+  "wiki_en": "Mongol conquest of Persia and Mesopotamia",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q972831",
+  "en": "Battle of Tal Afar",
+  "ar": "معركة تلعفر (2005)",
+  "fr": "bataille de Tall Afar",
+  "desc": "2005 siege",
+  "sitelinks": 10,
+  "wiki_en": "Battle of Tal Afar (2005)",
+  "kind": [
+   "Q178561",
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 36.374166666667,
+   "lon": 42.453611111111
+  }
+ },
+ {
+  "id": "Q1118003",
+  "en": "Operation Prime Chance",
+  "ar": "عملية برايم شانس",
+  "fr": "opération Prime Chance",
+  "desc": "1987 military operation",
+  "sitelinks": 10,
+  "wiki_en": "Operation Prime Chance",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q1241619",
+  "en": "Siege of Pirisabora",
+  "fr": "siège de Pirisabora",
+  "desc": "siege",
+  "sitelinks": 10,
+  "wiki_en": "Siege of Pirisabora",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 33.375,
+   "lon": 43.716666666667
+  }
+ },
+ {
+  "id": "Q1634629",
+  "en": "Battle of Medina Ridge",
+  "ar": "معركة قمة المدينة",
+  "fr": "bataille de Medina Ridge",
+  "desc": "tank battle fought on February 27, 1991, during the Gulf War",
+  "sitelinks": 10,
+  "wiki_en": "Battle of Medina Ridge",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 30.17416667,
+   "lon": 46.935
+  }
+ },
+ {
+  "id": "Q1678616",
+  "en": "Operation Viking Hammer",
+  "ar": "عملية المطرقة الفايكنغ",
+  "fr": "opération Viking Hammer",
+  "desc": "2003 Military operation during the Iraq War",
+  "sitelinks": 10,
+  "wiki_en": "Operation Viking Hammer",
+  "kind": [
+   "Q645883"
+  ],
+  "coord": {
+   "lat": 35.183333333333,
+   "lon": 45.983333333333
+  }
+ },
+ {
+  "id": "Q1781133",
+  "en": "Cruise missile strikes on Iraq",
+  "ar": "ضربات صواريخ كروز على العراق",
+  "fr": "opération Desert Strike",
+  "desc": "1996 military operation",
+  "sitelinks": 10,
+  "wiki_en": "1996 cruise missile strikes on Iraq",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q1859354",
+  "en": "Operation Dawn 5",
+  "ar": "عملية الفجر 5",
+  "desc": "1984 military operation",
+  "sitelinks": 10,
+  "wiki_en": "Operation Dawn 5",
+  "kind": [
+   "Q645883",
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2562531",
+  "en": "Battle of Saniyy",
+  "ar": "معركة الثني",
+  "fr": "bataille de Saniyy",
+  "desc": "battle between Caliphate and Sassanids in 633",
+  "sitelinks": 10,
+  "wiki_en": "Battle of Saniyy",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4087318",
+  "en": "Battle of Samarra",
+  "ar": "معركة سامراء",
+  "fr": "bataille de Samarra",
+  "desc": "2004 battle",
+  "sitelinks": 10,
+  "wiki_en": "Battle of Samarra (2004)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4870346",
+  "en": "Battle of Arrapha",
+  "ar": "معركة عرفة",
+  "desc": "615 BCE battle",
+  "sitelinks": 10,
+  "wiki_en": "Battle of Arrapḫa",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 35.46666667,
+   "lon": 44.31666667
+  }
+ },
+ {
+  "id": "Q5036984",
+  "en": "Capture of Baghdad (1624)",
+  "ar": "سقوط بغداد",
+  "fr": "prise de Bagdad",
+  "desc": "part of the Ottoman–Safavid War (1623–1639)",
+  "sitelinks": 10,
+  "wiki_en": "Capture of Baghdad (1624)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.325,
+   "lon": 44.422
+  }
+ },
+ {
+  "id": "Q17480732",
+  "en": "Battle of Zumar",
+  "ar": "معركة زمار",
+  "fr": "première bataille de Zoumar",
+  "desc": "2014 battle",
+  "sitelinks": 10,
+  "wiki_en": "Battle of Zumar",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 36.657472222222,
+   "lon": 42.603055555556
+  }
+ },
+ {
+  "id": "Q18162704",
+  "en": "Battle of Samarra",
+  "ar": "معركة سامراء",
+  "desc": "part of the Ottoman-Persian war (1730-35)",
+  "sitelinks": 10,
+  "wiki_en": "Battle of Samarra (1733)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 34.0599882921053,
+   "lon": 44.0797616003205
+  }
+ },
+ {
+  "id": "Q23542317",
+  "en": "Iskandariya suicide bombing",
+  "ar": "تفجير الحصوة 2016",
+  "fr": "attentat du 25 mars 2016 à al-Asriya",
+  "desc": "terrorist attack in Iraq",
+  "sitelinks": 10,
+  "wiki_en": "Iskandariya suicide bombing",
+  "kind": [
+   "Q2223653",
+   "Q18493502",
+   "Q891854"
+  ],
+  "coord": {
+   "lat": 32.4930902,
+   "lon": 44.4358473
+  }
+ },
+ {
+  "id": "Q40532579",
+  "en": "2017 Hawija offensive",
+  "ar": "هجوم الحويجة",
+  "fr": "bataille d'Hawija",
+  "desc": "2017 military conflict in Iraq",
+  "sitelinks": 10,
+  "wiki_en": "Battle of Hawija",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 35.323333333333,
+   "lon": 43.773888888889
+  }
+ },
+ {
+  "id": "Q80615034",
+  "en": "2019 K-1 Airbase Attack",
+  "ar": "هجوم قاعدة كي وان الجوية 2019",
+  "fr": "Attaque de la base aérienne K-1 en 2019",
+  "desc": "rocket attack on the K-1 Air Base in Kirkuk province in Iraq",
+  "sitelinks": 10,
+  "wiki_en": "2019 K-1 Air Base attack",
+  "kind": [
+   "Q180684"
+  ],
+  "coord": {
+   "lat": 35.5125,
+   "lon": 44.28417
+  }
+ },
+ {
+  "id": "Q84092744",
+  "en": "1974–75 Shatt al-Arab clashes",
+  "ar": "اشتباكات شط العرب 1974–75",
+  "desc": "series of armed skirmishes between Iran and Iraq in the Persian Gulf",
+  "sitelinks": 10,
+  "wiki_en": "1974–1975 Shatt al-Arab conflict",
+  "kind": [
+   "Q350604"
+  ],
+  "coord": {
+   "lat": 30.40722222,
+   "lon": 48.15166667
+  }
+ },
+ {
+  "id": "Q105525852",
+  "en": "Operation Claw-Eagle 2",
+  "ar": "عملية مخلب النسر 2",
+  "fr": "opération Claw-Eagle 2",
+  "desc": "2021 Turkish military operation",
+  "sitelinks": 10,
+  "wiki_en": "Operation Claw-Eagle 2",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q111218737",
+  "en": "2022 Erbil rocket attacks",
+  "ar": "هجمات أربيل الصاروخية 2022",
+  "fr": "attaques à la roquette de 2022 à Erbil",
+  "desc": "missile attacks on Erbil, Kurdistan Region, Iraq",
+  "sitelinks": 10,
+  "wiki_en": "2022 Erbil missile attacks",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q2401276",
+  "en": "Battle of Hamath",
+  "ar": "معركة حماة",
+  "desc": "604 BCE battle",
+  "sitelinks": 10,
+  "wiki_en": "Battle of Hamath",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 35.13333333,
+   "lon": 36.75
+  }
+ },
+ {
+  "id": "Q85760625",
+  "en": "Fatimid conquest of Egypt",
+  "ar": "الغزو الفاطمي لمصر",
+  "fr": "conquête fatimide de l'Égypte",
+  "desc": "10th-century conquest",
+  "sitelinks": 10,
+  "wiki_en": "Fatimid conquest of Egypt",
+  "kind": [
+   "Q1361229",
+   "Q198"
+  ],
+  "coord": {
+   "lat": 30,
+   "lon": 31.233333333333334
+  }
+ },
+ {
+  "id": "Q1094996",
+  "en": "Battle of Dayr al-Aqul",
+  "ar": "معركة دير العاقول",
+  "fr": "bataille de Dayr al-Aqul",
+  "desc": "battle",
+  "sitelinks": 9,
+  "wiki_en": "Battle of Dayr al-Aqul",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 32.91666667,
+   "lon": 45.08333333
+  }
+ },
+ {
+  "id": "Q1729793",
+  "en": "Battle of Hanna",
+  "ar": "معركة حنا",
+  "desc": "1916 battle",
+  "sitelinks": 9,
+  "wiki_en": "Battle of Hanna",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 32.64588,
+   "lon": 46.052628
+  }
+ },
+ {
+  "id": "Q2080965",
+  "en": "Battle of Zumail",
+  "ar": "معركة الزميل",
+  "desc": "battle fought in 633 CE",
+  "sitelinks": 9,
+  "wiki_en": "Battle of Zumail",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2671354",
+  "en": "Battle of Ctesiphon",
+  "ar": "معركة قطسيفون (198)",
+  "fr": "bataille de Ctesiphon",
+  "desc": "198 battle fought between the Roman and Parthian empires",
+  "sitelinks": 9,
+  "wiki_en": "Battle of Ctesiphon (198)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2889747",
+  "en": "Battle of Ramadi",
+  "ar": "معركة الرمادي",
+  "fr": "bataille de Ramadi",
+  "desc": "battle in 2006",
+  "sitelinks": 9,
+  "wiki_en": "Battle of Ramadi (2006)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.4167,
+   "lon": 43.3
+  }
+ },
+ {
+  "id": "Q2935422",
+  "en": "Ottoman campaign against Hormuz",
+  "ar": "الحملة العثمانية ضد هرمز",
+  "fr": "campagne ottomane contre Ormuz",
+  "desc": "1552 military campaign",
+  "sitelinks": 9,
+  "wiki_en": "Ottoman campaign against Hormuz",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q3267800",
+  "en": "Operation Karbala-4",
+  "ar": "عملية كربلاء-4",
+  "fr": "Operation Karbala-4",
+  "desc": "1986 Iranian offensive in the Iran–Iraq War",
+  "sitelinks": 9,
+  "wiki_en": "Operation Karbala-4",
+  "kind": [
+   "Q645883"
+  ],
+  "coord": {
+   "lat": 30.4333,
+   "lon": 48.1167
+  }
+ },
+ {
+  "id": "Q3953971",
+  "en": "Second Battle of Kut",
+  "ar": "معركة كوت العمارة الثانية",
+  "fr": "Seconde bataille de Kut",
+  "desc": "1917 battle",
+  "sitelinks": 9,
+  "wiki_en": "Second Battle of Kut",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4116181",
+  "en": "Jabrids",
+  "ar": "الدولة الجبرية",
+  "desc": "Arab dynasty in eastern Arabia (1417–1526)",
+  "sitelinks": 9,
+  "wiki_en": "Jabrids",
+  "kind": [
+   "Q3024240"
+  ]
+ },
+ {
+  "id": "Q4147498",
+  "en": "Caliphal Civil War",
+  "ar": "الحرب الأهلية العباسية (865–866)",
+  "fr": "guerre civile califale",
+  "desc": "armed conflict between the rival caliphs al-Musta'in and al-Mu'tazz for control over the Abbasid Caliphate; al-Mu'tazz won, and Al-Musta'in was executed shortly afterward",
+  "sitelinks": 9,
+  "wiki_en": "Abbasid civil war (865–866)",
+  "kind": [
+   "Q8465"
+  ]
+ },
+ {
+  "id": "Q4872216",
+  "en": "Battle of Rumaila",
+  "ar": "معركة الرميلة",
+  "fr": "bataille de Rumaila",
+  "desc": "engagement that took place on March 2, 1991",
+  "sitelinks": 9,
+  "wiki_en": "Battle of Rumaila",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 30.69805556,
+   "lon": 47.32166667
+  }
+ },
+ {
+  "id": "Q4872358",
+  "en": "Battle of Shaiba",
+  "ar": "معركة الشعيبة",
+  "fr": "bataille de Shaiba",
+  "desc": "1915 battle",
+  "sitelinks": 9,
+  "wiki_en": "Battle of Shaiba",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 30.4,
+   "lon": 47.633333
+  }
+ },
+ {
+  "id": "Q7509846",
+  "en": "Siege of Baghdad (812-813)",
+  "ar": "حصار بغداد (812–813)",
+  "fr": "siège de Bagdad",
+  "desc": "siege of Baghdad during the Fourth Fitna",
+  "sitelinks": 9,
+  "wiki_en": "Siege of Baghdad (812–813)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 33.35,
+   "lon": 44.416666666667
+  }
+ },
+ {
+  "id": "Q18358461",
+  "en": "Siege of Baghdad (1733)",
+  "ar": "حصار بغداد (1733)",
+  "fr": "siège de Bagdad",
+  "desc": "part of the Ottoman–Persian War (1730–1735)",
+  "sitelinks": 9,
+  "wiki_en": "Siege of Baghdad (1733)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 33.35,
+   "lon": 44.416666666
+  }
+ },
+ {
+  "id": "Q65084224",
+  "en": "Second Arab Spring",
+  "ar": "الاحتجاجات العربية 2018–الآن",
+  "fr": "manifestations du monde arabe en 2018–2024",
+  "desc": "protests and revolutions in the Arab world in the late 2010s",
+  "sitelinks": 9,
+  "wiki_en": "2018–2024 Arab protests",
+  "kind": [
+   "Q175331"
+  ]
+ },
+ {
+  "id": "Q2920626",
+  "en": "Battle of Chalagan",
+  "ar": "معركة جالاجان",
+  "desc": "1412 battle",
+  "sitelinks": 9,
+  "wiki_en": "Battle of Chalagan",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q642100",
+  "en": "Operation Steel Curtain",
+  "ar": "عملية الستارة الفولاذية",
+  "fr": "opération Steel Curtain",
+  "desc": "2005 military operation",
+  "sitelinks": 8,
+  "wiki_en": "Operation Steel Curtain",
+  "kind": [
+   "Q645883",
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q921721",
+  "en": "1950–1951 Baghdad bombings",
+  "ar": "تفجيرات بغداد 1950–1951",
+  "fr": "attentats de Bagdad de 1950-1951",
+  "desc": "bombing of Jewish targets in Baghdad, Iraq, between April 1950 and June 1951",
+  "sitelinks": 8,
+  "wiki_en": "1950–1951 Baghdad bombings",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q957155",
+  "en": "Battle of Dujaila",
+  "ar": "معركة الدجيلة",
+  "desc": "1916 WWI battle of the Mesopotamian Campaign",
+  "sitelinks": 8,
+  "wiki_en": "Battle of Dujaila",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 32.505556,
+   "lon": 45.824722
+  }
+ },
+ {
+  "id": "Q1584037",
+  "en": "Operation Dawn 2",
+  "ar": "عملية الفجر 2",
+  "fr": "opération Valfajr 2",
+  "desc": "1983 military operation",
+  "sitelinks": 8,
+  "wiki_en": "Operation Dawn 2",
+  "kind": [
+   "Q645883",
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2407681",
+  "en": "War between Lagash and Umma",
+  "ar": "حرب أوما ولجش",
+  "fr": "conflits entre Lagash et Umma",
+  "desc": "war",
+  "sitelinks": 8,
+  "wiki_en": "Umma–Lagash war",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q2888775",
+  "en": "Battle of Halule",
+  "fr": "bataille de Halule",
+  "desc": "ancient battle",
+  "sitelinks": 8,
+  "wiki_en": "Battle of Halule",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q3486016",
+  "en": "Siege of Sadr City",
+  "ar": "حصار مدينة الصدر",
+  "fr": "siège de Sadr City",
+  "desc": "aspect of 2003–2011 Iraq War",
+  "sitelinks": 8,
+  "wiki_en": "Siege of Sadr City",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 33.388888888889,
+   "lon": 44.458333333333
+  }
+ },
+ {
+  "id": "Q3631508",
+  "en": "Action of Khan Baghdadi",
+  "ar": "عملية خان البغدادي",
+  "desc": "First world war military engagement",
+  "sitelinks": 8,
+  "wiki_en": "Action of Khan Baghdadi",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.8525,
+   "lon": 42.5475
+  }
+ },
+ {
+  "id": "Q4115715",
+  "en": "Operation Nimble Archer",
+  "ar": "عملية الرامي الرشيق",
+  "desc": "US Navy attack on two Iranian oil platforms in 1987",
+  "sitelinks": 8,
+  "wiki_en": "Operation Nimble Archer",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q4695762",
+  "en": "Ahmed Barzani revolt",
+  "ar": "ثورة أحمد البرزاني",
+  "desc": "Kurdish uprising in 1931",
+  "sitelinks": 8,
+  "wiki_en": "Ahmed Barzani revolt",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q4870986",
+  "en": "Battle of Es Sinn",
+  "ar": "معركة السن",
+  "fr": "bataille d'Es Sinn",
+  "desc": "1915 battle",
+  "sitelinks": 8,
+  "wiki_en": "Battle of Es Sinn",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 32.505556,
+   "lon": 45.816667
+  }
+ },
+ {
+  "id": "Q4871794",
+  "en": "Battle of Mosul",
+  "ar": "معركة الموصل",
+  "fr": "bataille de Mossoul",
+  "desc": "battle fought in 2004 during the Iraq War",
+  "sitelinks": 8,
+  "wiki_en": "Battle of Mosul (2004)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 36.335,
+   "lon": 43.11888889
+  }
+ },
+ {
+  "id": "Q4871856",
+  "en": "Battle of Namaraq",
+  "ar": "معركة النمارق",
+  "desc": "634 battle",
+  "sitelinks": 8,
+  "wiki_en": "Battle of Namaraq",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q6135267",
+  "en": "Operation Dawn 8",
+  "ar": "عملية الفجر 8",
+  "desc": "1986 military operation",
+  "sitelinks": 8,
+  "wiki_en": "Operation Dawn 8",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q6646276",
+  "en": "Revolt of Babylon",
+  "ar": "الثورة البابلية",
+  "desc": "626 BC battle",
+  "sitelinks": 8,
+  "wiki_en": "Revolt of Babylon (626 BC)",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q7509844",
+  "en": "Siege of Baghdad (1157)",
+  "ar": "حصار بغداد (1157)",
+  "fr": "siège de Bagdad",
+  "desc": "Seljuk siege of the Abbasid capital city",
+  "sitelinks": 8,
+  "wiki_en": "Siege of Baghdad (1157)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 33.35,
+   "lon": 44.416666666667
+  }
+ },
+ {
+  "id": "Q20679588",
+  "en": "2015 Khan Bani Saad bombing",
+  "ar": "تفجير خان بني سعد",
+  "fr": "attentat de Khan Bani Saad",
+  "desc": "suicide bombing that occurred in the summer of 2015, in a marketplace during busy hours",
+  "sitelinks": 8,
+  "wiki_en": "2015 Khan Bani Saad bombing",
+  "kind": [
+   "Q2223653",
+   "Q750215",
+   "Q20893947"
+  ],
+  "coord": {
+   "lat": 33.5718067,
+   "lon": 44.5360667
+  }
+ },
+ {
+  "id": "Q29991963",
+  "en": "Syrian Desert campaign",
+  "ar": "هجوم طريق بغداد–دمشق السريع 2017",
+  "fr": "offensive d'al-Tanaf",
+  "desc": "military operation of the Syrian Army",
+  "sitelinks": 8,
+  "wiki_en": "Syrian Desert campaign (May–July 2017)",
+  "kind": [
+   "Q831663"
+  ],
+  "coord": {
+   "lat": 33.434277777778,
+   "lon": 38.907166666667
+  }
+ },
+ {
+  "id": "Q56376885",
+  "en": "Bani Khalid Emirate",
+  "ar": "الإمارة الخالدية الأولى",
+  "fr": "Émirat Bani Khalid",
+  "desc": "state that arose in the eastern region of the Saudi Arabia Peninsula",
+  "sitelinks": 8,
+  "wiki_en": "Bani Khalid Emirate",
+  "kind": [
+   "Q3024240"
+  ],
+  "coord": {
+   "lat": 25.404932,
+   "lon": 49.548316
+  }
+ },
+ {
+  "id": "Q65086339",
+  "en": "Battle of Harura",
+  "ar": "معركتي المذار وحروراء",
+  "desc": "part of the Second Fitna",
+  "sitelinks": 8,
+  "wiki_en": "Battles of Madhar and Harura",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q113621949",
+  "en": "2022 Iraq parliament attack",
+  "ar": "اقتحام البرلمان العراقي (2022)",
+  "fr": "Attaque du Parlement irakien de 2022",
+  "desc": "Iraqi demonstrations",
+  "sitelinks": 8,
+  "wiki_en": "2022 Iraq parliament attack",
+  "kind": [
+   "Q273120",
+   "Q350604"
+  ],
+  "coord": {
+   "lat": 33.313376,
+   "lon": 44.390156
+  }
+ },
+ {
+  "id": "Q113646367",
+  "en": "2022 Baghdad clashes",
+  "ar": "اشتباكات بغداد 2022",
+  "fr": "Affrontements de 2022 à Bagdad",
+  "desc": "Intra-Shiite clashes in Iraq",
+  "sitelinks": 8,
+  "wiki_en": "2022 Baghdad clashes",
+  "kind": [
+   "Q175331",
+   "Q124757",
+   "Q47217"
+  ]
+ },
+ {
+  "id": "Q139659851",
+  "en": "Operation Project Freedom",
+  "desc": "2026 operation to open the Strait of Hormuz",
+  "sitelinks": 8,
+  "wiki_en": "Operation Project Freedom",
+  "kind": [
+   "Q645883"
+  ],
+  "coord": {
+   "lat": 26.6,
+   "lon": 56.5
+  }
+ },
+ {
+  "id": "Q3485906",
+  "en": "Siege of Kamacha",
+  "fr": "siège de Kamacha",
+  "desc": "part of the Arab–Byzantine Wars",
+  "sitelinks": 8,
+  "wiki_en": "Siege of Kamacha",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 39.602777777778,
+   "lon": 39.035555555556
+  }
+ },
+ {
+  "id": "Q4871847",
+  "en": "Battle of Nakhchivan",
+  "ar": "معركة نخجوان",
+  "desc": "1406 battle for control of Azerbaijan",
+  "sitelinks": 8,
+  "wiki_en": "Battle of Nakhchivan (1406)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q1746525",
+  "en": "Operation Mammoth",
+  "ar": "عملية ماموث",
+  "desc": "Kurdish-Nazi Germany operation against Britain",
+  "sitelinks": 7,
+  "wiki_en": "Operation Mammoth",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q1788937",
+  "en": "Battle of the Marshes",
+  "ar": "معركة الأهوار",
+  "desc": "1984 military operation during the Iran–Iraq War",
+  "sitelinks": 7,
+  "wiki_en": "Battle of the Marshes",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 31.5422,
+   "lon": 47.7067
+  }
+ },
+ {
+  "id": "Q2237737",
+  "en": "Battle of Sheikh Sa'ad",
+  "ar": "معركة الشيخ سعد",
+  "fr": "bataille de Sheikh Sa'ad",
+  "desc": "1916 battle",
+  "sitelinks": 7,
+  "wiki_en": "Battle of Sheikh Sa'ad",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 32.49880059864173,
+   "lon": 45.81779147137336
+  }
+ },
+ {
+  "id": "Q2918175",
+  "en": "2006 al-Askari mosque bombing",
+  "ar": "تفجير ضريح العسكريين 2006",
+  "desc": "unclaimed attack on a Shia Islamic mosque in the Iraqi city of Samarra",
+  "sitelinks": 7,
+  "wiki_en": "2006 al-Askari mosque bombing",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 34.198889,
+   "lon": 43.873611
+  }
+ },
+ {
+  "id": "Q3636251",
+  "en": "Battle of Wadi Al-Batin",
+  "ar": "معركة وادي الباطن",
+  "fr": "bataille de Hafar Al-Batin",
+  "desc": "battle taking place in 1991",
+  "sitelinks": 7,
+  "wiki_en": "Battle of Wadi al-Batin",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 29.16888889,
+   "lon": 46.54333333
+  }
+ },
+ {
+  "id": "Q3636617",
+  "en": "Battle of Sharqat",
+  "ar": "معركة الشرقاط",
+  "fr": "bataille de Sharqat",
+  "desc": "1918 battle",
+  "sitelinks": 7,
+  "wiki_en": "Battle of Sharqat",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4818683",
+  "en": "Operation Hammer",
+  "ar": "عملية المطرقة",
+  "desc": "1997 Turkish Armed Forces operation in northern Iraq against the Kurdistan Workers Party",
+  "sitelinks": 7,
+  "wiki_en": "Operation Hammer (1997)",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q4872157",
+  "en": "Battle of Ramadi",
+  "ar": "معركة الرمادي (2004)",
+  "fr": "bataille de Ramadi",
+  "desc": "battle in 2004",
+  "sitelinks": 7,
+  "wiki_en": "Battle of Ramadi (2004)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.42583333333334,
+   "lon": 43.299166666666665
+  }
+ },
+ {
+  "id": "Q5692335",
+  "en": "Operation Nasr 4",
+  "fr": "opération Nasr 4",
+  "desc": "1987 Iranian operation in the Iran-Iraq War",
+  "sitelinks": 7,
+  "wiki_en": "Operation Nasr 4",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7267163",
+  "en": "Qatari–Bahraini War",
+  "ar": "الحرب القطرية البحرينية",
+  "fr": "guerre qatari-bahreïnie",
+  "desc": "Bahraini Qatar War",
+  "sitelinks": 7,
+  "wiki_en": "Qatari–Bahraini War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q12229205",
+  "en": "Uyunid Emirate",
+  "ar": "الدولة العيونية",
+  "fr": "émirat uyunide",
+  "sitelinks": 7,
+  "wiki_en": "Uyunid Emirate",
+  "kind": [
+   "Q3024240"
+  ],
+  "coord": {
+   "lat": 26.570873,
+   "lon": 50.001306
+  }
+ },
+ {
+  "id": "Q18385556",
+  "en": "Operation Ashura",
+  "ar": "عملية عاشوراء",
+  "fr": "bataille de Jourf al-Sakhr",
+  "desc": "2014 siege in Iraq",
+  "sitelinks": 7,
+  "wiki_en": "Liberation of Jurf Al Sakhar",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 32.874444444444,
+   "lon": 44.194444444444
+  }
+ },
+ {
+  "id": "Q22947760",
+  "en": "Siege of Mosul",
+  "ar": "حصار الموصل",
+  "fr": "siège de Mossoul",
+  "desc": "1743 siege of the Persian invasion of the Ottoman Empire",
+  "sitelinks": 7,
+  "wiki_en": "Siege of Mosul (1743)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 36.366666666,
+   "lon": 43.116666666
+  }
+ },
+ {
+  "id": "Q28105963",
+  "en": "2017 Baghdad bombings",
+  "ar": "تفجيرات بغداد (كانون الثاني 2017)",
+  "fr": "attentat du 2 janvier 2017 à Bagdad",
+  "desc": "series of suicide car bombings",
+  "sitelinks": 7,
+  "wiki_en": "January 2017 Sadr City bombings",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q39049900",
+  "en": "Siege of Maiozamalcha",
+  "fr": "siège de Maiozamalcha",
+  "desc": "Roman Siege",
+  "sitelinks": 7,
+  "wiki_en": "Siege of Maiozamalcha",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 33.093611,
+   "lon": 44.580556
+  }
+ },
+ {
+  "id": "Q48791350",
+  "en": "Battle of Babylon",
+  "ar": "معركة بابل",
+  "desc": "between the forces of Sassanid Empire and Rashidun Caliphate",
+  "sitelinks": 7,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q48792095",
+  "en": "Joint Operation Arvand",
+  "ar": "عملية أروند المشتركة",
+  "desc": "1969 Iranian show of force operation against Iraq",
+  "sitelinks": 7,
+  "wiki_en": "Joint Operation Arvand",
+  "kind": [
+   "Q2280140",
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q55611440",
+  "en": "Fall of Tarbisu",
+  "ar": "سقوط تاربيسو",
+  "desc": "627 BC battle",
+  "sitelinks": 7,
+  "wiki_en": "Fall of Tarbiṣu",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q96292289",
+  "en": "Operation Claw-Eagle iraq",
+  "ar": "عملية مخلب النسر (العراق)",
+  "desc": "Turkish military operation",
+  "sitelinks": 7,
+  "wiki_en": "Operations Claw-Eagle and Tiger",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q111329728",
+  "en": "Qarmatian invasion of Iraq",
+  "ar": "الغزو القرمطي للعراق",
+  "desc": "large-scale raid by the Qarmatians of Bahrayn against the Abbasid Caliphate",
+  "sitelinks": 7,
+  "wiki_en": "Qarmatian invasion of Iraq",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q111939431",
+  "en": "Muslim–Quraysh War",
+  "ar": "الحرب الإسلامية القرشيه",
+  "fr": "guerre musulmane-Quraysh",
+  "desc": "religious conflict in the early Islamic period",
+  "sitelinks": 7,
+  "wiki_en": "Muslim–Quraysh War",
+  "kind": [
+   "Q198",
+   "Q1361229"
+  ]
+ },
+ {
+  "id": "Q2949566",
+  "en": "Battle of Dayr al-Jamajim",
+  "ar": "وقعة دير الجماجم",
+  "fr": "bataille de Dayr al-Jamajim",
+  "desc": "701 battle in the Umayyad Caliphate",
+  "sitelinks": 7,
+  "wiki_en": "Battle of Dayr al-Jamajim",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 32.03333333,
+   "lon": 44.4
+  }
+ },
+ {
+  "id": "Q4870710",
+  "en": "Battle of Chapakchur",
+  "desc": "1467 decisive battle between Kara Koyunlu and Aq Qoyunlu Turkomans",
+  "sitelinks": 7,
+  "wiki_en": "Battle of Chapakchur",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q60789138",
+  "en": "Second Fatimid invasion of Egypt",
+  "ar": "الغزو الفاطمي الثاني لمصر (919–921)",
+  "fr": "deuxième invasion fatimide de l'Égypte",
+  "desc": "919-921 attempted invasion of Abbasid Egypt by the Fatimid Caliphate",
+  "sitelinks": 7,
+  "wiki_en": "Fatimid invasion of Egypt (919–921)",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q617172",
+  "en": "Operation Steel",
+  "ar": "عملية ستيل",
+  "desc": "1995 military operation",
+  "sitelinks": 6,
+  "wiki_en": "Operation Steel",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q1747422",
+  "en": "Operation Imposing Law",
+  "ar": "عملية فرض القانون",
+  "desc": "2007 operation through Baghdad",
+  "sitelinks": 6,
+  "wiki_en": "Operation Imposing Law",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2935432",
+  "en": "Augustus' African and Arabian campaigns",
+  "fr": "campagnes d'Auguste en Afrique et en Arabie",
+  "desc": "military campaigns",
+  "sitelinks": 6,
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q3636316",
+  "en": "Battle of Al Busayyah",
+  "ar": "معركة بصية",
+  "desc": "1991 tank battle in Iraq",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Al Busayyah",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 30.11277778,
+   "lon": 46.10861111
+  }
+ },
+ {
+  "id": "Q3883935",
+  "en": "Operation Ancient Babylon",
+  "ar": "عملية بابل القديمة",
+  "desc": "2006 Italian deployment of troops in the Iraq War",
+  "sitelinks": 6,
+  "wiki_en": "Operation Ancient Babylon",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q4438375",
+  "en": "Battle of Mount Handrin",
+  "ar": "معركة جبل هندرين",
+  "fr": "Bataille du mont Hendrin",
+  "desc": "1966 battle during the First Iraqi Kurdish War",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Mount Handrin",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 36.571222222222225,
+   "lon": 44.614694444444446
+  }
+ },
+ {
+  "id": "Q4563672",
+  "en": "1935 Yazidi revolt",
+  "ar": "ثورة اليزيدية 1935",
+  "desc": "yazidi revolt against Kingdom of Iraq",
+  "sitelinks": 6,
+  "wiki_en": "1935 Yazidi revolt",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q4587297",
+  "en": "1991 uprising in Sulaymaniyah",
+  "ar": "معركة السليمانية",
+  "desc": "part of the Iraqi uprisings following the Gulf War",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Sulaymaniyah",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q4608686",
+  "en": "2007 Iraqi Parliament bombing",
+  "ar": "تفجير البرلمان العراقي 2007",
+  "desc": "2007 suicide bombing in Baghdad, Iraq",
+  "sitelinks": 6,
+  "wiki_en": "2007 Iraqi Parliament bombing",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 33.3151,
+   "lon": 44.3638
+  }
+ },
+ {
+  "id": "Q4870238",
+  "en": "Battle of Al Kut",
+  "ar": "معركة الكوت",
+  "sitelinks": 6,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4871173",
+  "en": "Battle of Haditha",
+  "ar": "معركة حديثة",
+  "fr": "bataille de Haditha",
+  "desc": "2005 battle",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Haditha",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4872256",
+  "en": "Battle of Samawah",
+  "ar": "معركة السماوة",
+  "fr": "bataille de Samawa",
+  "desc": "2003 battle in the US-Iraq war",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Samawah",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 31.316666666667,
+   "lon": 45.283333333333
+  }
+ },
+ {
+  "id": "Q6052195",
+  "en": "Mir Muhammed Rebellion",
+  "ar": "تمرد مير محمد",
+  "fr": "Révolte de Rawanduz",
+  "desc": "Kurdish uprising led by Muhammad Pasha of Rawanduz against the Ottoman Empire in 1830–1838, aiming to expand his autonomy and assert control over neighboring territories",
+  "sitelinks": 6,
+  "wiki_en": "Mir Muhammad Rebellion",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q6646260",
+  "en": "Siege of Babylon",
+  "ar": "حصار بابل",
+  "fr": "siège de Babylone",
+  "desc": "ancient battle",
+  "sitelinks": 6,
+  "wiki_en": "Siege of Babylon",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 32.541780555556,
+   "lon": 44.431644444444
+  }
+ },
+ {
+  "id": "Q8256467",
+  "en": "Gulf War air campaign",
+  "ar": "الحملة الجوية في حرب الخليج الثانية",
+  "desc": "1991 American-led Coalition bombing of Iraq",
+  "sitelinks": 6,
+  "wiki_en": "Gulf War air campaign",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q12195207",
+  "en": "1999 Shia uprising in Iraq",
+  "ar": "انتفاضة العراق 1999",
+  "fr": "soulèvement chiite de 1999 en Irak",
+  "desc": "revolt In Iraq",
+  "sitelinks": 6,
+  "wiki_en": "1999 Shia uprising in Iraq",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q16209451",
+  "en": "Battle of Ctesiphon",
+  "ar": "معركة قطسيفون",
+  "desc": "263 battle between the Sassanid and Palmyrene armies",
+  "sitelinks": 6,
+  "wiki_en": "Siege of Ctesiphon (263)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q16852130",
+  "en": "Kharijite Rebellion of 866-896",
+  "ar": "تمرد الخوارج (866-896)",
+  "fr": "rébellion kharidjite  de 866-896",
+  "desc": "war in Mesopotamia",
+  "sitelinks": 6,
+  "wiki_en": "Kharijite Rebellions (866–896)",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q16931475",
+  "en": "Siege of Wasit",
+  "ar": "حصار واسط 749-750",
+  "fr": "siège de Wasit",
+  "desc": "The Siege of Wasit involved the army of the Abbasid Revolution under al-Hasan ibn Qahtaba",
+  "sitelinks": 6,
+  "wiki_en": "Siege of Wasit",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 32.338611111111,
+   "lon": 45.933611111111
+  }
+ },
+ {
+  "id": "Q17573637",
+  "en": "Battle for Mosul Dam",
+  "ar": "معركة سد الموصل",
+  "fr": "bataille du barrage de Mossoul",
+  "desc": "2014 anti IS battle",
+  "sitelinks": 6,
+  "wiki_en": "Battle for Mosul Dam",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 36.6303,
+   "lon": 42.8231
+  }
+ },
+ {
+  "id": "Q17621839",
+  "en": "Battle of Baiji",
+  "ar": "معركة بيجي",
+  "fr": "bataille de Baïji",
+  "desc": "2014–2015 battle",
+  "sitelinks": 6,
+  "wiki_en": "Second Battle of Baiji",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 34.9333,
+   "lon": 43.4833
+  }
+ },
+ {
+  "id": "Q17984925",
+  "en": "Siege of Amirli",
+  "ar": "حصار آمرلي",
+  "fr": "siège d'Amerli",
+  "desc": "2014 siege in Iraq",
+  "sitelinks": 6,
+  "wiki_en": "Siege of Amirli",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 34.725,
+   "lon": 44.5875
+  }
+ },
+ {
+  "id": "Q18639208",
+  "en": "Fall of Hīt",
+  "ar": "سقوط هيت",
+  "sitelinks": 6,
+  "wiki_en": "Fall of Hīt (2014)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q28162889",
+  "en": "2017 southern Syria offensive",
+  "ar": "حملة جنوب البادية السورية 2017",
+  "fr": "offensive d'al-Hamad",
+  "desc": "military campaign",
+  "sitelinks": 6,
+  "wiki_en": "Syrian Desert campaign (December 2016 – April 2017)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q30072963",
+  "en": "Battle of Mosul",
+  "ar": "معركة الموصل",
+  "desc": "battle in which Kilij Arslan I of the Rum Seljuks conquered Mosul in 1107",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Khabur River (1107)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q85775124",
+  "en": "Kurdish rebellions during World War I",
+  "desc": "rebellions against the Ottoman Empire",
+  "sitelinks": 6,
+  "wiki_en": "Kurdish rebellions during World War I",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q90723868",
+  "en": "1979–1980 Shia uprising in Iraq",
+  "ar": "انتفاضة الشيعة في العراق 1979–1980",
+  "desc": "political rebellion in Iraq",
+  "sitelinks": 6,
+  "wiki_en": "1979–1980 Shia uprising in Iraq",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q109255406",
+  "en": "Battle of Husayd",
+  "ar": "معركة الحصيد",
+  "desc": "Muslim conquest of Persia",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Husayd",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q117231231",
+  "en": "Kurdistan Region–PKK conflict",
+  "ar": "الصراع بين إقليم كردستان وحزب العمال الكردستاني",
+  "desc": "1983–2025 conflict",
+  "sitelinks": 6,
+  "wiki_en": "PKK insurgency in the Kurdistan Region",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q135955109",
+  "en": "2025 Sulaymaniyah clashes",
+  "ar": "اشتباكات السليمانية 2025",
+  "desc": "2025 armed clashes in Sulaymaniyah",
+  "sitelinks": 6,
+  "wiki_en": "2025 Sulaymaniyah clashes",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 35.5792199,
+   "lon": 45.3821145
+  }
+ },
+ {
+  "id": "Q136647302",
+  "en": "Siege of Amedi",
+  "ar": "حصار العمادية",
+  "fr": "Siège d’Amadia (1831)",
+  "desc": "1831 siege",
+  "sitelinks": 6,
+  "wiki_en": "Siege of Amadiya",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q60789136",
+  "en": "First Fatimid invasion of Egypt",
+  "ar": "الغزو الفاطمي لمصر (914-915)",
+  "desc": "10th-century invasion of Egypt",
+  "sitelinks": 6,
+  "wiki_en": "Fatimid invasion of Egypt (914–915)",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q477040",
+  "en": "Operation Swarmer",
+  "ar": "عملية سوارمر",
+  "fr": "opération Swarmer",
+  "desc": "2006 military operation",
+  "sitelinks": 5,
+  "wiki_en": "Operation Swarmer",
+  "kind": [
+   "Q645883",
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q569304",
+  "en": "22 December 2011 Baghdad bombings",
+  "ar": "تفجيرات بغداد 22 كانون الأول 2011",
+  "desc": "series of coordinated attacks in Baghdad, Iraq",
+  "sitelinks": 5,
+  "wiki_en": "22 December 2011 Baghdad bombings",
+  "kind": [
+   "Q750215",
+   "Q2223653",
+   "Q18493502"
+  ]
+ },
+ {
+  "id": "Q2026272",
+  "en": "Operation Phantom Thunder",
+  "ar": "عملية رعد الشبح",
+  "desc": "2007 military operation",
+  "sitelinks": 5,
+  "wiki_en": "Operation Phantom Thunder",
+  "kind": [
+   "Q645883",
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2888908",
+  "en": "Battle of the Karbala Gap",
+  "ar": "معركة ثغرة كربلاء (2003)",
+  "fr": "bataille de Kerbala",
+  "desc": "part of the 2003 invasion of Iraq",
+  "sitelinks": 5,
+  "wiki_en": "Battle of the Karbala Gap (2003)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 32.6161,
+   "lon": 44.0342
+  }
+ },
+ {
+  "id": "Q3354646",
+  "en": "Operation Augurs of Prosperity",
+  "ar": "عملية بشائر الخير",
+  "fr": "opération Bashaer al-Kheir",
+  "desc": "2008 military operation in Iraq",
+  "sitelinks": 5,
+  "wiki_en": "Operation Augurs of Prosperity",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q3354655",
+  "en": "Operation Black Eagle",
+  "ar": "عملية النسر الأسود",
+  "fr": "opération Black Eagle",
+  "desc": "military operation in Iraq in 2007",
+  "sitelinks": 5,
+  "wiki_en": "Operation Black Eagle",
+  "kind": [
+   "Q645883"
+  ],
+  "coord": {
+   "lat": 31.983333333333,
+   "lon": 44.933333333333
+  }
+ },
+ {
+  "id": "Q4187825",
+  "en": "2004 Fallujah ambush",
+  "ar": "كمين الفلوجة 2004",
+  "desc": "2004 An attack on Blackwater contractors.",
+  "sitelinks": 5,
+  "wiki_en": "2004 Fallujah ambush",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4665211",
+  "en": "Abduction of Russian diplomats in Iraq",
+  "ar": "اختطاف الدبلوماسيين الروس في العراق",
+  "desc": "2006 kidnapping and murder in Iraq",
+  "sitelinks": 5,
+  "wiki_en": "Abduction of Russian diplomats in Iraq",
+  "kind": [
+   "Q318296",
+   "Q132821",
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q4870814",
+  "en": "Battle of Ctesiphon",
+  "ar": "معركة قطسيفون",
+  "desc": "165 battle in the Roman-Parthian Wars",
+  "sitelinks": 5,
+  "wiki_en": "Battle of Ctesiphon (165)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.104,
+   "lon": 44.592
+  }
+ },
+ {
+  "id": "Q4871848",
+  "en": "Battle of Najaf",
+  "ar": "معركة النجف",
+  "desc": "2007 battle",
+  "sitelinks": 5,
+  "wiki_en": "Battle of Najaf (2007)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q5740166",
+  "en": "Abbasid Caliphate of Cairo",
+  "ar": "الخلافة العباسية في مصر",
+  "sitelinks": 5,
+  "kind": [
+   "Q3024240",
+   "caliphate",
+   "Q48349"
+  ]
+ },
+ {
+  "id": "Q5959281",
+  "en": "Siege of Baghdad",
+  "ar": "حصار بغداد",
+  "fr": "siège de Bagdad",
+  "desc": "part of the Ottoman–Safavid War (1623–1639)",
+  "sitelinks": 5,
+  "wiki_en": "Siege of Baghdad (1625–1626)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 33.325,
+   "lon": 44.422
+  }
+ },
+ {
+  "id": "Q6067814",
+  "en": "Iraq War troop surge of 2007",
+  "ar": "زيادة القوات في حرب العراق عام 2007",
+  "fr": "augmentation des troupes pendant la guerre d’Irak de 2007",
+  "desc": "increase in US soldiers stationed in Iraq",
+  "sitelinks": 5,
+  "wiki_en": "Iraq War troop surge",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q6647487",
+  "en": "Battle of Diyala River",
+  "ar": "معركة نهر ديالى",
+  "desc": "693 BC battle",
+  "sitelinks": 5,
+  "wiki_en": "Battle of Diyala River",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q7096961",
+  "en": "Operation Dawn",
+  "ar": "عملية الفجر (1997)",
+  "desc": "1997 Turkish Armed Forces operation in northern Iraq against the Kurdistan Workers Party",
+  "sitelinks": 5,
+  "wiki_en": "Operation Dawn (1997)",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7097646",
+  "en": "Operation Together Forward",
+  "ar": "عملية معا إلى الأمام",
+  "desc": "2006 operation in Baghdad, Iraq",
+  "sitelinks": 5,
+  "wiki_en": "Operation Together Forward",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7170213",
+  "en": "Persian Gulf campaign of 1809",
+  "ar": "حملة الخليج العربي 1809",
+  "desc": "British naval expedition against the Al-Qasimi family",
+  "sitelinks": 5,
+  "wiki_en": "Persian Gulf campaign of 1809",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q7865267",
+  "en": "United Nations Guards Contingent in Iraq",
+  "ar": "مبادرة الأمم المتحدة للتعاون العالمي",
+  "desc": "UN mission in Iraq from 1991 to 2003",
+  "sitelinks": 5,
+  "wiki_en": "UNGCI",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q18920218",
+  "en": "Battle of Burs",
+  "ar": "معركة بورسيبا",
+  "desc": "636 battle",
+  "sitelinks": 5,
+  "wiki_en": "Battle of Burs",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 32.3934,
+   "lon": 44.3449
+  }
+ },
+ {
+  "id": "Q19799151",
+  "en": "Battle of Baiji (October–November 2014)",
+  "ar": "معركة بيجي (تشرين الأول–كانون الأول 2014)",
+  "desc": "2014 battle",
+  "sitelinks": 5,
+  "wiki_en": "First Battle of Baiji",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 34.9333,
+   "lon": 43.4833
+  }
+ },
+ {
+  "id": "Q22132888",
+  "en": "January 2016 Iraq attacks",
+  "ar": "هجمات بغداد – المقدادية في كانون الثاني 2016",
+  "desc": "terrorist attacks",
+  "sitelinks": 5,
+  "wiki_en": "2016 Baghdad–Miqdadiyah attacks",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q23954764",
+  "en": "April 2016 Baghdad bombing",
+  "ar": "تفجير مسجد الكاظمية 2016",
+  "fr": "attentat du 30 avril 2016 à Bagdad",
+  "desc": "Iraq's capital bombing",
+  "sitelinks": 5,
+  "wiki_en": "2016 Al-Kazimiyya Mosque bombing",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 33.3333,
+   "lon": 44.4333
+  }
+ },
+ {
+  "id": "Q48791354",
+  "en": "Battle of Babylon",
+  "ar": "معركة بابل (636)",
+  "desc": "636 battle",
+  "sitelinks": 5,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q56556698",
+  "en": "2018 Koy Sanjaq missile strike",
+  "ar": "هجوم صاروخي 2018 كردستان العراق",
+  "desc": "2018 Iranian military operation",
+  "sitelinks": 5,
+  "wiki_en": "2018 Koy Sanjaq missile strike",
+  "kind": [
+   "Q111034471",
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q60791282",
+  "en": "Siege of Singara",
+  "fr": "siège de Singara",
+  "desc": "360 siege",
+  "sitelinks": 5,
+  "wiki_en": "Siege of Singara (360)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 36.3225,
+   "lon": 41.864167
+  }
+ },
+ {
+  "id": "Q109480430",
+  "en": "2021 Baghdad clashes",
+  "ar": "اشتباكات بغداد 2021",
+  "fr": "Affrontements de 2021 à Bagdad",
+  "desc": "clashes between Pro-Iran demonstrators and Iraqi police",
+  "sitelinks": 5,
+  "wiki_en": "2021 Baghdad clashes",
+  "kind": [
+   "Q350604"
+  ]
+ },
+ {
+  "id": "Q110425583",
+  "en": "Siege of Baghdad",
+  "fr": "siège de Bagdad",
+  "desc": "1393 siege",
+  "sitelinks": 5,
+  "wiki_en": "Siege of Baghdad (1393)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q122853739",
+  "en": "Siege of Mosul",
+  "ar": "حصار الموصل (1096)",
+  "fr": "siège de Mossoul",
+  "desc": "1096 siege",
+  "sitelinks": 5,
+  "wiki_en": "Siege of Mosul (1096)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 36.34,
+   "lon": 43.130001
+  }
+ },
+ {
+  "id": "Q138037968",
+  "en": "Siege of Mosul",
+  "desc": "1261–1262 siege by Mongols",
+  "sitelinks": 5,
+  "wiki_en": "Siege of Mosul (1261)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 36.333333333333336,
+   "lon": 43.13333333333333
+  }
+ },
+ {
+  "id": "Q4438413",
+  "en": "Battle of Karasounk",
+  "desc": "863 battle",
+  "sitelinks": 5,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q5037009",
+  "en": "Capture of Farurriyah",
+  "ar": "الاستيلاء على الفرورية",
+  "fr": "prise de Farurriyah",
+  "desc": "battle between Abbasid Caliphate and Byzantines in c. 862",
+  "sitelinks": 5,
+  "wiki_en": "Capture of Faruriyyah",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 36.916666666666664,
+   "lon": 34.9
+  }
+ },
+ {
+  "id": "Q5954316",
+  "en": "Tabaristan uprising",
+  "ar": "انتفاضة طبرستان",
+  "desc": "Zoroastrian rebellion",
+  "sitelinks": 5,
+  "wiki_en": "Tabaristan uprising",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q22066401",
+  "en": "Yawm Halima",
+  "ar": "يوم حليمة",
+  "desc": "554 battle",
+  "sitelinks": 5,
+  "wiki_en": "Yawm Halima",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q22949292",
+  "en": "Battle of Hama",
+  "ar": "معركة حماة",
+  "fr": "bataille de Hama",
+  "desc": "battle between the forces of the Abbasid Caliphate and the Qarmatians",
+  "sitelinks": 5,
+  "wiki_en": "Battle of Hama (903)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q333269",
+  "en": "August 2009 Baghdad bombings",
+  "ar": "تفجيرات بغداد 19 آب 2009",
+  "fr": "attentats du 19 août 2009 à Bagdad",
+  "desc": "car bomb and mortar attacks in Baghdad",
+  "sitelinks": 4,
+  "wiki_en": "August 2009 Baghdad bombings",
+  "kind": [
+   "Q25917154",
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q2026187",
+  "en": "Operation Marne Torch",
+  "ar": "عملية شعلة مارن",
+  "desc": "2007 military operation",
+  "sitelinks": 4,
+  "wiki_en": "Operation Marne Torch",
+  "kind": [
+   "Q645883",
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2237337",
+  "en": "Battle of Baqubah",
+  "ar": "معركة بعقوبة",
+  "fr": "bataille de Baqubah",
+  "desc": "2007 battle of the Iraq War",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Baqubah",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2935362",
+  "en": "Diyala campaign",
+  "ar": "حملة ديالى",
+  "fr": "campagne de Diyala",
+  "desc": "2006–07 operations in Iraq",
+  "sitelinks": 4,
+  "wiki_en": "Diyala campaign",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q3651725",
+  "en": "Sassanid campaign of Severus Alexander",
+  "desc": "campaign of Severus Alexander against the Sasanian Empire",
+  "sitelinks": 4,
+  "wiki_en": "Sasanian campaign of Severus Alexander",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q4335239",
+  "en": "Operation Peninsula Strike",
+  "ar": "عملية إضراب شبه الجزيرة",
+  "desc": "June 2003 counterinsurgency operation during the Iraq War",
+  "sitelinks": 4,
+  "wiki_en": "Operation Peninsula Strike",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q4587295",
+  "en": "Battle of Kirkuk",
+  "ar": "معركة كركوك (1991)",
+  "desc": "1991 battle of the Iraqi uprisings following the Gulf War",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Kirkuk (1991)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 35.46666666666667,
+   "lon": 44.31666666666667
+  }
+ },
+ {
+  "id": "Q4698322",
+  "en": "Air engagements of the Gulf War",
+  "ar": "الاشتباكات الجوية في حرب الخليج الثانية",
+  "sitelinks": 4,
+  "wiki_en": "Air engagements of the Gulf War",
+  "kind": [
+   "Q350604"
+  ]
+ },
+ {
+  "id": "Q4870165",
+  "en": "Battle for Jalibah Airfield",
+  "ar": "معركة مطار الجليبة",
+  "fr": "bataille de l'aérodrome de Jalibah",
+  "desc": "battle on February 27, 1991, during the Gulf War",
+  "sitelinks": 4,
+  "wiki_en": "Battle for Jalibah Airfield",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 30.54694444,
+   "lon": 46.60222222
+  }
+ },
+ {
+  "id": "Q4870385",
+  "en": "Battle of Baghdad",
+  "ar": "معركة بغداد",
+  "fr": "bataille de Bagdad",
+  "desc": "946 battle during the Buyid–Hamdanid War",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Baghdad (946)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4871175",
+  "en": "Battle of Haifa Street",
+  "ar": "معركة شارع حيفا",
+  "desc": "2007 battle for the control of Haifa Street in Baghdad, Iraq",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Haifa Street",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q5432563",
+  "en": "Fallujah killings of April 2003",
+  "ar": "مجزرة الفلوجة (نيسان 2003)",
+  "desc": "by U.S. Army soldiers in Iraq",
+  "sitelinks": 4,
+  "wiki_en": "Fallujah killings of April 2003",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q5685853",
+  "en": "Operation Fath 1",
+  "desc": "1986 military operation",
+  "sitelinks": 4,
+  "wiki_en": "Operation Fath 1",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q5902652",
+  "en": "Operation Karbala-2",
+  "ar": "عمليات كربلاء 2",
+  "desc": "1986 Iranian operation in the Iran–Iraq War",
+  "sitelinks": 4,
+  "wiki_en": "Operation Karbala-2",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q5939948",
+  "en": "Operation Alfil",
+  "ar": "عملية الأسقف",
+  "desc": "1990 intervention of Argentina in the Gulf War",
+  "sitelinks": 4,
+  "wiki_en": "Operativo Alfil",
+  "kind": [
+   "Q645883",
+   "Q1168287"
+  ]
+ },
+ {
+  "id": "Q5960821",
+  "en": "Capture of Baghdad",
+  "ar": "الفتح الكلهوري لبغداد",
+  "desc": "1524 battle",
+  "sitelinks": 4,
+  "wiki_en": "Revolt of Zulfiqar Khan",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.325,
+   "lon": 44.422
+  }
+ },
+ {
+  "id": "Q6445800",
+  "en": "Iraqi Kurdistan conflict",
+  "ar": "الصراع الكردستاني الإسلامي",
+  "desc": "armed conflict in the Middle East",
+  "sitelinks": 4,
+  "wiki_en": "Iraqi Kurdistan conflict (2001–2003)",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q6796302",
+  "en": "May 1994 PUK–KDP clashes",
+  "ar": "اشتباكات مايو 1994 بين الحزب الديمقراطي الكردستاني والاتحاد الوطني الكردستاني",
+  "sitelinks": 4,
+  "wiki_en": "May 1994 PUK–KDP clashes",
+  "kind": [
+   "Q350604"
+  ]
+ },
+ {
+  "id": "Q7038210",
+  "en": "2008 Nineveh campaign",
+  "ar": "حملة نينوى 2008",
+  "desc": "part of the Iraq War",
+  "sitelinks": 4,
+  "wiki_en": "2008 Nineveh campaign",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q7097619",
+  "en": "Operation Telic",
+  "ar": "عملية تليك",
+  "fr": "opération Telic",
+  "desc": "2003 codename under which all of the United Kingdom's military operations in Iraq were conducted",
+  "sitelinks": 4,
+  "wiki_en": "British involvement in the Iraq War",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7398852",
+  "en": "Safwan Airfield Standoff",
+  "ar": "مواجهات مطار سفوان",
+  "fr": "confrontation à l'aérodrome de Safwan",
+  "desc": "1991 battle between Iraqi and U.S. forces",
+  "sitelinks": 4,
+  "wiki_en": "Safwan Airfield standoff",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 30.134001,
+   "lon": 47.650997
+  }
+ },
+ {
+  "id": "Q7510475",
+  "en": "Siege of U.K. bases in Basra",
+  "ar": "حصار القواعد البريطانية في البصرة",
+  "fr": "siège des bases britanniques à Bassorah",
+  "desc": "2007 battle of the Iraq War",
+  "sitelinks": 4,
+  "wiki_en": "Siege of Basra (2007)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 30.5,
+   "lon": 47.81666666666667
+  }
+ },
+ {
+  "id": "Q13409384",
+  "en": "Operation al-Shabah",
+  "ar": "عملية الشبح",
+  "fr": "opération al-Shabah",
+  "desc": "2013 military operation",
+  "sitelinks": 4,
+  "wiki_en": "Operation al-Shabah",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q15277674",
+  "en": "Siege of Ctesiphon",
+  "ar": "حصار قطيسفون",
+  "fr": "siège de Ctésiphon",
+  "desc": "629 siege between the forces of Shahrbaraz and Ardashir III, successful",
+  "sitelinks": 4,
+  "wiki_en": "Siege of Ctesiphon (629)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 33.09361111,
+   "lon": 44.58055556
+  }
+ },
+ {
+  "id": "Q16208641",
+  "en": "Operation Desert Shield",
+  "ar": "عملية درع الصحراء العراقية",
+  "sitelinks": 4,
+  "wiki_en": "Operation Desert Shield (2006)",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q16820945",
+  "en": "2013 Iraq Christmas Day bombings",
+  "ar": "تفجيرات عيد الميلاد في بغداد 2013",
+  "fr": "attentats du 25 décembre 2013 à Bagdad",
+  "desc": "terrorist incident in Iraq",
+  "sitelinks": 4,
+  "wiki_en": "2013 Baghdad Christmas Day bombings",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 33.249722222222225,
+   "lon": 44.39694444444444
+  }
+ },
+ {
+  "id": "Q16851705",
+  "en": "1991 uprising in Karbala",
+  "ar": "معركة كربلاء (1991)",
+  "desc": "battle in 1991 between Iraqi forces and rebels",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Karbala (1991)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 32.616,
+   "lon": 4.033
+  }
+ },
+ {
+  "id": "Q18639484",
+  "en": "Battle of Al Kut",
+  "ar": "معركة الكوت (2003)",
+  "desc": "2003 battle",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Kut (2003)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q18712789",
+  "en": "Battle of Hillah",
+  "ar": "معركة الحلة (2003)",
+  "desc": "2003 battle in the Iraq War",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Hillah (2003)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q23403028",
+  "en": "Hīt offensive",
+  "ar": "معركة هيت 2016",
+  "fr": "offensive Hīt",
+  "desc": "ongoing offensive in the town of Hīt",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Hit (2016)",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q24083364",
+  "en": "Battle of Kirkuk",
+  "ar": "معركة كركوك (2015)",
+  "desc": "2015 battle",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Kirkuk (2015)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q24083371",
+  "en": "Real Madrid fan club massacres",
+  "ar": "مذبحة مشجعي نادي ريال مدريد",
+  "desc": "2016 attacks on football fan clubs in Balad, Iraq",
+  "sitelinks": 4,
+  "wiki_en": "Real Madrid fan club massacres",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q24290036",
+  "en": "Ar-Rutbah offensive",
+  "ar": "معركة الرطبة",
+  "desc": "2016 battle",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Ar-Rutbah (2016)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q24909645",
+  "en": "Khalidiya Island",
+  "ar": "معركة الخالدية",
+  "desc": "River peninsula in Al-Anbar Province, Iraq",
+  "sitelinks": 4,
+  "wiki_en": "Khalidiya Island",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q28106002",
+  "en": "December 2016 Baghdad bombings",
+  "ar": "تفجيرات بغداد (كانون الأول 2016)",
+  "fr": "attentat du 31 décembre 2016 à Bagdad",
+  "desc": "civilian attack in Baghdad",
+  "sitelinks": 4,
+  "wiki_en": "December 2016 Baghdad market bombings",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q28162754",
+  "en": "Samurra Air Battle",
+  "ar": "معركة سامراء الجوية",
+  "desc": "1991 Iraqi Air Force operation in the Gulf War",
+  "sitelinks": 4,
+  "wiki_en": "Samurra Air Battle",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q48733633",
+  "en": "Battle of Nasiriyah",
+  "ar": "معركة الناصرية",
+  "desc": "1915 battle in WWI",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Nasiriyah (1915)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q63433401",
+  "en": "Fall of Hatra",
+  "ar": "سقوط الحضر",
+  "fr": "siège de Hatra",
+  "desc": "240–241 Sasanian capture of Hatra",
+  "sitelinks": 4,
+  "wiki_en": "Fall of Hatra",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q76327897",
+  "en": "Arab–Iranian conflict",
+  "ar": "الصراع العربي الإيراني",
+  "desc": "cold war between Iran and Arab states in the Middle East and beyond",
+  "sitelinks": 4,
+  "wiki_en": "Arab–Iranian conflict",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q85745957",
+  "en": "Battle of al-Mada'in",
+  "ar": "معركة المدائن",
+  "desc": "battle for control of Baghdad in 942",
+  "sitelinks": 4,
+  "wiki_en": "Battle of al-Mada'in",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q85970616",
+  "en": "Euphrates-Tigris Expedition",
+  "fr": "campagne de Mésopotamie",
+  "desc": "1514–1516 military campaign during the Ottoman–Persian Wars",
+  "sitelinks": 4,
+  "wiki_en": "Euphrates-Tigris Expedition",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q97648660",
+  "en": "Siege of Baghdad",
+  "ar": "حصار بغداد (1630)",
+  "fr": "siège de Bagdad",
+  "desc": "1630 siege",
+  "sitelinks": 4,
+  "wiki_en": "Siege of Baghdad (1630)",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q105275820",
+  "en": "Siege of Baghdad (1136)",
+  "ar": "حصار بغداد (1136)",
+  "fr": "siège de Bagdad",
+  "desc": "Seljuk siege of the Abbasid capital city",
+  "sitelinks": 4,
+  "wiki_en": "Siege of Baghdad (1136)",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q107579702",
+  "en": "19 July, 2021 Baghdad bombing",
+  "ar": "تفجير سوق الوحيلات 2021",
+  "fr": "attentat du 19 juillet 2021 à Bagdad",
+  "desc": "suicide bomber attack, Sadr City, Baghdad",
+  "sitelinks": 4,
+  "wiki_en": "July 2021 Baghdad bombing",
+  "kind": [
+   "Q1190554"
+  ],
+  "coord": {
+   "lat": 33.3696828336963,
+   "lon": 44.45549140811047
+  }
+ },
+ {
+  "id": "Q108805752",
+  "en": "Battle of Quramati",
+  "ar": "معركة قورماتي",
+  "desc": "ancient battle in the region of Syria",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Quramati",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q110425949",
+  "en": "Siege of Baghdad",
+  "fr": "siège de Bagdad",
+  "desc": "1401 siege",
+  "sitelinks": 4,
+  "wiki_en": "Siege of Baghdad (1401)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 33.347500000000004,
+   "lon": 44.335
+  }
+ },
+ {
+  "id": "Q112075364",
+  "en": "Siege of Mosul",
+  "ar": "حصار الموصل (1517)",
+  "desc": "1517 siege",
+  "sitelinks": 4,
+  "wiki_en": "Siege of Mosul (1517)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q119873362",
+  "en": "Overthrow of the Qarmatians",
+  "ar": "سقوط القرامطة",
+  "desc": "war between the Qarmatians and the Seljuk-supported Uyunids",
+  "sitelinks": 4,
+  "wiki_en": "Overthrow of the Qarmatians",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q128094297",
+  "en": "Siege of Hatra",
+  "ar": "سقوط الحضر",
+  "fr": "siège de Hatra",
+  "desc": "197–198 siege",
+  "sitelinks": 4,
+  "wiki_en": "Siege of Hatra (197–198)",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q131412563",
+  "en": "Ottoman-Soran War",
+  "fr": "première guerre ottomano-sorane",
+  "desc": "Kurdish-Ottoman conflict",
+  "sitelinks": 4,
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q133820025",
+  "en": "2025 Duhok axe attack",
+  "ar": "هجوم الفأس دهوك 2025",
+  "desc": "2025 terrorist attack in the Kurdistan Region of Iraq",
+  "sitelinks": 4,
+  "wiki_en": "2025 Duhok axe attack",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q135082155",
+  "en": "Battle of Muş",
+  "desc": "1387 battle",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Muş (1387)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q135706348",
+  "en": "2025 Iranian-backed militia attacks in Iraq",
+  "ar": "هجمات الطائرات بدون طيار في العراق 2025",
+  "desc": "2025 attacks in Iraq",
+  "sitelinks": 4,
+  "wiki_en": "2025 Iraq drone attacks",
+  "kind": [
+   "Q30588142",
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q4872133",
+  "en": "Battle of Qara-Derrah Pass",
+  "ar": "معركة ممر قرة درة",
+  "desc": "1395 battle",
+  "sitelinks": 4,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q7855425",
+  "en": "Turkoman invasions of Georgia",
+  "ar": "الغزوات التركمانية لجورجيا",
+  "desc": "1407 invasions of Georgia",
+  "sitelinks": 4,
+  "wiki_en": "Turkoman invasions of Georgia",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q16087472",
+  "en": "Rebellion of Thomas the Slav",
+  "desc": "821–823 rebellion",
+  "sitelinks": 4,
+  "wiki_en": "Rebellion of Thomas the Slav",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q25476739",
+  "en": "Battle of Sardrud",
+  "ar": "معركة سردرود",
+  "fr": "bataille de Sardrud (1408)",
+  "desc": "1408 battle",
+  "sitelinks": 4,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q125045173",
+  "en": "Siege of Carmona",
+  "ar": "حصار قرمونة",
+  "fr": "siège de Carmona",
+  "desc": "763 siege",
+  "sitelinks": 4,
+  "wiki_en": "Siege of Carmona (763)",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q44505",
+  "en": "4 April 2010 Baghdad bombings",
+  "desc": "event",
+  "sitelinks": 3,
+  "wiki_en": "4 April 2010 Baghdad bombings",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q1697088",
+  "en": "Operation Phantom Strike",
+  "ar": "عملية ضربة الشبح",
+  "desc": "2007 military operation",
+  "sitelinks": 3,
+  "wiki_en": "Operation Phantom Strike",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q2026278",
+  "en": "Operation Plymouth Rock",
+  "ar": "عملية بليموث روك",
+  "desc": "2004 anti-insurgent sweep of an area south of Baghdad",
+  "sitelinks": 3,
+  "wiki_en": "Operation Plymouth Rock",
+  "kind": [
+   "Q645883",
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q3354687",
+  "en": "Operation Desert Thunder",
+  "ar": "عملية رعد الصحراء",
+  "fr": "opération Desert Thunder",
+  "desc": "response to threats by Saddam Hussein to violate the no-fly zone",
+  "sitelinks": 3,
+  "kind": [
+   "Q114350932",
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q3656426",
+  "en": "Triangle of Death",
+  "ar": "مثلث الموت",
+  "fr": "triangle de la Mort",
+  "desc": "region south of Baghdad during the 2003–2011 occupation of Iraq",
+  "sitelinks": 3,
+  "wiki_en": "Triangle of Death (Iraq)",
+  "kind": [
+   "Q198"
+  ],
+  "coord": {
+   "lat": 33.01,
+   "lon": 44.3
+  }
+ },
+ {
+  "id": "Q4116708",
+  "en": "2009 Baghdad police recruitment centre bombing",
+  "ar": "تفجير مركز تطوع الشرطة في بغداد 8 آذار 2009",
+  "desc": "Suspected suicide bombing",
+  "sitelinks": 3,
+  "wiki_en": "2009 Baghdad police recruitment centre bombing",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 33.3442,
+   "lon": 44.4358
+  }
+ },
+ {
+  "id": "Q4587293",
+  "en": "1991 uprising in Basra",
+  "ar": "الانتفاضة الشعبانية في البصرة",
+  "desc": "part of the Iraqi uprisings following the Gulf War",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Basra (1991)",
+  "kind": [
+   "Q124734"
+  ],
+  "coord": {
+   "lat": 30.528,
+   "lon": 47.742
+  }
+ },
+ {
+  "id": "Q4587298",
+  "en": "1991 uprising in Tuz Khormato",
+  "ar": "معركة طوز خورماتو",
+  "desc": "part of the Iraqi uprisings following the Gulf War",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Tuz Khormato",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q4870210",
+  "en": "Battle of Abu Ghraib",
+  "ar": "معركة أبو غريب",
+  "desc": "battle in Iraq in 2005",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Abu Ghraib",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.2925,
+   "lon": 44.065
+  }
+ },
+ {
+  "id": "Q4870879",
+  "en": "Battle of Diwaniya",
+  "ar": "معركة الديوانية",
+  "desc": "battle between the Mahdi and Iraqi Armies in 2006",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Diwaniya",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4871388",
+  "en": "Battle of Karbala",
+  "ar": "معركة كربلاء",
+  "desc": "began on the night of August 27, 2007",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Karbala (2007)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4872147",
+  "en": "Battle of Qurah and Umm al Maradim",
+  "ar": "معركة قاروه وأم المرادم",
+  "desc": "1991 series of naval and land battles during the Persian Gulf War",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Qurah and Umm al Maradim",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4872982",
+  "en": "Battle of the Palm Grove",
+  "ar": "معركة بستان النخيل",
+  "desc": "2010 battle of the Iraq War",
+  "sitelinks": 3,
+  "wiki_en": "Battle of the Palm Grove",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.78066666666667,
+   "lon": 44.55514722222222
+  }
+ },
+ {
+  "id": "Q5026980",
+  "en": "2011 raid on Camp Ashraf",
+  "ar": "غارة 2011 على معسكر أشرف",
+  "desc": "Iraqi military operation against the MEK",
+  "sitelinks": 3,
+  "wiki_en": "2011 raid on Camp Ashraf",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q5639055",
+  "en": "Haifa Street helicopter incident",
+  "ar": "حادث مروحية شارع حيفا",
+  "desc": "incident during the Iraq War",
+  "sitelinks": 3,
+  "wiki_en": "Haifa Street helicopter incident",
+  "kind": [
+   "Q350604"
+  ]
+ },
+ {
+  "id": "Q6067924",
+  "en": "Iraq spring fighting of 2004",
+  "ar": "معارك ربيع العراق 2004",
+  "desc": "2004 series of operational offensives and major engagements between the American-led coalition and Shia and Sunni militant groups during the Iraq War",
+  "sitelinks": 3,
+  "wiki_en": "2004 Iraq spring fighting",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q6067932",
+  "en": "Iraq spring fighting of 2008",
+  "ar": "معارك ربيع العراق 2008",
+  "desc": "battles between the Mahdi Army and the Iraqi Army",
+  "sitelinks": 3,
+  "wiki_en": "2008 Iraq spring fighting",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q7097340",
+  "en": "Operation Northern Delay",
+  "ar": "عملية التأخير الشمالية",
+  "fr": "opération Northern Delay",
+  "desc": "2003 military operation",
+  "sitelinks": 3,
+  "wiki_en": "Operation Northern Delay",
+  "kind": [
+   "Q645883"
+  ],
+  "coord": {
+   "lat": 36.5331,
+   "lon": 44.3404
+  }
+ },
+ {
+  "id": "Q7097343",
+  "en": "Operation Northern Iraq",
+  "desc": "1992 cross-border operation by the Turkish Armed Forces",
+  "sitelinks": 3,
+  "wiki_en": "October 1992 Turkish attack on Hakurk Camp",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q9172595",
+  "en": "Battle of the City Hall",
+  "ar": "الدفاع عن مبنى محافظة كربلاء",
+  "desc": "2004 battle",
+  "sitelinks": 3,
+  "wiki_en": "Defense of the Karbala City Hall",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 32.6,
+   "lon": 44.033333
+  }
+ },
+ {
+  "id": "Q12195210",
+  "en": "1977 Shia uprising in Iraq",
+  "ar": "انتفاضة صفر",
+  "desc": "Acts of civil disorder",
+  "sitelinks": 3,
+  "wiki_en": "1977 Shia uprising in Iraq",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q12409218",
+  "en": "War of Attrition in the Bashan Salient",
+  "ar": "حرب الاستنزاف في نتوء باشان",
+  "desc": "armed conflict between Israel and Syria, 1974",
+  "sitelinks": 3,
+  "wiki_en": "War of Attrition in the Bashan Salient",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q15197069",
+  "en": "Battle of Amarah",
+  "ar": "معركة العمارة 2006",
+  "desc": "2006 battle",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Amarah",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 31.83333333,
+   "lon": 47.15
+  }
+ },
+ {
+  "id": "Q16201247",
+  "en": "Iraq War and the war on terror",
+  "ar": "حرب العراق والحرب على الارهاب",
+  "desc": "Iraq–US relations",
+  "sitelinks": 3,
+  "wiki_en": "Iraq War and the war on terror",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q16822499",
+  "en": "Battle of Basra",
+  "ar": "معركة البصرة",
+  "desc": "major engagement of the Zanj Rebellion in the year 871",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Basra (871)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q20506839",
+  "en": "Armenian Revolt",
+  "desc": "850–855 rebellion",
+  "sitelinks": 3,
+  "wiki_en": "Armenian Revolt (850–855)",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q20981441",
+  "en": "Conflict at Rutbah",
+  "ar": "الهجوم على حصن الرطبة (1941)",
+  "sitelinks": 3,
+  "wiki_en": "Assault on Rutbah Fort (1941)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.038277,
+   "lon": 40.286957
+  }
+ },
+ {
+  "id": "Q22935666",
+  "en": "Anbar offensive",
+  "ar": "حملة الأنبار (2015-2016)",
+  "desc": "military campaign",
+  "sitelinks": 3,
+  "wiki_en": "Anbar campaign (2015–2016)",
+  "kind": [
+   "Q831663"
+  ],
+  "coord": {
+   "lat": 33.4167,
+   "lon": 43.3
+  }
+ },
+ {
+  "id": "Q22935687",
+  "en": "1991 uprising in Saddam City",
+  "ar": "معركة مدينة صدام",
+  "desc": "Part of the Iraqi uprisings following the Gulf War",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Saddam City",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.3333,
+   "lon": 44.4333
+  }
+ },
+ {
+  "id": "Q22947532",
+  "en": "2016 Ramadi attack",
+  "ar": "هجوم الرمادي 2016",
+  "desc": "Bombing in Ramadi, Iraq",
+  "sitelinks": 3,
+  "wiki_en": "2016 Ramadi bombing",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q22948704",
+  "en": "2016 Mosul massacre",
+  "ar": "مجزرة الموصل 2016",
+  "fr": "massacre de Mossoul en 2016",
+  "desc": "execution of over 300 police, army personal, and others on 8 February 2016 in Iraq",
+  "sitelinks": 3,
+  "wiki_en": "2016 Mosul massacre",
+  "kind": [
+   "Q3199915",
+   "Q2223653",
+   "Q750215"
+  ]
+ },
+ {
+  "id": "Q23023289",
+  "en": "Operation Kipion",
+  "ar": "عملية كيبيون",
+  "desc": "Ongoing peacetime deployment of the Royal Navy",
+  "sitelinks": 3,
+  "wiki_en": "Operation Kipion",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q24937729",
+  "en": "Battle of the Nasiriyah Bridges",
+  "ar": "معركة الناصرية (2004)",
+  "desc": "2004 battle",
+  "sitelinks": 3,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q25378735",
+  "en": "Battle of Erbil",
+  "ar": "معركة اربيل (١٥٣٤)",
+  "desc": "1534 battle",
+  "sitelinks": 3,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q27628192",
+  "en": "Battle of Amara",
+  "ar": "معركة العمارة",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Amara",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q30082876",
+  "en": "Sunpadh Rebellion",
+  "ar": "ثورة سنباذ",
+  "desc": "755 rebellion",
+  "sitelinks": 3,
+  "wiki_en": "Sunpadh Rebellion",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q30323880",
+  "en": "Al-Faqma ice cream parlor bombing",
+  "ar": "تفجير محل آيس كريم الفقمة",
+  "desc": "2017 suicide bombing in Baghdad, Iraq",
+  "sitelinks": 3,
+  "wiki_en": "Al-Faqma ice cream parlor bombing",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 33.2884,
+   "lon": 44.4071
+  }
+ },
+ {
+  "id": "Q47005391",
+  "en": "Battle of Erbil",
+  "ar": "معركة أربيل",
+  "desc": "1996 battle",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Erbil",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q48728235",
+  "en": "Battle of Mecca (883)",
+  "ar": "حرب ابن طولون والموفق بمكة",
+  "desc": "883 battle",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Mecca (883)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q57393172",
+  "en": "2003 Latifiya ambush",
+  "ar": "كمين اللطيفية",
+  "desc": "Iraqi insurgency attack against agents of the Spanish Centro Nacional de Inteligencia in 2003",
+  "sitelinks": 3,
+  "wiki_en": "2003 Latifiya ambush",
+  "kind": [
+   "Q2223653",
+   "Q750215"
+  ],
+  "coord": {
+   "lat": 32.968611111111,
+   "lon": 44.3575
+  }
+ },
+ {
+  "id": "Q85721393",
+  "en": "1916 uprising in Hilla",
+  "ar": "واقعة عاكف",
+  "sitelinks": 3,
+  "wiki_en": "1916 uprising in Hilla",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q85745961",
+  "en": "Battle of the 25 of Abu",
+  "desc": "battle in 309 BC",
+  "sitelinks": 3,
+  "wiki_en": "Battle of the 25 of Abu",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 32,
+   "lon": 46
+  }
+ },
+ {
+  "id": "Q85745977",
+  "en": "Battle of the Tigris",
+  "ar": "معركة دجلة",
+  "desc": "311 BCE military engagement between the Seleucids and Antigonids",
+  "sitelinks": 3,
+  "wiki_en": "Battle of the Tigris",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q85801093",
+  "en": "Siege of Najaf",
+  "ar": "حصار النجف (1918)",
+  "desc": "1918 World War 1 siege",
+  "sitelinks": 3,
+  "wiki_en": "Siege of Najaf (1918)",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q86751694",
+  "en": "First Siege of Babylon",
+  "fr": "siège de Babylone",
+  "desc": "4th Century BC siege",
+  "sitelinks": 3,
+  "wiki_en": "First siege of Babylon",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q115978629",
+  "en": "2022 Kirkuk bombing",
+  "ar": "تفجير كركوك 2022",
+  "desc": "terrorist incident in Iraq",
+  "sitelinks": 3,
+  "wiki_en": "2022 Kirkuk bombing",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q118898707",
+  "en": "Zutt Rebellion",
+  "ar": "ثورة الزط",
+  "desc": "slave revolt against the Abbasid Caliphate",
+  "sitelinks": 3,
+  "wiki_en": "Zutt Rebellion",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q118929917",
+  "en": "Battle of Chamchamal",
+  "desc": "1774 battle",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Chamchamal",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q123481777",
+  "en": "Military campaigns of Tigranes the Great",
+  "desc": "ancient war",
+  "sitelinks": 3,
+  "wiki_en": "Military campaigns of Tigranes the Great",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q125496718",
+  "en": "Safavid invasions of Basra",
+  "ar": "حصار البصرة 1624",
+  "desc": "1624–1629 invasions",
+  "sitelinks": 3,
+  "wiki_en": "Safavid invasions of Basra",
+  "kind": [
+   "Q188055",
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q129164784",
+  "en": "Battle of Pirde",
+  "ar": "معركة آلتون كوبري",
+  "desc": "2017 battle",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Altun Kupri (2017)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q132690253",
+  "en": "Second Iraqi Republic",
+  "ar": "الجمهورية العراقية",
+  "sitelinks": 3,
+  "kind": [
+   "Q3024240"
+  ]
+ },
+ {
+  "id": "Q134126719",
+  "en": "Defense of Jujar",
+  "ar": "دفاع جوجار",
+  "desc": "1920 battle",
+  "sitelinks": 3,
+  "wiki_en": "Defense of Jujar",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q135002994",
+  "en": "Battle of Aqra Dagh",
+  "ar": "معركة عقرة داغ",
+  "desc": "1920 battle",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Aqra Dagh",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q137921461",
+  "en": "Portuguese–Safavid War",
+  "fr": "guerre portugais-safavide",
+  "desc": "1621–1630 war",
+  "sitelinks": 3,
+  "wiki_en": "Portuguese–Safavid War (1621–1630)",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q140277596",
+  "en": "Alan invasion of Parthia",
+  "desc": "72 CE invasion",
+  "sitelinks": 3,
+  "wiki_en": "Alan invasion of Parthia",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q141376638",
+  "en": "Siege of Basra",
+  "ar": "حصار البصرة (1775-1776)",
+  "fr": "siège de Bassorah",
+  "desc": "1775–1776 siege",
+  "sitelinks": 3,
+  "wiki_en": "Siege of Basra (1775–1776)",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q3119079",
+  "en": "Babylonian–Assyrian War",
+  "ar": "الحرب الآشورية البابلية عام 1235 ق.م.",
+  "fr": "guerre entre Babylone et l'Assyrie de 1235 av. J-C",
+  "desc": "1235 BCE war between Babylon and Assyria",
+  "sitelinks": 3,
+  "wiki_en": "Babylonian–Assyrian War of 1235 BCE",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q12186268",
+  "en": "Battle of Migdol",
+  "ar": "معركة تل الحير (601 ق.م.)",
+  "desc": "ancient battle in the Near East",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Migdol (601 BC)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q12848474",
+  "en": "Battle of Chapakchur",
+  "desc": "1387 battle",
+  "sitelinks": 3,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q122968530",
+  "en": "Siege of Alinja",
+  "ar": "حصار ألنجه",
+  "desc": "c. 1388–1401 siege",
+  "sitelinks": 3,
+  "wiki_en": "Siege of Alinja",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 39.194414,
+   "lon": 45.696859
+  }
+ },
+ {
+  "id": "Q137462183",
+  "en": "Capture of Loulon",
+  "desc": "832 siege",
+  "sitelinks": 3,
+  "wiki_en": "Capture of Loulon",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q4553526",
+  "en": "17 August 2005 Baghdad bombings",
+  "ar": "تفجيرات بغداد (17 أغسطس 2005)",
+  "desc": "terrorist attack in Baghdad, Iraq",
+  "sitelinks": 2,
+  "wiki_en": "17 August 2005 Baghdad bombings",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q4602971",
+  "en": "2004 Kufa shelling",
+  "ar": "تفجير مسجد الكوفة عام 2004",
+  "desc": "Part of the Iraq War",
+  "sitelinks": 2,
+  "wiki_en": "2004 Kufa mosque bombing",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q4609579",
+  "en": "2007 West Azerbaijan clashes",
+  "sitelinks": 2,
+  "wiki_en": "2007 West Azerbaijan clashes",
+  "kind": [
+   "Q350604"
+  ]
+ },
+ {
+  "id": "Q4611303",
+  "en": "2008 Iraqi Day of Ashura fighting",
+  "ar": "اشتباكات يوم عاشوراء في العراق 2008",
+  "sitelinks": 2,
+  "wiki_en": "2008 Iraqi Day of Ashura fighting",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4870259",
+  "en": "Battle of Algami Canal",
+  "ar": "معركة قناة الغامي",
+  "desc": "1402 battle",
+  "sitelinks": 2,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4870844",
+  "en": "Battle of Danny Boy",
+  "ar": "معركة داني بوي",
+  "desc": "2004 battle of the Iraq War",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Danny Boy",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4870899",
+  "en": "Battle of Donkey Island",
+  "ar": "معركة جزيرة الحمار",
+  "desc": "2007 military engagement",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Donkey Island",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4871257",
+  "en": "Battle of Husaybah",
+  "ar": "معركة حصيبة (2004)",
+  "fr": "bataille de Husaybah (2004)",
+  "desc": "2004 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Husaybah (2004)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q6310576",
+  "en": "July 2010 Baghdad attacks",
+  "ar": "تفجيرات بغداد تموز 2010",
+  "desc": "2010 terrorist incident in Baghdad, Iraq",
+  "sitelinks": 2,
+  "wiki_en": "2010 Al-Kazimiyya Mosque bombings",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q7076943",
+  "en": "October 2011 Baghdad bombings",
+  "ar": "تفجيرات بغداد أكتوبر 2011",
+  "desc": "series of attacks in Baghdad",
+  "sitelinks": 2,
+  "wiki_en": "October 2011 Baghdad bombings",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q7096734",
+  "en": "Operation Airborne Dragon",
+  "ar": "عملية التنين الجوي",
+  "desc": "2003 military operation",
+  "sitelinks": 2,
+  "wiki_en": "Operation Airborne Dragon",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7096735",
+  "en": "Operation Al Majid",
+  "ar": "عملية الماجد",
+  "desc": "2006 military operation",
+  "sitelinks": 2,
+  "wiki_en": "Operation Al Majid",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7096739",
+  "en": "Operation Alljah",
+  "desc": "2007 military operation",
+  "sitelinks": 2,
+  "wiki_en": "Operation Alljah",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7096918",
+  "en": "Operation Commando Eagle",
+  "ar": "عملية النسر المغوار",
+  "desc": "2007 military operation",
+  "sitelinks": 2,
+  "wiki_en": "Operation Commando Eagle",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7097172",
+  "en": "Operation Iron Hammer",
+  "ar": "عملية المطرقة الحديدية (العراق 2003)",
+  "desc": "2003 military operation of the multinational force during the Iraq War",
+  "sitelinks": 2,
+  "wiki_en": "Operation Iron Hammer (Iraq 2003)",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7097176",
+  "en": "Operation Iron Triangle",
+  "ar": "عملية المثلث الحديدي",
+  "desc": "military operation in the Iraq War in 2006",
+  "sitelinks": 2,
+  "wiki_en": "Operation Iron Triangle",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7097177",
+  "en": "Operation Iron Saber",
+  "ar": "عملية السيف الحديدي",
+  "desc": "2004 military operation",
+  "sitelinks": 2,
+  "wiki_en": "Operation Iron Saber",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7097269",
+  "en": "Operation Marlborough",
+  "ar": "عملية مارلبورو",
+  "desc": "2005 military operation",
+  "sitelinks": 2,
+  "wiki_en": "Operation Marlborough",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7097388",
+  "en": "Operation Phantom Linebacker",
+  "ar": "عملية فانتوم لاينباكر",
+  "desc": "2004 coalition military operation in Iraq",
+  "sitelinks": 2,
+  "wiki_en": "Operation Phantom Linebacker",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7097502",
+  "en": "Operation Sayeed",
+  "desc": "2005 military operation",
+  "sitelinks": 2,
+  "wiki_en": "Operation Sayeed",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7097510",
+  "en": "Operation Scorpion",
+  "desc": "2006 American–Iraqi coalition military operation during the Iraq War",
+  "sitelinks": 2,
+  "wiki_en": "Operation Scorpion",
+  "kind": [
+   "Q645883"
+  ],
+  "coord": {
+   "lat": 35.46666666666667,
+   "lon": 44.31666666666667
+  }
+ },
+ {
+  "id": "Q7097544",
+  "en": "Operation Shurta Nasir",
+  "ar": "عملية شرطة ناصر",
+  "sitelinks": 2,
+  "wiki_en": "Operation Shurta Nasir",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7097557",
+  "en": "Operation Sinbad",
+  "ar": "عملية سندباد",
+  "desc": "2006 military operation in Iraq",
+  "sitelinks": 2,
+  "wiki_en": "Operation Sinbad",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7097569",
+  "en": "Operation Spear",
+  "ar": "عملية الرمح",
+  "desc": "2005 US military action in Iraq",
+  "sitelinks": 2,
+  "wiki_en": "Operation Spear",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7097682",
+  "en": "Operation Valiant Guardian",
+  "ar": "عملية الحارس الشجاع",
+  "desc": "2007 operation during the Iraq War",
+  "sitelinks": 2,
+  "wiki_en": "Operation Valiant Guardian",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7097689",
+  "en": "Operation Vigilant Sentinel",
+  "ar": "عملية الحارس اليقظ",
+  "sitelinks": 2,
+  "wiki_en": "Operation Vigilant Sentinel",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q11798527",
+  "en": "Operation Bull Run",
+  "desc": "2007 military operation of the Iraq War and part of Operation Marne Torch",
+  "sitelinks": 2,
+  "wiki_en": "Operation Bull Run",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q12216247",
+  "en": "Capture of Baghdad",
+  "ar": "سقوط بغداد",
+  "desc": "1508 battle",
+  "sitelinks": 2,
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.31527777777778,
+   "lon": 44.36611111111111
+  }
+ },
+ {
+  "id": "Q12244114",
+  "en": "Battle of Al-Rakhima",
+  "ar": "معركة الرخيمة",
+  "sitelinks": 2,
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 29.24776455,
+   "lon": 45.58861278055556
+  }
+ },
+ {
+  "id": "Q12840627",
+  "en": "Battle of Hashtadsar",
+  "desc": "829 battle",
+  "sitelinks": 2,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q16207280",
+  "en": "Battle of the Barges",
+  "ar": "معركة المراكب",
+  "desc": "battle fought on October 24, 869 near Basra",
+  "sitelinks": 2,
+  "wiki_en": "Battle of the Barges",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q16210239",
+  "en": "19 March 2013 Iraq attacks",
+  "ar": "تفجيرات العراق 19 آذار 2013",
+  "desc": "Mar 19 2013 Iraq Attacks",
+  "sitelinks": 2,
+  "wiki_en": "19 March 2013 Iraq attacks",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q16210245",
+  "en": "13 December 2013 Iraq attacks",
+  "ar": "هجمات العراق (13 ديسمبر 2013)",
+  "desc": "terrorist incident in Iraq",
+  "sitelinks": 2,
+  "wiki_en": "13 December 2013 Iraq attacks",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q16210257",
+  "en": "16 June 2013 Iraq attacks",
+  "ar": "تفجيرات العراق 16 حزيران 2013",
+  "desc": "terrorist incident in Iraq",
+  "sitelinks": 2,
+  "wiki_en": "16 June 2013 Iraq attacks",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q16211912",
+  "en": "Terrorist incidents in Iraq in 2003",
+  "ar": "الحوادث الإرهابية في العراق عام 2003",
+  "sitelinks": 2,
+  "wiki_en": "Terrorist incidents in Iraq in 2003",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q17277411",
+  "en": "Battle of Al-Qaim",
+  "fr": "bataille d'Al-Qaim",
+  "desc": "2014 battle",
+  "sitelinks": 2,
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 34.22,
+   "lon": 41.053888888889
+  }
+ },
+ {
+  "id": "Q23043314",
+  "en": "Operation Larchwood 4",
+  "fr": "Operation Larchwood 4",
+  "desc": "2006 military operation in Iraq",
+  "sitelinks": 2,
+  "wiki_en": "Operation Larchwood 4",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q24083362",
+  "en": "Second Battle of Habbaniyah",
+  "desc": "2007 battle",
+  "sitelinks": 2,
+  "wiki_en": "Second Battle of Habbaniyah",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q27629600",
+  "en": "October 2016 Baghdad attacks",
+  "ar": "هجمات بغداد أكتوبر 2016",
+  "desc": "series of terrorist attacks that took place in Baghdad, Iraq in October 2016",
+  "sitelinks": 2,
+  "wiki_en": "October 2016 Baghdad attacks",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q39086158",
+  "en": "Battle of Majar al-Kabir",
+  "ar": "معركة المجر الكبير",
+  "desc": "conflict engagement in Iraq, 2003",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Majar al-Kabir",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q40889886",
+  "en": "Battle of Haditha Dam",
+  "ar": "معركة سد حديثة",
+  "desc": "2003 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Haditha Dam",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 34.206944444444446,
+   "lon": 42.355000000000004
+  }
+ },
+ {
+  "id": "Q48781319",
+  "en": "Battle of Najaf on April 4, 2004",
+  "fr": "bataille de Nayaf le 4 avril 2004",
+  "desc": "2004 battle",
+  "sitelinks": 2,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q65084438",
+  "en": "Sinjar clashes",
+  "ar": "اشتباكات سنجار (2019)",
+  "desc": "skirmish between Iraq and PKK forces",
+  "sitelinks": 2,
+  "wiki_en": "2019 Sinjar clashes",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q85721312",
+  "en": "1915 uprising in Karbala",
+  "ar": "انتفاضة كربلاء (1915)",
+  "desc": "Arab uprising against the Ottoman Empire",
+  "sitelinks": 2,
+  "wiki_en": "1915 uprising in Karbala",
+  "kind": [
+   "Q124734"
+  ],
+  "coord": {
+   "lat": 32.616667,
+   "lon": 44.033333
+  }
+ },
+ {
+  "id": "Q85800190",
+  "en": "Second Siege of Babylon",
+  "ar": "الحصار الثاني لبابل",
+  "fr": "siège de Babylone",
+  "desc": "military action in 310 BC",
+  "sitelinks": 2,
+  "wiki_en": "Second siege of Babylon",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q85809065",
+  "en": "Third Siege of Babylon",
+  "ar": "حصار بابل الثالث",
+  "fr": "siège de Babylone",
+  "desc": "military action in 309 BC",
+  "sitelinks": 2,
+  "wiki_en": "Third siege of Babylon",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q85974931",
+  "en": "Battle of Sinjar",
+  "desc": "1516 battle",
+  "sitelinks": 2,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q104844790",
+  "en": "Battle of Kār Ištar",
+  "desc": "ancient battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Kār Ištar",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q106610142",
+  "en": "Golden Crescent Award",
+  "ar": "جائزة الهلال الذهبي",
+  "sitelinks": 2,
+  "wiki_en": "Golden Crescent Award",
+  "kind": [
+   "Q1656682",
+   "Q618779"
+  ]
+ },
+ {
+  "id": "Q108312149",
+  "en": "Siege of Kimuhu",
+  "ar": "حصار كيموخو",
+  "desc": "siege in the Neo-Babylonian empire",
+  "sitelinks": 2,
+  "wiki_en": "Siege of Kimuhu",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q111822288",
+  "en": "Second Bani Khalid Emirate",
+  "ar": "الإمارة الخالدية الثانية",
+  "desc": "former state in the east of the Saudi Arabia Peninsula, founded by Majid bin Urayer and lasted between (1819 - 1830)",
+  "sitelinks": 2,
+  "kind": [
+   "Q3024240"
+  ],
+  "coord": {
+   "lat": 25.363498,
+   "lon": 49.588345
+  }
+ },
+ {
+  "id": "Q115267258",
+  "ar": "انفجار السليمانية",
+  "sitelinks": 2,
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q115725997",
+  "en": "Bekir Subaşı incident",
+  "ar": "تمرد بكر صوباشي",
+  "sitelinks": 2,
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q119185133",
+  "en": "Battle of Al Rahlayn",
+  "ar": "معركة الرحلين",
+  "desc": "1075 battle",
+  "sitelinks": 2,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q124296290",
+  "en": "Battle Of Mawiyya",
+  "ar": "معركة الماوية",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Mawiyya (1817)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q128395214",
+  "en": "Qatari–Abu Dhabi War",
+  "fr": "guerre qatari-Abou Dhabi",
+  "desc": "armed conflict betwewen Qatar and the Emirate of Abu Dhabi",
+  "sitelinks": 2,
+  "wiki_en": "Qatari–Abu Dhabi War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q129450776",
+  "en": "Sack of Erbil",
+  "ar": "سقوط أربيل (1236)",
+  "desc": "1236 sack",
+  "sitelinks": 2,
+  "kind": [
+   "Q188055",
+   "Q178561",
+   "Q192623"
+  ]
+ },
+ {
+  "id": "Q131553644",
+  "en": "Sadrist–Khomeinist conflict",
+  "ar": "الصراع الصدري الإيراني",
+  "desc": "2006–present conflict",
+  "sitelinks": 2,
+  "wiki_en": "Sadrist–Khomeinist conflict",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q132645295",
+  "en": "Ardashir I's Siege of Hatra",
+  "desc": "c. 229 CE siege",
+  "sitelinks": 2,
+  "wiki_en": "Ardashir I's siege of Hatra",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 35.588055555555556,
+   "lon": 42.718333333333334
+  }
+ },
+ {
+  "id": "Q134412262",
+  "en": "Battle of Diyala River",
+  "desc": "1822 battle",
+  "sitelinks": 2,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q135111709",
+  "en": "Mu'awiya I's Southern Campaigns",
+  "ar": "حملات معاوية الجنوبية (658 -661)",
+  "desc": "658–661 military campaign",
+  "sitelinks": 2,
+  "wiki_en": "Mu'awiya I's Southern Campaigns (658–660)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q135410476",
+  "en": "Ottoman-Soran War",
+  "fr": "Deuxième guerre ottomano-sorane",
+  "desc": "1836–1838 war",
+  "sitelinks": 2,
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q135437426",
+  "en": "Uprising of Mukhtar",
+  "desc": "685–686 rebellion",
+  "sitelinks": 2,
+  "wiki_en": "Uprising of Mukhtar",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q136400265",
+  "en": "Siege of Karbala",
+  "ar": "واقعة غدير دم",
+  "desc": "1843 siege",
+  "sitelinks": 2,
+  "wiki_en": "Siege of Karbala (1843)",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q139505621",
+  "en": "Maurice's Sasanian Campaigns",
+  "desc": "578–581 military campaigns",
+  "sitelinks": 2,
+  "wiki_en": "Maurice's Sasanian Campaigns (578–581)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q139760998",
+  "en": "Bagha al-Kabir's campaign against Najd",
+  "desc": "842–848 military campaign",
+  "sitelinks": 2,
+  "wiki_en": "Bagha al-Kabir's campaign against Najd (842–848)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q139761114",
+  "en": "Siege of Sozopetra",
+  "desc": "837 siege",
+  "sitelinks": 2,
+  "wiki_en": "Siege of Sozopetra (837)",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q139892624",
+  "en": "Siege of Arsamosata",
+  "desc": "837 siege",
+  "sitelinks": 2,
+  "wiki_en": "Siege of Arsamosata (837)",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q139967260",
+  "en": "Mir Muhammad's Bahdinan campaign",
+  "desc": "c. 1831–1833 military campaign",
+  "sitelinks": 2,
+  "wiki_en": "Mir Muhammad's Bahdinan campaign",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q140053119",
+  "en": "Siege of Mosul",
+  "ar": "حصار الموصل (1104)",
+  "fr": "siège de Mossoul",
+  "desc": "1104 siege",
+  "sitelinks": 2,
+  "wiki_en": "Siege of Mosul (1104)",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q140077696",
+  "en": "War of Mosul",
+  "ar": "حرب الموصل (1106-1107)",
+  "fr": "guerre de Mossoul",
+  "desc": "1106–1107 war",
+  "sitelinks": 2,
+  "wiki_en": "War of Mosul (1106–1107)",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q140128810",
+  "en": "Cizre-Mosul War",
+  "ar": "حرب الموصل وجزيرة ابن عمر (1102)",
+  "fr": "guerre de Cizre-Mossoul",
+  "desc": "1102 war",
+  "sitelinks": 2,
+  "wiki_en": "Cizre-Mosul War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q140157518",
+  "en": "Siege of Mosul",
+  "ar": "حصار الموصل (1108)",
+  "desc": "1108 siege",
+  "sitelinks": 2,
+  "wiki_en": "Siege of Mosul (1108)",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q140167932",
+  "en": "Germanikeia Campaign",
+  "desc": "778 military campaign",
+  "sitelinks": 2,
+  "wiki_en": "Germanikeia Campaign (778)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q140451187",
+  "en": "2026 Green Zone raid",
+  "ar": "مداهمة المنطقة الخضراء عام 2026",
+  "desc": "Iraqi anti-corruption security force operation",
+  "sitelinks": 2,
+  "wiki_en": "2026 Green Zone raid",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q141273363",
+  "en": "Campaign of Melitene",
+  "desc": "882 military campaign",
+  "sitelinks": 2,
+  "wiki_en": "Campaign of Melitene (882)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q141447278",
+  "en": "Battle of Hella",
+  "desc": "1775 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Hella",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q141478276",
+  "en": "Battle of Malham and Sulaysil",
+  "ar": "معركة ملحم وسليسل",
+  "desc": "1077 conflict",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Malham and Sulaysil",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q141539240",
+  "en": "Battle of Khanaqin",
+  "desc": "1775 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Khanaqin (1775)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q141576096",
+  "en": "Battle of the Stragna River",
+  "desc": "1048 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of the Stragna River",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 35.416,
+   "lon": 44.157
+  }
+ },
+ {
+  "id": "Q141663366",
+  "en": "Battle of Shatt al-Arab",
+  "desc": "1778 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Shatt al-Arab (1778)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q141910944",
+  "en": "Uyunid-Ayyashid war",
+  "ar": "الحرب العيونية العياشية",
+  "desc": "1077 war",
+  "sitelinks": 2,
+  "wiki_en": "Uyunid-Ayyashid war",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q1264833",
+  "en": "Battle of Dulu",
+  "desc": "801 battle",
+  "sitelinks": 2,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2890691",
+  "en": "Battle of the Cilician Gates",
+  "fr": "bataille des Portes ciliciennes",
+  "desc": "878 battle",
+  "sitelinks": 2,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q12862880",
+  "en": "Invasion of Bugha al-Kabir",
+  "desc": "853–854 military campaign",
+  "sitelinks": 2,
+  "wiki_en": "Campaign of Bugha al-Kabir in Caucasus",
+  "kind": [
+   "Q467011",
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q119788473",
+  "en": "Battle of Erciş",
+  "ar": "معركة إرجيش",
+  "desc": "1395 battle",
+  "sitelinks": 2,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q125496067",
+  "en": "Battle of Dhat Irq",
+  "ar": "معركة ذات عرق",
+  "desc": "599 BCE armed conflict in present-day Saudi Arabia",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Dhat Irq",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q134415519",
+  "en": "Battle of Qara Darra",
+  "desc": "1336 battle in Turkey",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Qara Darra",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 39.17,
+   "lon": 43.3
+  }
+ },
+ {
+  "id": "Q135005721",
+  "en": "Battle of Aleppo",
+  "ar": "معركة حلب",
+  "desc": "1400 battle",
+  "sitelinks": 2,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q139257631",
+  "en": "Abbasid invasion of Asia Minor",
+  "desc": "831 invasion",
+  "sitelinks": 2,
+  "wiki_en": "Abbasid invasion of Asia Minor (831)",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q139967478",
+  "en": "Battle of Charsianon",
+  "desc": "831 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Charsianon (831)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q140157476",
+  "en": "Siege of Ancyra",
+  "desc": "unsuccessful Arab attempt to capture the Byzantine city of Ancyra",
+  "sitelinks": 2,
+  "wiki_en": "Siege of Ancyra (776–777)",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q140157629",
+  "en": "Battle of Caesarea",
+  "desc": "781 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Caesarea (781)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q140167935",
+  "en": "Abbasid invasion of Asia Minor",
+  "desc": "779 invasion",
+  "sitelinks": 2,
+  "wiki_en": "Abbasid invasion of Asia Minor (779)",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q140243469",
+  "en": "Abbasid invasion of Asia Minor",
+  "desc": "798 invasion",
+  "sitelinks": 2,
+  "wiki_en": "Abbasid invasion of Asia Minor (798)",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q140321116",
+  "en": "Capture of Thebasa",
+  "desc": "793 battle",
+  "sitelinks": 2,
+  "wiki_en": "Capture of Thebasa",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q140390123",
+  "en": "Battle of Anusan",
+  "desc": "795 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Anusan (795)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q140467837",
+  "en": "Abbasid invasion of Asia Minor",
+  "desc": "780 invasion",
+  "sitelinks": 2,
+  "wiki_en": "Abbasid invasion of Asia Minor (780)",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q140478265",
+  "en": "Battle of Ancyra",
+  "desc": "825 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Ancyra (825)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q141539256",
+  "en": "Battle of Shahrezur",
+  "desc": "1777 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Shahrezur",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q141805180",
+  "en": "Battle of Mount Waush",
+  "desc": "714 BCE battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Mount Waush",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2462515",
+  "sitelinks": 1,
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q3119150",
+  "en": "Elamite War",
+  "fr": "guerre élamite de 1765 av. J-C",
+  "desc": "1765-1763 BCE war",
+  "sitelinks": 1,
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q3204978",
+  "en": "Siege of Uruk",
+  "ar": "جلجامش وآجا",
+  "fr": "siège d'Uruk",
+  "desc": "Pre-sargonic war",
+  "sitelinks": 1,
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q3354666",
+  "en": "Operation Cajun Mousetrap II",
+  "fr": "Opération Cajun Mousetrap II",
+  "sitelinks": 1,
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q4609835",
+  "en": "2007 suicide bombings in Iraq",
+  "desc": "Wikipedia list article",
+  "sitelinks": 1,
+  "wiki_en": "List of 2007 suicide bombings in Iraq",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q4872148",
+  "en": "Battle of Qurna",
+  "desc": "2005 battle in Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q5988507",
+  "en": "Kurdish Exodus (1991)",
+  "sitelinks": 1,
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q7096780",
+  "en": "Operation Badlands",
+  "desc": "2005 Iraq war operation",
+  "sitelinks": 1,
+  "wiki_en": "Operation Badlands",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7096859",
+  "en": "Operation Bulldog Mammoth",
+  "desc": "2003 American military operation",
+  "sitelinks": 1,
+  "wiki_en": "Operation Bulldog Mammoth",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7097303",
+  "en": "Operation Murfreesboro",
+  "sitelinks": 1,
+  "wiki_en": "Operation Murfreesboro",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7097341",
+  "en": "Operation Northern Lights",
+  "desc": "2006 U.S. military operation in Iraq",
+  "sitelinks": 1,
+  "wiki_en": "Operation Northern Lights",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7097371",
+  "en": "Operation Panther Squeeze",
+  "desc": "2003 military operation",
+  "sitelinks": 1,
+  "wiki_en": "Operation Panther Squeeze",
+  "kind": [
+   "Q645883"
+  ],
+  "coord": {
+   "lat": 32.987,
+   "lon": 44.352
+  }
+ },
+ {
+  "id": "Q7097703",
+  "en": "Operation Warrior's Rage",
+  "desc": "operation during the US occupation of Iraq in 2005",
+  "sitelinks": 1,
+  "wiki_en": "Operation Warrior's Rage",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q9172915",
+  "en": "Battle of Der",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q9172984",
+  "en": "Battle of Gablini",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q11946366",
+  "sitelinks": 1,
+  "kind": [
+   "Q82794",
+   "Q3024240"
+  ]
+ },
+ {
+  "id": "Q12179351",
+  "ar": "أربعين الميت",
+  "sitelinks": 1,
+  "kind": [
+   "Q367293",
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q12244112",
+  "ar": "معركة الرارنجية",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q12948140",
+  "en": "Battle of Hiritum",
+  "desc": "1763 BCE battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q13441585",
+  "sitelinks": 1,
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q16532570",
+  "en": "Battle of Hiritum",
+  "desc": "652 BCE battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q16931346",
+  "en": "Operation Marne Courageous",
+  "sitelinks": 1,
+  "wiki_en": "Operation Marne Courageous",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q18635730",
+  "en": "Battle of Jalula",
+  "fr": "bataille de Jalula",
+  "desc": "battle of the Iraqi Civil War of 2014–2017",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 34.279722222222,
+   "lon": 45.166111111111
+  }
+ },
+ {
+  "id": "Q20725737",
+  "fr": "attentat du 1er juin 2015 à Samarra",
+  "sitelinks": 1,
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 34.198333,
+   "lon": 43.874167
+  }
+ },
+ {
+  "id": "Q22684898",
+  "ar": "التدخل التركي في شمال العراق 2015",
+  "sitelinks": 1,
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q30915144",
+  "en": "Battle of Kish",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q54866739",
+  "en": "Operation Tigris Shield",
+  "desc": "2018 military operation",
+  "sitelinks": 1,
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q60524560",
+  "en": "Siege of Perisabor",
+  "fr": "siège de Périsabor",
+  "desc": "363 siege",
+  "sitelinks": 1,
+  "wiki_en": "Siege of Perisabor",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 33.378611,
+   "lon": 43.715833
+  }
+ },
+ {
+  "id": "Q83819921",
+  "sitelinks": 1,
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q87906540",
+  "en": "1913 Euphrates rebellion",
+  "desc": "rebellion in the Ottoman Empire",
+  "sitelinks": 1,
+  "wiki_en": "1913 Euphrates rebellion",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q89640491",
+  "en": "British campaigns against the Al-Qasimi",
+  "ar": "الحملة البريطانية الأولى على القواسم 1805",
+  "fr": "campagnes britannniques contre les Al-Qasimi",
+  "desc": "war in the 1790s till the 1820s",
+  "sitelinks": 1,
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q110292085",
+  "en": "Battle of Hamadan",
+  "ar": "وقعة همذان",
+  "desc": "843 battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q110425512",
+  "en": "Timur's campaigns against the Turkmens, Van, Erzincan and Kurdistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q110425581",
+  "en": "1393 Timur's campaign against the Turkmens",
+  "sitelinks": 1,
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q110425586",
+  "en": "1393 Kurdistan and Arab Iraq campaign",
+  "sitelinks": 1,
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q110425591",
+  "en": "1393 Kirkuk and Mosul campaign",
+  "sitelinks": 1,
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q110425656",
+  "en": "Muhammad Sultan Mirza's Persian Gulf campaign",
+  "sitelinks": 1,
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q110425892",
+  "en": "1399–1400 Arab Iraq, Khuzestan and Baghdad campaign",
+  "desc": "1399–1400 military campaign",
+  "sitelinks": 1,
+  "kind": [
+   "Q831663"
+  ],
+  "coord": {
+   "lat": 31.3273,
+   "lon": 48.694
+  }
+ },
+ {
+  "id": "Q110448500",
+  "en": "Battle of Babylon",
+  "desc": "710 BCE battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q115206668",
+  "en": "Operation Rabi' II",
+  "desc": "2022 Iranian attacks on Iraq-based Kurdish militant groups",
+  "sitelinks": 1,
+  "kind": [
+   "Q30588142",
+   "Q111034471",
+   "Q678146"
+  ]
+ },
+ {
+  "id": "Q116819464",
+  "en": "USS Samuel B. Roberts mine strike",
+  "desc": "1988 Iranian military operation",
+  "sitelinks": 1,
+  "kind": [
+   "Q16126375",
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q118946500",
+  "desc": "1743 battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q119166609",
+  "en": "Siege of Kirkuk",
+  "desc": "1635 siege",
+  "sitelinks": 1,
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q119348563",
+  "en": "Battle of Dayrabun",
+  "desc": "1933 armed conflict between two groups",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Dayrabun",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q124381810",
+  "en": "Iranian bombings in Iraqi Kurdistan in 2022",
+  "fr": "Bombardements iraniens au Kurdistan irakien de 2022",
+  "sitelinks": 1,
+  "kind": [
+   "Q350604"
+  ]
+ },
+ {
+  "id": "Q124963612",
+  "en": "Baghdad Film Festival",
+  "ar": "مهرجان بغداد السينمائي",
+  "desc": "annual film festival held in Baghdad, Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q123980018",
+   "Q1656682"
+  ],
+  "coord": {
+   "lat": 33.3089092674557,
+   "lon": 44.383566374051796
+  }
+ },
+ {
+  "id": "Q126112148",
+  "en": "Battle of Baghdad",
+  "ar": "معركة بغداد (932)",
+  "fr": "Bataille de Bagdad",
+  "desc": "932 battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q126959794",
+  "en": "Anglo-Turkish War (1918–1923)",
+  "fr": "guerre anglo-turque (1918–1923)",
+  "desc": "conflict between the United Kingdom and the Turkish National Movement",
+  "sitelinks": 1,
+  "wiki_en": "United Kingdom during the Turkish War of Independence",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q128811206",
+  "en": "Battle of Al-Mubarakah",
+  "ar": "معركة المباركة",
+  "desc": "1123 battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q130245253",
+  "en": "Uprising of Abd Allah ibn Ali",
+  "ar": "ثورة عبد الله بن علي",
+  "desc": "754 rebellion",
+  "sitelinks": 1,
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q131106023",
+  "en": "Iran-Wahhabi War",
+  "ar": "نهب القطيف",
+  "fr": "guerre Iran-Wahhabite",
+  "desc": "1809 conflict",
+  "sitelinks": 1,
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q131170304",
+  "en": "Battle of Sulaymaniyah",
+  "ar": "معركة السليمانية (1678)",
+  "desc": "1678 battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q133306156",
+  "en": "Battle of the Bridges of Nasiriyah",
+  "desc": "2004 battle",
+  "sitelinks": 1,
+  "wiki_en": "Battle of the Bridges of Nasiriyah",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q133871163",
+  "en": "Attack of Lalish",
+  "desc": "1415 battle",
+  "sitelinks": 1,
+  "wiki_en": "Attack of Lalish (1415)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q134462114",
+  "sitelinks": 1,
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q134739833",
+  "en": "Barzani jash campaign",
+  "desc": "1960–1961 military campaign",
+  "sitelinks": 1,
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q136720046",
+  "en": "Siege of Erbil",
+  "desc": "1822 siege",
+  "sitelinks": 1,
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q136734512",
+  "en": "Siege of Akre",
+  "fr": "siège d'Aqra",
+  "sitelinks": 1,
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 36.75972222222222,
+   "lon": 43.894444444444446
+  }
+ },
+ {
+  "id": "Q137125301",
+  "en": "Siege of Shushtar",
+  "desc": "1225 Khwarazmian siege",
+  "sitelinks": 1,
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q137427129",
+  "en": "Hamdanid Campaigns in Armenia",
+  "desc": "935–966 military campaigns",
+  "sitelinks": 1,
+  "wiki_en": "Hamdanid Campaigns in Armenia (935-966)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q137800629",
+  "en": "Anglo-Portuguese rivalry in the Persian Gulf",
+  "desc": "1615–1635 conflict",
+  "sitelinks": 1,
+  "wiki_en": "Anglo-Portuguese rivalry in the Persian Gulf",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q137802656",
+  "en": "Battle of the Bridges",
+  "desc": "2004 battle",
+  "sitelinks": 1,
+  "wiki_en": "Battle of the Bridges (Nasiriyah)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 31.05,
+   "lon": 46.266666666666666
+  }
+ },
+ {
+  "id": "Q137825959",
+  "en": "Soran's attack on Erbil and Kirkuk",
+  "sitelinks": 1,
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q138535645",
+  "en": "Sharik ibn Shaikh's Rebellion",
+  "desc": "750 rebellion",
+  "sitelinks": 1,
+  "wiki_en": "Sharik ibn Shaikh's Rebellion",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q138543018",
+  "en": "Persian Gulf campaign",
+  "desc": "1719 military campaign",
+  "sitelinks": 1,
+  "wiki_en": "Persian Gulf campaign (1719)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q138798967",
+  "en": "Battle of the Al Hira Canal",
+  "desc": "633 battle",
+  "sitelinks": 1,
+  "wiki_en": "Battle of the Al Hira Canal (633)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q139547106",
+  "en": "Battle of Salut",
+  "desc": "130 AD battle",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Salut",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q139553061",
+  "en": "Siege of Samosata",
+  "desc": "859 siege",
+  "sitelinks": 1,
+  "wiki_en": "Siege of Samosata (859)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 37.579166666667,
+   "lon": 38.4825
+  }
+ },
+ {
+  "id": "Q139854651",
+  "en": "Ayyubid campaign in Jazira",
+  "desc": "1234–1237 military campaign in Mesopotamia",
+  "sitelinks": 1,
+  "wiki_en": "Ayyubid campaign in Jazira",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q140244593",
+  "en": "John Kourkouas' Mesopotamian campaign",
+  "desc": "942–944 military campaign",
+  "sitelinks": 1,
+  "wiki_en": "John Kourkouas' Mesopotamian campaign",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q140321044",
+  "en": "Battle of Chrysoboullon",
+  "desc": "883 battle",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Chrysoboullon (883)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q140354673",
+  "en": "Yawm al-Mushaqqar",
+  "desc": "early 7th-century battles",
+  "sitelinks": 1,
+  "wiki_en": "Yawm al-Mushaqqar",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q140701225",
+  "en": "Siege of Erbil (1258)",
+  "ar": "حصار أربيل (1258)",
+  "desc": "1258 Mongol siege of Erbil",
+  "sitelinks": 1,
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 36.191035,
+   "lon": 44.009003
+  }
+ },
+ {
+  "id": "Q140774561",
+  "en": "Thughur Campaign of Basil I",
+  "desc": "873 military campaign",
+  "sitelinks": 1,
+  "wiki_en": "Thughur Campaign of Basil I (873)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q141248979",
+  "en": "Babanzade Rebellions (1806–1812)",
+  "desc": "1806–1812 Kurdish rebellions in the Baban Sanjak of the Ottoman Empire",
+  "sitelinks": 1,
+  "wiki_en": "Babanzade Rebellions (1806–1812)",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q141284401",
+  "en": "Seljuk campaign on Edessa",
+  "desc": "1112 military campaign",
+  "sitelinks": 1,
+  "wiki_en": "Seljuk campaign against Edessa (1112)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q11794860",
+  "en": "Conquest of Dur-Abi-hara",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q12849776",
+  "en": "Battle of Şənbi-Qazan",
+  "ar": "معركة سانبيغازان",
+  "desc": "1410 battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q12867270",
+  "en": "Invasion of Muhammad ibn Khalid al-Shaybani",
+  "sitelinks": 1,
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q12871353",
+  "en": "Khazar campaigns in Georgia",
+  "sitelinks": 1,
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q20571173",
+  "en": "Battle of Alashkert",
+  "desc": "1421 battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q22687600",
+  "en": "Bugha al-Kabir's campaign in Najd",
+  "ar": "حملة بغا الكبير على نجد",
+  "sitelinks": 1,
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q23710152",
+  "en": "Battle of Blood Lake",
+  "desc": "852 battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q25476160",
+  "en": "Battle of Kurzahil",
+  "desc": "1085 battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q25538430",
+  "en": "Battle of Mush",
+  "desc": "1467 battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q31293002",
+  "en": "Battle of the Samur River",
+  "desc": "1460 battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q55707197",
+  "en": "Battle of Khoy",
+  "desc": "1468 battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q61138213",
+  "en": "Battle of Rekha",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q110425500",
+  "en": "Timur's campaign in Azerbaijan",
+  "desc": "1386 campaign",
+  "sitelinks": 1,
+  "kind": [
+   "Q831663"
+  ],
+  "coord": {
+   "lat": 40.3,
+   "lon": 47.7
+  }
+ },
+ {
+  "id": "Q110425595",
+  "en": "1394 Diyar Bakr campaign",
+  "sitelinks": 1,
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q110425641",
+  "en": "Timurid campaign against the Qara Qoyunlu",
+  "desc": "1395 campaign",
+  "sitelinks": 1,
+  "kind": [
+   "Q831663"
+  ],
+  "coord": {
+   "lat": 37.6,
+   "lon": 47
+  }
+ },
+ {
+  "id": "Q123232747",
+  "en": "Thuwaini Al-Saadoun campaign (1797)",
+  "ar": "حملة ثويني السعدون 1797",
+  "desc": "1797 military conflict in Arabia",
+  "sitelinks": 1,
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q131612122",
+  "en": "Siege of Sergiopolis",
+  "desc": "542 siege",
+  "sitelinks": 1,
+  "wiki_en": "Siege of Sergiopolis",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 35.62777777777778,
+   "lon": 38.756388888888885
+  }
+ },
+ {
+  "id": "Q137462147",
+  "en": "Battle of Chonarion",
+  "desc": "860 battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q140306592",
+  "en": "Abū Sa'īd's invasions of Asia Minor",
+  "desc": "839–841 invasions",
+  "sitelinks": 1,
+  "wiki_en": "Abū Sa'īd's invasions of Asia Minor",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q140321119",
+  "en": "Battle of Melas River",
+  "desc": "759 battle",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Melas River",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q140321125",
+  "en": "Battle of Syca",
+  "desc": "771 battle",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Syca",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q140421809",
+  "en": "Battle of the Cilician Gates",
+  "desc": "807 battle",
+  "sitelinks": 1,
+  "wiki_en": "Battle of the Cilician Gates (807)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q140662562",
+  "en": "Battle of Podandus",
+  "desc": "878 battle",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Podandus (878)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q140735043",
+  "en": "Germanikeia Campaign",
+  "desc": "879 military campaign",
+  "sitelinks": 1,
+  "wiki_en": "Germanikeia Campaign (879)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q142565562",
+  "en": "Armenian Campaign of Leo Phokas the Elder",
+  "desc": "915 military campaigns",
+  "sitelinks": 1,
+  "wiki_en": "Armenian Campaign of Leo Phokas the Elder (915)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q142694271",
+  "en": "Scythian invasions of West Asia",
+  "desc": "650s–620s BCE invasions",
+  "sitelinks": 1,
+  "wiki_en": "Scythian invasions of West Asia",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q142860534",
+  "en": "Siege of Dara",
+  "desc": "540 siege of the Byzantine-Sasanian War",
+  "sitelinks": 1,
+  "wiki_en": "Siege of Dara (540)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 37.17777777777778,
+   "lon": 40.941111111111105
+  }
+ },
+ {
+  "id": "Q7096725",
+  "en": "Operation Able Warrior",
+  "desc": "2005 military operation",
+  "sitelinks": 0,
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7096757",
+  "en": "Operation Arbead II",
+  "desc": "2007 military operation",
+  "sitelinks": 0,
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7097429",
+  "en": "Operation Purple Haze",
+  "desc": "2007 military operation in the Iraq war",
+  "sitelinks": 0,
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7097577",
+  "en": "Operation Stampede 3",
+  "desc": "2007 military operation",
+  "sitelinks": 0,
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q12186748",
+  "en": "First British campaign against Al-Qawasim 1800",
+  "ar": "الحملة البريطانية الأولى على القواسم 1800",
+  "fr": "première campagne britannique contre Al-Qawasim en 1800",
+  "sitelinks": 0,
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q42423510",
+  "en": "Ethiopian Northern Resistance of 1928–1930",
+  "fr": "résistance nordique éthiopienne de 1928–1930",
+  "desc": "inter-state conflict happened in the northern Ethiopian during 1928-1930",
+  "sitelinks": 0,
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q42868725",
+  "en": "First Yemeni Rebellion of 1890–1892",
+  "fr": "première rébellion yéménite de 1890–1892",
+  "desc": "civil war for local issue between the Ottoman Empire and the forces of Zaidi imam",
+  "sitelinks": 0,
+  "kind": [
+   "Q8465"
+  ]
+ },
+ {
+  "id": "Q71319220",
+  "en": "Siege of Babylon",
+  "fr": "siège de Babylone",
+  "desc": "-650",
+  "sitelinks": 0,
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 32.541780555556,
+   "lon": 44.431644444444
+  }
+ },
+ {
+  "id": "Q109392671",
+  "en": "Abaza rebellions",
+  "desc": "1624–1632 rebellions",
+  "sitelinks": 0,
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q119847409",
+  "en": "2023 Zrgwez attack",
+  "desc": "2023 clash",
+  "sitelinks": 0,
+  "kind": [
+   "Q79084310",
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q128094228",
+  "en": "Siege of Hatra",
+  "ar": "سقوط الحضر",
+  "fr": "siège de Hatra",
+  "desc": "177 siege by Trajan",
+  "sitelinks": 0,
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q131179825",
+  "fr": "guerre Qajar-Wahhabite",
+  "sitelinks": 0,
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q134608213",
+  "en": "Battle of Lomana",
+  "desc": "1961 battle between Kurdish-Iraqi forces",
+  "sitelinks": 0,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q140249699",
+  "en": "Destruction of Nineveh",
+  "desc": "Ancient historical event",
+  "sitelinks": 0,
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q136720012",
+  "en": "Mir Muhammad's Bahdinan campaign",
+  "desc": "1831–1833 occupation of Bahdinan Emirate by Soran Emirate",
+  "sitelinks": 0,
+  "kind": [
+   "Q831663"
+  ]
+ }
+]

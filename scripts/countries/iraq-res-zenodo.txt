@@ -1,0 +1,26 @@
+# Zenodo records from the ChatGPT source catalogue (catalogue/web-sources.jsonl), resolved by the source resolver on 26 Dec 2026.
+# Each record checked on DataCite (title, licence, version). Left out: one damage-assessment record whose title names a
+# blocked group (hard block); two NC records (OpenITI, the 1932 Cairo Congress set); a record DataCite does not know and
+# that the catalogue gives as NC (19849398); a speech-recognition set of private voices, a scene-text photo set and a
+# Badini corpus built partly from social posts (privacy); eBL fragments and BALT, already held or held by Oracc.
+20122587 lorimer-gazetteer-place-names
+15383034 hatra-unveiled-orthophotos-dsm
+7812964 mapping-tribes-ottoman-iraq-1910
+22978178 atmap-tcma-middle-assyrian-archival-texts
+8356455 seyahatname-hudud-baghdad-basra
+4279388 bestansur-shimshara-early-neolithic
+13310059 baghdadi-judeo-arabic-audio
+18731979 el-chafi-marsh-water-surface
+19067652 achemenet-babylonian-annotated
+14893290 iraq-precipitation-1938-2023
+3744507 prochazka-arabic-iraq-syria-turkey
+18284642 iraq-returnees-post-return-practices
+10261150 sumerian-king-list-prism-3d
+21488256 nimrud-assyrian-relief-3d-fitzwilliam
+893170 roberts-mansur-critical-ambassador
+2620131 ashur-and-his-friends-neo-assyrian-networks
+14009952 ebl-ocred-cuneiform-signs
+10306448 mosul-urban-expansion-remote-sensing
+15447578 return-migration-infrastructures-iraq
+16942618 tigris-phases-geoinformatics
+12573448 ur-donation-texts-isin-larsa

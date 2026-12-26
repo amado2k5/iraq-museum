@@ -1,0 +1,17 @@
+# Zenodo records for Iraq ("<record id> <folder>"); found through DataCite (prefix 10.5281), 26 Dec 2026. Concept ids resolve to the latest version.
+# Left out on review: one remote-sensing damage set whose title names a blocked group (hard block); a 41,000-record news-text
+# heritage-damage set (scraped news text, would need passage screening); single-image uploads; self-published speculative
+# records; the CDLI-image dating set (underlying image rights unclear); NC records.
+4540615 mapa-mesopotamian-place-names-gazetteer
+22087639 erbil-plain-land-use-heritage-landscape
+15854474 mesopotamia-3rd-millennium-clay-figurines
+# 18335467 old-babylonian-cuneiform-signs   (sign_crops.zip, 1.49 GB: Zenodo cut every transfer at a few MB on 26 Dec 2026; fetch later with a resumable client)
+14186072 balt-babylonian-administrative-legal-texts
+23927161 enheduanna-cuneiform-transliterations
+17517681 ur3-umma-subsistence-tenant-land
+17563926 ur3-housing-data
+18386402 ur3-umma-male-citizens
+17822860 ur3-enslaved-people-data
+25643282 gelawej-kurdish-journal-corpus-1939-1949
+23048044 tigris-euphrates-grace-groundwater
+24378957 mosul-dukan-darbandikhan-reservoirs-2000-2025

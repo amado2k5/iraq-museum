@@ -1,0 +1,817 @@
+[
+ {
+  "id": "Q206063",
+  "en": "Enûma Eliš",
+  "ar": "قصة الخلق البابلية",
+  "fr": "Enuma Elish",
+  "desc": "Babylonian creation myth",
+  "sitelinks": 57,
+  "wiki_en": "Enūma Eliš",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q2476995",
+  "en": "Kitab al-Aghani",
+  "ar": "كتاب الأغاني",
+  "fr": "Livre des Chansons",
+  "desc": "arabic encyclopedic collection of poems and songs",
+  "sitelinks": 22,
+  "wiki_en": "Kitab al-Aghani",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q2590941",
+  "en": "Book of Roads and Kingdoms",
+  "ar": "كتاب المسالك والممالك",
+  "fr": "Livre des Routes et des Royaumes",
+  "desc": "Arabic book on geography by Ibn Khordadbeh",
+  "sitelinks": 19,
+  "wiki_en": "Book of Roads and Kingdoms (Ibn Khordadbeh)",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q3815705",
+  "en": "Kitab al-Umm",
+  "ar": "كتاب الأم",
+  "fr": "Kitab al-Umm",
+  "desc": "book by Mohammed Al-Shafi'i",
+  "sitelinks": 16,
+  "wiki_en": "Kitab al-Umm",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q7638821",
+  "en": "Sunan al-Darimi",
+  "ar": "سنن الدارمي",
+  "desc": "Collection of Islamic texts",
+  "sitelinks": 16,
+  "wiki_en": "Sunan al-Darimi",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q38343",
+  "en": "Zabibah and the King",
+  "ar": "زبيبة والملك",
+  "fr": "Zabiba et le Roi",
+  "desc": "romance novel by Saddam Hussein",
+  "sitelinks": 15,
+  "wiki_en": "Zabibah and the King",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q534888",
+  "en": "Al-Risala",
+  "ar": "كتاب الرسالة",
+  "fr": "Al-Risala",
+  "desc": "book by Al-Shafi'i",
+  "sitelinks": 15,
+  "wiki_en": "Al-Risala (al-Shafi'i book)",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q5375730",
+  "en": "Encyclopedia of the Brethren of Purity",
+  "ar": "رسائل أخوان الصفا و خلان الوفا",
+  "fr": "Les Épîtres des Frères en pureté",
+  "desc": "book by Brethren of Purity",
+  "sitelinks": 12,
+  "wiki_en": "Encyclopedia of the Brethren of Purity",
+  "kind": [
+   "Q7725634",
+   "Q13136"
+  ]
+ },
+ {
+  "id": "Q12243012",
+  "en": "Musnad Ishaq Ibn Rahwayh",
+  "ar": "مسند إسحاق بن راهويه",
+  "desc": "book by Isḥāq Ibn-Ibrāhīm Ibn-Rāhwaih",
+  "sitelinks": 10,
+  "wiki_en": "Musnad Ishaq ibn Rahwayh",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q900603",
+  "en": "Shabuhragan",
+  "ar": "شابوركان",
+  "fr": "Shabuhragan",
+  "desc": "sacred book of the Manichaean religion, written by the founder Mani",
+  "sitelinks": 7,
+  "wiki_en": "Shabuhragan",
+  "kind": [
+   "Q47461344",
+   "Q29851044"
+  ]
+ },
+ {
+  "id": "Q5931108",
+  "en": "Al-Risala al-Qushayriyya",
+  "ar": "الرسالة القشيرية",
+  "desc": "book by Abd al-Karīm ibn Hawāzin Qushayri",
+  "sitelinks": 7,
+  "wiki_en": "Al-Risala al-Qushayriyya",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q12183196",
+  "en": "Iqtisaduna",
+  "ar": "اقتصادنا",
+  "desc": "book by Muḥammad Bāqir aṣ-Ṣadr",
+  "sitelinks": 7,
+  "wiki_en": "Iqtisaduna",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q4702930",
+  "en": "Mufradāt fī gharīb al-Qurʼān.",
+  "ar": "المفردات في غريب القرآن",
+  "desc": "book by al-Rāghib al-Aṣfahānī",
+  "sitelinks": 6,
+  "wiki_en": "Al-Mufradat fi Gharib al-Quran",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q5868604",
+  "en": "Kashf al-ghumma",
+  "ar": "كشف الغمة في معرفة الأئمة",
+  "desc": "book written by Ali b. Isa al-Irbili",
+  "sitelinks": 6,
+  "wiki_en": "Kashf al-Ghumma",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6035565",
+  "en": "Head of an Akkadian Ruler (Sargon, King of Akkad)",
+  "fr": "Masque de Sargon",
+  "desc": "life-sized bronze head from the Akkadian Period",
+  "sitelinks": 6,
+  "kind": [
+   "Q4366864",
+   "Q928357",
+   "Q838948"
+  ]
+ },
+ {
+  "id": "Q6816242",
+  "en": "Men and the City",
+  "ar": "رجال ومدينة",
+  "desc": "2002 novel by Saddam Hussein",
+  "sitelinks": 6,
+  "wiki_en": "Men and the City",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q4479192",
+  "en": "Begone, Demons",
+  "ar": "اخرج منها يا ملعون",
+  "desc": "2003 novel by Saddam Hussein",
+  "sitelinks": 5,
+  "wiki_en": "Begone, Demons",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q106749484",
+  "en": "Tale of Gudam",
+  "ar": "حكاية جودام",
+  "desc": "ancient Mesopotamian epic poem",
+  "sitelinks": 5,
+  "wiki_en": "Tale of Gudam",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q12212566",
+  "en": "Saqt az-Zand",
+  "ar": "ديوان سقط الزند",
+  "desc": "Poetry collection by Al-Ma'arri",
+  "sitelinks": 4,
+  "wiki_en": "Saqt az-Zand",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q868512",
+  "en": "The President's Gardens",
+  "ar": "حدائق الرئيس",
+  "desc": "2012 novel by Muhsin al-Ramli",
+  "sitelinks": 3,
+  "wiki_en": "The President's Gardens",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q25424652",
+  "en": "The Last Pomegranate of the World",
+  "desc": "book by Bachtyar Ali",
+  "sitelinks": 3,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q123312289",
+  "en": "Underworld Vision of an Assyrian Prince",
+  "ar": "رؤية العالم السفلي لأمير آشوري",
+  "desc": "ancient Assyrian literature",
+  "sitelinks": 3,
+  "wiki_en": "Underworld Vision of an Assyrian Prince",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q3503636",
+  "fr": "Summaria Alexandrinorum",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q5990292",
+  "desc": "autobiographical work by Abdurrahman Sharafkandi",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q12212559",
+  "en": "Diwan al-Lazumiyat",
+  "ar": "ديوان اللزوميات",
+  "desc": "poetry collection by al-Ma'arri",
+  "sitelinks": 2,
+  "wiki_en": "The Luzumiyat",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q19241140",
+  "en": "Sharīʻah",
+  "ar": "الشريعة",
+  "desc": "book by Alʼājry",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634",
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q19495693",
+  "ar": "وا حرّ قلباه ممن قلبه شبم",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q22928718",
+  "en": "Baghdad's Dead",
+  "ar": "أموات بغداد",
+  "desc": "novel by Jamal Hussein Ali",
+  "sitelinks": 2,
+  "wiki_en": "Baghdad's Dead",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q23922343",
+  "en": "Wheat of Fire – Women during the Nights of War (Documentary Literature)",
+  "ar": "قمحة النار",
+  "desc": "book by Jamal Hussein Ali",
+  "sitelinks": 2,
+  "wiki_en": "Wheat of Fire",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q23922809",
+  "en": "The Breakage of the Sunflower: pain of a war correspondent, diaries, Afghanistan, Chechnya, Kurdistan, Iraq (Documentary Literature)",
+  "ar": "انكسار عباد الشمس",
+  "desc": "2013 novel by Jamal Hussein Ali",
+  "sitelinks": 2,
+  "wiki_en": "The Breakage of the Sunflower",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q30315689",
+  "en": "I Stared at the Night of the City",
+  "desc": "2008 novel by Bachtyar Ali",
+  "sitelinks": 2,
+  "wiki_en": "I Stared at the Night of the City",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q42897598",
+  "ar": "المقابسات",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q55391960",
+  "en": "al-Qira'ah al-Khaldoniya",
+  "ar": "القراءة الخلدونية",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q64677390",
+  "en": "Saddam's granddaughter",
+  "ar": "حفيدة صدام",
+  "desc": "Memoirs of Hareer, one of Saddam's granddaughters",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q12211535",
+  "ar": "دراسة في طبيعة المجتمع العراقي",
+  "fr": "Dirâsa fi tabî'at al-mujtama 'al-'irâqî",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q22684209",
+  "ar": "أسرار وخفايا سقوط بغداد",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q22685875",
+  "ar": "الظاهرة القرآنية والعقل",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q107417023",
+  "ar": "وشم الطائر",
+  "desc": "2020 novel by Dunya Mikhail",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q116273256",
+  "en": "Section from a Qur'an Manuscript",
+  "desc": "section from a non-illustrated manuscript at the Metropolitan Museum of Art (MET, 2004.89)",
+  "sitelinks": 1,
+  "kind": [
+   "Q48498",
+   "Q22669850",
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q125206784",
+  "desc": "2001 novel by Farhad Pirbal",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q131337427",
+  "en": "Arbaʻūn al-Ṭūsīyah",
+  "ar": "كتاب الأربعين",
+  "sitelinks": 1,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q132799507",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q136758843",
+  "ar": "الراووق (رواية)",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q140679796",
+  "ar": "الطيور العراقية",
+  "sitelinks": 1,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q12184796",
+  "en": "Al-Tārīkh al-ʻUthmānī: Tafsīr jadīd",
+  "ar": "التاريخ العثماني: تفسير جديد",
+  "desc": "book by Jamaluddin Al-Jailani",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q83594883",
+  "en": "The Last Girl (memoir)",
+  "fr": "Pour que je sois la dernière",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q87743341",
+  "en": "Parthian Stations",
+  "fr": "Étapes parthes",
+  "desc": "work by Isidoros of Charax",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q97376079",
+  "en": "Lioness Devouring a Boy",
+  "desc": "creative work",
+  "sitelinks": 0,
+  "kind": [
+   "Q838948",
+   "Q4502142"
+  ]
+ },
+ {
+  "id": "Q97376080",
+  "en": "Ashurbanipal Hunting Lions (Lion Hunt Frieze)",
+  "desc": "creative work",
+  "sitelinks": 0,
+  "kind": [
+   "Q838948",
+   "Q183272",
+   "Q4502142"
+  ]
+ },
+ {
+  "id": "Q106988141",
+  "en": "al-Qarāmiṭah",
+  "ar": "القرامطة",
+  "desc": "Book by Imam Ibn al-Jawzi",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q107023085",
+  "en": "Tnẓīmāt al-ǧīš al-ʿrbī al-islāmī fī al-ʿṣr al-ʾamwy",
+  "ar": "تنظيمات الجيش العربي الإسلامي في العصر الأموي",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q107562728",
+  "en": "Ḥaḍārat Wādī al-Rāfidayn : bayna al-Sāmīyīn wa-al-Sūmarīyīn",
+  "ar": "حضارة وادي الرافدين بين الساميين والسومريين",
+  "desc": "Book by Ahmed Sousa",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q107637275",
+  "en": "Bowl with stylized representation of a bird",
+  "desc": "Abbasid ceramic bowl highlighted in the Museum für Islamische Kunst collection",
+  "sitelinks": 0,
+  "kind": [
+   "Q153988",
+   "Q838948"
+  ]
+ },
+ {
+  "id": "Q107663587",
+  "en": "Single Folio from a Qur'an",
+  "desc": "object KFQ 93 in the Khalili Collection of Islamic Art",
+  "sitelinks": 0,
+  "kind": [
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q107932019",
+  "en": "Tārīkh Almāniyā al-Hitleryā: Nashʼat wa-suqūṭ al-rāyikh al-thālith",
+  "ar": "تاريخ ألمانيا الهتلرية: نشأة وسقوط الرايخ الثالث",
+  "desc": "Arabic print of a book by William L. Shirer",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q117225179",
+  "en": "Tārīkh Al-ʻIrāq Fī Al-ʻaṣr Al-Saljūqī",
+  "ar": "تاريخ العراق في العصر السلجوقي",
+  "desc": "book by Hussein Amin",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634",
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q120257636",
+  "en": "Journal of the Academy of Sciences",
+  "ar": "مجلة المجمع العلمي العراقي",
+  "sitelinks": 0,
+  "kind": [
+   "Q41298",
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q122007985",
+  "desc": "book edition published in 2018",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q122078295",
+  "en": "Part 2 of an oblong-format 30-part Quran",
+  "desc": "Abbasid manuscript in the Khalili Collection of Islamic Art",
+  "sitelinks": 0,
+  "kind": [
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q124099060",
+  "en": "Hatra Sun City",
+  "ar": "الحضر مدينة الشمس",
+  "desc": "book about the historic city of Hatra",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q125496422",
+  "ar": "سابع أيام الخلق",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q125887481",
+  "en": "Fatḥ Al-Qusṭantīniyah (Maktabat al-Nahḍah)",
+  "ar": "فتح القسطنطينية (مكتبة النهضة)",
+  "desc": "Arabic Translation for a book by Bernardine Kielty. Published in Baghdad in 1962",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q131437801",
+  "ar": "الإيمان",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q131437829",
+  "ar": "الرد على الجهمية",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q131437860",
+  "ar": "السنن",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q131437922",
+  "ar": "طرق حديث قبض العلم",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q131437974",
+  "ar": "المسند",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q133273399",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136376197",
+  "en": "al-Turkumān fī al-tashrīʻāt al-qānūnīyah al-ʻIrāqīyah, 1921-2014 M : dirāsah qānūnīyah wa-taṭbīqīyah",
+  "ar": "التركمان في التشريعات القانونية العراقية، ١٩٢١-٢٠١٤ م : دراسة قانونية وتطبيقية",
+  "desc": "work by Ḥabīb al-Hurmuzī",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136734570",
+  "ar": "العراق +100",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q136736165",
+  "ar": "زهرة",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136842445",
+  "ar": "المسالك والمهالك",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q138013643",
+  "en": "OB catalogue from Nibru (N2)",
+  "fr": "catalogue de Nibru (N2)",
+  "desc": "Old babylonian list of references in sumerian",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634",
+   "Q12139612"
+  ]
+ },
+ {
+  "id": "Q138603994",
+  "ar": "القيادة بين الإصلاح والثورة",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q141800976",
+  "en": "al-Kitābah bi-ufuq al-ikhtilāf",
+  "ar": "الكتابة بأفق الاختلاف",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q141831307",
+  "en": "Al-Rashid Street",
+  "ar": "شارع الرشيد",
+  "desc": "Iraqi history book",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q141840721",
+  "ar": "الأَتون: ثانية يحرق هولاكو العراق",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q141841243",
+  "ar": "المستويات الجمالية في نهج البلاغة",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q141841494",
+  "en": "Rain Awakened by Wars",
+  "ar": "مطر أيقظته الحروب",
+  "desc": "collection of poems",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q141862107",
+  "ar": "أبو بكر بن عياش الأسدي: قراءاته القرآنية ومروياته التاريخية",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q141881027",
+  "en": "al-Riwāyah al-thānīyah : dirāsat taḥqīq al-nuṣūṣ fī maṣādirihā al-thānīyah",
+  "ar": "الرواية الثانية: دراسة تحقيق النصوص في مصادرها الثانوية",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q141885665",
+  "en": "Shiʻr al-Najāshī al-Ḥārithī : Qays ibn ʻUmar, T/50 H",
+  "ar": "شعر النجاشي الحارثي: قيس بن عمرو",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q141905859",
+  "en": "Fī al-naqd al-qaṣaṣī wa-al-riwāʼī : ḥarthan fī al-maʻná",
+  "ar": "في النقد القصصي والروائي: حرثا في المعنى",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q141935297",
+  "en": "Ikhwat al-kākī : riwāyah",
+  "ar": "اخوة الكاكي : رواية",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ }
+]

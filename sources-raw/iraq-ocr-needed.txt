@@ -1,0 +1,473 @@
+# Iraq: books that need our own OCR (Apple Vision queue). Do not start OCR from here: scripts/ocr_queue_build.py iraq builds the queue.
+# Internet Archive items in Arabic script (ar, ota): their IA text layer is usually noise for Arabic; check _djvu.txt after download and drop any whose text is clean.
+# Then every ACO volume (books-public-domain/aco/), which comes with no usable text layer.
+# kind	id	lang	label
+ia	selectionsfroman00tabauoft	ar	R. Brünnow (ed.), Selections from the Annals of Tabari (1902)
+ia	ilattrkhalabar00agoog	ar	Arib ibn Sa'd, Silat Tarikh al-Tabari, ed. de Goeje (1897)
+ia	travelsofibnjuba05ibnjuoft	ar	Ibn Jubayr, Rihla, ed. W. Wright and M. J. de Goeje (1907)
+ia	kitabalfihrist00ibna	ar	Ibn al-Nadim, Kitab al-Fihrist, ed. G. Flügel (1871)
+ia	lelivredesavares00jahiuoft	ar	al-Jahiz, Kitab al-Bukhala, ed. G. van Vloten (1900)
+ia	alkitbalmusammb00vlotgoog	ar	al-Jahiz (attrib.), Kitab al-Mahasin wa-al-addad, ed. van Vloten (1898)
+ia	aljuzalhadiwaali00abuauoft	ar	Abu al-Faraj al-Isfahani, Kitab al-Aghani, vol. 21, ed. R. Brünnow (1888)
+ia	alfakhrfaladbal00unkngoog	ar	Ibn al-Tiqtaqa, Al-Fakhri, ed. W. Ahlwardt (1860)
+ia	kitabalbuldan00yaquuoft	ar	al-Ya'qubi, Kitab al-Buldan, ed. Juynboll (1861)
+ia	kitabalakhbaralt00ahmauoft	ar	al-Dinawari, Kitab al-Akhbar al-tiwal, ed. Guirgass (1888)
+ia	kamilofelmubarra01mubauoft	ar	al-Mubarrad, al-Kamil, ed. W. Wright, vol. 1 (1874)
+ia	kamilofelmubarra02mubauoft	ar	al-Mubarrad, al-Kamil, vol. 2 (1874)
+ia	in.ernet.dli.2015.361422	ar	al-Mutanabbi, Diwan, with al-Wahidi's commentary (1884)
+ia	alhamasah0000abuu	ar	al-Buhturi, al-Hamasa (1910)
+ia	in.ernet.dli.2015.322662	ar	al-Suyuti, Tarikh al-khulafa (1886)
+ia	kitbalkharj00dagoog	ar	Yahya ibn Adam, Kitab al-Kharaj, ed. Juynboll (1896)
+ia	firakiiraq0001su	ota	Süleyman Nazif, Firak-ı Irak (1918)
+ia	hattsaltanatbada008800	ota	P. Rohrbach, Hatt-ı saltanat: Bağdat demiryolu (1915)
+ia	kitbalawsn00usaiuoft	ar	al-Hallaj, Kitab al-Tawasin, ed. L. Massignon (1913)
+ia	abulksimeinbagd00mezgoog	ar	A. Mez (ed.), Abulkasim, ein bagdader Sittenbild (1902)
+ia	in.ernet.dli.2015.323655	ar	Kitab fi al-Najaf al-ashraf (1925)
+ia	biographienmuham06ibnsuoft	ar	Ibn Sa'd, Biographien (Tabaqat), vol. 6, ed. Sachau et al. (1905)
+ia	biographien07pt1a2ibnsuoft	ar	Ibn Sa'd, Biographien (Tabaqat), vol. 7 (1905)
+ia	eclipseofabbasid01ameduoft	ar	The eclipse of the Abbasid caliphate, one volume (number not in the catalogue record) (1920)
+ia	eclipseofabbasid02unse	ar	The eclipse of the Abbasid caliphate, vol. 2 (1920)
+ia	eclipseofabbasid03ameduoft	ar	The eclipse of the Abbasid caliphate, one volume (number not in the catalogue record) (1921)
+ia	bibliothecageog01goejgoog	ar	M. J. de Goeje (ed.), Bibliotheca geographorum arabicorum, one volume (number not in the catalogue record)
+ia	bibliothecageog02goejgoog	ar	Bibliotheca geographorum arabicorum, one volume (number not in the catalogue record)
+ia	bibliothecageogr03goej	ar	Bibliotheca geographorum arabicorum, vol. 3
+ia	bibliothecageogr04goejuoft	ar	Bibliotheca geographorum arabicorum, vol. 4
+ia	bibliothecageogr05goej	ar	Bibliotheca geographorum arabicorum, vol. 5
+ia	bibliothecageogr06goej	ar	Bibliotheca geographorum arabicorum, vol. 6
+ia	bibliothecageogr07goej	ar	Bibliotheca geographorum arabicorum, vol. 7
+ia	bibliothecageogr08goej	ar	Bibliotheca geographorum arabicorum, vol. 8
+ia	jacutsgeographis0001ferd	ar	Yaqut, Mu'jam al-buldan (Jacut's geographisches Wörterbuch), ed. F. Wüstenfeld, vol. 1 (1866)
+ia	jacutsgeographis0002ferd	ar	Yaqut, Mu'jam al-buldan, vol. 2 (1867)
+ia	jacutsgeographis0003ferd	ar	Yaqut, Mu'jam al-buldan, vol. 3 (1868)
+ia	tarkhalrusulwaal01abaruoft	ar	al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 01
+ia	tarkhalrusulwaal02abaruoft	ar	al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 02
+ia	tarkhalrusulwaal03abaruoft	ar	al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 03
+ia	tarkhalrusulwaal04abaruoft	ar	al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 04
+ia	tarkhalrusulwaal05abaruoft	ar	al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 05
+ia	tarkhalrusulwaal06abaruoft	ar	al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 06
+ia	tarkhalrusulwaal07abaruoft	ar	al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 07
+ia	tarkhalrusulwaal08abaruoft	ar	al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 08
+ia	tarkhalrusulwaal09abaruoft	ar	al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 09
+ia	tarkhalrusulwaal10abaruoft	ar	al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 10
+ia	tarkhalrusulwaal11abaruoft	ar	al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 11
+ia	tarkhalrusulwaal12abaruoft	ar	al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 12
+ia	tarkhalrusulwaal13abaruoft	ar	al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 13
+ia	tarkhalrusulwaal14abaruoft	ar	al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 14
+ia	tarkhalrusulwaal15abaruoft	ar	al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 15
+ia	ibnelathirichro00torngoog	ar	Ibn al-Athir, al-Kamil fi al-tarikh (Chronicon), ed. C. J. Tornberg, one volume (number not in the catalogue record) (1851-76)
+ia	ibnelathirichro01torngoog	ar	Ibn al-Athir, al-Kamil fi al-tarikh, ed. Tornberg, one volume (number not in the catalogue record)
+ia	ibnelathirichro00athgoog	ar	Ibn al-Athir, al-Kamil fi al-tarikh, ed. Tornberg, one volume (number not in the catalogue record)
+ia	ibnalathirizzaldinibnelathirich93	ar	Ibn al-Athir, al-Kamil fi al-tarikh, ed. Tornberg, one volume (number not in the catalogue record) (1871)
+ia	ibnalathirizzaldinibnelathirich61	ar	Ibn al-Athir, al-Kamil fi al-tarikh, ed. Tornberg, one volume (number not in the catalogue record) (1871)
+ia	ibnalathirizzaldinibnelathirich33	ar	Ibn al-Athir, al-Kamil fi al-tarikh, ed. Tornberg, one volume (number not in the catalogue record) (1867)
+ia	ibnalathirizzaldinibnelathirich18	ar	Ibn al-Athir, al-Kamil fi al-tarikh, ed. Tornberg, one volume (number not in the catalogue record) (1868)
+ia	ibnalathirizzaldinibnelathirich60	ar	Ibn al-Athir, al-Kamil fi al-tarikh, ed. Tornberg, one volume (number not in the catalogue record) (1871)
+ia	salnamebaghdad	ota	Salname of the Baghdad vilayet (Ottoman yearbook)
+ia	Salname-Baghdad	ota	Salname of the Baghdad vilayet (Ottoman yearbook), another copy
+ia	lelivredesavares00jahi	ar	al-Jahiz, Kitab al-bukhala' (Le livre des avares), ed. van Vloten (1900)
+ia	lelivredesbeaut00jahiuoft	ar	al-Jahiz (attrib.), Kitab al-mahasin wa-al-addad, ed. van Vloten (1898)
+ia	in.ernet.dli.2015.361370	ar	Rafa'il Butti, al-Adab al-'asri fi al-'Iraq al-'Arabi, vol. 1 (Cairo 1923)
+ia	in.ernet.dli.2015.361364	ar	Rafa'il Butti, al-Adab al-'asri fi al-'Iraq al-'Arabi, vol. 2 (1923)
+ia	iraq-1927-law-58-idara-aliwat	ar	Iraq, Law no. 58 of 1927 on the administration of the provinces (liwa's)
+ia	oeuvrescomplte01saaduoft	ar	Saadia Gaon, Oeuvres complètes, ed. J. Derenbourg, vol. 1 (1893)
+ia	kitbalamnt00saaduoft	ar	Saadia Gaon, Kitab al-amanat wa-al-i'tiqadat, ed. Landauer (1880)
+aco	aub_aco000098	ar	Kharīdat al-Qaṣr wa-jarīdat al-ʻAṣr : al-Qism al-ʻIrāqī
+aco	aub_aco000099	ar	Kharīdat al-Qaṣr wa-jarīdat al-ʻAṣr : al-Qism al-ʻIrāqī
+aco	aub_aco000184	ar	Tārīkh al-ṣadāqah bayna al-‘Irāq wa-Turkīyā
+aco	aub_aco000188	ar	Muqaddimah fī tārīkh al-ḥaḍārāt al-qadīmah
+aco	aub_aco000189	ar	Muqaddimah fī tārīkh al-ḥaḍārāt al-qadīmah
+aco	aub_aco000210	ar	Shāʻirāt al-ʻIrāq al-muʻāṣirāt
+aco	aub_aco000217	ar	Mushkilat al-Mūṣil : dirāsah fī al-diblūmāsīyah al-ʻIrāqīyah-al-Inkilīzīyah-al-Turkīyah wa-fī al-raʼy al-ʻāmm
+aco	aub_aco000221	ar	Munyat al-udabāʼ fī tārīkh al-Mūṣil al-ḥadbāʼ
+aco	aub_aco000236	ar	Riḥlat awwal sharqī ilá Amirkah : wa-hiya siyāḥat al-Khūrī Ilyās ibn al-Qissīs Ḥannā al-Mawṣilī min ‘aylat Bayt ‘Amūn al-Kildānī, 1668 ilá 1683
+aco	aub_aco000279	ar	Ḥaḍārat al-Islām fī Dār al-Salām
+aco	aub_aco000307	ar	Dalīl tārīkhī ‘an mawāṭin al-Āthār fī al-‘Irāq.
+aco	aub_aco000313	ar	Dalīl Matḥaf al-Āthār al-‘Arabīyah fī Khān Marjān bi-Baghdād
+aco	aub_aco000373	ar	Hādhā Kitāb al-tawḍīḥ ʻan tawḥīd al-Khallāq fī jawāb ahl al-ʻIrāq wa-tadhkirat ūlī al-albāb fī tarīqat al-Shaykh Muḥammad ibn ʻAbd al-Wahhāb
+aco	aub_aco000417	ar	Ghādat Karbalā’ : riwāyah tārīkhīyah gharāmīyah : hiya al-ḥalaqah al-khāmisah min Silsilat Riwāyāt Tārīkh al-Islām
+aco	aub_aco000430	ar	Kitāb Makhṭūṭāt al-Mūṣil, wa-fīhi baḥth ʻan madārisihā al-dīnīyah wa-madāris mulḥaqtīhā
+aco	aub_aco000432	ar	al-Maṣādir ‘an rayy al-‘Irāq
+aco	aub_aco000526	ar	al-Mukhtār al-Thaqāfī
+aco	aub_aco000548	ar	Tārīkh Naṣārá al-ʻIrāq mundhu intishār al-Naṣrānīyah fī al-aqṭār al-‘Irāqīyah ilá ayyāminā
+aco	aub_aco000685	ar	Kitāb al-nibrās fī tārīkh khulafāʼ Banī al-ʻAbbās
+aco	aub_aco000703	ar	al-Taqrīr al-‘āmm lil-sanawāt 1946-1949 : tarīkh ta’sīs al-matḥaf wa-idāratihi wa-ma‘ruḍātihi
+aco	aub_aco000784	ar	al-Ṣilāt al-diblūmāṭīqīyah bayna Hārūn al-Rashīd wa-Shārlmān : muḥaḍarah ulqiyat fī Nādī al-Qalam bi-Baghdād
+aco	aub_aco000868	ar	Dirāsāt fī al-ʻUṣūr al-ʻAbbāsīyah al-Mutaʼakhkhirah
+aco	aub_aco000968	ar	Hādhā al-kitāb al-musammá bi-Itqān al-maqāl fī aḥwāl al-rijāl
+aco	aub_aco001054	ar	Kitāb Tuḥfat al-umarāʼ fī tārīkh al-wuzarāʼ ; wa-yalīh al-juz’ al-thāmin min Kitāb al-Tārīkh
+aco	aub_aco001185	ar	‘Arūs Farghānah : riwāyah tārīkhīyah
+aco	aub_aco001188	ar	Riḥlat al-kātib al-adīb al-bāri‘ al-labīb Abī al-Ḥusayn Muḥammad ibn Aḥmad Ibn Jubayr al-Kinānī al-Andalusī al-Balansī.
+aco	aub_aco001323	ar	Khulāṣat tārīkh al-‘Irāq mundhu nushū’ihi ilá yawminā hadhā
+aco	aub_aco001349	ar	Tārīkh Kaldū wa-Āthūr
+aco	aub_aco001359	ar	Dīwān al-Sayyid Muḥammad Saʻīd Ḥabūbī al-Najaf ash‘ar shu‘arā’ al-sharq ams wa-akbar ‘ulamā’ihi al-yawm
+aco	aub_aco001361	ar	Kitāb Siḥr Bābil wa-saj‘ al-balābil, aw, Tarājim al-a‘yān al-afāḍil
+aco	aub_aco001388	ar	Majmū‘at qānūn al-ṭā’ifah al-Isrā’īlīyah raqam 77 li-sanat 1931 ; wa, niẓām al-ṭā’ifah al-Isrā’īlīyah raqam 36 li-sanat 1931.
+aco	aub_aco001425	ar	al-Mudhish fī ʻulūm al-Qurʼān, wa-al-Ḥadīth, wa-al-lughah, wa-ʻuyūn al-tārīkh, wa-al-waʻẓ
+aco	aub_aco001446	ar	Mu‘āhadah bayna al-Wilāyāt al-Muttaḥidah wa-Barīṭāniyā al-‘Uẓmá wa-al-‘Irāq.
+aco	aub_aco001447	ar	Mu‘āhadat al-taḥāluf bayna al-‘Irāq wa-Barīṭāniyā al-‘Udhmah al-muwaqqa‘ ‘alayhā fī 30 Huzayrān sanat 1930 : ma‘a al-mulḥaq wa-tabādul al-mudhakkirāt 
+aco	aub_aco001448	ar	al-Qānūn al-asāsī al-‘Irāqī.
+aco	aub_aco001515	ar	Naẓarāt fī maʻārif al-ʻIrāq
+aco	aub_aco001555	ar	ʼIqlīd al-Khizāna or, Index of titles of works referred to or Quoted by Abd-al-Qádir al-Baghdādí in his Khizānat al-adab
+aco	aub_aco001560	ar	Tārīkh al-Ṣiḥāfah al-ʻIrāqīyah : Muʻjam mufaṣṣal wa-ʻāmm li-jamīʻ al-ṣuḥuf wa-al-majallāt wa-al-nasharāt allatī ṣadarat fī al-ʻIrāq mundhu ʻahd al-mag
+aco	aub_aco001587	ar	al-Qaṣd wa-al-istiṭrād fī uṣūl maʻná Baghdād
+aco	aub_aco001594	ar	al-Kitāb al-sanawī li-Kullīyat al-Handasah al-‘Irāqīyah, 1945-1946
+aco	aub_aco001616	ar	Aṭlas Baghdād
+aco	aub_aco001617	ar	Aṭlas al-ʻIrāq al-ḥadīth
+aco	aub_aco001618	ar	Mas’alat al-ḥudūd bayna Turkīyah wa-al-‘Irāq : wa-huwa al-taqrīr alladhī rafa‘athu al-bi‘thah al-mu’allifah wifqan li-qarār al-majlis fī 30 Aylūl 1924
+aco	aub_aco001651	ar	Naẓarāt wa-taʼammulāt : shadharāt mukhtārah mimmā nasharathu al-ṣuḥuf al-ʻIrāqīyah wa al-Sūrīyah wa al-Lubnānīyah min al-muṭāraḥāt al-ʻIlmīyah wa al-m
+aco	aub_aco001666	ar	Tārīkh al-Sulaymānīyah
+aco	aub_aco001669	ar	Arbaʻat qurūn min tārīkh al-ʻIrāq al-ḥadīth : kitāb yabḥathu ‘an tārīkh al-‘Irāq fī al-‘uṣūr al-muẓlimah
+aco	aub_aco001670	ar	Muqaddimah fī dirāsat al-ʻIrāq al-muʻāṣir
+aco	aub_aco001716	ar	Da‘wat al-‘Irāq lil-ittiḥād al-‘Arabī : naṣṣ al-da‘wah allatī taqaddama bihā fakhāmat al-Duktūr Muḥammad Fāḍil al-Jamālī ra’īs wuzarā’ al-‘Irāq ilá M
+aco	aub_aco001743	ar	Taqrīrān ʻan al-ḥālah al-iqtiṣādīyah al-ḥāḍirah wa al-siyāsīyah al-iqtiṣādīyah ; wa, khiṭṭat al-qurūḍ
+aco	aub_aco001752	ar	Taqrīr ‘an ʻarḍ al-tumūr wa-lā siyyamā tamr al-ʻIrāq fī al-aswāq al-Barīṭānīyah
+aco	aub_aco001763	ar	al-Muʻāhadāh al-ʻIrāqīyah - al-Barīṭānīyah wa Mulḥaqahā : wa-al-kutub al-mutabādalah bayna fakhāmat raʼīs al-wuzarāʼ wa bayna fakhāmat al-Muʻtamad a
+aco	aub_aco001765	ar	Muʻāhadat istirdād al-Mujrimīn bayna al-ʻIrāq wa Barīṭāniyā al-ʻUẓmá : wuqqi‘a ʻalayhā fī Baghdād fī 2 Ayyār 1932.
+aco	aub_aco001771	ar	Qānūn tashwīq al-zurrāʻ li-istiʻmāl al-miḍakhkhāt raqam 11 li-sanat 1926 : wa-yalīh ta‘līmāt i‘fā’ ḥiṣṣat al-ḥukūmah ‘an al-maḥsūlāt al-nātijah bi-wās
+aco	aub_aco001772	ar	Majmū‘at al-bayānāt wa al-iʻlānāt wa-ghayrahā : allatī hiya nāfidhah wa-al-muta‘alliqah bi-ahālī al-‘Irāq wa-idāratihā al-malakīyah wa-al-muṣaddarah m
+aco	aub_aco001773	ar	Nukhbat al-qawānīn wa-al-anẓimah wa-al-bayānāt wa-al-iʻlānāt al-mukhtaṣṣah bi-al-amwāl ghayr al-manqūlah wa al-ṣādirah mundhu 1914 ilá ghāyat 1932.
+aco	aub_aco001775	ar	Qānūn inḍibāṭ muwaẓẓafī al-dawlah raqam 41 li-sanat 1929.
+aco	aub_aco001776	ar	al-Taqrīr al-idārī ʻan mīna’ al-Baṣrah lil-sanah 1935-1936 al-mālīyah ; wa, taqrīr ʻan mashrū‘ ḥafr Sad al-Fāw lil-muddah al-muntahīyah fī 31 Ādhār 
+aco	aub_aco001777	ar	Muṣawwar al-Jaysh al-‘Irāqī, 1938
+aco	aub_aco001779	ar	Ittifāqīyat al-barīd al-dawlīyah al-muwaqa‘ ʻalayhā fī Istūkhūlm fī 28 Āb sanat 1924 : maʻa lāʼiḥat qānūn inḍimām al-ʻIrāq.
+aco	aub_aco001780	ar	Qānūn al-barīd al-‘Irāqī li-sanat 1930 : wa-ta‘līmāt wizārat al-muwāṣalāt wa-al-ashghāl ḥawlahu
+aco	aub_aco001785	ar	Taqrīr ‘an a‘māl Mudīrīyat al-Rayy al-‘Āmmah khilāla fatrat al-sanawāt al-thalāth min 1/4/1946 ilá 31/3/1949
+aco	aub_aco001787	ar	Maʼsāt handasīyah, aw, al-nahr al-majhūl
+aco	aub_aco001788	ar	Rayy Sāmarrāʼ fī ʻahd al-Khilāfah al-ʻAbbāsīyah : yabḥathu hādhā al-kitāb fī tārīkh Sāmarrāʼ wa-fī anhur al-Nahrawān wa-al-Jaʻfarī wa-fī Qanāt Sāmarrā
+aco	aub_aco001789	ar	Rayy Sāmarrāʼ fī ʻahd al-Khilāfah al-ʻAbbāsīyah : yabḥathu hādhā al-kitāb fī tārīkh Sāmarrāʼ wa-fī anhur al-Nahrawān wa-al-Jaʻfarī wa-fī Qanāt Sāmarrā
+aco	aub_aco001790	ar	Wādī al-Furāt. al-juz’ al-awwal, mashrūʻ Buḥayrat al-Ḥabbānīyah
+aco	aub_aco001791	ar	Wādī al-Furāt. al-juz’ al-thānī, mashrū‘ siddat al-Hindīyah
+aco	aub_aco001820	ar	Buldān al-khilāfah al-sharqīyah : yatanāwal ṣifat al-‘Irāq wa-al-Jazīrah wa-Īrān wa-aqālīm Āsīyah al-Wusṭá mundhu al-fatḥ al-Islāmī ḥattá ayyām Taymūr
+aco	aub_aco001827	ar	Mufaṣṣal jughrāfīyat al-‘Irāq : al-‘Irāq al-ḥadīth, al-‘Irāq fī zaman al-‘Abbāsīyīn, al-‘Irāq al-qadīm
+aco	aub_aco001880	ar	Mu‘jam al-‘Irāq : sijill tārīkhī siyāsī iqtiṣādī ijtimā‘ī thaqāfī yabḥathu bi-ījāz daqīq ‘an mukhtalaf nawāḥī al-ḥayāt al-‘āmmah fī al-‘Irāq mundhu al
+aco	aub_aco001883	ar	‘Āmān fī al-Furāt al-awsaṭ
+aco	aub_aco002045	ar	Tārīkh al-ṭibb fī al-ʻIrāq maʻa nushū’ wa-taqaddum al-Kullīyah al-Ṭibbīyah al-Malakīyah al-ʻIrāqīyah
+aco	aub_aco002062	ar	Qānūn al-rayy wa-al-sidād sanat 1923.
+aco	aub_aco002065	ar	Muqāwalat tajhīz al-kahrabā’ fī al-A‘ẓamīyah
+aco	aub_aco002078	ar	al-Naqd al-adabī wa-atharuhu fī al-shi‘r al-‘Abbāsī
+aco	aub_aco002114	ar	Muqāwalat tajhīz al-mā’ fī Karbalā’ : al-muqāwalah al-munʻaqidah al-yawm al-awwal min Naysān sanat 1933 bayna al-Ḥukūmah al-ʻIrāqīyah farīqan awwalan 
+aco	aub_aco002158	ar	Mashrūʻ Khazzān Dūkān
+aco	aub_aco002290	ar	Kitāb lahjat al-ṣidq wa-lisān al-ḥaqq al-radd ʻalá risālat dafʻ al-tamwīh al-muʻazzizah li-risālat al-tanzīh
+aco	aub_aco002291	ar	Kitāb al-naqd al-nazīh li-risālat al-Tanzīh : wa-huwa yataḍamman taʼyīd al-shaʻāʼir al-Ḥusaynīyah wa-dafʻ al-shukūk wa-al-shubuhāt al-wāridah ʻalayhā
+aco	aub_aco002295	ar	Hādhihi al-risālah al-musammāt Nuṣrat al-maẓlūm
+aco	aub_aco002538	ar	Muʼtamar al-Najaf alladhī intahá bi-khuḍūʻ mujtahidī al-Shīʻah li-imāmat Abī Bakr wa-ʻUmar : wa-iʻlānihim dhālika ʻalá minbar al-Kūfah fī khuṭbat al-j
+aco	aub_aco002579	ar	al-Kākā’īyah fī al-ta’rīkh
+aco	aub_aco002603	ar	ʻAnāṣir al-qūwwah al-qawmīyah fī al-ummah al-ʻArabīyah : muḥaḍarah ʻilmīyah ulqiyat fī al-Majmaʻ al-ʻIlmī al-ʻIrāqī bi-Baghdād fī 27 Mārt 1954
+aco	aub_aco002606	ar	al-Dīmūqrāṭīyah wa-al-tawjīh al-sīyāsī fī al-ʻIrāq : baḥth fī takwīn al-ʻIrāq al-sīyāsī ʻalá ḍawʼ al-muqaddimāt al-tārīkhīyah fī Urūbbā
+aco	aub_aco002709	ar	Tārīkh al-ʻIrāq al-iqtiṣādī fī al-qarn al-rābiʻ al-Hijrī
+aco	aub_aco002718	ar	Ḥaqāʼiq fī al-siyāsah al-ʻArabīyah yabḥathuhā Majlis al-Nūwāb al-ʻIrāqī.
+aco	aub_aco002897	ar	Fī al-adab al-ʻAbbāsī
+aco	aub_aco002898	ar	Nahḍat al-ʻIrāq al-adabīyah fī al-qarn al-tāsiʻ ʻashar
+aco	aub_aco003039	ar	Hādhihi ahdāfunā : majmūʻat muḥāḍarāt wa-maqālāt wa-aḥādīth qawmīyah
+aco	aub_aco003052	ar	al-Mūsīqá al-ʻIrāqīyah fī ʻahd al-Mughūl wa-al-Turkumān : min sanat 656 H. - 1258 M. ilá sanat 941 H. - 1534 M. : fī al-musīqá al-ʻArabīyah wa-bayān m
+aco	aub_aco003085	ar	Salmá al-Taghlubīyah, aw, qiṣṣat al-fatḥ al-Islāmī li-Tikrīt
+aco	aub_aco003358	ar	Taqrīr ʻan al-siyāsah al-naqdīyah fī al-ʻIrāq
+aco	aub_aco003418	ar	Majmūʻat mudhakkirāt Majlis al-Aʻyān lil-ijtimāʻ ghayr al-iʻtiyādī : al-dawrah al-ūlá
+aco	aub_aco003516	ar	Muqaddimah fī al-iqṭāʻ wa-niẓām al-arāḍī fī al-ʻIrāq
+aco	aub_aco003538	ar	Mustaqbal al-ʻIrāq al-ṣināʻī
+aco	aub_aco003584	ar	al-Rayy fī al-ʻIrāq wa-Miṣr : muḥāḍarah ulqīyat fī jamʻīyat al-ʻulūm al-ṭabīʻīyah wa-al-rīyāḍīyah li-dar al-muʻalimīn al-ʻālīyah masāʼ 18 Nīsān 1942
+aco	aub_aco003585	ar	Mashrūʻāt al-rayy al-kubrá. al-Risālah al-ūlá, khazzān Hawr al-Shuwayjah : muqtaraḥāt ḥawla istikhdām Hawr al-Shuwayjah li-darʼ akhṭār fayaḍān al-nah
+aco	aub_aco003586	ar	Mashrūʻāt al-rayy al-kubrá. al-Risālah al-thānīyah, Khazzān buḥayrat al-Shāriʻ : muqtaraḥāt ḥawla istikhdām buḥayrat al-Shāriʻ ka-khazzān li-darʼ 
+aco	aub_aco003590	ar	al-Mushkilah al-zirāʻīìyah fī al-ʻIrāq
+aco	aub_aco003591	ar	Dirāsāt wa-muqarrarāt muʼtamar al-ghuraf al-zirāʻīyah al-ʻIrāqīyah wa-lijānuhu fī dawratihi al-thālithah al-munʻaqid fī Karbalāʼ sanat 1374 H., 1954 M
+aco	aub_aco003592	ar	al-Muqarrarāt al-nihāʼīyah li-Muʼtamar al-ghuraf al-zirāʻīyah fī Karbalāʼ : fī dawratihi al-thālithah allatī tamma inʻiqāduha taḥta riʻāyat maʻālī waz
+aco	aub_aco003607	ar	Mīzānīyat al-dawlah al-ʻIrāqīyah : taḥḍīruhā wa-taḥlīluhā
+aco	aub_aco003611	ar	Taṭawwur al-rayy fī al-ʻIrāq
+aco	aub_aco003639	ar	Ṣūrat al-muqāwalah al-munʻaqidah bayna al-Ḥukūmah al-ʻIrāqīyah wa-Sharikat al-Nafṭ al-Turkīyah al-Maḥdūdah
+aco	aub_aco003656	ar	Hādhā kitāb suʼāl wa jawāb
+aco	aub_aco003681	ar	Ṣināʻat al-ṣābūn fī al-ʻIrāq
+aco	aub_aco003685	ar	al-Dīnār al-Islāmī fī al-Matḥaf al-ʻIrāqī
+aco	aub_aco003698	ar	Majmūʻat al-muʻāhadāt wa-al-ittifāqiyāt al-thunā’īyah bayna al-ʻIrāq wa-al-duwal al-ajnabīyah
+aco	aub_aco003699	ar	Majmūʻat al-muʻāhadāt wa-al-ittifāqiyāt al-thunā’īyah bayna al-ʻIrāq wa-al-duwal al-ajnabīyah
+aco	aub_aco003700	ar	Majmūʻat al-muʻāhadāt wa-al-ittifāqiyāt al-thunā’īyah bayna al-ʻIrāq wa-al-duwal al-ajnabīyah
+aco	aub_aco003701	ar	Majmūʻat al-muʻāhadāt wa-al-ittifāqiyāt al-thunā’īyah bayna al-ʻIrāq wa-al-duwal al-ajnabīyah
+aco	aub_aco003702	ar	Majmūʻat al-muʻāhadāt wa-al-ittifāqiyāt al-thunā’īyah bayna al-ʻIrāq wa-al-duwal al-ajnabīyah
+aco	aub_aco003703	ar	Majmūʻat al-muʻāhadāt wa-al-ittifāqiyāt al-thunā’īyah bayna al-ʻIrāq wa-al-duwal al-ajnabīyah
+aco	aub_aco003704	ar	Majmūʻat al-muʻāhadāt wa-al-ittifāqiyāt al-thunā’īyah bayna al-ʻIrāq wa-al-duwal al-ajnabīyah
+aco	aub_aco003705	ar	Majmūʻat al-muʻāhadāt wa-al-ittifāqiyāt al-thunā’īyah bayna al-ʻIrāq wa-al-duwal al-ajnabīyah
+aco	aub_aco003706	ar	Majmūʻat al-muʻāhadāt wa-al-ittifāqiyāt al-thunā’īyah bayna al-ʻIrāq wa-al-duwal al-ajnabīyah
+aco	aub_aco003722	ar	ʻUṣbat al-Umam wa-al-ʻIrāq
+aco	aub_aco003729	ar	Qarār Majlis ʻUṣbat al-Umam wa-mudhakkirātihi bi-shaʼn dukhūl al-ʻIrāq ʻUṣbat al-Umam, fī ijtimāʻihi al-munʻaqid fī 28 Kānūn al-Thānī 1932.
+aco	aub_aco003783	ar	al-Ṣaḥīfah al-sawdāʼ fī tafnīd al-muʻāhadah al-ʻIrāqīyah - al-Barīṭānīyah li-sanat 1930
+aco	aub_aco003797	ar	al-Ikhtiyār sharḥ al-Mukhtār : al-musammá bi-al-Ikhtiyār li-taʻlīl al-Mukhtār
+aco	aub_aco003804	ar	Majmūʻah taḥtawī ʻalá al-qawānīn al-ātīyah : Qānūn Baladiyyat al-Iyālāt, Qānūn al-Asliḥah, Qānūn al-Iqāmah al-ʻIrāqī li-sanat 1923, Qānūn Ta’līf al-Ja
+aco	aub_aco003886	ar	al-Qaḍāʼ al-ʻashāʼirī : yabḥathu fī al-uṣūl wa-al-qawāʻid wa-al-ʻādāt al-ʻashāʼirīyah
+aco	aub_aco003889	ar	Mudhakkirah fī aḥkām taṣarruf al-ajnabī bi-al-amwāl ghayr manqūlah fī al-ʻIrāq : li-ṭalabat al-ṣaff al-muntahī min kullīyat al-ḥuqūq
+aco	aub_aco003890	ar	Qānūn intikhāb al-nuwwāb.
+aco	aub_aco003941	ar	Taʻlīq ʻalá Mudhakkirah fī mustaqbal al-tarbiyah wa-al-taʻlīm fī al-ʻIrāq
+aco	aub_aco003942	ar	Muʻāhadat taslīm al-mujrimīn bayna al-ʻIrāq wa-Turkīyah : wuqqiʻa ʻalayhā fī Ānqarah fī 9 Kānūn al-Thānī 1932 = Traité d'extradition entre l'Irak e
+aco	aub_aco003948	ar	Qānūn al-maṭbūʻāt raqm (82) li-sanat 1931
+aco	aub_aco003949	ar	Majmūʻat Qānūn al-maṭbūʻāt raqm (82) li-sanat 1931 ; Qānūn taʻdīl qānūn al-maṭbūʻāt raqm 82 li-sanat 1931 raqm (56) li-sanat 1932, Qānūn al-maṭbūʻāt r
+aco	aub_aco003950	ar	Qānūn al-maṭbūʻāt raqm (57) li-sanat 1933
+aco	aub_aco003954	ar	Qānūn uṣūl al-muḥākamāt al-ḥuqūqīyah wa-taʻdilātuh wa-dhuyūluh bi-ṣūrah muwaḥḥadah
+aco	aub_aco003955	ar	Qawānīn al-khidmah wa-al-malāk wa-al-taqāʻud
+aco	aub_aco003957	ar	Qānūn daʻāwá al-ʻashāʼir al-madanīyah - al-jazāʼīyah.
+aco	aub_aco003958	ar	Qānūn taʻdīl niẓām daʻāwī al-ʻashāʼir al-madanīyah wa-al-jazāʼīyah li-sanat 1924.
+aco	aub_aco004034	ar	Maqālāt Aḥmad Fahmī : yaḥtawī ʻalá 9 maqālāt.
+aco	aub_aco004043	ar	al-Muḥīt fī tashkīlāt al-shurṭah al-ʻIrāqīyah wa-idāratihā wa-tanẓīmihā wa-wājibātihā wa-khadamātihā manhajan wa-taṭbīkan
+aco	aub_aco004069	ar	al-Jundīyah fī al-dawlah al-ʻAbbāsīyah
+aco	aub_aco004079	ar	Niẓām al-ḥukm fī al-ʻIrāq
+aco	aub_aco004171	ar	Wijhat al-tarbiyah wa-al-taʻlīm fī al-ʻālam al-ʻArabī wa-khāṣṣatan fī al-ʻIrāq
+aco	aub_aco004176	ar	Waqāʼiʻ al-Muʼtamar al-Tarbawī al-Awwal, al-munʻaqid bi-riʻāyat ṣāḥib al-jalālah al-malik Fayṣal al-awwal al-muʻaẓẓam, fī Baghdād min 9 Nīsān li-ghāya
+aco	aub_aco004177	ar	Mudhakkirah fī mustaqbal al-tarbiyah wa-al-taʻlīm fī al-ʻIrāq
+aco	aub_aco004178	ar	al-Madrasah al-Mustanṣirīyah : al-risālah al-ūlá min rasāʼil Nādī al-Muthanná
+aco	aub_aco004179	ar	Madāris al-ʻIrāq qabla al-Islām
+aco	aub_aco004209	ar	al-Taʻlīm al-ṣināʻī fi al-ʻIrāq : juzʼ khāṣṣ
+aco	aub_aco004218	ar	Mashrūʻ al-taʻlīm al-ijbārī fī al-ʻIrāq
+aco	aub_aco004229	ar	Ḥadīth al-Jāmiʻah al-Najafīyah : tāʼrīkh wa-taḥlīl
+aco	aub_aco004258	ar	Taqrīr Lajnat al-Kashf al-Tahdhībī
+aco	aub_aco004259	ar	Naqd taqrīr Lajnat Mūnrū : rasāʼil muwajjahah ilá al-Ustādh Būl Mūnrū ḥawla al-taqrīr alladhī qaddamahu ilá Wizārat al-Maʻārif al-ʻIrāqīyah bi-ism Laj
+aco	aub_aco004260	ar	Qānūn al-Maʻārif al-ʻĀmmah raqm 28.
+aco	aub_aco004270	ar	Tijārat al-ʻIrāq qadīman wa-ḥadīthan : bahth tarīkhī iqtisadī
+aco	aub_aco004292	ar	Taʻlīmāt muwazziʻī al-barīd
+aco	aub_aco004522	ar	Dirāsah fī al-Shiʻr al-Kurdī
+aco	aub_aco004599	ar	Durūs fī tārīkh ādāb al-lughah al-ʻArabīyah
+aco	aub_aco004616	ar	al-Bābiliyyāt : kitāb adabī tārikhī yabḥathu ʻan shuʻarāʼ al-Ḥillah al-fayḥāʼ wa-udabāʼihā wa-buyūtihā al-ʻilmīyah wa-al-adabīyah wa-
+aco	aub_aco004617	ar	al-Bābiliyyāt : kitāb adabī tārikhī yabḥathu ʻan shuʻarāʼ al-Ḥillah al-fayḥāʼ wa-udabāʼihā wa-buyūtihā al-ʻilmīyah wa-al-adabīyah wa-
+aco	aub_aco004664	ar	Shuʻarāʼ al-Gharī, aw, al-Najafīyāt
+aco	aub_aco004665	ar	Shuʻarāʼ al-Gharī, aw, al-Najafīyāt
+aco	aub_aco004666	ar	Shuʻarāʼ al-Gharī, aw, al-Najafīyāt
+aco	aub_aco004667	ar	Shuʻarāʼ al-Gharī, aw, al-Najafīyāt
+aco	aub_aco004668	ar	Shuʻarāʼ al-Gharī, aw, al-Najafīyāt
+aco	aub_aco004669	ar	Shuʻarāʼ al-Gharī, aw, al-Najafīyāt
+aco	aub_aco004670	ar	Shuʻarāʼ al-Gharī, aw, al-Najafīyāt
+aco	aub_aco004671	ar	Shuʻarāʼ al-Gharī, aw, al-Najafīyāt
+aco	aub_aco004674	ar	al-Waṣf fī shiʻr al-ʻIrāq fī al-qarnayn al-thālith wa-al-rābiʻ al-Hijrīyayn
+aco	auc_aco000053	ar	Athar qadīm fī al-ʻIrāq : Dayr al-Rubbān Harmazad (bi-jiwār al-Mawṣil)
+aco	auc_aco000095	ar	Waḥy Baghdād : ṣuwar wijdānīyah wa-adabīyah wa-ijtimāʻīyah
+aco	auc_aco000110	ar	al-Yazīdīyah wa-manshaʼ niḥlatihum
+aco	auc_aco000323	ar	al-Ḥawādith al-jāmiʻah wa-al-tajārub al-nāfiʻah fī al-māʼah al-sābiʻah
+aco	auc_aco000330	ar	Mudun al-ʻIrāq al-qadīmah
+aco	auc_aco000336	ar	Tārīkh Bābil wa-Āshūr
+aco	auc_aco000340	ar	Mu'arrikh al-ʻIrāq Ibn al-Fūṭī : baḥth fī adwār al-ta'rīkh al-ʻIrāqī min mustahall al-ʻaṣr al-ʻAbbāsī ilá awākhir al-ʻaṣr al-Maghūli
+aco	auc_aco000342	ar	Mu'arrikh al-ʻIrāq Ibn al-Fūṭī : baḥth fī adwār al-ta'rīkh al-ʻIrāqī min mustahall al-ʻaṣr al-ʻAbbāsī ilá awākhir al-ʻaṣr al-Maghūli
+aco	auc_aco000368	ar	Mukhtaṣar tārīkh al-Baṣrah
+aco	auc_aco000383	ar	Dhikrá al-Afghānī fī al-ʻIrāq
+aco	auc_aco000398	ar	al-Qaḍīyah al-Kurdīyah : māḍī al-Kurd wa-ḥāḍiruhum
+aco	auc_aco000463	ar	al-Qawl al-ḥaqq fī tārīkh Sūrīyah wa-Filasṭīn wa-al-ʻIrāq
+aco	auc_aco000480	ar	Tārīkh al-ʻIrāq bayna iḥtilālayn / Histoire de l'Irâq entre deux occupations / par Mre Abbas Azzaoui.
+aco	auc_aco000481	ar	Tārīkh al-ʻIrāq bayna iḥtilālayn / Histoire de l'Irâq entre deux occupations / par Mre Abbas Azzaoui.
+aco	auc_aco000482	ar	Tārīkh al-ʻIrāq bayna iḥtilālayn / Histoire de l'Irâq entre deux occupations / par Mre Abbas Azzaoui.
+aco	auc_aco000483	ar	Tārīkh al-ʻIrāq bayna iḥtilālayn / Histoire de l'Irâq entre deux occupations / par Mre Abbas Azzaoui.
+aco	auc_aco000484	ar	Tārīkh al-ʻIrāq bayna iḥtilālayn / Histoire de l'Irâq entre deux occupations / par Mre Abbas Azzaoui.
+aco	auc_aco000485	ar	Tārīkh al-ʻIrāq bayna iḥtilālayn / Histoire de l'Irâq entre deux occupations / par Mre Abbas Azzaoui.
+aco	auc_aco000486	ar	Tārīkh al-ʻIrāq bayna iḥtilālayn / Histoire de l'Irâq entre deux occupations / par Mre Abbas Azzaoui.
+aco	auc_aco000487	ar	Tārīkh al-ʻIrāq bayna iḥtilālayn / Histoire de l'Irâq entre deux occupations / par Mre Abbas Azzaoui.
+aco	auc_aco000493	ar	Tārīkh al-Kūfah
+aco	auc_aco000515	ar	Dalīl taʼrīkhī ʻalá mawāṭin al-āthār fī al-ʻIrāq.
+aco	auc_aco000724	ar	Itqān al-maqāl fī aḥwāl al-rijāl
+aco	columbia_aco000015	ar	Muʻjam amthāl al-Mawṣil al-ʻāmmīyah : sharḥ wa-taḥlīl
+aco	columbia_aco000023	ar	al-Aymān al-Baghdādīyah maʻa malāḥiq bi-al-aymān al-Ḥillīyah wa-al-Mawṣilīyah wa-al-ʻImārīyah wa-al-Hītīyah wa-al-Sāmarrāʼīyah wa-al-
+aco	columbia_aco000028	ar	Sabāʼik al-dhahab fī maʻrifat qabāʼil al-ʻArab
+aco	columbia_aco000036	ar	Rusūm dār al-khilāfah
+aco	columbia_aco000041	ar	Kitāb Makhṭūṭāt al-Mawṣil : (wa-fīhi baḥth ʻan mudārisihā al-dīnīyah wa-mudāris mulḥaqt̄ihā)
+aco	columbia_aco000065	ar	al-Yazīdīyah ...
+aco	columbia_aco000071	ar	Adab al-Zayyāt fī al-ʻIrāq
+aco	columbia_aco000097	ar	al-Ṭarab ʻinda al-ʻArab : Kitāb muṣawwar yabḥath ʻan al-mūsīqá al-ʻArabīyah fī alʻ̄ahd al-Jāhilī wa-al-Umawī wa-al-ʻAbbāsī wa-al-Andalus
+aco	columbia_aco000144	ar	Baghdād al-qadīmah : kitāb muṣawwar ḍamma ṣafḥāt maṭwīyah ʻan al-ḥālah al-ijtimāʻīyah min ʻahd al-Wālī Midḥat Bāshā sanat 1286 H. y
+aco	columbia_aco000151	ar	Majmūʻ al-kitābāt al-muḥarrarah fī abniyat madīnat al-Mawṣil
+aco	columbia_aco000152	ar	Riḥlat al-Munshī al-Baghdādī Katabahā sanat 1237 H. - 1822 A.D. baʻda an tajawwala fī diyār al-Kurd wa-mawāṭin al-ʻIr̄aq al-ukhrá ; naqalaha
+aco	columbia_aco000191	ar	Tārīkh ʻilm al-falak fī al-ʻIrāq wa-ʻalāqātihi bi-al-aqṭār al-islāmīyah wa-al-ʻArabīyah fī al-ʻuhūd al-tāliyah li-ayyām al-ʻAbbāsīyī
+aco	columbia_aco000250	ar	al-Shabak min farq al-ghūlah fī al-ʻIrāq : Aṣluhum, lughatuhum qurahum ʻaqāʼiduhum, awābiduhum ʻādātuhum
+aco	columbia_aco000355	ar	Farḥat al-Ghurá fī taʻyīn qabr amīr al-muʼminīn ʻAlī ibn Abī Ṭālib fī al-Najaf
+aco	columbia_aco000472	ar	al-Shiʻr al-siyāsī al-ʻIrāqī fī al-qarn al-tāsiʻ ʻashar
+aco	columbia_aco000474	ar	Tāʼrīkh ādāb al-lughah al-ʻArabīyah fī al-ʻaṣr al-ʻAbbāsī
+aco	columbia_aco000477	ar	Al-shiʻr al-ʻIrāqī al-ḥadīth wa-athar al-tayyārāt al-siyāsīyah wa-al-ijtimāʻīyah
+aco	columbia_aco000568	ar	Intiqād al-Mughnī ʻan al-ḥifẓ wa-al-kitāb bi-qawlihim lam yaṣaḥḥ shayʼun min al-aḥādīth fī hādā al-bāb
+aco	columbia_aco000574	ar	Maṣādir al-dirāsah ʻan al-Najaf wa-al-Shaykh al-Ṭūsī
+aco	columbia_aco000601	ar	Histoire de la Chaldée et de l'Assyrie = Tārīkh Kaldū wa-Athūr
+aco	columbia_aco000628	ar	Risālat al-amthāl al-Baghdādīyah allatī tajrī bayna al-ʻāmmah
+aco	columbia_aco000646	ar	Muḥāwarat al-Imām al-muṣliḥ Kāshif al-Ghiṭāʼ al-Shaykh Muḥammad al-Ḥusayn maʻa al-safīrayn al-Barīṭānī wa-al-Amrīkī fī Baghdād bi-m
+aco	columbia_aco000682	ar	Tārīkh al-Mawṣil
+aco	columbia_aco000762	ar	Maqāmāt Ibn al-Ālūsī.
+aco	columbia_aco000894	ar	Kitāb Dhakhīrat al-adhʹhān fī tawārīkh al-Mashāriqah wa-al-Maghāribah al-Suryān
+aco	columbia_aco001076	ar	Mabāḥith ʻIrāqīyah fī al-jughrāfīyah wa-al-tārīkh wa-al-athār wa-khiṭaṭ Baghdād
+aco	columbia_aco001080	ar	Aʻlām al-ʻIrāq : kitāb tārīkhī adabī intiqādī, yataḍammanu sīrat al-Imām al-Ālūsī al-kabīr, wa-taʼābīn al-ʻulamāʼ wa-al-udabāʼ wa-
+aco	columbia_aco001087	ar	al-Bādiyah : baḥth shāmil fī al-bādiyah wa-waḍʻihā al-jughrāfī ...
+aco	columbia_aco001122	ar	al-ʻIrāq, al-arḍ wa-al-nās = Irak, the land and the people
+aco	columbia_aco001161	ar	Ḥarb al-ʻIrāq, 1914-1918
+aco	columbia_aco001179	ar	al-Iʼtimān wa-al-ṣayrafah fī al-ʻIrāq al-qadīm
+aco	columbia_aco001286	ar	Hākadhā ʻaraftuhum; khawātir ʻan unās afdhādh ʻāshū baʻd al-ahyān lighayrihim akthar mimmā ʻāshū liʼanfusihim.
+aco	columbia_aco001287	ar	Hākadhā ʻaraftuhum; khawātir ʻan unās afdhādh ʻāshū baʻd al-ahyān lighayrihim akthar mimmā ʻāshū liʼanfusihim.
+aco	columbia_aco001382	ar	Iḥṣāʼ al-Sukkān li-Sanat 1947.
+aco	columbia_aco001383	ar	Iḥṣāʼ al-Sukkān li-Sanat 1947.
+aco	columbia_aco001384	ar	Iḥṣāʼ al-Sukkān li-Sanat 1947.
+aco	columbia_aco001444	ar	al-Jāmiʻ al-mukhtaṣar fī ʻunwān al-tawārīkh wa-ʻuyūn al-siyar : al-juzʼ al-tāsiʻ : wa-huwa min tārīkh balagha fīhi muʼallifuhu ilá sanat 6
+aco	columbia_aco001496	ar	Tārīkh al-adab al-ʻArabī fī al-ʻIrāq : yuḥaqqiqu aṭwār al-adab fī al-lughah wa-al-ʻulūm al-ʻArabīyah wa-al-nathr wa-al-naẓm wa-al-naqd al-
+aco	columbia_aco001497	ar	Tārīkh al-adab al-ʻArabī fī al-ʻIrāq : yuḥaqqiqu aṭwār al-adab fī al-lughah wa-al-ʻulūm al-ʻArabīyah wa-al-nathr wa-al-naẓm wa-al-naqd al-
+aco	columbia_aco001517	ar	al-Makhṭūṭāt al-tārīkhīyah fī khizānat kutub al-Matḥaf al-ʻIrāqī bi-Baghdād
+aco	columbia_aco001527	ar	al-Taʻrīf bi-al-muʼarrikhīn : yatadamman ashar al-muʼarrikhīn wa-tawārīkhihim al-maʻrufah wa-ātharuhā wa-qīmatuhā al-ʻilmīyah, mʻa fahāris 
+aco	columbia_aco001686	ar	Tārīkh al-Ḥizb al-Waṭanī al-Dimuqrāṭī, 1946-1958
+aco	columbia_aco001703	ar	Mushkilat al-Mūṣil : dirāsah fī al-diblūmāsīyah al-ʻIrāqīyah - al-Inkilīzīyah - al-Turkīyah wa-fī al-raʼī al-ʻāmm
+aco	columbia_aco001705	ar	Mashāhīr al-Kurd wa-Kurdistīn fī al-ʻahd al-Islāmī : waḍaʻahu bi-al-lughah al-Kurdīyah: Muḥammad-Amīn Zakī, naqalat-hu ilā al-ʻArabīyah: 
+aco	columbia_aco001706	ar	Mashāhīr al-Kurd wa-Kurdistīn fī al-ʻahd al-Islāmī : waḍaʻahu bi-al-lughah al-Kurdīyah: Muḥammad-Amīn Zakī, naqalat-hu ilā al-ʻArabīyah: 
+aco	columbia_aco001714	ar	Tārīkh al-duwal al-Fārisīyah fī al-ʻIrāq
+aco	columbia_aco001715	ar	Tārīkh mulūk al-Ḥīrah
+aco	columbia_aco001770	ar	al-Thawrah al-ʻIrāqīyah al-kubrá sanat 1920
+aco	columbia_aco001845	ar	Kitāb al-Fawāʼid al-Ālūsīyah ʻalá al-Risālah al-Andalusīyah [fī al-ʻArūḍ]
+aco	columbia_aco002411	ar	al-Ḥaqāʼiq al-nāṣiʻah fī al-thawrah al-ʻIrāqīyah sannat 1920 : wa-natāʼijihā
+aco	columbia_aco002469	ar	al-Mūsīqá al-ʻIrāqīyah fī ʻahd al-Maghūl wa-al-Turkmān, min sanat 656 H/ 1258 M ilá sanat 941 H/ 1543 M : fī al-mūsīqá al-ʻArabīyah wa-b
+aco	columbia_aco002583	ar	Jawāmiʻ al-Maws̄il fī mukhtalaf al-ʻuṣūr
+aco	columbia_aco002587	ar	al-Amthāl al-Baghdādīyah
+aco	columbia_aco002588	ar	al-Amthāl al-Baghdādīyah
+aco	columbia_aco002750	ar	Udabāʼ Baghdādīyūn fī al-Andalus
+aco	columbia_aco002766	ar	ʻAshāʼir al-ʻIrāq
+aco	columbia_aco002799	ar	Kitāb 'al-Majāzāt al-Nabawīyah'
+aco	columbia_aco002809	ar	Shuʻarāʼ Baghdād min taʼsīsihā ḥattá al-yawm
+aco	columbia_aco002810	ar	Shuʻarāʼ Baghdād min taʼsīsihā ḥattá al-yawm
+aco	columbia_aco002881	ar	Muʻjam al-lughah al-ʻāmmīyah al-Baghdādīyah
+aco	columbia_aco002941	ar	al-Durr al-muntathir fī rijāl al-qarn al-thānī ʻashar wa-al-thālith ʻashar
+aco	columbia_aco002947	ar	Maqāl fī al-shiʻr al-ʻIrāqī al-ḥadīth
+aco	columbia_aco002956	ar	Jughrāfīyat al-ʻIrāq wa-al-bilād al-ʻArabīyah
+aco	columbia_aco003023	ar	al-Ḥīrah : al-madīnah wa al-mamlikah al-ʻArabīyah
+aco	columbia_aco003024	ar	Taʻlīqāt ʻalá lahjat Baghdād al-ʻArabīyah
+aco	columbia_aco003026	ar	Mabāḥith fī al-adab al-shaʻbī
+aco	columbia_aco003035	ar	Tārīkh jāmiʻ al-imām al-ʻaẓam wa-masājid al-ʻẓamīyah
+aco	columbia_aco003065	ar	al-Mukhtaṣar al-muḥtāj ilayh min tārīkh Abī ʻAbd Allāh Muḥammmad Saʻīd ibn Muḥammad ibn al-Dubaythī
+aco	columbia_aco003066	ar	al-Mukhtaṣar al-muḥtāj ilayh min tārīkh Abī ʻAbd Allāh Muḥammmad Saʻīd ibn Muḥammad ibn al-Dubaythī
+aco	columbia_aco003186	ar	al-Taṣānīf al-mansūbah ilá faylasūf al-ʻArab : baḥth bi-munāsabat iḥtifālāt Baghdād wa-al-Kindī
+aco	columbia_aco003195	ar	al-Qānūn al-asāsī al-ʻIrāqī maʻa taʻdīlātih
+aco	columbia_aco003206	ar	Maʻná al-ishtirākīyah al-ʻArabīyah [taʼlīf] ʻAbd-al-ʻĀl al-Ṣakbān : al-muḥādarah allatī ulqiyat fī al-mawsim al-thaqāfī li-Dāʼirat al-I
+aco	columbia_aco003209	ar	Fī ghamrat al-niḍāl : mudhakkirāt Sulaymān Fayḍī.
+aco	columbia_aco003524	ar	Al-Baṣrah fī ʼadwārihā ʼal-tārīkhīyah
+aco	columbia_aco003862	ar	al-Tayyārāt al-adabīyah fī al-ʻIrāq : al-Zahāwī al-shāʻir al-qaliq
+aco	columbia_aco003939	ar	al-Dhikrā al-sādisah li-Thawrat Tammūz.
+aco	columbia_aco003962	ar	Thawrat 14 Tammūz fī ʻāmihā al-awwal.
+aco	columbia_aco003994	ar	Jamharat al-marājiʻ al-Baghdādīyah
+aco	columbia_aco004004	ar	Tārīkh al-taʻlīm fī al-ʻIrāq fī al-ʻahd al-ʻUthmānī, 1638M - 1917M
+aco	columbia_aco004018	ar	al-Mawṣil fī al-qarn al-thāmin ʻashar ḥasb mudhakkirāt Domenico Lanza
+aco	columbia_aco004063	ar	Khazāʼin al-kutub al-qadīmah fī al-ʻIrāq
+aco	columbia_aco004097	ar	Ḥiṣār Nādir Shāh li-madīnat al-Mawṣil
+aco	columbia_aco004117	ar	Siyasat al-i mar al-iqtisadi fi al-Iraq
+aco	columbia_aco004202	ar	Taʼammulāt fī al-fann al-ʻIrāqī al-ḥadīth
+aco	cornell_aco000159	ar	Sibṭ ibn al-Taʻāwīdhī : min shuʻarāʼ al-ʻIrāq al-fuḥūl fī al-qarn al-sādis lil-Hijrah
+aco	cornell_aco000419	ar	Al-Ṭuyūr al-ʻIraqīyah
+aco	cornell_aco000427	ar	Mukhtaṣar taʼrīkh Baghdād
+aco	cornell_aco000447	ar	Mabādiʼ thawrat 14 Tammūz fī khuṭab ʻAbd al-Karīm Qāsim.
+aco	cornell_aco000489	ar	Kitāb ʻunwān al-majd : fī bayān aḥwāl Baghdād wa-al-Baṣrah wa-Najd
+aco	cornell_aco000498	ar	al-Arḍ wa-al-turbah al-Ḥusaynīyah
+aco	cornell_aco000514	ar	Sāmarrāʼ.
+aco	cornell_aco000529	ar	Tarjamat al-awliyāʼ fī al-Mawṣil al-Ḥadbāʼ
+aco	cornell_aco000578	ar	Min nawādir makhṭūṭāt Maktabat Āyat Allāh al-Ḥakīm al-ʻĀmmah, Jāmiʻ al-Hindī, al-Najaf al-Ashraf
+aco	cornell_aco000629	ar	Manāqib Baghdād
+aco	cornell_aco000640	ar	Jāmiʻ al-Mujāhidī fī al-Mawṣil
+aco	cornell_aco000656	ar	Ansāb al-qabāʼil al-ʻIrāqīyah wa-ghayrihā
+aco	nyu_aco000050	ar	Muʻjam al-lughah al-ʻāmmīyah al-Baghdādīyah.
+aco	nyu_aco000077	ar	al-Shiʻr al-ʻArabī fī al-ʻIrāq wa-bilād al-ʻAjam fī al-ʻaṣr al-Saljūqī : min awāsiṭ al-miʼah al-khāmisah ilá awāsiṭ al-miʼah al-sādisah
+aco	nyu_aco000094	ar	Mashāhīr shuʻarāʼ al-ʻaṣr fī al-aqṭār al-ʻArabīyah al-thalāthah Miṣr wa-Sūrīyah wa-al-ʻIrāq
+aco	nyu_aco000130	ar	Shuʻarāʼ Baghdād min taʼsīsihā ḥattá al-yawm
+aco	nyu_aco000262	ar	al-Khaṭṭ al-ʻArabī wa-taṭawwuruhu fī al-ʻuṣūr al-ʻAbbāsīyah fī al-ʻIrāq,
+aco	nyu_aco000268	ar	Kalimāt Fārisīyah mustaʻmalah fī ʻāmmīyat al-Mawṣil wa-fī anḥāʼ al-ʻIrāq talīhā kalimāt Kurdīyah wa-Hindīyah
+aco	nyu_aco000275	ar	al-Mawwāl al-Baghdādī majmūʻah taḍumm ṭāʼifah mukhtārah min al-shiʻr al-shaʻbī ka-al-Mawwāl al-Baghdādī al-qadīm wa-al-abūdhīyah al-mubārāh bi-shiʻr w
+aco	nyu_aco000579	ar	al-Lubāb wa-huwa al-mukhtār mimmā qaraḍahu Jamīl Ṣidqī al-Zahāwī min al-shiʻr fī adwār ḥayātih.
+aco	nyu_aco000612	ar	Tārīkh al-Yazīdīyah wa-aṣl ʻaqīdatihim
+aco	nyu_aco000613	ar	al-Yazīdīyah yubḥathu ʻan muʻtaqadāt al-Yazīdīyah ...
+aco	nyu_aco000619	ar	Ṣawt al-Islām fī al-ʻIrāq
+aco	nyu_aco000649	ar	Tafsīr Furāt al-Kūfī
+aco	nyu_aco000801	ar	Hākadhā ʻaraftuhum khawāṭir ʻan unās afdhādh ʻāshū baʻḍ al-iḥyān li-ghayrihim akthar mimmā ʻāshū li-anfusihim
+aco	nyu_aco000997	ar	Aḥwāl naṣārá Baghdād fĭ àhd al-khilāfah al-Àbbāsĭyah
+aco	nyu_aco001062	ar	al-Badw wa-al-qabāʼil al-raḥḥālah fī al-ʻIrāq
+aco	nyu_aco001063	ar	al-Diblūmāsīyah al-ʻIrāqīyah wa-al-Ittiḥād al-ʻArabī
+aco	nyu_aco001066	ar	al-Mukhtaṣar al-muḥtāj ilayhi min Tārīkh al-ḥāfiẓ Abī ʻAbd Allāh Muḥammad ibn Saʻīd ibn Muḥammad ibn al-Dubaythī
+aco	nyu_aco001067	ar	al-Mukhtaṣar al-muḥtāj ilayhi min Tārīkh al-ḥāfiẓ Abī ʻAbd Allāh Muḥammad ibn Saʻīd ibn Muḥammad ibn al-Dubaythī
+aco	nyu_aco001068	ar	Tārīkh Baghdād li-Ibn al-Suwaydī, aw, Ḥadīqat al-zawrāʼ fī sīrat al-wuzarāʼ baḥth fī tārīkh al-ʻIrāq fī al-niṣf al-awwal min al-qarn al-thāmin ʻashar,
+aco	nyu_aco001070	ar	Tārīkh al-Ḥillah
+aco	nyu_aco001071	ar	Tārīkh al-Ḥillah
+aco	nyu_aco001170	ar	al-Tanẓīmāt al-ijtimāʻīyah wa-al-iqtiṣādīyah fī al-Baṣrah fīal-qarn al-awwal al-Hijrī
+aco	nyu_aco001285	ar	Ṣafḥah min tārīkh al-ʻIrāq̣ al-ḥadīth min sanat 1914 ilá sanat 1926 : takwīn al-ḥukm al-waṭanī fī al-ʻIrāq : mudhakkiratān khaṭīratān
+aco	nyu_aco001295	ar	Baghdād, tārīkhuhā wa-āthāruhā
+aco	nyu_aco001298	ar	ʻUnwān al-majd fī bayān aḥwāl Baghdād wa-al-Baṣrah wa-Njad
+aco	nyu_aco001301	ar	Aḥwāl al-Baṣrah
+aco	nyu_aco001302	ar	Tārīkh al-imārah al-Afrāsīyābīyah : aw ḥalqah mafqūdah mion taʼrīkh al-Baṣrah
+aco	nyu_aco001303	ar	al-Mawṣil fī al-ʻahd al-Atābakī
+aco	nyu_aco001306	ar	Muʻjam rijāl al-fikr wa-al-adab fī al-Najaf khilāl alf ʻām
+aco	nyu_aco001379	ar	Kitāb al-fakhrī fī al-ādāb al-sulṭānīyah wa-al-duwal al-Islāmīyah
+aco	nyu_aco001460	ar	Maqāmah fī qawāʻid Baghdād fī al-dawlah al-ʻAbbāsīyah,
+aco	nyu_aco001525	ar	Shaqāwāt Baghdād fī al-ʻaṣr al-māḍī
+aco	nyu_aco001560	ar	al-Maqām al-ʻIrāqī
+aco	nyu_aco001582	ar	al-Nakhīl wa-al-tumūr fī al-ʻIrāq : taḥlīl jughrāfī li-zirāʻat al-nakhīl wa-intāj al-tumūr wa-ṣināʻatihā wa-tijāratihā
+aco	nyu_aco001718	ar	al-Murshid ilá mawāṭin al-āthār wa-al-ḥaḍārah,
+aco	nyu_aco001719	ar	al-Murshid ilá mawāṭin al-āthār wa-al-ḥaḍārah,
+aco	nyu_aco001720	ar	al-Murshid ilá mawāṭin al-āthār wa-al-ḥaḍārah,
+aco	nyu_aco001792	ar	Kitāb Tajārib al-umam
+aco	nyu_aco001793	ar	Kitāb Tajārib al-umam
+aco	princeton_aco000118	ar	Naqd wa-taʻrīf
+aco	princeton_aco000293	ar	Dīwān Abī al-Maḥāsin al-Karbalāʼī
+aco	princeton_aco000295	ar	Makhṭūṭat shiʻr al-Akhras shāʻir al-ʻIrāq fī al-qarn al-tāsiʻ ʻashar
+aco	princeton_aco000402	ar	al-Ruṣāfī
+aco	princeton_aco000497	ar	Qawāʻid al-lughah al-Kurdīyah : aw, "Destûrî zimanî Kurdî"
+aco	princeton_aco000498	ar	Kayf tataʻallam al-lugha al-Kurdīyah bi-dūn muʻallim.
+aco	princeton_aco000523	ar	Kitāb al-tuḥfah al-ʻAbbāsīyah lil-madrasah al-ʻalīyah al-Tawfīqīyah
+aco	princeton_aco000656	ar	al-Yazidiah
+aco	princeton_aco000839	ar	al-Āyāt al-bayyināt fī qamʻ al-bidaʻ wa-al-ḍalālāt : 1 -- al-Mawākib al-ḥasīnīyah, 2 -- naqḍ fatāwá al-Wahābīyah, 3 -- Radd al-ṭabīʻ
+aco	princeton_aco001371	ar	Fuqahāʾ al-fayḥāʾ aw taṭawwur al-ḥarakah al-fikrīyah fī al-Ḥillah
+aco	princeton_aco001983	ar	al-Qānūn al-madanī : raqm (40) li-sanat 1951.
+aco	princeton_aco001991	ar	Awwal al-ṭarīq ilá al-nahḍah al-nisyawīyah fī al-ʻIrāq
+aco	princeton_aco002009	ar	al-Iʼtimān wa-al-ṣayrafah fī al-ʻIrāq al-qadīm
+aco	princeton_aco002101	ar	al-Chibāyish : dirāsah anthrūpūlījīyah li-qariyah fī ahwār al-ʻIrāq
+aco	princeton_aco002102	ar	al-Chibāyish : dirāsah anthrūpūlījīyah li-qariyah fī ahwār al-ʻIrāq
+aco	princeton_aco002107	ar	Shuʼūn manāṭiq al-ḥudūd fī al-Jumhūrīyah al-ʻIrāqīyah
+aco	princeton_aco002135	ar	Thawrat 14 Tammūz fī ʻāmihā al-awwal.
+aco	princeton_aco002149	ar	Fitnat al-Awḥad Qāsim
+aco	princeton_aco002151	ar	Faḍāʼil Baghdād al-ʻIrāq
+aco	princeton_aco002152	ar	al-Baghdādīyūn, akhbāruhum wa-majālisuhum
+aco	princeton_aco002156	ar	Tārīkh al-qaḍīyah al-ʻIrāqīyah.
+aco	princeton_aco002174	ar	Mashhad al-Imām, aw, Madīnat al-Najaf
+aco	princeton_aco002175	ar	Mashhad al-Imām, aw, Madīnat al-Najaf
+aco	princeton_aco002179	ar	Tārīkh al-imārah al-Afrāsīyābīyah, aw ḥalqah mafqūdah mion tārīkh al-Baṣrah
+aco	princeton_aco002181	ar	Mashhad al-Imām, aw, Madīnat al-Najaf
+aco	princeton_aco002186	ar	al-Shaʻb wa-al-jaysh yaḥtafilāni bi-al-dhikrá al-ūlá li-Thawrat 14 Tammūz al-khālidah.
+aco	princeton_aco002206	ar	Mashhad al-Imām, aw, Madīnat al-Najaf
+aco	princeton_aco002223	ar	Baghdād
+aco	princeton_aco002284	ar	Tārīkh Sīnā al-qadīm wa-al-ḥadīth wa-jughrāfīyatuhā : maʻa khulāṣat tārīkh Miṣr wa-al-Shām wa-al-ʻIrāq wa-Jazīrat al-ʻArab wa-mā ka
+aco	princeton_aco002399	ar	Dālīl al-Jumhūrīyah al-ʻIrāqīyah li-sanat 1960, dāʼirat maʻārif ʻilmīyah tārīkhīyah jughrāfīyah ijtimāʻīyah ṣināʻīyah zirāʻīyah t
+aco	princeton_aco002416	ar	al-ʻIrāq fī khidmat al-ʻArab.
+aco	princeton_aco002453	ar	Baghdād : tārīkhuhā wa-āthāruhā
+aco	princeton_aco002525	ar	Fayaḍānāt Baghdād fī al-tārīkh : baḥth fī tārīkh fayaḍānāt anhur al-ʻIrāq wa-taʼthīruhā bi-al-nisbah li-madīnat Baghdād, wa-al-tada
+aco	princeton_aco002526	ar	Fayaḍānāt Baghdād fī al-tārīkh : baḥth fī tārīkh fayaḍānāt anhur al-ʻIrāq wa-taʼthīruhā bi-al-nisbah li-madīnat Baghdād, wa-al-tada
+aco	princeton_aco002527	ar	Fayaḍānāt Baghdād fī al-tārīkh : baḥth fī tārīkh fayaḍānāt anhur al-ʻIrāq wa-taʼthīruhā bi-al-nisbah li-madīnat Baghdād, wa-al-tada
+aco	princeton_aco002819	ar	Dīwān al-Shaykh ʻAbbās al-Mullā ʻAlī al-Baghdādī al-Najafī al-mutawaffá (1276 H)
+aco	princeton_aco003190	ar	Maqtal al-Ḥusayn, aw, Ḥadīth Karbalāʼ.
+aco	princeton_aco003332	ar	Tārīkh al-ṣalāh fī al-Islām.
+aco	princeton_aco003502	ar	Hādhihi Ajwibat al-faqīh al-ʻallāmah al-Imām al-mudarris Abī al-ʻAbbās Sayyidī Aḥmad ibn Muḥammad ibn Muḥammad al-ʻAbbāsī al-Simlālī
+aco	princeton_aco003660	ar	Muḥākamāt al- Maḥkamah al- ʻAskarīyah al- ʻUlyā al-Khāṣṣah : al-maḥādir al-rasmīyah lil-jalasāt allatī ʻaqadathā al-Maḥkamah li-muḥā
+aco	princeton_aco003682	ar	Mukhtaṣar tārīkh al-Umawīyīn wa-al-ʻAbbāsīyīn
+aco	princeton_aco003698	ar	Majmūʻat qawānīn al-khāṣṣah bi-al-Maṣrif al-Waṭanī al-ʻIrāqī wa-al-anẓimah wa-al-taʻlīmāt wa-al-bayānāt al-ṣādirah bi-mūjibihā
+aco	princeton_aco003712	ar	Nuṣūs al-ittifāqīyāt al-tijārīyah wa-al-iqtiṣādīyah al-maʻqūdah bayna al-Jumhūrīyah al-ʻIrāqīyah wa-al-duwal al-ukhrá wa-al-wathāʼiq 
+aco	princeton_aco003758	ar	Nuṣūs al-ittifāqīyāt al-tijārīyah wa-al-iqtiṣādīyah al-maʻqūdah bayna al-Jumhūrīyah al-ʻIrāqīyah wa-al-duwal al-ukhrá wa-al-wathāʼiq 
+aco	princeton_aco003775	ar	Nuṣūs al-ittifāqīyāt al-tijārīyah wa-al-iqtiṣādīyah al-maʻqūdah bayna al-Jumhūrīyah al-ʻIrāqīyah wa-al-duwal al-ukhrá wa-al-wathāʼiq 
+aco	princeton_aco003783	ar	In yanṣurkum Allāh fa-lā ghālib la-kum.
+aco	princeton_aco003786	ar	Taḥyā al-waḥdah al-ʻIrāqīyah al-ṣādiqah.
+aco	princeton_aco003787	ar	al-Shaʻb maʻanā : bayān siyādat al-zaʻīm ʻAbd al-Karīm Qāsim ilá abnāʼ al-shaʻb al-ʻIrāqī yawm 31 Ādhār 1960.
+aco	princeton_aco003788	ar	Muʼāmarat ʻAbd al-Nāṣir
+aco	princeton_aco003795	ar	Maṣlaḥat Ṣanʻ al-Sukkar fī al-Mawṣil.
+aco	princeton_aco003919	ar	al-Iṣlāḥ al-zirāʻī fī jumhūrīyatinā al-khālidah
+aco	princeton_aco003980	ar	Baghāyā yatakallamna
+aco	princeton_aco003982	ar	al-Waqāíʻ al-ʻIrāqīyah aham al-qawānīn al-ṣādirah fī ʻahd al-thawrah al-majīdah.
+aco	princeton_aco003990	ar	al-Sharafnāmah fī tārīkh al-duwal wa-al-Imārāt al-Kurdīyah
+aco	princeton_aco003997	ar	al-Maṣrif al-Ṣināʻī Baghdād : qānūn taʼsīs maṣrif ṣināʻī raqm 12 li-sanat 1940 wa-al-irādah al-milkīyah al-muraqqamah 248 wa-al-muʼarrak
+aco	princeton_aco004024	ar	Aṭlas al-ʻIrāq al-ḥadīth
+aco	princeton_aco004115	ar	Hādhā kitāb nashwat al-shumūl fī al-safar ilá Islāmbūl riḥlat ʻallāmat ʻaṣrihi wa-fahhāmat Miṣr, khātimat al-mufassirīn al-marḥūm Abu
+aco	princeton_aco004118	ar	al-Tumūr qadīman wa-ḥadīthan : baḥth shāmil ʻan al-nakhīl wa-al-tumūr al-ʻIrāqīyah min awwal nashʼatihā ilá ākhir marāḥil istihlākihā
+aco	princeton_aco004148	ar	al-Sihām al-mutaqābilah.
+aco	princeton_aco004187	ar	Thawrat 14 Tammūz fī ʻāmihā al-rābiʻ.
+aco	princeton_aco004218	ar	al-Usus al-ṭabīʻīyah li-jughrāfīyat al-ʻIrāq
+aco	princeton_aco004452	ar	Al-Kitāb al-aswad, iʻtirāfat al-shuyūʻiyīn.
+aco	princeton_aco004467	ar	al-Tuḥfah al-Nabhānīyah : fī tāʹrīkh al-Jazīrah al-ʻArabīyah
+aco	princeton_aco004631	ar	Ārāʼ wa-aḥādīth wa-tawjīhāt ilá rusul al-tarbiyah wa-al-taʻlīm.
+aco	princeton_aco004633	ar	Dīwān Ibn al-Muʻtazz al-ʻAbbāsī : naqlan ʻan al-nuskhah al-aṣlī-yah al-maḥfaūẓah fī al-Katjānah al-Khidwayah.
+aco	princeton_aco004658	ar	Tuḥfah al-Nabhānīyah fī tārīkh al-Jazīrah al-ʻArabīyah
+aco	princeton_aco004764	ar	al-Durrah al-ʻAbbāsīyah fī al-ʻaqāʼid wa-al-ʻibādāt al-dīnīyah.
+aco	princeton_aco004772	ar	Ḥafriyāt Sāmarrā' 1936-1939.
+aco	princeton_aco004814	ar	Bāb al-Ghaybah fī Sāmarrāʼ.
+aco	princeton_aco004848	ar	Hadhih al-Qaṣīdah al-Baghdādīyah fī madḥ ashraf al-barrīyah
+aco	princeton_aco004917	ar	Min nawādir makhṭūṭāt Maktabat Āyat Allāh al-Ḥakīm al-ʻĀmmah taʼassasat 1377 H /1957 M, Jāmiʻ al-Hindī, al-Najaf al-Ashraf
+aco	princeton_aco004962	ar	al-Madrasah al-Sharābīyah aw "al-Qasr al-ʻAbbāsī" fī qalʻat Baghdād
+aco	princeton_aco004979	ar	Taqaddum al-taʻlīm al-ʻālī fī al-ʻIrāq : dirāsah qāʼimah ʻalá al-wathāʼiq wa-al-mustanadāt
+aco	uaena_aco000010	ar	Muḥāḍarāt tārīkh al-umam al-Islāmīyah al-dawlah al-ʻAbbāsīyah
+aco	uaena_aco000086	ar	Tārīkh al-umam wa-al-mulūk
+aco	uaena_aco000087	ar	Tārīkh al-umam wa-al-mulūk
+aco	uaena_aco000088	ar	Tārīkh al-umam wa-al-mulūk
+aco	uaena_aco000089	ar	Tārīkh al-umam wa-al-mulūk
+aco	uaena_aco000090	ar	Tārīkh al-umam wa-al-mulūk
+aco	uaena_aco000091	ar	Tārīkh al-umam wa-al-mulūk

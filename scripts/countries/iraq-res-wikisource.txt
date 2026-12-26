@@ -1,0 +1,10 @@
+# Wikisource pages from the ChatGPT source catalogue, resolved by the source resolver (26 Dec 2026). Titles checked by a single GET each.
+ar	تاريخ الطبري/الجزء الرابع	1
+it	Milione/24	0
+tr	Fırâk-ı Irak	1
+de	Vom Kaukasus zum Persischen Meerbusen/Baghdad	0
+fa	کلیات سعدی/مواعظ/شرح حال سعدی	0
+fa	عهدنامه ارزروم	0
+en	Anglo-Iraqi Treaty	1
+en	The Roman History of Ammianus Marcellinus/Book XXIV	0
+en	The Roman History of Ammianus Marcellinus/Book XXIX	0

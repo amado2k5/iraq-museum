@@ -1,0 +1,387 @@
+[
+ [
+  "periodo",
+  "d.json",
+  "https://data.perio.do/d.json",
+  "periods/periodo/periodo-dataset.json",
+  "CC0 1.0 (PeriodO)"
+ ],
+ [
+  "pleiades",
+  "places-csv",
+  "https://atlantides.org/downloads/pleiades/dumps/pleiades-places-latest.csv.gz",
+  "places/pleiades/pleiades-places-latest.csv.gz",
+  "CC BY 3.0 (Pleiades)"
+ ],
+ [
+  "pleiades",
+  "places-json",
+  "https://atlantides.org/downloads/pleiades/json/pleiades-places-latest.json.gz",
+  "places/pleiades/pleiades-places-latest.json.gz",
+  "CC BY 3.0 (Pleiades)"
+ ],
+ [
+  "pleiades",
+  "names-csv",
+  "https://atlantides.org/downloads/pleiades/dumps/pleiades-names-latest.csv.gz",
+  "places/pleiades/pleiades-names-latest.csv.gz",
+  "CC BY 3.0 (Pleiades)"
+ ],
+ [
+  "pleiades",
+  "locations-csv",
+  "https://atlantides.org/downloads/pleiades/dumps/pleiades-locations-latest.csv.gz",
+  "places/pleiades/pleiades-locations-latest.csv.gz",
+  "CC BY 3.0 (Pleiades)"
+ ],
+ [
+  "natural-earth",
+  "admin0",
+  "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_countries.zip",
+  "places/natural-earth/ne_10m_admin_0_countries.zip",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "natural-earth",
+  "admin0-disputed",
+  "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_disputed_areas.zip",
+  "places/natural-earth/ne_10m_admin_0_disputed_areas.zip",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "natural-earth",
+  "admin1",
+  "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_1_states_provinces.zip",
+  "places/natural-earth/ne_10m_admin_1_states_provinces.zip",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "natural-earth",
+  "rivers",
+  "https://naciscdn.org/naturalearth/10m/physical/ne_10m_rivers_lake_centerlines.zip",
+  "places/natural-earth/ne_10m_rivers_lake_centerlines.zip",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "natural-earth",
+  "populated",
+  "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_populated_places.zip",
+  "places/natural-earth/ne_10m_populated_places.zip",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "natural-earth",
+  "coast",
+  "https://naciscdn.org/naturalearth/10m/physical/ne_10m_coastline.zip",
+  "places/natural-earth/ne_10m_coastline.zip",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "al-thurayya",
+  "master",
+  "https://codeload.github.com/althurayya/althurayya.github.io/tar.gz/refs/heads/master",
+  "places/al-thurayya/althurayya-master.tar.gz",
+  "CC BY 4.0 (al-Thurayya, Masoumeh Seydi and Maxim Romanov)"
+ ],
+ [
+  "awmc",
+  "geodata",
+  "https://codeload.github.com/AWMC/geodata/tar.gz/refs/heads/master",
+  "places/awmc/awmc-geodata-master.tar.gz",
+  "ODbL 1.0 (Ancient World Mapping Center)"
+ ],
+ [
+  "openfootball",
+  "world",
+  "https://codeload.github.com/openfootball/world/tar.gz/refs/heads/master",
+  "modern/sport/openfootball-world-master.tar.gz",
+  "CC0 1.0 (openfootball)"
+ ],
+ [
+  "historyatstate",
+  "visits",
+  "https://codeload.github.com/HistoryAtState/visits/tar.gz/refs/heads/master",
+  "modern/historyatstate/visits-master.tar.gz",
+  "CC0 1.0 (Office of the Historian)"
+ ],
+ [
+  "historyatstate",
+  "travels",
+  "https://codeload.github.com/HistoryAtState/travels/tar.gz/refs/heads/master",
+  "modern/historyatstate/travels-master.tar.gz",
+  "CC0 1.0 (Office of the Historian)"
+ ],
+ [
+  "penn-museum",
+  "collections-csv",
+  "https://collections.penn.museum/collections/assets/data/Penn_Museum_Collections_Data.csv",
+  "museums/penn/Penn_Museum_Collections_Data.csv",
+  "CC BY 4.0 (Penn Museum)"
+ ],
+ [
+  "geoboundaries",
+  "IRQ-ADM1",
+  "https://github.com/wmgeolab/geoBoundaries/raw/main/releaseData/gbOpen/IRQ/ADM1/geoBoundaries-IRQ-ADM1-all.zip",
+  "places/admin-divisions/geoBoundaries-IRQ-ADM1-all.zip",
+  "CC0 1.0 Universal (geoBoundaries API metadata, boundaryLicense, checked 26 Dec 2026)"
+ ],
+ [
+  "geoboundaries",
+  "IRQ-ADM2",
+  "https://github.com/wmgeolab/geoBoundaries/raw/main/releaseData/gbOpen/IRQ/ADM2/geoBoundaries-IRQ-ADM2-all.zip",
+  "places/admin-divisions/geoBoundaries-IRQ-ADM2-all.zip",
+  "CC BY 3.0 IGO, Creative Commons Attribution 3.0 Intergovernmental Organisations (geoBoundaries API metadata, boundaryLicense, checked 26 Dec 2026)"
+ ],
+ [
+  "geoboundaries",
+  "IRQ-ADM0",
+  "https://github.com/wmgeolab/geoBoundaries/raw/main/releaseData/gbOpen/IRQ/ADM0/geoBoundaries-IRQ-ADM0-all.zip",
+  "places/admin-divisions/geoBoundaries-IRQ-ADM0-all.zip",
+  "Public Domain (geoBoundaries API metadata, boundaryLicense, checked 26 Dec 2026; gbOpen has no IRQ ADM3, only ADM0-ADM2)"
+ ],
+ [
+  "world-bank",
+  "wdi-irq",
+  "https://api.worldbank.org/v2/en/country/IRQ?downloadformat=csv",
+  "modern/world-bank/wdi-iraq-all-indicators.zip",
+  "CC BY 4.0 (World Bank)"
+ ],
+ [
+  "constituteproject",
+  "constitution-2005-en",
+  "https://www.constituteproject.org/constitution/Iraq_2005.pdf",
+  "modern/law/constitutions/constitution-2005-en-constituteproject.pdf",
+  "CC BY-NC 3.0 text (Constitute); constitution text itself is an official text: read and cite"
+ ],
+ [
+  "unicode",
+  "U12000",
+  "https://www.unicode.org/charts/PDF/U12000.pdf",
+  "scripts-and-languages/unicode/U12000-cuneiform.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U12400",
+  "https://www.unicode.org/charts/PDF/U12400.pdf",
+  "scripts-and-languages/unicode/U12400-cuneiform-numbers.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U12480",
+  "https://www.unicode.org/charts/PDF/U12480.pdf",
+  "scripts-and-languages/unicode/U12480-early-dynastic-cuneiform.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U0700",
+  "https://www.unicode.org/charts/PDF/U0700.pdf",
+  "scripts-and-languages/unicode/U0700-syriac.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U0840",
+  "https://www.unicode.org/charts/PDF/U0840.pdf",
+  "scripts-and-languages/unicode/U0840-mandaic.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U0600",
+  "https://www.unicode.org/charts/PDF/U0600.pdf",
+  "scripts-and-languages/unicode/U0600-arabic.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U0750",
+  "https://www.unicode.org/charts/PDF/U0750.pdf",
+  "scripts-and-languages/unicode/U0750-arabic-supplement.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U10840",
+  "https://www.unicode.org/charts/PDF/U10840.pdf",
+  "scripts-and-languages/unicode/U10840-imperial-aramaic.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U108E0",
+  "https://www.unicode.org/charts/PDF/U108E0.pdf",
+  "scripts-and-languages/unicode/U108E0-hatran.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U103A0",
+  "https://www.unicode.org/charts/PDF/U103A0.pdf",
+  "scripts-and-languages/unicode/U103A0-old-persian.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U10B40",
+  "https://www.unicode.org/charts/PDF/U10B40.pdf",
+  "scripts-and-languages/unicode/U10B40-inscriptional-parthian.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U10B60",
+  "https://www.unicode.org/charts/PDF/U10B60.pdf",
+  "scripts-and-languages/unicode/U10B60-inscriptional-pahlavi.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U0860",
+  "https://www.unicode.org/charts/PDF/U0860.pdf",
+  "scripts-and-languages/unicode/U0860-syriac-supplement.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "UnicodeData.txt",
+  "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt",
+  "scripts-and-languages/unicode/UnicodeData.txt",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "ScriptExtensions.txt",
+  "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt",
+  "scripts-and-languages/unicode/ScriptExtensions.txt",
+  "Unicode License v3"
+ ],
+ [
+  "google-fonts",
+  "NotoSansCuneiform-Regular.ttf",
+  "https://github.com/google/fonts/raw/main/ofl/notosanscuneiform/NotoSansCuneiform-Regular.ttf",
+  "scripts-and-languages/fonts/NotoSansCuneiform-Regular.ttf",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosanscuneiform",
+  "https://github.com/google/fonts/raw/main/ofl/notosanscuneiform/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosanscuneiform.txt",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "NotoSansSyriac[wght].ttf",
+  "https://github.com/google/fonts/raw/main/ofl/notosanssyriac/NotoSansSyriac%5Bwght%5D.ttf",
+  "scripts-and-languages/fonts/NotoSansSyriac-wght.ttf",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosanssyriac",
+  "https://github.com/google/fonts/raw/main/ofl/notosanssyriac/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosanssyriac.txt",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "NotoSansMandaic-Regular.ttf",
+  "https://github.com/google/fonts/raw/main/ofl/notosansmandaic/NotoSansMandaic-Regular.ttf",
+  "scripts-and-languages/fonts/NotoSansMandaic-Regular.ttf",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosansmandaic",
+  "https://github.com/google/fonts/raw/main/ofl/notosansmandaic/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosansmandaic.txt",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "NotoSansImperialAramaic-Regular.ttf",
+  "https://github.com/google/fonts/raw/main/ofl/notosansimperialaramaic/NotoSansImperialAramaic-Regular.ttf",
+  "scripts-and-languages/fonts/NotoSansImperialAramaic-Regular.ttf",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosansimperialaramaic",
+  "https://github.com/google/fonts/raw/main/ofl/notosansimperialaramaic/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosansimperialaramaic.txt",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "NotoSansHatran-Regular.ttf",
+  "https://github.com/google/fonts/raw/main/ofl/notosanshatran/NotoSansHatran-Regular.ttf",
+  "scripts-and-languages/fonts/NotoSansHatran-Regular.ttf",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosanshatran",
+  "https://github.com/google/fonts/raw/main/ofl/notosanshatran/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosanshatran.txt",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "NotoSansOldPersian-Regular.ttf",
+  "https://github.com/google/fonts/raw/main/ofl/notosansoldpersian/NotoSansOldPersian-Regular.ttf",
+  "scripts-and-languages/fonts/NotoSansOldPersian-Regular.ttf",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosansoldpersian",
+  "https://github.com/google/fonts/raw/main/ofl/notosansoldpersian/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosansoldpersian.txt",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "NotoSansInscriptionalParthian-Regular.ttf",
+  "https://github.com/google/fonts/raw/main/ofl/notosansinscriptionalparthian/NotoSansInscriptionalParthian-Regular.ttf",
+  "scripts-and-languages/fonts/NotoSansInscriptionalParthian-Regular.ttf",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosansinscriptionalparthian",
+  "https://github.com/google/fonts/raw/main/ofl/notosansinscriptionalparthian/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosansinscriptionalparthian.txt",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "NotoSansInscriptionalPahlavi-Regular.ttf",
+  "https://github.com/google/fonts/raw/main/ofl/notosansinscriptionalpahlavi/NotoSansInscriptionalPahlavi-Regular.ttf",
+  "scripts-and-languages/fonts/NotoSansInscriptionalPahlavi-Regular.ttf",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosansinscriptionalpahlavi",
+  "https://github.com/google/fonts/raw/main/ofl/notosansinscriptionalpahlavi/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosansinscriptionalpahlavi.txt",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "NotoNaskhArabic[wght].ttf",
+  "https://github.com/google/fonts/raw/main/ofl/notonaskharabic/NotoNaskhArabic%5Bwght%5D.ttf",
+  "scripts-and-languages/fonts/NotoNaskhArabic-wght.ttf",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "OFL-notonaskharabic",
+  "https://github.com/google/fonts/raw/main/ofl/notonaskharabic/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notonaskharabic.txt",
+  "OFL 1.1"
+ ]
+]

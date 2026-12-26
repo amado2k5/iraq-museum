@@ -1,0 +1,465 @@
+{
+ "country": "iraq",
+ "note": "Settings for the Iraq harvest (26 December 2026). Scope (founder, 26 Dec 2026): today's Iraq in every era, from the Neolithic of the Zagros and Sumer to today; neighbouring lands appear only where the story passes through them. Contested history as labelled perspectives; 2014-2017 told from UN and academic sources without naming the group (hard block). English prose first.",
+ "wikidata": {
+  "country": "Q796",
+  "civilisations": [
+   "Q11767",
+   "Q35355",
+   "Q47690",
+   "Q41137",
+   "Q4461035",
+   "Q12536"
+  ],
+  "extra_areas": [
+   "Q205047"
+  ],
+  "religions": [],
+  "states_query": "states (subclass of Q3024240 historical country) whose capital lies in Q796",
+  "states_exclude": [],
+  "positions": [
+   "Q3254084",
+   "Q1476165",
+   "Q889817",
+   "Q28541943",
+   "Q70495680"
+  ],
+  "subjects": [
+   "Q200885",
+   "Q6747710",
+   "Q377085",
+   "Q247291",
+   "Q4166018",
+   "Q1165171",
+   "Q745718"
+  ],
+  "place_name": "Iraq"
+ },
+ "pleiades_bbox": [
+  38.7,
+  29.0,
+  48.7,
+  37.4
+ ],
+ "gazetteer": {
+  "wikidata_country": "Q796",
+  "note": "Wikidata only: GeoNames' dump host and Geofabrik's extracts are disallowed by robots.txt (Turkey's check); geoBoundaries IRQ ADM1/ADM2 go to places/admin-divisions/"
+ },
+ "museum_filters": {
+  "met_search": [
+   {
+    "q": "Iraq",
+    "hasImages": "true"
+   },
+   {
+    "q": "Mesopotamia",
+    "hasImages": "true"
+   },
+   {
+    "q": "Mesopotamian",
+    "hasImages": "true"
+   },
+   {
+    "q": "Sumerian",
+    "hasImages": "true"
+   },
+   {
+    "q": "Babylonian",
+    "hasImages": "true"
+   },
+   {
+    "q": "Assyrian",
+    "hasImages": "true"
+   },
+   {
+    "q": "Akkadian",
+    "hasImages": "true"
+   },
+   {
+    "q": "Nimrud",
+    "hasImages": "true"
+   },
+   {
+    "q": "Nineveh",
+    "hasImages": "true"
+   },
+   {
+    "q": "Ur",
+    "hasImages": "true"
+   },
+   {
+    "q": "Uruk",
+    "hasImages": "true"
+   },
+   {
+    "q": "Nippur",
+    "hasImages": "true"
+   },
+   {
+    "q": "Khafajah",
+    "hasImages": "true"
+   },
+   {
+    "q": "Tell Asmar",
+    "hasImages": "true"
+   },
+   {
+    "q": "Samarra",
+    "hasImages": "true"
+   },
+   {
+    "q": "Baghdad",
+    "hasImages": "true"
+   },
+   {
+    "q": "Mosul",
+    "hasImages": "true"
+   },
+   {
+    "q": "Basra",
+    "hasImages": "true"
+   },
+   {
+    "q": "Abbasid",
+    "hasImages": "true"
+   },
+   {
+    "q": "Hatra",
+    "hasImages": "true"
+   },
+   {
+    "q": "Parthian",
+    "hasImages": "true"
+   },
+   {
+    "q": "Sasanian",
+    "hasImages": "true"
+   },
+   {
+    "q": "Kish",
+    "hasImages": "true"
+   },
+   {
+    "geoLocation": "Iraq",
+    "q": "*",
+    "hasImages": "true"
+   },
+   {
+    "geoLocation": "Mesopotamia",
+    "q": "*",
+    "hasImages": "true"
+   },
+   {
+    "q": "Iraqi",
+    "hasImages": "true"
+   },
+   {
+    "q": "Kufa",
+    "hasImages": "true"
+   },
+   {
+    "q": "Wasit",
+    "hasImages": "true"
+   },
+   {
+    "q": "Najaf",
+    "hasImages": "true"
+   },
+   {
+    "q": "Karbala",
+    "hasImages": "true"
+   },
+   {
+    "q": "Kirkuk",
+    "hasImages": "true"
+   },
+   {
+    "q": "Erbil",
+    "hasImages": "true"
+   },
+   {
+    "q": "Kurdistan",
+    "hasImages": "true"
+   },
+   {
+    "q": "Kurdish",
+    "hasImages": "true"
+   },
+   {
+    "q": "Yazidi",
+    "hasImages": "true"
+   },
+   {
+    "q": "Mandaean",
+    "hasImages": "true"
+   },
+   {
+    "q": "Ctesiphon",
+    "hasImages": "true"
+   },
+   {
+    "q": "Seleucia",
+    "hasImages": "true"
+   },
+   {
+    "q": "Kassite",
+    "hasImages": "true"
+   },
+   {
+    "q": "Khorsabad",
+    "hasImages": "true"
+   },
+   {
+    "q": "Lagash",
+    "hasImages": "true"
+   },
+   {
+    "q": "Girsu",
+    "hasImages": "true"
+   },
+   {
+    "q": "Nuzi",
+    "hasImages": "true"
+   },
+   {
+    "q": "Assur",
+    "hasImages": "true"
+   },
+   {
+    "q": "Babylon",
+    "hasImages": "true"
+   },
+   {
+    "q": "Sumer",
+    "hasImages": "true"
+   },
+   {
+    "q": "Jalayirid",
+    "hasImages": "true"
+   },
+   {
+    "q": "Chaldean",
+    "hasImages": "true"
+   }
+  ],
+  "cleveland_search": [
+   "Iraq",
+   "Mesopotamia",
+   "Sumerian",
+   "Babylonian",
+   "Assyrian",
+   "Nimrud",
+   "Nineveh",
+   "Baghdad",
+   "Mosul",
+   "Abbasid",
+   "Samarra",
+   "Parthian",
+   "Sasanian",
+   "Babylon",
+   "Sumer",
+   "Akkadian",
+   "Kassite",
+   "Basra",
+   "Kufa",
+   "Jalayirid",
+   "Kurdish",
+   "Ctesiphon",
+   "Hatra",
+   "Uruk",
+   "Nippur",
+   "Lagash",
+   "Iraqi",
+   "Khorsabad"
+  ],
+  "culture_words": [
+   "iraq",
+   "iraqi",
+   "mesopotamia",
+   "mesopotamian",
+   "sumer",
+   "sumerian",
+   "akkad",
+   "akkadian",
+   "babylon",
+   "babylonian",
+   "assyria",
+   "assyrian",
+   "neo-assyrian",
+   "neo-babylonian",
+   "kassite",
+   "abbasid",
+   "parthian",
+   "sasanian",
+   "sassanian",
+   "hatra",
+   "lakhmid",
+   "jalayirid",
+   "mandaean",
+   "yazidi",
+   "yezidi",
+   "kurdish"
+  ],
+  "text_words": [
+   "iraq\\w*",
+   "mesopotami\\w*",
+   "sumer\\w*",
+   "akkad\\w*",
+   "babylon\\w*",
+   "assyri\\w*",
+   "nimrud",
+   "nineveh",
+   "ninevah",
+   "nippur",
+   "uruk",
+   "warka",
+   "\\bur\\b",
+   "\\blagash\\b",
+   "girsu",
+   "tello",
+   "kish",
+   "eridu",
+   "khorsabad",
+   "dur-sharrukin",
+   "assur",
+   "ashur",
+   "samarra",
+   "baghdad",
+   "bagdad",
+   "mosul",
+   "basra",
+   "bassora",
+   "kufa",
+   "najaf",
+   "karbala",
+   "kerbela",
+   "kirkuk",
+   "erbil",
+   "arbil",
+   "irbil",
+   "sulaymaniyah",
+   "hilla",
+   "ctesiphon",
+   "seleucia",
+   "hatra",
+   "tigris",
+   "euphrates",
+   "abbasid",
+   "yazidi\\w*",
+   "yezidi\\w*",
+   "mandae\\w*",
+   "sabian\\w*",
+   "marsh arab\\w*",
+   "chaldea\\w*"
+  ],
+  "wellcome_queries": [
+   "iraq",
+   "mesopotamia",
+   "baghdad",
+   "mosul",
+   "basra",
+   "babylon",
+   "assyria",
+   "kurdistan",
+   "najaf",
+   "karbala",
+   "samarra",
+   "kirkuk",
+   "tigris",
+   "euphrates",
+   "nineveh",
+   "nimrud",
+   "ur of the chaldees",
+   "kut",
+   "iraqi",
+   "ctesiphon",
+   "kurdish",
+   "yazidi"
+  ],
+  "note_open_museums": "26 Dec 2026, open-museums helper: met_search, cleveland_search and wellcome_queries extended for Islamic and modern Iraq; the Met's Ancient West Asian Art department (3) is added whole through iraq-museums.json met_departments_union; every record then passes the Iraq test of iraq-match.json."
+ },
+ "position_states": {
+  "Q3254084": "Q149805",
+  "Q1476165": "Q796",
+  "Q889817": "Q796",
+  "Q28541943": "Q12536",
+  "Q70495680": "Q178084"
+ },
+ "land": {
+  "note": "Filters index/must-not-miss to what lies in, comes from or ruled today's Iraq (scripts/must_not_miss.py). states: their citizens, works and participants count as the land's; also_states: kept in the state list only (empires whose centre lay elsewhere); not_land_countries: modern neighbours inside the box.",
+  "states": [
+   "Q796",
+   "Q146720",
+   "Q149805",
+   "Q3041595",
+   "Q3108185",
+   "Q965174",
+   "Q205047",
+   "Q146713",
+   "Q149832",
+   "Q6745731",
+   "Q3828224",
+   "Q1969497",
+   "Q1862138",
+   "Q1585311",
+   "Q12536",
+   "Q866716",
+   "Q324470",
+   "Q4274660",
+   "Q1760404",
+   "Q943191",
+   "Q149747",
+   "Q1062946",
+   "Q35355",
+   "Q4461035",
+   "Q723587",
+   "Q733897",
+   "Q16630263",
+   "Q47690",
+   "Q624887",
+   "Q41137",
+   "Q10914393",
+   "Q1064034",
+   "Q375685",
+   "Q207330",
+   "Q1557298",
+   "Q799040",
+   "Q11767"
+  ],
+  "also_states": [
+   "Q83891",
+   "Q1986139",
+   "Q93180",
+   "Q389688",
+   "Q12490507",
+   "Q8575586",
+   "Q273874",
+   "Q3708094",
+   "Q178084",
+   "Q555994",
+   "Q18234383",
+   "Q12560",
+   "Q837187",
+   "Q189545",
+   "Q1133431",
+   "Q646434",
+   "Q178665",
+   "Q564671",
+   "Q1588170"
+  ],
+  "not_land_countries": [
+   "Q858",
+   "Q43",
+   "Q794",
+   "Q817",
+   "Q851",
+   "Q810"
+  ],
+  "bbox": [
+   38.7,
+   29.0,
+   48.7,
+   37.4
+  ]
+ }
+}

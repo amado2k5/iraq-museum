@@ -1,0 +1,195 @@
+{
+ "note": "The Iraq test for the open-museum harvest (scripts/openmuseum.py country_match), written 26 December 2026 from turkey-match.json. Tiers: place (an Iraqi place, ancient site or region in the record's place or culture fields; Ur, Kish, Umma, Assur and Isin only as exact place names), region (Mesopotamia, the Tigris, the Euphrates, Kurdistan or the Jazira named beside another country: kept, flagged made_outside_iraq), culture (a culture or dynasty of the land: Sumerian, Akkadian, Babylonian, Assyrian, Kassite, Mesopotamian, Hatrene, Lakhmid, Jalayirid, Iraqi, Mandaean, Yazidi, Chaldean; kept with made_outside_iraq when made elsewhere, like the Old Assyrian tablets of Kanesh; Abbasid, Parthian, Sasanian, Achaemenid, Seleucid, Buyid, Ilkhanid, Hamdanid, Zangid, Kurdish, Syriac, Hurrian, Aramaean and Ubaid/Halaf need an Iraqi place or no place at all), depicts (an Iraqi place or ruler in the title), title-culture (Assyrian, Babylonian, Sumerian, Mesopotamian, Iraqi in the title only; withdrawn when the record's own culture or place is elsewhere: Assyrian Revival jewellery, a European 'Babylonian' fantasy), text (description only: kept only for the Rijksmuseum). False friends scrubbed first: Babylon NY and the Babylon fortress of Old Cairo, the Whore and the Tower of Babel, Bagdad in Arizona or Florida and The Thief of Bagdad, Nineveh in the US, Kish Island, the Iraq-i 'Ajam of Iran, Seleucia Pieria, the cave of Hira, the word umma, Sümerbank, Irakli, Assyrian Revival, the Babylonian Captivity of the Church. Mesopotamia, the Tigris and the Euphrates alone count as place (the Met's Ancient West Asian Art uses region 'Mesopotamia' for Iraq); Kurdistan, the Jazira, Upper Mesopotamia and the Zagros always give the region tier. Parthian, Sasanian, Achaemenid, Seleucid, Buyid, Ilkhanid, Hamdanid, Zangid, Kurdish, Syriac, Aramaic, Hurrian and Halaf with no place at all are withdrawn (culture-without-iraq-place: mostly Iran or Syria).",
+ "strong": [
+  [
+   "\\biraq\\w*|\\birak\\b|\\birak(?:e|i|is|isch\\w*|ees\\w*|ien\\w*|iano\\w*|iens)\\b|\\biraaks\\w*|\\b['ʿ]?ir[aā]q\\b|العراق|عراق",
+   "i"
+  ],
+  [
+   "\\bbaghd[aā]d\\w*|\\bbagdad\\w*|\\bbagdat\\b|\\bbaghdat\\b|\\bmad[iī]nat (?:al-|as-)?sal[aā]m\\b|بغداد",
+   "i"
+  ],
+  [
+   "\\bbasr[ae]h?\\b|\\bba[sṣ]ra\\b|\\bbassora\\w*|\\bbussorah?\\b|\\bbalsora\\b|\\bbassorah\\b|البصرة",
+   "i"
+  ],
+  [
+   "\\bmosul\\b|\\bmossoul\\b|\\bmossul\\b|\\bmo[sṣ]ul\\b|\\bmaw[sṣ]il\\b|\\bal-maw[sṣ]il\\b|الموصل",
+   "i"
+  ],
+  [
+   "\\bk[uū]fah?\\b|\\bkoufa\\b|\\bal-k[uū]fa\\b|\\bnajaf\\b|\\bnedjef\\b|\\bnejef\\b|\\bmeshed ['ʿ]?ali\\b|\\bmashhad ['ʿ]?ali\\b|\\bkarbal[aā]['ʾ]?\\b|\\bkerbel[aā]\\b|\\bkerbala\\b|\\bkarbela\\b",
+   "i"
+  ],
+  [
+   "\\bs[aā]marr[aā]\\b|\\bsamarra\\b|\\bsurra man ra['ʾ]?a\\b|\\bw[aā]si[tṭ]\\b|\\bwasit\\b|\\bkirk[uū]k\\b|\\bkerkuk\\b|\\berbil\\b|\\barbil\\b|\\birbil\\b|\\barbela\\b|\\bhewl[eê]r\\b|\\bsulaym[aā]niy+ah?\\b|\\bsulaimaniy+ah?\\b|\\bsuleimaniy+ah?\\b|\\bslemani\\b|\\bsulaimani\\b|\\bd[uo]h[uo]k\\b|\\bdahuk\\b|\\bhill[ae]h\\b|\\bal-?hilla\\b|\\bhilla,|\\bkut(?: al-| el-|-el-|-al-)?amara\\b|\\bal-?['ʿ]?am[aā]rah?\\b|\\bamarah\\b|\\bn[aā][sṣ]iriy+ah?\\b|\\bdiw[aā]niy+ah?\\b|\\bram[aā]di\\b|\\bfall[uū]jah?\\b|\\bba['ʿ]?q[uū]bah?\\b|\\btikr[iī]t\\b|\\b[hḥ]ad[iī]tha\\b|\\bz[aā]kh[oō]\\b|\\b['ʿ]?am[aā]diy+ah?\\b|\\bamedi\\b|\\brawand[uū]z\\b|\\browand[uū]z\\b|\\bhalabja\\b|\\bhalabjah\\b|\\bsinj[aā]r\\b|\\bshingal\\b|\\bl[aā]lish\\b|\\balq[oō]sh\\b|\\bqaraqosh\\b|\\bbakhdida\\b|\\bqaraqush\\b|\\btel ?(?:keppe|kaif|kayf)\\b|\\btall? ['ʿ]?afar\\b|\\btelafar\\b|\\bkh[aā]naq[iī]n\\b|\\bmandali\\b|\\bk[aā][dzẓ]h?im(?:iy+a|ain|ayn|iyya)\\b|\\bkazimain\\b|\\b['ʿ]?a[dḍ]hamiy+a\\b|\\bsam[aā]wah?\\b|\\bzub[ae]yr\\b|\\bzubair\\b|\\bal-?faw\\b|\\bfao peninsula\\b|\\bqurnah?\\b|\\bshatt al-['ʿ]?arab\\b|\\bshatt-al-arab\\b|\\bhamrin\\b|\\bmarshes of (?:southern )?iraq\\b|\\bmesopotamian marshes\\b|\\bhaur al-hammar\\b|\\bhawizeh\\b|\\bbaghdadi\\b|\\bmuntafiq\\b|\\bmuntafik\\b|\\bbasra vilayet\\b|\\bvilayet of (?:baghdad|mosul|basra)\\b|\\bkingdom of iraq\\b|\\bmandatory iraq\\b|\\biraqi kurdistan\\b|\\bkurdistan region\\b|\\bsouth(?:ern)? kurdistan\\b",
+   "i"
+  ],
+  [
+   "\\bur of the chaldees\\b|\\bur des chald[eé]ens\\b|\\btell? (?:al-|el-)?muqay+ar\\b|\\bmuqay+ar\\b|\\bmughair\\b|\\broyal (?:cemetery|tombs?|graves?) (?:at|of) ur\\b|\\bur iii\\b|\\bur-(?:nammu|namma|nanshe|ningirsu|baba|bau|zababa|utu)\\b",
+   "i"
+  ],
+  [
+   "\\b(?:at|from|of|in) Ur\\b(?![-'’])",
+   ""
+  ],
+  [
+   "\\buruk\\b|\\bwarka\\b|\\berech\\b|\\bnippur\\b|\\bnuffar\\b|\\bniffar\\b|\\blaga[sš]h?\\b|\\bgirsu\\b|\\btelloh\\b|\\btell? uhaimir\\b|\\bingharra\\b|\\beridu\\b|\\babu shahrain\\b|\\blarsa\\b|\\bsenkereh\\b|\\bshuruppak\\b|\\bfara \\(shuruppak\\)|\\bjokha\\b|\\bbismaya\\b|\\bsippar\\b|\\babu habbah\\b|\\bborsippa\\b|\\bbirs nimr[uo]u?d\\b|\\bbabylon\\w*|\\bbabil\\b|\\bb[aā]bil\\b|\\bbabel\\b(?=,|\\s*\\()|\\bnineve[hn]\\b|\\bninev[eé]\\b|\\bninive\\b|\\bniniveh\\b|\\bkuyunjik\\b|\\bkouyunjik\\b|\\bkoyunjik\\b|\\bnimr[uo]u?d\\b|\\bkalhu\\b|\\bcalah\\b|\\bkhorsabad\\b|\\bdur-?\\s?sharr?ukin\\b|\\bdur sharrukin\\b|\\bqal['ʿ]?at (?:sherqat|sharqat|al-sharqat)\\b|\\bsherqat\\b|\\bsharqat\\b|\\bnuzi\\b|\\byorgh?an tepe\\b|\\btell? asmar\\b|\\be[sš]h?nunna\\b|\\bkhafaj[ae]h?\\b|\\btutub\\b|\\btell? agrab\\b|\\btepe gawra\\b|\\btell? hassuna\\b|\\bjarmo\\b|\\bqal['ʿ]?at jarmo\\b|\\bshanidar\\b|\\btell? es-?sawwan\\b|\\bchoga mami\\b|\\btell? (?:al-|el-)?['ʿ]?ubaid\\b|\\bjemdet nasr\\b|\\bjamdat na[sṣ]r\\b|\\btell? (?:al-)?rimah\\b|\\btell? billa\\b|\\babu salabikh\\b|\\bctesiphon\\b|\\bktesiphon\\b|\\bt[aā]q[- ](?:i[- ])?kisr[aā]\\b|\\bt[aā]q[- ]kasra\\b|\\bsalman pak\\b|\\bseleucia (?:on|ad|on the|-on-)[- ]?tigri\\w*|\\bseleukeia am tigris\\b|\\bhatra\\b|\\bal-?[hḥ]a[dḍ]r\\b|\\bcharax spasin\\w*|\\bmesene\\b|\\bcharacene\\b|\\bal-?[hḥ][iī]ra\\b|\\bukhaidir\\b|\\bukhaydir\\b|\\babu dulaf\\b|\\bmalwiy+a\\b|\\bbalkuwara\\b|\\bjawsaq\\b|\\bdur-?kurigalzu\\b|\\b['ʿ]?aqar ?q[uū]f\\b|\\bagar ?quf\\b|\\bmashkan-?shapir\\b|\\bdrehem\\b|\\bpuzri[sš]h-?dagan\\b|\\btell? harmal\\b|\\bshaduppum\\b|\\bishchali\\b|\\bneribtum\\b|\\btell? ed-?der\\b|\\bkar-?tukulti-?ninurta\\b|\\btell? umar\\b|\\btell? (?:al-)?lahm\\b|\\btell? (?:al-)?['ʿ]?oueili\\b|\\btell? maghzaliyah\\b|\\bnemrik\\b|\\bzawi chemi\\b|\\btell? (?:al-)?fakhariyah\\b(?!,? syria)|\\bkish \\((?:iraq|tell|modern)|\\bkish, iraq\\b|\\bassyria\\b|\\bassyrie\\b|\\bassyri[eë]n\\b|\\bbabyloni[ae]\\b|\\bbabyloni[eë]\\b|\\bsumer\\b|\\bsumeria\\b|\\bakkad\\b|\\bagade\\b|\\bchald[ae]a\\b|\\bchald[ée]e\\b|\\bsuhum\\b|\\bsealand\\b(?= dynasty| kingdom)",
+   "i"
+  ],
+  [
+   "\\bHarun (?:al-|ar-|er-)?Ras(?:c)?hid\\b|\\bH[aā]r[uū]n al-Rash[iī]d\\b|\\bHaroun(?: al| el)?[- ]Ras(?:c)?hid\\b|\\bHaroun-al-Raschid\\b|\\bHammura[bp]i\\b|\\bGilgame[sš]c?h\\b|\\bGilgamesch\\b|\\bSargon\\b|\\bNaram-?Sin\\b|\\bGudea\\b|\\bShulgi\\b|\\bAs+(?:h)?urbanipal\\b|\\bAs+urbanipal\\b|\\bA[sš]+urnasirpal\\b|\\bAs+urnasirpal\\b|\\bAshurnasirpal\\b|\\bSardanapal\\w*|\\bSennacherib\\b|\\bSanherib\\b|\\bSennach[eé]rib\\b|\\bTiglath-?[Pp]ileser\\b|\\bShalmaneser\\b|\\bSalmanassar\\b|\\bEsarhaddon\\b|\\bAsarhaddon\\b|\\bNebu?c(?:h)?adne[zs]+ar\\b|\\bNebukadne[zs]+ar\\b|\\bNabuchodonosor\\b|\\bNabucodonosor\\b|\\bNebuchadrezzar\\b|\\bNabonidus\\b|\\bBelshazzar\\b|\\bBelsazar\\b|\\bBalthasar's feast\\b|\\bSemiramis\\b|\\bFai[sṣ]al I\\b|\\bFeisal I\\b|\\bFaisal II\\b|\\bFeisal II\\b|\\bKing (?:Faisal|Feisal|Ghazi) of Iraq\\b|\\bKing Ghazi\\b|\\bNuri (?:al-|as-|es-)?Sa['ʿ]?id\\b|\\b['ʿ]?Abd al-Kar[iī]m Q[aā]sim\\b|\\bAbdul Karim Qasim\\b|\\bSaddam Hussein\\b|\\bAbbasid Caliphate\\b|\\bcaliph of Baghdad\\b|\\bMamluks? of (?:Baghdad|Iraq)\\b",
+   ""
+  ],
+  [
+   "\\bbalawat\\b|\\bimgur-enlil\\b|\\barrap(?:h|k)a\\b|\\btarbis[uw]\\b|\\bal-hiba\\b|\\btell? (?:al-|el-)?hiba\\b|\\btell? (?:al-|el-)?uqair\\b|\\bkar-tukulti-ninurta\\b|\\btell? (?:al-|el-)?oueili\\b|\\btell? (?:al-|el-)?madhhur\\b|\\btell? (?:al-|el-)?mohammed\\b|\\bnemrik\\b|\\bm'lefaat\\b|\\bqalinj agha\\b|\\bbakr awa\\b|\\bkhinis\\b|\\bjerwan\\b|\\bmaltai\\b",
+   "i"
+  ]
+ ],
+ "place_only": [
+  [
+   "\\bbabylonien\\b|\\bassyrien\\b|\\bmesopotamia,? (?:iraq|south|southern|central|northern)|\\bsouthern mesopotamia\\b|\\blower mesopotamia\\b|\\bcentral mesopotamia\\b|\\bnorthern iraq\\b|\\bsouthern iraq\\b",
+   "i"
+  ]
+ ],
+ "place_exact": [
+  "Ur",
+  "Kish",
+  "Umma",
+  "Assur",
+  "Ashur",
+  "Aššur",
+  "Isin",
+  "Adab",
+  "Kutha",
+  "Dilbat",
+  "Marad",
+  "Akshak",
+  "Opis",
+  "Tello",
+  "Telloh",
+  "Fara",
+  "Tell Fara (Shuruppak)",
+  "Arbela",
+  "Hit",
+  "Anah",
+  "Ana",
+  "Tikrit",
+  "Kut",
+  "Amara"
+ ],
+ "place_exact_case": [
+  "Ur"
+ ],
+ "soft_place": [
+  [
+   "\\bmesopotami\\w*|\\bm[eé]sopotamie\\b|\\bmesopotami[eë]\\b|\\bmesopotamien\\b|\\bmesopot[aá]mia\\b|\\btigris\\b|\\btigre (?:river|valley)\\b|\\bdijla\\b|\\beuphrat\\w*|\\beufra(?:at|tes)\\b|\\bfur[aā]t\\b|\\bnear east, mesopotamia\\b",
+   "i"
+  ]
+ ],
+ "culture": [
+  [
+   "\\biraq[iy]?\\w*|\\bir[aā]q[iī]\\b|\\birakisch\\w*|\\biraak\\w*|\\bmesopotamian\\w*|\\bm[eé]sopotamien\\w*|\\bmesopotamisch\\w*|\\bsumer\\w*|\\bneo-?sumer\\w*|\\bakkad\\w*|\\bbabylon\\w*|\\bneo-?babylon\\w*|\\bold babylon\\w*|\\bmiddle babylon\\w*|\\bassyri\\w*|\\bneo-?assyri\\w*|\\bold assyri\\w*|\\bmiddle assyri\\w*|\\bkassite\\w*|\\bkassit\\w*|\\bisin-?larsa\\b|\\bur iii\\b|\\bjemdet nasr\\b|\\buruk (?:period|iv|iii|culture)\\b|\\blate uruk\\b|\\bsamarra (?:culture|ware|period)\\b|\\bhassuna\\b|\\bhatr(?:ene|an)\\b|\\blakhmid\\w*|\\bjalayir\\w*|\\bjal[aā]yirid\\w*|\\bmanda(?:e|ea)n\\w*|\\bsabian\\w*|\\bsabéen\\w*|\\byazid[iy]\\w*|\\byezid[iy]\\w*|\\bezid[iy]\\w*|\\bchald(?:e|ae)an\\w*|\\bmarsh arab\\w*|\\bma['ʿ]?d[aā]n\\b|\\bshabak\\b|\\bkaka['ʿ]?i\\b|\\byarsan\\w*|\\bhurrian\\w*|\\bnuzi\\b|\\babbasid\\w*|\\b['ʿ]abb[aā]sid\\w*|\\babbaside\\w*|\\babbasidisch\\w*|\\bparthian\\w*|\\barsacid\\w*|\\bsas(?:s)?anian\\w*|\\bsas(?:s)?anid\\w*|\\bsassanid\\w*|\\bsasanidisch\\w*|\\bsassanidisch\\w*|\\bach(?:a)?emenid\\w*|\\bseleucid\\w*|\\bbuyid\\w*|\\bbuwayhid\\w*|\\bil-?kh?anid\\w*|\\bilkhan\\w*|\\bhamdanid\\w*|\\bzang(?:id|ids)\\b|\\bzengid\\w*|\\buqaylid\\w*|\\bmazyadid\\w*|\\bkurd\\w*|\\bsyriac\\b|\\baramae?an\\w*|\\baramaic\\b|\\bubaid\\b|\\b['ʿ]ubaid\\b|\\bhalaf(?:ian)?\\b",
+   "i"
+  ]
+ ],
+ "needs_place": "abbasid|['ʿ]abb[aā]sid|parthian|arsacid|sas+anian|sas+anid|sasanid|ach(?:a)?emenid|seleucid|buyid|buwayhid|il-?kh?anid|ilkhan|hamdanid|zangid|zengid|uqaylid|kurd|syriac|aramae?an|aramaic|hurrian|ubaid|halaf",
+ "period_only": "(?!x)x",
+ "period_keep": "(?!x)x",
+ "period_firm": "(?!x)x",
+ "period_reason": "period-elsewhere",
+ "style_reason": "culture-word-as-style-or-revival",
+ "withhold_depictions": true,
+ "title_culture": [
+  [
+   "\\biraq[iy]?\\w*|\\birakisch\\w*|\\bmesopotamian\\w*|\\bsumerian\\w*|\\bakkadian\\w*|\\bbabylonian\\w*|\\bbabylonisch\\w*|\\bbabylonien\\w*|\\bassyrian\\w*|\\bassyrisch\\w*|\\bassyrien\\w*|\\bkassite\\w*|\\bchald(?:e|ae)an\\w*|\\babbasid\\w*|\\byazid[iy]\\w*|\\byezid[iy]\\w*|\\bmandaean\\w*|\\bsabian\\w*",
+   "i"
+  ]
+ ],
+ "scrub": [
+  [
+   "\\bbabylon,?\\s+(?:new york|n\\.\\s?y\\.|long island|l\\.\\s?i\\.|illinois|ill\\.|florida|alabama|kansas|wisconsin)\\b|\\bwest babylon\\b|\\bnorth babylon\\b|\\bbabylon (?:village|station|ny)\\b",
+   "i"
+  ],
+  [
+   "\\bbabylon (?:fortress|fort)\\b|\\bfortress of babylon\\b|\\bbabylon(?: in|,) (?:egypt|old cairo|cairo)\\b|\\b(?:old cairo|misr al-qadima|fustat)[^|]{0,40}babylon\\b|\\bqasr al-sham['ʿ]?\\b",
+   "i"
+  ],
+  [
+   "\\bwhore of babylon\\b|\\bhoer van babylon\\b|\\bbabylonische hure\\b|\\bbabylonische hoer\\b|\\bgrande prostitu[ée]e\\b|\\bgreat harlot\\b|\\bfall of babylon\\b|\\bval van babylon\\b|\\btower of babel\\b|\\btoren van babel\\b|\\bturmbau zu babel\\b|\\btour de babel\\b|\\bbabel tower\\b|\\brivers? of babylon\\b|\\bwaters of babylon\\b|\\bbabylon (?:berlin|5|a\\.d\\.)\\b|\\bbabylon\\.?\\s?\\(band\\)|\\bboney m\\b|\\bbabylonian captivity of the (?:church|papacy)\\b|\\bavignon papacy\\b|\\bbabylonische gefangenschaft der kirche\\b|\\bmystery,? babylon\\b|\\bnew babylon\\b|\\bmodern babylon\\b|\\bbabylon revisited\\b",
+   "i"
+  ],
+  [
+   "\\bbag(?:h)?dad,?\\s+(?:arizona|ariz\\.|florida|fla\\.|california|calif\\.|kentucky|tasmania)\\b|\\bthief of bag(?:h)?dad\\b|\\bdieb von bagdad\\b|\\bvoleur de bagdad\\b|\\bbag(?:h)?dad caf[eé]\\b|\\bcaliph of bag(?:h)?dad\\b(?=.{0,40}\\b(?:opera|overture|boieldieu|ouverture))|\\ble calife de bagdad\\b|\\bbagdad (?:stripe|cloth)\\b|\\bbaghdad (?:on the subway|on the hudson)\\b",
+   "i"
+  ],
+  [
+   "\\bnineveh,?\\s+(?:indiana|ind\\.|new york|n\\.\\s?y\\.|pennsylvania|pa\\.|ohio|missouri|nova scotia|virginia|texas)\\b|\\bnineveh (?:township|road|street|avenue)\\b|\\bkish island\\b|\\bk[iī]sh,? iran\\b|\\bqeys\\b",
+   "i"
+  ],
+  [
+   "\\b['ʿ]?ir[aā]q[- ]?i[- ]?['ʿ]?ajam\\w*|\\bpersian ['ʿ]?iraq\\b|\\birak[- ]i[- ]adjem\\w*|\\birak[- ]adschem\\w*|\\b['ʿ]ir[aā]q[- ]['ʿ]?ajam[iī]\\b|\\birakli\\b|\\birakly\\b|\\bherakl\\w*",
+   "i"
+  ],
+  [
+   "\\bseleucia pieria\\b|\\bseleucia (?:ad calycadnum|in isauria|trachea|sidera)\\b|\\bsilifke\\b|\\b(?:cave|mount|jabal|ghar) (?:of )?h[iī]r[aā]['ʾ]?\\b|\\bghar h[iī]r[aā]\\b|\\bjabal al-?n[uū]r\\b",
+   "i"
+  ],
+  [
+   "\\bs[üu]merbank\\w*|\\bs[üu]mer\\b(?=\\s+(?:bank|holding|textile))|\\bassyrian (?:revival|style|taste|manner)\\b|\\bassyrianiz\\w*|\\bneo-?assyrian (?:revival|style)\\b|\\bbabylonian (?:style|revival|manner)\\b|\\bmesopotamian revival\\b",
+   "i"
+  ],
+  [
+   "\\bummah?\\b(?!,| \\()|\\bumm(?:a|ah) (?:islamiy+a|wahida)\\b",
+   "i"
+  ],
+  [
+   "\\b(?:hira|amara|kut|anah|ana|hit|opis|tello)\\b(?=\\s+(?:japan|ethiopia|tokyo|kenya|street))",
+   "i"
+  ],
+  [
+   "\\bdaniel kish\\b|\\bkish,? (?:new york|pennsylvania)\\b|\\bassur,? (?:norway|finland)\\b|\\bassurance\\w*\\b",
+   "i"
+  ],
+  [
+   "\\bisin\\b(?=\\s+(?:glass|glue))|\\bisinglass\\b",
+   "i"
+  ],
+  [
+   "\\bwarka,?\\s+(?:poland|polska|mazovia)\\b|\\bwarka (?:beer|brewery|piwo)\\b",
+   "i"
+  ],
+  [
+   "\\biraqw\\w*|\\biraku\\b|\\birakli\\w*",
+   "i"
+  ]
+ ],
+ "scrub_if": [
+  [
+   "\\bur\\b",
+   "\\bur-?(?:sprache|form|zeit|text|wald|mensch)\\b|\\bur[- ]?(?:alt|gro[sß])"
+  ],
+  [
+   "\\bbabylon\\w*\\b",
+   "\\b(?:revelation|apocalypse|apocalyps|openbaring|offenbarung|apocalypse of st john|whore|harlot|hoer)\\b"
+  ],
+  [
+   "\\bbabylon\\b",
+   "\\b(?:new york|long island|suffolk county|united states|amityville|islip)\\b"
+  ],
+  [
+   "\\bnineveh\\b",
+   "\\b(?:indiana|new york|pennsylvania|nova scotia|united states)\\b"
+  ]
+ ],
+ "vague": "^\\s*(?:the |eastern |east |western |west |north(?:ern)? |south(?:ern)? |central |greater |upper |lower |ancient )*(?:mediterranean|near east|middle east|levant|asia|west asia|western asia|islamic(?: world| lands)?|unknown|uncertain|probably|possibly|attributed to|made in|found|excavated|said to be from|reportedly|islamic world|islamic lands|silk road|eurasia|world|international|ancient near east|ancient west asia|fertile crescent|abbasid caliphate|abbasid empire|ottoman empire|persian gulf|gulf|arabian gulf|mesopotamia or iran|iran or iraq|iraq or iran|iraq or syria|syria or iraq|iraq or turkey|iraq or iran|arab|arabia|arabian peninsula)\\s*$",
+ "region_only": [
+  [
+   "\\bkurdistan\\b|\\bkoerdistan\\b|\\bkurdist[aá]n\\b|\\bjazira\\b|\\bjazirah\\b|\\bal-?jaz[iī]ra\\b|\\bupper mesopotamia\\b|\\bnorthern mesopotamia\\b|\\bzagros\\b",
+   "i"
+  ]
+ ],
+ "needs_own_place": "parthian|arsacid|sas+anian|sas+anid|sasanid|ach(?:a)?emenid|seleucid|buyid|buwayhid|il-?kh?anid|ilkhan|hamdanid|zangid|zengid|uqaylid|kurd|syriac|aramae?an|aramaic|hurrian|halaf",
+ "scrub_if_all_fields": true,
+ "elsewhere_strip": "^\\s*(?:(?:probably|possibly|perhaps|likely)\\s+)?(?:from|at|in|near|of|said to come from|said to have come from|allegedly from|purportedly from)\\s+|^\\s*(?:probably|possibly|perhaps|likely)\\s+|\\bmodern\\b|\\bancient\\b"
+}

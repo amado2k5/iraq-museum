@@ -1,0 +1,6 @@
+[
+ ["openarabicpe", "OpenArabicPE/journal_lughat-al-arab", ["tei", "metadata", "LICENSE.md", "README.md"], "texts/openarabicpe/lughat-al-arab", "CC BY-SA 4.0 for the data files, transcription marked Public Domain Mark 1.0 (LICENSE.md: 'The transcription itself is therefore marked with the Creative Common's Public Domain Mark ... All data files (.bib, .md, .xml) ... are licensed under CC BY-SA 4.0'); Lughat al-'Arab, Baghdad 1911-", [".xml", ".md", ".bib"]],
+ ["openarabicpe", "OpenArabicPE/authority-files", ["data", "LICENSE.md", "README.md"], "datasets/openarabicpe/authority-files", "CC BY-SA 4.0 for the TEI authority files; VIAF data ODC-BY (LICENSE.md)", [".xml", ".md", ".csv", ".tsv", ".json"]],
+ ["syriac-corpus", "srophe/syriac-corpus", ["data", "README.md"], "texts/syriac-corpus", "CC BY 4.0 (README: 'All files licensed under the Creative Commons Attribution 4.0 International Public License'); The Oxford-BYU Syriac Corpus", [".xml", ".md"]],
+ ["iraq-admin-divisions", "open-admin-data/iraq-administrative-divisions", ["data", "divisions", "README.md", "LICENSE", "CITATION.cff"], "places/admin-divisions/open-admin-data", "CC BY 4.0 (LICENSE: 'This work is licensed under the Creative Commons Attribution 4.0 International License'); unofficial dataset (README), build code MIT", [".json", ".csv", ".geojson", ".md", ".cff", ""]]
+]

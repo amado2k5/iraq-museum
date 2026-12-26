@@ -1,0 +1,3221 @@
+{
+ "note": "Iraq, chosen by hand from the Internet Archive's advanced search (26 December 2026) to cover today's Iraq in every era: excavators and travellers, cuneiform editions, Babylonian and Assyrian history, the Bible-and-Babel debates, the Church of the East and the Syriac churches, Jewish Babylonia, the Arabic classics written in or about Iraq (al-Tabari, Ibn al-Athir, Yaqut, al-Mas'udi, al-Baladhuri, the Bibliotheca geographorum arabicorum, Miskawayh), Abbasid Baghdad, Ottoman Iraq, the British campaign and mandate, Kurdish, Yazidi and Mandaean studies, and the early monarchy. Every identifier was checked against archive.org's metadata API: lending-only items, items without a PDF and anything naming a blocked organisation were dropped. Status: pd = the item's catalogue date is before 1931; crown-expired = a UK Crown publication of 1945 or earlier (Crown copyright of 50 years expired before 1996, so not restored in the US); us-gov = a US federal work; official-iq = an Iraqi official text (Law No. 3 of 1971 Art. 6(3)); read-only = published 1931 or later, an archive file, or undated: read and cite, never republish. The reason for each item is in sources-raw/iraq-books-curation-notes.md.",
+ "items": [
+  [
+   "discoveriesinrui00laya",
+   "A. H. Layard, Discoveries in the ruins of Nineveh and Babylon (1853)",
+   "pd",
+   "en"
+  ],
+  [
+   "asshurlandofnimr00rass",
+   "H. Rassam, Asshur and the land of Nimrod (1897)",
+   "pd",
+   "en"
+  ],
+  [
+   "reportsofmagicia00thomuoft",
+   "R. C. Thompson, The reports of the magicians and astrologers of Nineveh and Babylon, vol. 1 (1900)",
+   "pd",
+   "akk"
+  ],
+  [
+   "reportsofmagicia01thomuoft",
+   "R. C. Thompson, The reports of the magicians and astrologers of Nineveh and Babylon, vol. 2 (1900)",
+   "pd",
+   "akk"
+  ],
+  [
+   "narrativeofjourn00rich",
+   "C. J. Rich, Narrative of a journey to the site of Babylon in 1811 (1839)",
+   "pd",
+   "en"
+  ],
+  [
+   "memoironruinsba00richgoog",
+   "C. J. Rich, Memoir on the ruins of Babylon (1818)",
+   "pd",
+   "en"
+  ],
+  [
+   "secondmemoirofba00rich",
+   "C. J. Rich, Second memoir on Babylon (1818)",
+   "pd",
+   "en"
+  ],
+  [
+   "mediababylonpers00ragouoft",
+   "Z. A. Ragozin, Media, Babylon and Persia (1889)",
+   "pd",
+   "en"
+  ],
+  [
+   "bagdadbabylonnin00hediuoft",
+   "S. Hedin, Bagdad, Babylon, Ninive (1918)",
+   "pd",
+   "de"
+  ],
+  [
+   "niniveundbabylo00bezo",
+   "C. Bezold, Ninive und Babylon (1909)",
+   "pd",
+   "de"
+  ],
+  [
+   "ninevehitspalace00bono_0",
+   "J. Bonomi, Nineveh and its palaces (1852)",
+   "pd",
+   "en"
+  ],
+  [
+   "mbottasletterso00bottgoog",
+   "P. E. Botta, Letters on the discoveries at Nineveh (1850)",
+   "pd",
+   "en"
+  ],
+  [
+   "india.history.resource.112262",
+   "P. E. Botta and E. Flandin, Monument de Ninive, vol. 1 (1849)",
+   "pd",
+   "fr"
+  ],
+  [
+   "india.history.resource.112264",
+   "P. E. Botta and E. Flandin, Monument de Ninive, vol. 2 (1849)",
+   "pd",
+   "fr"
+  ],
+  [
+   "travelsresearche00loft",
+   "W. K. Loftus, Travels and researches in Chaldaea and Susiana (1857)",
+   "pd",
+   "en"
+  ],
+  [
+   "ldpd_10797913_000",
+   "R. Koldewey, The excavations at Babylon (1914)",
+   "pd",
+   "en"
+  ],
+  [
+   "wiedererstehende00kold",
+   "R. Koldewey, Das wieder erstehende Babylon (1913)",
+   "pd",
+   "de"
+  ],
+  [
+   "nippurorexplorat01pete",
+   "J. P. Peters, Nippur, or Explorations and adventures on the Euphrates, vol. 1 (1897)",
+   "pd",
+   "en"
+  ],
+  [
+   "nippurorexplorat02pete",
+   "J. P. Peters, Nippur, vol. 2 (1897)",
+   "pd",
+   "en"
+  ],
+  [
+   "palestinesyriawi00karl",
+   "K. Baedeker, Palestine and Syria, with the chief routes through Mesopotamia and Babylonia (1906)",
+   "pd",
+   "en"
+  ],
+  [
+   "aramaicincantati00montuoft",
+   "J. A. Montgomery, Aramaic incantation texts from Nippur (1913)",
+   "pd",
+   "en"
+  ],
+  [
+   "letterstocassit00radagoog",
+   "H. Radau, Letters to Cassite kings from the temple archives of Nippur (1908)",
+   "pd",
+   "en"
+  ],
+  [
+   "sumerianhymnsan00radagoog",
+   "H. Radau, Sumerian hymns and prayers to god Nin-Ib from the temple library of Nippur (1911)",
+   "pd",
+   "en"
+  ],
+  [
+   "cu31924019176217",
+   "H. V. Hilprecht, Explorations in Bible lands during the 19th century (1903)",
+   "pd",
+   "en"
+  ],
+  [
+   "greatcylinderins01pricuoft",
+   "I. M. Price, The great cylinder inscriptions A and B of Gudea, part 1 (1899)",
+   "pd",
+   "sux"
+  ],
+  [
+   "greatcylinderins02pricuoft",
+   "I. M. Price, The great cylinder inscriptions A and B of Gudea, part 2 (1899)",
+   "pd",
+   "sux"
+  ],
+  [
+   "urdynastytablets00niesuoft",
+   "J. B. Nies, Ur dynasty tablets from Tello and Drehem (1920)",
+   "pd",
+   "sux"
+  ],
+  [
+   "nouvellesfouille00crosuoft",
+   "G. Cros, Nouvelles fouilles de Tello (1910)",
+   "pd",
+   "fr"
+  ],
+  [
+   "selectedtempleac00chieuoft",
+   "E. Chiera, Selected temple accounts from Telloh, Yokha and Drehem (1921)",
+   "pd",
+   "en"
+  ],
+  [
+   "cataloguedesanti00muse_0",
+   "L. Heuzey, Catalogue des antiquités chaldéennes du Louvre (1902)",
+   "pd",
+   "fr"
+  ],
+  [
+   "in.ernet.dli.2015.175502",
+   "C. L. Woolley, Ur of the Chaldees (1929)",
+   "pd",
+   "en"
+  ],
+  [
+   "diearchaischenis00andr",
+   "W. Andrae, Die archaischen Ischtar-Tempel in Assur (1922)",
+   "pd",
+   "de"
+  ],
+  [
+   "diestelenreiheni00andruoft",
+   "W. Andrae, Die Stelenreihen in Assur (1913)",
+   "pd",
+   "de"
+  ],
+  [
+   "bub_gb_ANg4AQAAMAAJ",
+   "W. Andrae, Hatra, vol. 1 (1908)",
+   "pd",
+   "de"
+  ],
+  [
+   "festungswerke-von-assur",
+   "W. Andrae, Die Festungswerke von Assur (1913)",
+   "pd",
+   "de"
+  ],
+  [
+   "bub_gb_ZZ9Bk-QJIkoC",
+   "J. Oppert and J. Ménant, Grande inscription du palais de Khorsabad (1863)",
+   "pd",
+   "fr"
+  ],
+  [
+   "onkhorsabadinsc00hincgoog",
+   "E. Hincks, On the Khorsabad inscriptions (1850)",
+   "pd",
+   "en"
+  ],
+  [
+   "thechaldeanaccou00smituoft",
+   "G. Smith, The Chaldean account of Genesis (1876)",
+   "pd",
+   "en"
+  ],
+  [
+   "assyrianeponymca00smitiala",
+   "G. Smith, The Assyrian eponym canon (1875)",
+   "pd",
+   "en"
+  ],
+  [
+   "assyriandiscove00smitgoog",
+   "G. Smith, Assyrian discoveries (1875)",
+   "pd",
+   "en"
+  ],
+  [
+   "bismyaorlostcity00bankuoft",
+   "E. J. Banks, Bismya, or the lost city of Adab (1912)",
+   "pd",
+   "en"
+  ],
+  [
+   "byniletigrisnarr01budguoft",
+   "E. A. W. Budge, By Nile and Tigris, vol. 1 (1920)",
+   "pd",
+   "en"
+  ],
+  [
+   "reportonexcavati01mack",
+   "E. Mackay, Report on the excavation of the \"A\" cemetery at Kish (1925)",
+   "pd",
+   "en"
+  ],
+  [
+   "sumerianpalaceac12mack",
+   "E. Mackay, A Sumerian palace and the \"A\" cemetery at Kish (1929)",
+   "pd",
+   "en"
+  ],
+  [
+   "fieldmuseumoxfor28fiel",
+   "H. Field, The Field Museum-Oxford University expedition to Kish (1929)",
+   "pd",
+   "en"
+  ],
+  [
+   "archaologischere01sarr",
+   "F. Sarre and E. Herzfeld, Archäologische Reise im Euphrat- und Tigris-Gebiet, vol. 1 (1911)",
+   "pd",
+   "de"
+  ],
+  [
+   "archaologischere02sarr",
+   "F. Sarre and E. Herzfeld, Archäologische Reise im Euphrat- und Tigris-Gebiet, vol. 2 (1911)",
+   "pd",
+   "de"
+  ],
+  [
+   "samarraaufnahme00herzgoog",
+   "E. Herzfeld, Samarra: Aufnahmen und Untersuchungen (1907)",
+   "pd",
+   "de"
+  ],
+  [
+   "ppn-1881021734",
+   "E. Herzfeld, Die vorgeschichtlichen Töpfereien von Samarra (1930)",
+   "pd",
+   "de"
+  ],
+  [
+   "jstor-1797631",
+   "W. Ainsworth, Notes of an excursion to Kal'ah Sherkat and to al-Hadhr (1841)",
+   "pd",
+   "en"
+  ],
+  [
+   "travelsingeorgia01port",
+   "R. Ker Porter, Travels in Georgia, Persia, Armenia, ancient Babylonia, vol. 1 (1821)",
+   "pd",
+   "en"
+  ],
+  [
+   "travelsingeorgia02port",
+   "R. Ker Porter, Travels, vol. 2 (1821)",
+   "pd",
+   "en"
+  ],
+  [
+   "travelsinmesopot01buck",
+   "J. S. Buckingham, Travels in Mesopotamia, vol. 1 (1827)",
+   "pd",
+   "en"
+  ],
+  [
+   "travelsinmesopot02buck",
+   "J. S. Buckingham, Travels in Mesopotamia, vol. 2 (1827)",
+   "pd",
+   "en"
+  ],
+  [
+   "personalnarrativ00alberich",
+   "G. Keppel (Albemarle), Personal narrative of a journey from India to England by Bussorah, Bagdad (1827)",
+   "pd",
+   "en"
+  ],
+  [
+   "b28773263_0001",
+   "C. Niebuhr, Travels through Arabia and other countries in the East, vol. 1 (1792)",
+   "pd",
+   "en"
+  ],
+  [
+   "b28773263_0002",
+   "C. Niebuhr, Travels through Arabia and other countries in the East, vol. 2 (1792)",
+   "pd",
+   "en"
+  ],
+  [
+   "voyagedemniebuhr02nieb",
+   "C. Niebuhr, Voyage en Arabie et en d'autres pays de l'Orient, vol. 2 (1780)",
+   "pd",
+   "fr"
+  ],
+  [
+   "narrativeofeuphr00ches",
+   "F. R. Chesney, Narrative of the Euphrates expedition (1868)",
+   "pd",
+   "en"
+  ],
+  [
+   "narrativeatwoye00fletgoog",
+   "J. P. Fletcher, Narrative of a two years' residence at Nineveh, one volume (number not in the catalogue record) (1850)",
+   "pd",
+   "en"
+  ],
+  [
+   "narrativeatwoye01fletgoog",
+   "J. P. Fletcher, Narrative of a two years' residence at Nineveh, one volume (number not in the catalogue record) (1850)",
+   "pd",
+   "en"
+  ],
+  [
+   "nestorianstheirr01badg",
+   "G. P. Badger, The Nestorians and their rituals, vol. 1 (1852)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyofartinch01perruoft",
+   "G. Perrot and C. Chipiez, A history of art in Chaldaea and Assyria, vol. 1 (1884)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyofartinch02perr",
+   "G. Perrot and C. Chipiez, A history of art in Chaldaea and Assyria, vol. 2 (1884)",
+   "pd",
+   "en"
+  ],
+  [
+   "passingempiresb00mcclgoog",
+   "G. Maspero, The passing of the empires, 850-330 BC (1900)",
+   "pd",
+   "en"
+  ],
+  [
+   "lesinscriptionsd00thuruoft",
+   "F. Thureau-Dangin, Les inscriptions de Sumer et d'Akkad (1905)",
+   "pd",
+   "fr"
+  ],
+  [
+   "diesumerischenun00thuruoft",
+   "F. Thureau-Dangin, Die sumerischen und akkadischen Königsinschriften (1907)",
+   "pd",
+   "de"
+  ],
+  [
+   "rituelsaccadiens00thuruoft",
+   "F. Thureau-Dangin, Rituels accadiens (1921)",
+   "pd",
+   "fr"
+  ],
+  [
+   "cataloguedescyli02mus",
+   "L. Delaporte, Catalogue des cylindres orientaux du Louvre, vol. 2 (1920)",
+   "pd",
+   "fr"
+  ],
+  [
+   "zumbronzetorvonb00unge",
+   "E. Unger, Zum Bronzetor von Balawat (1913)",
+   "pd",
+   "de"
+  ],
+  [
+   "reliefsteleadadn00ungeuoft",
+   "E. Unger, Reliefstele Adadniraris III aus Saba'a und Semiramis (1916)",
+   "pd",
+   "de"
+  ],
+  [
+   "dasstadtbildvona0027unge",
+   "E. Unger, Das Stadtbild von Assur (1929)",
+   "pd",
+   "de"
+  ],
+  [
+   "babylonisches-schrifttum",
+   "E. Unger, Babylonisches Schrifttum (1921)",
+   "pd",
+   "de"
+  ],
+  [
+   "inscriptionsmand00pognuoft",
+   "H. Pognon, Inscriptions mandaïtes des coupes de Khouabir (1898)",
+   "pd",
+   "fr"
+  ],
+  [
+   "linscriptiondeb00senngoog",
+   "H. Pognon, L'inscription de Bavian (1879)",
+   "pd",
+   "fr"
+  ],
+  [
+   "tablettessumri00genouoft",
+   "H. de Genouillac, Tablettes sumériennes archaïques (1909)",
+   "pd",
+   "fr"
+  ],
+  [
+   "babylonianepicof00languoft",
+   "S. Langdon, The Babylonian epic of creation (1923)",
+   "pd",
+   "en"
+  ],
+  [
+   "sumerianepicpar00langgoog",
+   "S. Langdon, Sumerian epic of paradise, the flood and the fall of man (1915)",
+   "pd",
+   "en"
+  ],
+  [
+   "cu31924026807028",
+   "S. Langdon, Sumerian and Babylonian psalms (1909)",
+   "pd",
+   "en"
+  ],
+  [
+   "cu31924029165914",
+   "S. Langdon, Tammuz and Ishtar (1914)",
+   "pd",
+   "en"
+  ],
+  [
+   "TheCuneiformInscriptionsOfWesternAsiaVolume1Part1Of12_201301",
+   "H. C. Rawlinson, The cuneiform inscriptions of Western Asia, vol. 1 (1861)",
+   "pd",
+   "akk"
+  ],
+  [
+   "rawlinson-wai-4",
+   "H. C. Rawlinson, The cuneiform inscriptions of Western Asia, vol. 4 (1875)",
+   "pd",
+   "akk"
+  ],
+  [
+   "alphabetischesve00stra",
+   "J. N. Strassmaier, Alphabetisches Verzeichniss der assyrischen und akkadischen Wörter (1886)",
+   "pd",
+   "de"
+  ],
+  [
+   "keilinschriftlic1v2schr",
+   "E. Schrader (ed.), Keilinschriftliche Bibliothek, vols. 1-2 (1889-90)",
+   "pd",
+   "de"
+  ],
+  [
+   "ha1keilinschriftl03schr",
+   "E. Schrader (ed.), Keilinschriftliche Bibliothek, vol. 3",
+   "pd",
+   "de"
+  ],
+  [
+   "keilinschriftlic3v5schr",
+   "E. Schrader (ed.), Keilinschriftliche Bibliothek, vols. 3-5",
+   "pd",
+   "de"
+  ],
+  [
+   "te1keilinschriftlic06schr",
+   "E. Schrader (ed.), Keilinschriftliche Bibliothek, vol. 6",
+   "pd",
+   "de"
+  ],
+  [
+   "cuneiforminscrip01schruoft",
+   "E. Schrader, The cuneiform inscriptions and the Old Testament, vol. 1 (1885)",
+   "pd",
+   "en"
+  ],
+  [
+   "cuneiforminscrip02schruoft",
+   "E. Schrader, The cuneiform inscriptions and the Old Testament, vol. 2 (1885)",
+   "pd",
+   "en"
+  ],
+  [
+   "diekeilinschrift03schr",
+   "E. Schrader, Die Keilinschriften und das Alte Testament, 3rd ed. (1902)",
+   "pd",
+   "de"
+  ],
+  [
+   "babylonianmagics00kinguoft",
+   "L. W. King, Babylonian magic and sorcery (1896)",
+   "pd",
+   "en"
+  ],
+  [
+   "the-seven-tablets-of-creation.-vol.-1",
+   "L. W. King, The seven tablets of creation, vol. 1 (1902)",
+   "pd",
+   "en"
+  ],
+  [
+   "the-seven-tablets-of-creation.-vol.-2",
+   "L. W. King, The seven tablets of creation, vol. 2 (1902)",
+   "pd",
+   "akk"
+  ],
+  [
+   "cu31924026972400",
+   "C. Bezold, Catalogue of the cuneiform tablets in the Kouyunjik collection of the British Museum (1889)",
+   "pd",
+   "en"
+  ],
+  [
+   "babylonianbounda00brituoft",
+   "L. W. King, Babylonian boundary-stones and memorial tablets in the British Museum (1912)",
+   "pd",
+   "en"
+  ],
+  [
+   "firststepsinassy00kinguoft",
+   "L. W. King, First steps in Assyrian (1898)",
+   "pd",
+   "en"
+  ],
+  [
+   "inthelightoflege00pincuoft",
+   "T. G. Pinches, The Old Testament in the light of the historical records of Assyria and Babylonia (1908)",
+   "pd",
+   "en"
+  ],
+  [
+   "TheReligionOfBabyloniaAndAssyria",
+   "T. G. Pinches, The religion of Babylonia and Assyria (1906)",
+   "pd",
+   "en"
+  ],
+  [
+   "codeofhammurabik00harpuoft",
+   "R. F. Harper, The Code of Hammurabi, king of Babylon (1904)",
+   "pd",
+   "en"
+  ],
+  [
+   "cu31924083983944",
+   "R. F. Harper, Assyrian and Babylonian literature: selected translations (1901)",
+   "pd",
+   "en"
+  ],
+  [
+   "assyrianbabyloni01harp",
+   "R. F. Harper, Assyrian and Babylonian letters of the Kouyunjik collection, part a (1892)",
+   "pd",
+   "akk"
+  ],
+  [
+   "assyrianbabyloni03harp",
+   "R. F. Harper, Assyrian and Babylonian letters, part b (1892)",
+   "pd",
+   "akk"
+  ],
+  [
+   "assyrianbabyloni00harprich",
+   "R. F. Harper, Assyrian and Babylonian letters, part c (1902)",
+   "pd",
+   "akk"
+  ],
+  [
+   "babylonianassyri00johnuoft",
+   "C. H. W. Johns, Babylonian and Assyrian laws, contracts and letters (1904)",
+   "pd",
+   "en"
+  ],
+  [
+   "assyriandeedsdoc02john",
+   "C. H. W. Johns, Assyrian deeds and documents, vol. 2 (1898)",
+   "pd",
+   "akk"
+  ],
+  [
+   "assyriandeedsdoc03john",
+   "C. H. W. Johns, Assyrian deeds and documents, vol. 3 (1898)",
+   "pd",
+   "akk"
+  ],
+  [
+   "assyriandoomsday00johnuoft",
+   "C. H. W. Johns, An Assyrian doomsday book (1901)",
+   "pd",
+   "en"
+  ],
+  [
+   "oldestcodeoflaws00hammiala",
+   "C. H. W. Johns, The oldest code of laws in the world (1903)",
+   "pd",
+   "en"
+  ],
+  [
+   "oldtestamentinli1jere",
+   "A. Jeremias, The Old Testament in the light of the ancient East, vol. 1 (1911)",
+   "pd",
+   "en"
+  ],
+  [
+   "oldtestamentinli2jere",
+   "A. Jeremias, The Old Testament in the light of the ancient East, vol. 2 (1911)",
+   "pd",
+   "en"
+  ],
+  [
+   "anoldbabylonianv00jastuoft",
+   "M. Jastrow and A. T. Clay, An Old Babylonian version of the Gilgamesh epic (1920)",
+   "pd",
+   "en"
+  ],
+  [
+   "babylonianassyri00wilsuoft",
+   "E. Wilson (ed.), Babylonian and Assyrian literature (1901)",
+   "pd",
+   "en"
+  ],
+  [
+   "babylonianstoryo00brituoft",
+   "British Museum, The Babylonian story of the Deluge and the Epic of Gilgamish (1920)",
+   "pd",
+   "en"
+  ],
+  [
+   "ashurversionofse00luck",
+   "D. D. Luckenbill, The Ashur version of the seven tablets of creation (1921)",
+   "pd",
+   "en"
+  ],
+  [
+   "diekosmologieder00jensuoft",
+   "P. Jensen, Die Kosmologie der Babylonier (1890)",
+   "pd",
+   "de"
+  ],
+  [
+   "dasgilgameschepo01jensuoft",
+   "P. Jensen, Das Gilgamesch-Epos in der Weltliteratur, vol. 1 (1906)",
+   "pd",
+   "de"
+  ],
+  [
+   "assyriangrammarw00deliuoft",
+   "F. Delitzsch, Assyrian grammar (1889)",
+   "pd",
+   "en"
+  ],
+  [
+   "sumerischesgloss00deliuoft",
+   "F. Delitzsch, Sumerisches Glossar (1914)",
+   "pd",
+   "de"
+  ],
+  [
+   "babelbible1903deli",
+   "F. Delitzsch, Babel and Bible (1903)",
+   "pd",
+   "en"
+  ],
+  [
+   "assyrischelesest00deli",
+   "F. Delitzsch, Assyrische Lesestücke (1900)",
+   "pd",
+   "de"
+  ],
+  [
+   "religionofbabylo00jastuoft",
+   "M. Jastrow, The religion of Babylonia and Assyria (1898)",
+   "pd",
+   "en"
+  ],
+  [
+   "aspectsofreligio00jast",
+   "M. Jastrow, Aspects of religious belief and practice in Babylonia and Assyria (1911)",
+   "pd",
+   "en"
+  ],
+  [
+   "civilizationofba00jastuoft",
+   "M. Jastrow, The civilization of Babylonia and Assyria (1915)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyofbabylon01rogeuoft",
+   "R. W. Rogers, A history of Babylonia and Assyria, vol. 1 (1901)",
+   "pd",
+   "en"
+  ],
+  [
+   "AHistoryOfVabyloniaAndAssyriaVolIi",
+   "R. W. Rogers, A history of Babylonia and Assyria, vol. 2 (1900)",
+   "pd",
+   "en"
+  ],
+  [
+   "cuneiformparalle00rogerich",
+   "R. W. Rogers, Cuneiform parallels to the Old Testament (1912)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.532619",
+   "D. D. Luckenbill, Ancient records of Assyria and Babylonia, vol. 1 (1926)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.532630",
+   "D. D. Luckenbill, Ancient records of Assyria and Babylonia, vol. 2 (1927)",
+   "pd",
+   "en"
+  ],
+  [
+   "personalnamesfro01clayuoft",
+   "A. T. Clay, Personal names from cuneiform inscriptions of the Cassite period (1912)",
+   "pd",
+   "en"
+  ],
+  [
+   "empireofamorites00clayuoft",
+   "A. T. Clay, The empire of the Amorites (1919)",
+   "pd",
+   "en"
+  ],
+  [
+   "hebrewdelugestor00clayuoft",
+   "A. T. Clay, A Hebrew deluge story in cuneiform (1922)",
+   "pd",
+   "en"
+  ],
+  [
+   "serababylonianex01univuoft",
+   "The Babylonian Expedition of the University of Pennsylvania, Series A, vol. ser. A, vol. 1 (1893)",
+   "pd",
+   "akk"
+  ],
+  [
+   "babylonianexpedi03univuoft",
+   "The Babylonian Expedition of the University of Pennsylvania, Series D, vol. 3 (1904)",
+   "pd",
+   "en"
+  ],
+  [
+   "babylonianexpedi04univuoft",
+   "The Babylonian Expedition of the University of Pennsylvania, Series D, vol. 4 (1904)",
+   "pd",
+   "en"
+  ],
+  [
+   "serababylonianex09univuoft",
+   "The Babylonian Expedition of the University of Pennsylvania, Series A, vol. ser. A, vol. 9",
+   "pd",
+   "akk"
+  ],
+  [
+   "serababylonianex15univuoft",
+   "The Babylonian Expedition of the University of Pennsylvania, Series A, vol. ser. A, vol. 15",
+   "pd",
+   "akk"
+  ],
+  [
+   "babylonianexpedi20univuoft",
+   "The Babylonian Expedition of the University of Pennsylvania, Series A, vol. 20",
+   "pd",
+   "akk"
+  ],
+  [
+   "serababylonianex31univuoft",
+   "The Babylonian Expedition of the University of Pennsylvania, Series A, vol. ser. A, vol. 31",
+   "pd",
+   "akk"
+  ],
+  [
+   "sap1babylonianex17univuoft",
+   "The Babylonian Expedition of the University of Pennsylvania, Series A, vol. ser. A, vol. 17, pt.1",
+   "pd",
+   "akk"
+  ],
+  [
+   "cu31924026432488",
+   "The Babylonian Expedition of the University of Pennsylvania, Series A, one volume (number not in the catalogue record) (1893)",
+   "pd",
+   "en"
+  ],
+  [
+   "miscellaneousbab00bartuoft",
+   "G. A. Barton, Miscellaneous Babylonian inscriptions (1918)",
+   "pd",
+   "sux"
+  ],
+  [
+   "archaeologybible00bartuoft",
+   "G. A. Barton, Archaeology and the Bible (1916)",
+   "pd",
+   "en"
+  ],
+  [
+   "historybabyloni00winc",
+   "H. Winckler, The history of Babylonia and Assyria (1907)",
+   "pd",
+   "en"
+  ],
+  [
+   "diekeilschriftt00wincgoog",
+   "H. Winckler, Die Keilschrifttexte Sargons (1889)",
+   "pd",
+   "de"
+  ],
+  [
+   "keilinschriftlic00wincuoft",
+   "H. Winckler, Keilinschriftliches Textbuch zum Alten Testament (1909)",
+   "pd",
+   "akk"
+  ],
+  [
+   "diegesetzehamm1904hamm",
+   "H. Winckler, Die Gesetze Hammurabis (1904)",
+   "pd",
+   "de"
+  ],
+  [
+   "diekeilinschrift00weis",
+   "F. H. Weissbach, Die Keilinschriften der Achämeniden (1911)",
+   "pd",
+   "de"
+  ],
+  [
+   "assurbanipalundd00streuoft",
+   "M. Streck, Assurbanipal und die letzten assyrischen Könige, part a (1916)",
+   "pd",
+   "de"
+  ],
+  [
+   "assurbanipalundd01streuoft",
+   "M. Streck, Assurbanipal und die letzten assyrischen Könige, part b (1916)",
+   "pd",
+   "de"
+  ],
+  [
+   "diealtelandscha00stregoog",
+   "M. Streck, Die alte Landschaft Babylonien nach den arabischen Geographen (1900)",
+   "pd",
+   "de"
+  ],
+  [
+   "dasgilgameschepo00ungn",
+   "A. Ungnad and H. Gressmann, Das Gilgamesch-Epos (1911)",
+   "pd",
+   "de"
+  ],
+  [
+   "diereligionderba00ungnuoft",
+   "A. Ungnad, Die Religion der Babylonier und Assyrer (1921)",
+   "pd",
+   "de"
+  ],
+  [
+   "selectedbabyloni00ungnuoft",
+   "A. Ungnad, Selected Babylonian business and legal documents of the Hammurabi period (1907)",
+   "pd",
+   "en"
+  ],
+  [
+   "assyrischerechts00kohluoft",
+   "J. Kohler and A. Ungnad, Assyrische Rechtsurkunden (1913)",
+   "pd",
+   "de"
+  ],
+  [
+   "b24876392",
+   "F. Lenormant, Chaldean magic (1877)",
+   "pd",
+   "en"
+  ],
+  [
+   "lesyzidizpis00mnuoft",
+   "J. Ménant, Les Yézidiz (1892)",
+   "pd",
+   "fr"
+  ],
+  [
+   "documentsjuridiq00oppe",
+   "J. Oppert and J. Ménant, Documents juridiques de l'Assyrie et de la Chaldée (1877)",
+   "pd",
+   "fr"
+  ],
+  [
+   "biblemonumentspr00bosc",
+   "W. St C. Boscawen, The Bible and the monuments (1895)",
+   "pd",
+   "en"
+  ],
+  [
+   "fromunderdustofa00boscuoft",
+   "W. St C. Boscawen, From under the dust of ages (1886)",
+   "pd",
+   "en"
+  ],
+  [
+   "materialsforsume00prinuoft",
+   "J. D. Prince, Materials for a Sumerian lexicon (1908)",
+   "pd",
+   "sux"
+  ],
+  [
+   "sumeriantabletsf00bedauoft",
+   "C. L. Bedale, Sumerian tablets from Umma (1915)",
+   "pd",
+   "sux"
+  ],
+  [
+   "concisedictionar01muss",
+   "W. Muss-Arnolt, A concise dictionary of the Assyrian language, vol. 1 (1905)",
+   "pd",
+   "akk"
+  ],
+  [
+   "concisedictionar02muss",
+   "W. Muss-Arnolt, A concise dictionary of the Assyrian language, vol. 2 (1905)",
+   "pd",
+   "akk"
+  ],
+  [
+   "keilschrifttexte-aus-assur-religiosen-inhalts-erster-band-autographien",
+   "E. Ebeling, Keilschrifttexte aus Assur religiösen Inhalts, vol. 1 (1919)",
+   "pd",
+   "akk"
+  ],
+  [
+   "gtu_32400005669209_1",
+   "H. Gressmann and E. Ebeling (eds.), Altorientalische Texte zum Alten Testament (1926)",
+   "pd",
+   "de"
+  ],
+  [
+   "geschichtedesalt00ebeluoft",
+   "E. Ebeling, Geschichte des alten Morgenlandes (1929)",
+   "pd",
+   "de"
+  ],
+  [
+   "earlydynastiesof00gadduoft",
+   "C. J. Gadd, The early dynasties of Sumer and Akkad (1921)",
+   "pd",
+   "en"
+  ],
+  [
+   "ur-excavation-texts-i.-royal-inscriptions.-plates",
+   "C. J. Gadd and L. Legrain, Ur excavation texts I: Royal inscriptions (1928)",
+   "pd",
+   "akk"
+  ],
+  [
+   "historyofesarhad00budguoft",
+   "E. A. W. Budge, The history of Esarhaddon, king of Assyria (1880)",
+   "pd",
+   "en"
+  ],
+  [
+   "fivegreatmonarch01rawluoft",
+   "G. Rawlinson, The five great monarchies of the ancient Eastern world, vol. 1 (1900)",
+   "read-only",
+   "en"
+  ],
+  [
+   "sevengreatmonarc02rawl",
+   "G. Rawlinson, The seven great monarchies, vol. 2 (1880)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyofbabylon00gooduoft",
+   "G. S. Goodspeed, A history of the Babylonians and Assyrians (1909)",
+   "pd",
+   "en"
+  ],
+  [
+   "storyofchaldeafr00rago",
+   "Z. A. Ragozin, The story of Chaldea (1886)",
+   "pd",
+   "en"
+  ],
+  [
+   "storyofparthia00rawl",
+   "G. Rawlinson, The story of Parthia (1903)",
+   "pd",
+   "en"
+  ],
+  [
+   "dli.ministry.06363",
+   "G. Rawlinson, The sixth great oriental monarchy: Parthia (1873)",
+   "pd",
+   "en"
+  ],
+  [
+   "geschichtebabylo00hommuoft",
+   "F. Hommel, Geschichte Babyloniens und Assyriens (1885)",
+   "pd",
+   "de"
+  ],
+  [
+   "ancienthebrewtra00homm",
+   "F. Hommel, The ancient Hebrew tradition as illustrated by the monuments (1897)",
+   "pd",
+   "en"
+  ],
+  [
+   "devilsevilspirit01thomuoft",
+   "R. C. Thompson, The devils and evil spirits of Babylonia, vol. 1 (1903)",
+   "pd",
+   "en"
+  ],
+  [
+   "devilsevilspirit02thomuoft",
+   "R. C. Thompson, The devils and evil spirits of Babylonia, vol. 2 (1903)",
+   "pd",
+   "en"
+  ],
+  [
+   "semiticmagicitso00thomuoft",
+   "R. C. Thompson, Semitic magic (1908)",
+   "pd",
+   "en"
+  ],
+  [
+   "b31357337",
+   "R. C. Thompson, The Assyrian herbal (1924)",
+   "pd",
+   "en"
+  ],
+  [
+   "ParthiansSassanidsAndArabs",
+   "H. S. Williams (ed.), The historians' history of the world, vol. 8: Parthians, Sassanids and Arabs (1908)",
+   "pd",
+   "en"
+  ],
+  [
+   "india.history.resource.87033",
+   "T. Nöldeke, Geschichte der Perser und Araber zur Zeit der Sasaniden, aus der Chronik des Tabari (1879)",
+   "pd",
+   "de"
+  ],
+  [
+   "lempiredessassa00chrigoog",
+   "A. Christensen, L'empire des Sassanides (1907)",
+   "pd",
+   "fr"
+  ],
+  [
+   "diedynastiederla00rothuoft",
+   "G. Rothstein, Die Dynastie der Lahmiden in al-Hira (1899)",
+   "pd",
+   "de"
+  ],
+  [
+   "houseofseleucus01bevauoft",
+   "E. R. Bevan, The house of Seleucus, vol. 1 (1902)",
+   "pd",
+   "en"
+  ],
+  [
+   "TheHouseOfSeleucusVolII",
+   "E. R. Bevan, The house of Seleucus, vol. 2 (1902)",
+   "pd",
+   "en"
+  ],
+  [
+   "babelundbibel00deli",
+   "F. Delitzsch, Babel und Bibel: ein Vortrag (1902)",
+   "pd",
+   "de"
+  ],
+  [
+   "zweitervortragb02deligoog",
+   "F. Delitzsch, Zweiter Vortrag über Babel und Bibel (1903)",
+   "pd",
+   "de"
+  ],
+  [
+   "babelundbibelein00deliuoft",
+   "F. Delitzsch, Babel und Bibel: ein Rückblick und Ausblick (1904)",
+   "pd",
+   "de"
+  ],
+  [
+   "bibelundbabelein00knuoft",
+   "E. König, Bibel und Babel (1902)",
+   "pd",
+   "de"
+  ],
+  [
+   "babylonischassyri00bezo",
+   "C. Bezold, Die babylonisch-assyrischen Keilinschriften und ihre Bedeutung für das Alte Testament (1904)",
+   "pd",
+   "de"
+  ],
+  [
+   "highercriticism00saycuoft",
+   "A. H. Sayce, The 'higher criticism' and the verdict of the monuments (1894)",
+   "pd",
+   "en"
+  ],
+  [
+   "babylonianinflue00palm",
+   "A. S. Palmer, Babylonian influence on the Bible and popular beliefs (1897)",
+   "pd",
+   "en"
+  ],
+  [
+   "journeysinpersia01birduoft",
+   "I. L. Bird, Journeys in Persia and Kurdistan, vol. 1 (1891)",
+   "pd",
+   "en"
+  ],
+  [
+   "drgrantmountainn00laurrich",
+   "T. Laurie, Dr. Grant and the mountain Nestorians (1853)",
+   "pd",
+   "en"
+  ],
+  [
+   "cu31924028549925",
+   "W. A. Wigram and E. T. A. Wigram, The cradle of mankind: life in eastern Kurdistan (1914)",
+   "pd",
+   "en"
+  ],
+  [
+   "adictionarydial00maclgoog",
+   "A. J. Maclean, A dictionary of the dialects of vernacular Syriac (1901)",
+   "pd",
+   "en"
+  ],
+  [
+   "grammarofdialect00macl",
+   "A. J. Maclean, Grammar of the dialects of vernacular Syriac (1895)",
+   "pd",
+   "en"
+  ],
+  [
+   "eastsyriandailyo00macluoft",
+   "A. J. Maclean, East Syrian daily offices (1894)",
+   "pd",
+   "en"
+  ],
+  [
+   "bookofgovernorsh01thomuoft",
+   "E. A. W. Budge (ed.), The Book of Governors of Thomas of Marga, vol. 1 (1893)",
+   "pd",
+   "syr"
+  ],
+  [
+   "bookofgovernors02thomuoft",
+   "E. A. W. Budge (ed.), The Book of Governors of Thomas of Marga, vol. 2 (1893)",
+   "pd",
+   "en"
+  ],
+  [
+   "lechristianisme00labogoog",
+   "J. Labourt, Le christianisme dans l'empire perse sous la dynastie sassanide (1904)",
+   "pd",
+   "fr"
+  ],
+  [
+   "detimotheoinesto00labo",
+   "J. Labourt, De Timotheo I, Nestorianorum patriarcha (1904)",
+   "pd",
+   "la"
+  ],
+  [
+   "DasBuchDerSynhados",
+   "O. Braun, Das Buch der Synhados (Synodicon orientale) (1900)",
+   "pd",
+   "de"
+  ],
+  [
+   "auszgeaussyris00hoff",
+   "G. Hoffmann, Auszüge aus syrischen Akten persischer Märtyrer (1880)",
+   "pd",
+   "de"
+  ],
+  [
+   "histoiredemarja00chab",
+   "J.-B. Chabot, Histoire de Mar Jabalaha III et du moine Rabban Çauma (1895)",
+   "pd",
+   "fr"
+  ],
+  [
+   "historiesofrabba01budg",
+   "E. A. W. Budge, The histories of Rabban Hormizd the Persian and Rabban Bar-Idta (1902)",
+   "pd",
+   "en"
+  ],
+  [
+   "histoiredumoiner00kald",
+   "J. Chabot (tr.), Histoire du moine Rabban Youssef Bousnaya (1900)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lexiconsyriacum01hassuoft",
+   "Hassan bar Bahlul, Lexicon syriacum, vol. 1 (1901)",
+   "pd",
+   "syr"
+  ],
+  [
+   "lexiconsyriacum02hassuoft",
+   "Hassan bar Bahlul, Lexicon syriacum, vol. 2 (1901)",
+   "pd",
+   "syr"
+  ],
+  [
+   "lexiconsyriacum03hassuoft",
+   "Hassan bar Bahlul, Lexicon syriacum, vol. 3 (1901)",
+   "pd",
+   "syr"
+  ],
+  [
+   "lalittraturesy00duva",
+   "R. Duval, La littérature syriaque (1900)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lelivredelachast00ishduoft",
+   "J.-B. Chabot (ed.), Le livre de la chasteté of Ishodenah of Basra (1896)",
+   "pd",
+   "fr"
+  ],
+  [
+   "liberscholiorumt00theo",
+   "Theodore bar Konai, Liber scholiorum (1910)",
+   "pd",
+   "syr"
+  ],
+  [
+   "bookofreligionem00aliiuoft",
+   "Ali ibn Rabban al-Tabari, The book of religion and empire, tr. A. Mingana (1922)",
+   "pd",
+   "en"
+  ],
+  [
+   "nestorians00grangoog",
+   "A. Grant, The Nestorians, or the lost tribes (1841)",
+   "pd",
+   "en"
+  ],
+  [
+   "oldestchristianp0000emha",
+   "W. C. Emhardt and G. M. Lamsa, The oldest Christian people (1926)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyoftalmud1v2rodk",
+   "M. L. Rodkinson, The history of the Talmud (1903)",
+   "pd",
+   "en"
+  ],
+  [
+   "manualofaramaicl00marguoft",
+   "M. L. Margolis, A manual of the Aramaic language of the Babylonian Talmud (1910)",
+   "pd",
+   "en"
+  ],
+  [
+   "cu31924068095417",
+   "C. Levias, A grammar of the Aramaic idiom contained in the Babylonian Talmud (1900)",
+   "pd",
+   "en"
+  ],
+  [
+   "responsaofbabylo00manniala",
+   "J. Mann, The responsa of the Babylonian Geonim as a source of Jewish history (1919)",
+   "pd",
+   "en"
+  ],
+  [
+   "babylonischegeon00pozn",
+   "S. Poznanski, Babylonische Geonim im nachgaonäischen Zeitalter (1914)",
+   "pd",
+   "de"
+  ],
+  [
+   "diejudeninbabyl00funkgoog",
+   "S. Funk, Die Juden in Babylonien 200-500, vol. 1 (1902)",
+   "pd",
+   "de"
+  ],
+  [
+   "diejudeninbabyl01funkgoog",
+   "S. Funk, Die Juden in Babylonien 200-500, vol. 2 (1908)",
+   "pd",
+   "de"
+  ],
+  [
+   "dieentstehungdes00funk",
+   "S. Funk, Die Entstehung des Talmuds (1910)",
+   "pd",
+   "de"
+  ],
+  [
+   "itineraryofrabbi01benjuoft",
+   "M. N. Adler (ed.), The itinerary of Benjamin of Tudela, part a",
+   "read-only",
+   "en"
+  ],
+  [
+   "itineraryofrabbi02benjuoft",
+   "M. N. Adler (ed.), The itinerary of Benjamin of Tudela, part b",
+   "read-only",
+   "en"
+  ],
+  [
+   "10239844bsb",
+   "A. Benisch (tr.), Travels of Rabbi Petachia of Ratisbon (1856)",
+   "pd",
+   "en"
+  ],
+  [
+   "beitrgezurgeog00berl",
+   "A. Berliner, Beiträge zur Geographie und Ethnographie Babyloniens im Talmud und Midrasch (1883)",
+   "pd",
+   "de"
+  ],
+  [
+   "selectionsfroman00tabauoft",
+   "R. Brünnow (ed.), Selections from the Annals of Tabari (1902)",
+   "pd",
+   "ar"
+  ],
+  [
+   "ilattrkhalabar00agoog",
+   "Arib ibn Sa'd, Silat Tarikh al-Tabari, ed. de Goeje (1897)",
+   "pd",
+   "ar"
+  ],
+  [
+   "ibn-abi-tahir-Tayfur-tarikh-baghdad-german",
+   "Ibn Abi Tahir Tayfur, Kitab Baghdad, ed. and tr. H. Keller (1908)",
+   "pd",
+   "de"
+  ],
+  [
+   "originsofislamic01albauoft",
+   "al-Baladhuri, Futuh al-buldan, tr. P. K. Hitti, vol. 1 (1916)",
+   "pd",
+   "en"
+  ],
+  [
+   "originsofislamic02albauoft",
+   "al-Baladhuri, Futuh al-buldan, tr. F. C. Murgotten, vol. 2 (1924)",
+   "pd",
+   "en"
+  ],
+  [
+   "travelsofibnjuba05ibnjuoft",
+   "Ibn Jubayr, Rihla, ed. W. Wright and M. J. de Goeje (1907)",
+   "pd",
+   "ar"
+  ],
+  [
+   "ldpd_5998008_002",
+   "Ibn Battuta, Voyages, ed. and tr. Defrémery and Sanguinetti, vol. 2 (1874)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lesprairiesdor01masduoft",
+   "al-Mas'udi, Les prairies d'or, ed. and tr. Barbier de Meynard, vol. 1 (1861)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lesprairiesdor02masuuoft",
+   "al-Mas'udi, Les prairies d'or, vol. 2 (1863)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lesprairiesdor03masuuoft",
+   "al-Mas'udi, Les prairies d'or, vol. 3 (1864)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lesprairiesdor04masuuoft",
+   "al-Mas'udi, Les prairies d'or, vol. 4 (1865)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lesprairiesdor05masuuoft",
+   "al-Mas'udi, Les prairies d'or, vol. 5 (1869)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lesprairiesdor06masuuoft",
+   "al-Mas'udi, Les prairies d'or, vol. 6 (1871)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lesprairiesdor07masuuoft",
+   "al-Mas'udi, Les prairies d'or, vol. 7 (1873)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lesprairiesdor08masuuoft",
+   "al-Mas'udi, Les prairies d'or, vol. 8 (1874)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lesprairiesdor09masuuoft",
+   "al-Mas'udi, Les prairies d'or, vol. 9 (1877)",
+   "pd",
+   "fr"
+  ],
+  [
+   "kitabalfihrist00ibna",
+   "Ibn al-Nadim, Kitab al-Fihrist, ed. G. Flügel (1871)",
+   "pd",
+   "ar"
+  ],
+  [
+   "lelivredesavares00jahiuoft",
+   "al-Jahiz, Kitab al-Bukhala, ed. G. van Vloten (1900)",
+   "pd",
+   "ar"
+  ],
+  [
+   "alkitbalmusammb00vlotgoog",
+   "al-Jahiz (attrib.), Kitab al-Mahasin wa-al-addad, ed. van Vloten (1898)",
+   "pd",
+   "ar"
+  ],
+  [
+   "india.history.resource.41158",
+   "Ibn Khallikan, Biographical dictionary, tr. de Slane, vol. 1 (1843)",
+   "pd",
+   "en"
+  ],
+  [
+   "india.history.resource.41157",
+   "Ibn Khallikan, Biographical dictionary, vol. 2 (1843)",
+   "pd",
+   "en"
+  ],
+  [
+   "india.history.resource.53346",
+   "Ibn Khallikan, Biographical dictionary, vol. 3 (1868)",
+   "pd",
+   "en"
+  ],
+  [
+   "india.history.resource.53344",
+   "Ibn Khallikan, Biographical dictionary, vol. 4 (1871)",
+   "pd",
+   "en"
+  ],
+  [
+   "aljuzalhadiwaali00abuauoft",
+   "Abu al-Faraj al-Isfahani, Kitab al-Aghani, vol. 21, ed. R. Brünnow (1888)",
+   "pd",
+   "ar"
+  ],
+  [
+   "tabletalkofmesop00tanu",
+   "al-Tanukhi, The table-talk of a Mesopotamian judge, tr. D. S. Margoliouth (1922)",
+   "pd",
+   "en"
+  ],
+  [
+   "alfakhrhistoir00muamuoft",
+   "Ibn al-Tiqtaqa, Al-Fakhri, tr. E. Amar (1910)",
+   "pd",
+   "fr"
+  ],
+  [
+   "alfakhrfaladbal00unkngoog",
+   "Ibn al-Tiqtaqa, Al-Fakhri, ed. W. Ahlwardt (1860)",
+   "pd",
+   "ar"
+  ],
+  [
+   "kitabalbuldan00yaquuoft",
+   "al-Ya'qubi, Kitab al-Buldan, ed. Juynboll (1861)",
+   "pd",
+   "ar"
+  ],
+  [
+   "kitabalakhbaralt00ahmauoft",
+   "al-Dinawari, Kitab al-Akhbar al-tiwal, ed. Guirgass (1888)",
+   "pd",
+   "ar"
+  ],
+  [
+   "kamilofelmubarra01mubauoft",
+   "al-Mubarrad, al-Kamil, ed. W. Wright, vol. 1 (1874)",
+   "pd",
+   "ar"
+  ],
+  [
+   "kamilofelmubarra02mubauoft",
+   "al-Mubarrad, al-Kamil, vol. 2 (1874)",
+   "pd",
+   "ar"
+  ],
+  [
+   "assembliesofalha00hari",
+   "al-Hariri of Basra, The assemblies, tr. Chenery and Steingass (1898)",
+   "pd",
+   "en"
+  ],
+  [
+   "makamatorrhetori00hariiala",
+   "al-Hariri of Basra, Makamat, tr. T. Preston (1850)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.361422",
+   "al-Mutanabbi, Diwan, with al-Wahidi's commentary (1884)",
+   "pd",
+   "ar"
+  ],
+  [
+   "10249670bsb",
+   "J. von Hammer-Purgstall (tr.), Motenebbi, der grösste arabische Dichter (1824)",
+   "pd",
+   "de"
+  ],
+  [
+   "diwandesabunuw00abunuoft",
+   "A. von Kremer (ed.), Diwan des Abu Nuwas (1855)",
+   "pd",
+   "de"
+  ],
+  [
+   "alhamasah0000abuu",
+   "al-Buhturi, al-Hamasa (1910)",
+   "pd",
+   "ar"
+  ],
+  [
+   "lesstatutsgouver00mawauoft",
+   "al-Mawardi, Les statuts gouvernementaux, tr. E. Fagnan (1915)",
+   "pd",
+   "fr"
+  ],
+  [
+   "tarkhiguzdao00hamd",
+   "Hamd Allah Mustawfi, Tarikh-i guzida, ed. E. G. Browne (1910)",
+   "pd",
+   "en"
+  ],
+  [
+   "TheGeographicalPartOFTheNuzhatAlQulub",
+   "Hamd Allah Mustawfi, The geographical part of the Nuzhat al-qulub, tr. G. Le Strange (1919)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.322662",
+   "al-Suyuti, Tarikh al-khulafa (1886)",
+   "pd",
+   "ar"
+  ],
+  [
+   "kitbalkharj00dagoog",
+   "Yahya ibn Adam, Kitab al-Kharaj, ed. Juynboll (1896)",
+   "pd",
+   "ar"
+  ],
+  [
+   "firakiiraq0001su",
+   "Süleyman Nazif, Firak-ı Irak (1918)",
+   "pd",
+   "ota"
+  ],
+  [
+   "hattsaltanatbada008800",
+   "P. Rohrbach, Hatt-ı saltanat: Bağdat demiryolu (1915)",
+   "pd",
+   "ota"
+  ],
+  [
+   "bwb_KV-749-818",
+   "S. H. Longrigg, Four centuries of modern Iraq (1925)",
+   "pd",
+   "en"
+  ],
+  [
+   "histoiredebagdad00huaruoft",
+   "C. Huart, Histoire de Bagdad dans les temps modernes (1901)",
+   "pd",
+   "fr"
+  ],
+  [
+   "landsofeasternca00lest",
+   "G. Le Strange, The lands of the eastern caliphate (1905)",
+   "pd",
+   "en"
+  ],
+  [
+   "bub_gb_rdcoAAAAYAAJ",
+   "G. Le Strange, Baghdad during the Abbasid caliphate (1900)",
+   "pd",
+   "en"
+  ],
+  [
+   "lapassiondalhosa02massuoft",
+   "L. Massignon, La passion d'al-Hosayn ibn Mansour al-Hallaj, vol. 2 (1922)",
+   "pd",
+   "fr"
+  ],
+  [
+   "kitbalawsn00usaiuoft",
+   "al-Hallaj, Kitab al-Tawasin, ed. L. Massignon (1913)",
+   "pd",
+   "ar"
+  ],
+  [
+   "essaisurlesorigi00massuoft",
+   "L. Massignon, Essai sur les origines du lexique technique de la mystique musulmane (1922)",
+   "pd",
+   "fr"
+  ],
+  [
+   "TheBagdadAirMail",
+   "R. Hill, The Baghdad air mail (1929)",
+   "pd",
+   "en"
+  ],
+  [
+   "turkeygreatpower00earlrich",
+   "E. M. Earle, Turkey, the great powers and the Bagdad Railway (1923)",
+   "pd",
+   "en"
+  ],
+  [
+   "caliphateitsrise00muiruoft",
+   "W. Muir, The caliphate, its rise, decline and fall (1898)",
+   "pd",
+   "en"
+  ],
+  [
+   "geschichtedercha01weiluoft",
+   "G. Weil, Geschichte der Chalifen, vol. 1 (1846)",
+   "pd",
+   "de"
+  ],
+  [
+   "geschichtedercha02weiluoft",
+   "G. Weil, Geschichte der Chalifen, vol. 2 (1848)",
+   "pd",
+   "de"
+  ],
+  [
+   "geschichtedercha03weiluoft",
+   "G. Weil, Geschichte der Chalifen, vol. 3 (1851)",
+   "pd",
+   "de"
+  ],
+  [
+   "india.history.resource.71129",
+   "G. Weil, Geschichte der Chalifen, vol. 4 (1860)",
+   "pd",
+   "de"
+  ],
+  [
+   "culturgeschichte00kremuoft",
+   "A. von Kremer, Culturgeschichte des Orients unter den Chalifen (1875-77)",
+   "pd",
+   "de"
+  ],
+  [
+   "orientundercalip00kremrich",
+   "A. von Kremer, The Orient under the caliphs, tr. S. Khuda Bukhsh (1920)",
+   "pd",
+   "en"
+  ],
+  [
+   "abulksimeinbagd00mezgoog",
+   "A. Mez (ed.), Abulkasim, ein bagdader Sittenbild (1902)",
+   "pd",
+   "ar"
+  ],
+  [
+   "kpbc.umk.pl.Magazyn_182_08_HD_006_208018",
+   "A. Mez, Die Renaissance des Islams (1922)",
+   "pd",
+   "de"
+  ],
+  [
+   "mohammadandynast00lane",
+   "S. Lane-Poole, The Mohammadan dynasties (1894)",
+   "pd",
+   "en"
+  ],
+  [
+   "literaryhistoryo00nichuoft",
+   "R. A. Nicholson, A literary history of the Arabs (1907)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.77417",
+   "L. Massignon (ed.), Annuaire du monde musulman (1929)",
+   "pd",
+   "fr"
+  ],
+  [
+   "sixvoyagesJohnB00Tave",
+   "J.-B. Tavernier, The six voyages (1678)",
+   "pd",
+   "en"
+  ],
+  [
+   "bub_gb_Rf_QVsjgjocC",
+   "P. della Valle, Viaggi, vol. 1 (1843)",
+   "pd",
+   "it"
+  ],
+  [
+   "travelsofpedrote09teix",
+   "P. Teixeira, Travels, tr. W. F. Sinclair (1902)",
+   "pd",
+   "en"
+  ],
+  [
+   "journeythrougha00kinngoog",
+   "J. M. Kinneir, Journey through Asia Minor, Armenia and Koordistan (1818)",
+   "pd",
+   "en"
+  ],
+  [
+   "mesopotamiaassyr00frasuoft",
+   "J. B. Fraser, Mesopotamia and Assyria from the earliest ages (1841)",
+   "pd",
+   "en"
+  ],
+  [
+   "travelstocityca00wellgoog",
+   "J. R. Wellsted, Travels to the city of the caliphs (1840)",
+   "pd",
+   "en"
+  ],
+  [
+   "throughturkisha00cowpgoog",
+   "H. S. Cowper, Through Turkish Arabia (1894)",
+   "pd",
+   "en"
+  ],
+  [
+   "vommittelmeerzu00oppegoog",
+   "M. von Oppenheim, Vom Mittelmeer zum Persischen Golf, vol. 1 (1899)",
+   "pd",
+   "de"
+  ],
+  [
+   "vommittelmeerzu01oppegoog",
+   "M. von Oppenheim, Vom Mittelmeer zum Persischen Golf, one volume (number not in the catalogue record) (1900)",
+   "pd",
+   "de"
+  ],
+  [
+   "reiseinsyrienund00sach",
+   "E. Sachau, Reise in Syrien und Mesopotamien (1883)",
+   "pd",
+   "de"
+  ],
+  [
+   "laturquiedasieg00cuingoog",
+   "V. Cuinet, La Turquie d'Asie, one volume (number not in the catalogue record) (1890)",
+   "pd",
+   "fr"
+  ],
+  [
+   "laturquiedasieg01cuingoog",
+   "V. Cuinet, La Turquie d'Asie, one volume (number not in the catalogue record) (1891)",
+   "pd",
+   "fr"
+  ],
+  [
+   "laturquiedasieg02cuingoog",
+   "V. Cuinet, La Turquie d'Asie, one volume (number not in the catalogue record) (1892)",
+   "pd",
+   "fr"
+  ],
+  [
+   "in.ernet.dli.2015.206964",
+   "J. G. Lorimer, Gazetteer of the Persian Gulf, Oman and Central Arabia, vol. 2: geographical (1908)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.206963",
+   "J. G. Lorimer, Gazetteer of the Persian Gulf, vol. 1: historical, part a (1915)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.206962",
+   "J. G. Lorimer, Gazetteer of the Persian Gulf, vol. 1: historical, part b (1915)",
+   "pd",
+   "en"
+  ],
+  [
+   "ldpd_6885554_000",
+   "J. Dieulafoy, La Perse, la Chaldée et la Susiane (1887)",
+   "pd",
+   "fr"
+  ],
+  [
+   "BSG_4GSUP51RES",
+   "H. Binder, Au Kurdistan, en Mésopotamie et en Perse (1887)",
+   "pd",
+   "fr"
+  ],
+  [
+   "sealcylindersofw00warduoft",
+   "W. H. Ward, The seal cylinders of western Asia (1910)",
+   "pd",
+   "en"
+  ],
+  [
+   "palacemosqueatuk00belluoft",
+   "G. L. Bell, Palace and mosque at Ukhaidir (1914)",
+   "pd",
+   "en"
+  ],
+  [
+   "amurathtoamurath00bell",
+   "G. L. Bell, Amurath to Amurath (1911)",
+   "pd",
+   "en"
+  ],
+  [
+   "reviewofciviladm00iraqrich",
+   "G. L. Bell, Review of the civil administration of Mesopotamia (1920)",
+   "pd",
+   "en"
+  ],
+  [
+   "highlandregiment00blamuoft",
+   "H. J. Blampied, With a Highland regiment in Mesopotamia, 1916-1917 (1918)",
+   "pd",
+   "en"
+  ],
+  [
+   "ABriefOutlineOfTheCampaignInMesopotamia19141918",
+   "R. Evans, A brief outline of the campaign in Mesopotamia, 1914-1918 (1926)",
+   "pd",
+   "en"
+  ],
+  [
+   "tomesopotamiakur00soanuoft",
+   "E. B. Soane, To Mesopotamia and Kurdistan in disguise (1912)",
+   "pd",
+   "en"
+  ],
+  [
+   "cataloguegreekco00brit",
+   "G. F. Hill, Catalogue of the Greek coins of Arabia, Mesopotamia and Persia in the British Museum (1922)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.227118",
+   "F. J. Moberly, The campaign in Mesopotamia 1914-1918, vol. 1 (1923)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "campaigninmesopo02mobe",
+   "F. J. Moberly, The campaign in Mesopotamia 1914-1918, vol. 2 (1924)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.210668",
+   "F. J. Moberly, The campaign in Mesopotamia 1914-1918, vol. 3 (1925)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.210669",
+   "F. J. Moberly, The campaign in Mesopotamia 1914-1918, vol. 4 (1927)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "fromgulftoararat00hubbrich",
+   "G. E. Hubbard, From the Gulf to Ararat (1916)",
+   "pd",
+   "en"
+  ],
+  [
+   "longroadtobaghda00canduoft",
+   "E. Candler, The long road to Baghdad, vol. 1 (1919)",
+   "pd",
+   "en"
+  ],
+  [
+   "longroadtobaghda02cand",
+   "E. Candler, The long road to Baghdad, vol. 2 (1919)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.208331",
+   "A. T. Wilson, The Persian Gulf (1928)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.77288",
+   "A. T. Wilson, Loyalties: Mesopotamia 1914-1917 (1930)",
+   "pd",
+   "en"
+  ],
+  [
+   "insurrection-mesopotamia",
+   "A. Haldane, The insurrection in Mesopotamia, 1920 (1922)",
+   "pd",
+   "en"
+  ],
+  [
+   "tradeofiraqinanc00ghanrich",
+   "Y. R. Ghanima, The trade of Iraq in ancient and modern times (1922)",
+   "pd",
+   "en"
+  ],
+  [
+   "32882019285959-asurveyofthefau",
+   "A survey of the fauna of Iraq (1923)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.172807",
+   "V. H. W. Dowson, Dates and date cultivation of Iraq, part 1 (1921)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "report-admin-iraq-1920-27",
+   "Report on the administration of Iraq, 1920-1927 (1928)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "bub_gb_y9bfAAAAMAAJ",
+   "B. Meissner, Neuarabische Geschichten aus dem Iraq (1903)",
+   "pd",
+   "de"
+  ],
+  [
+   "beitrgezurkunde00weisgoog",
+   "F. H. Weissbach, Beiträge zur Kunde des Irak-Arabischen (1908)",
+   "pd",
+   "de"
+  ],
+  [
+   "daswohnhausinbag01reut",
+   "O. Reuther, Das Wohnhaus in Bagdad und anderen Städten des Irak (1910)",
+   "pd",
+   "de"
+  ],
+  [
+   "handbkmesopotamiavol2",
+   "Admiralty, A handbook of Mesopotamia, vol. 2 (1917)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "incloudsabovebag00tennrich",
+   "J. E. Tennant, In the clouds above Baghdad (1920)",
+   "pd",
+   "en"
+  ],
+  [
+   "fromgallipolitob00ewinuoft",
+   "W. Ewing, From Gallipoli to Baghdad (1917)",
+   "pd",
+   "en"
+  ],
+  [
+   "beyondbaghdad00thomuoft",
+   "E. J. Thompson, The Leicestershires beyond Baghdad (1919)",
+   "pd",
+   "en"
+  ],
+  [
+   "arab-tribes-of-the-baghdad-wilayat",
+   "Tables and family trees of the Arab tribes of the Baghdad wilayat (1918)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "memoirofrevhenry00tyle",
+   "W. S. Tyler, Memoir of Rev. Henry Lobdell, missionary at Mosul (1859)",
+   "pd",
+   "en"
+  ],
+  [
+   "grammairedelalan00rhet",
+   "J. Rhétoré, Grammaire de la langue soureth ou chaldéen vulgaire (1912)",
+   "pd",
+   "fr"
+  ],
+  [
+   "skizzedesfellich00sachuoft",
+   "E. Sachau, Skizze des Fellichi-Dialekts von Mosul (1895)",
+   "pd",
+   "de"
+  ],
+  [
+   "travelsinassyria00buck",
+   "J. S. Buckingham, Travels in Assyria, Media and Persia (1829)",
+   "pd",
+   "en"
+  ],
+  [
+   "APersonalNarrativeOfTheEuphratesExpeditionVol1",
+   "W. F. Ainsworth, A personal narrative of the Euphrates expedition, vol. 1 (1888)",
+   "pd",
+   "en"
+  ],
+  [
+   "personalnarrativ02ainsuoft",
+   "W. F. Ainsworth, A personal narrative of the Euphrates expedition, vol. 2 (1888)",
+   "pd",
+   "en"
+  ],
+  [
+   "bedouintribesofe00blunrich",
+   "A. Blunt, Bedouin tribes of the Euphrates (1879)",
+   "pd",
+   "en"
+  ],
+  [
+   "twoyearsinkurdis00hayw",
+   "W. R. Hay, Two years in Kurdistan (1921)",
+   "pd",
+   "en"
+  ],
+  [
+   "vocabulariesengl00grearich",
+   "Admiralty, Vocabularies: English, Arabic, Persian, Turkish, Armenian, Kurdish (1920)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "dictionnairekur00justgoog",
+   "A. Jaba and F. Justi, Dictionnaire kurde-français (1879)",
+   "pd",
+   "fr"
+  ],
+  [
+   "kurdischegramma00justgoog",
+   "F. Justi, Kurdische Grammatik (1880)",
+   "pd",
+   "de"
+  ],
+  [
+   "rosettaproject_kmr_multiple-1",
+   "E. B. Soane, Grammar of the Kurmanji or Kurdish language (1913)",
+   "pd",
+   "en"
+  ],
+  [
+   "notesonkurdishdi0000soan",
+   "E. B. Soane, Notes on Kurdish dialects (1912)",
+   "pd",
+   "en"
+  ],
+  [
+   "kurdischetexte00coqgoog",
+   "A. von Le Coq, Kurdische Texte (1903)",
+   "pd",
+   "de"
+  ],
+  [
+   "dasjohannesbuchd01lidzuoft",
+   "M. Lidzbarski, Das Johannesbuch der Mandäer, vol. 1 (1905)",
+   "pd",
+   "de"
+  ],
+  [
+   "dasjohannesbuchd02lidzuoft",
+   "M. Lidzbarski, Das Johannesbuch der Mandäer, vol. 2 (1915)",
+   "pd",
+   "de"
+  ],
+  [
+   "mandaschelitur00lidzuoft",
+   "M. Lidzbarski, Mandäische Liturgien (1920)",
+   "pd",
+   "de"
+  ],
+  [
+   "ginzderschatzode0000unse",
+   "M. Lidzbarski, Ginza, der Schatz, oder das grosse Buch der Mandäer (1925)",
+   "pd",
+   "de"
+  ],
+  [
+   "gnosticjohnbapti00mead",
+   "G. R. S. Mead, The Gnostic John the Baptizer (1924)",
+   "pd",
+   "en"
+  ],
+  [
+   "bub_gb_HpZwlQ3FTLAC",
+   "M. Lidzbarski, Die neu-aramäischen Handschriften der Königlichen Bibliothek zu Berlin (1896)",
+   "pd",
+   "de"
+  ],
+  [
+   "in.ernet.dli.2015.323655",
+   "Kitab fi al-Najaf al-ashraf (1925)",
+   "pd",
+   "ar"
+  ],
+  [
+   "iraq-administration-1920-1922",
+   "Report on Iraq administration, October 1920-March 1922",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "iraq-administration-1922-1923",
+   "Report on Iraq administration, April 1922-March 1923",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "iraq-administration-1923-1924",
+   "Report on Iraq administration, April 1923-December 1924",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "iraq-administration-1925",
+   "Report on Iraq administration, 1925",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "iraq-administration-1926",
+   "Report on Iraq administration, 1926",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "report-admin-iraq-1928",
+   "Report on the administration of Iraq for 1928 (1929)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "report-admin-iraq-1930",
+   "Report on the administration of Iraq for 1930 (1931)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "report-admin-iraq-1932",
+   "Special report on the progress of Iraq, 1920-1931 / report for 1932 (1933)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "militaryreportiraqarea6",
+   "General Staff, Military report on Iraq, area 6: Lower Euphrates (1923)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "treaty-united-kingdom-and-iraq",
+   "Treaty between the United Kingdom and Iraq (1927)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "nglo-iraq-treaty-of-alliance",
+   "The Kurds' position and the Anglo-Iraq treaty of alliance, 1926 (National Archives file)",
+   "read-only",
+   "en"
+  ],
+  [
+   "anglo-iraq-treaty",
+   "Anglo-Iraq treaty negotiations, 1932 (National Archives file)",
+   "read-only",
+   "en"
+  ],
+  [
+   "personalities-in-iraq",
+   "Report on leading personalities in Iraq, 1940-1958 (National Archives file)",
+   "read-only",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.70325",
+   "Lady Bell (ed.), The letters of Gertrude Bell, vol. 1 (1927)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.210996",
+   "Lady Bell (ed.), The letters of Gertrude Bell, vol. 2 (1927)",
+   "pd",
+   "en"
+  ],
+  [
+   "travelsinkoordis01frasuoft",
+   "J. B. Fraser, Travels in Koordistan, Mesopotamia, etc., vol. 1 (1840)",
+   "pd",
+   "en"
+  ],
+  [
+   "travelsinkoordi02frasuoft",
+   "J. B. Fraser, Travels in Koordistan, Mesopotamia, etc., vol. 2 (1840)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.83070",
+   "The Arab of Mesopotamia (Basra, 1915)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.55027",
+   "P. W. Ireland, Iraq: a study in political development (1937)",
+   "read-only",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.55028",
+   "H. A. Foster, The making of modern Iraq (1935)",
+   "read-only",
+   "en"
+  ],
+  [
+   "dli.ernet.527248",
+   "G. Buchanan, The tragedy of Mesopotamia (1938)",
+   "read-only",
+   "en"
+  ],
+  [
+   "restorationanci00willgoog",
+   "W. Willcocks, The restoration of the ancient irrigation works on the Tigris (1903)",
+   "pd",
+   "en"
+  ],
+  [
+   "peace-handbooks-v11-turkey-in-asia2",
+   "Foreign Office, Peace handbooks vol. 11: Turkey in Asia, part 2 (1920)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "BaghdadSketches",
+   "F. Stark, Baghdad sketches (1937)",
+   "read-only",
+   "en"
+  ],
+  [
+   "transferofassyri00unit",
+   "US Office of Strategic Services, The transfer of the Assyrians of Iraq (1944)",
+   "us-gov",
+   "en"
+  ],
+  [
+   "iraq-social-matters",
+   "US Department of State, Iraq social matters: Assyrians, Kurds, Zionism (1943)",
+   "us-gov",
+   "en"
+  ],
+  [
+   "assyrianpersonal00talluoft",
+   "K. Tallqvist, Assyrian personal names (1914)",
+   "pd",
+   "en"
+  ],
+  [
+   "narrativeofresi01rich",
+   "C. J. Rich, Narrative of a residence in Koordistan and on the site of ancient Nineveh, vol. 1 (1836)",
+   "pd",
+   "en"
+  ],
+  [
+   "narrativeofresi02rich",
+   "C. J. Rich, Narrative of a residence in Koordistan, vol. 2 (1836)",
+   "pd",
+   "en"
+  ],
+  [
+   "b30455121_0001",
+   "F. R. Chesney, The expedition for the survey of the rivers Euphrates and Tigris, vol. 1 (1850)",
+   "pd",
+   "en"
+  ],
+  [
+   "b30455121_0002",
+   "F. R. Chesney, The expedition for the survey of the rivers Euphrates and Tigris, vol. 2 (1850)",
+   "pd",
+   "en"
+  ],
+  [
+   "journeysinpersia02birduoft",
+   "I. L. Bird, Journeys in Persia and Kurdistan, vol. 2 (1891)",
+   "pd",
+   "en"
+  ],
+  [
+   "nestorianstheirr02badg",
+   "G. P. Badger, The Nestorians and their rituals, vol. 2 (1852)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.gov.ignca.21211",
+   "E. A. W. Budge, By Nile and Tigris, vol. 2 (1920)",
+   "pd",
+   "en"
+  ],
+  [
+   "b24873548_0001",
+   "A. H. Layard, Nineveh and its remains, vol. 1 (1854 ed.)",
+   "pd",
+   "en"
+  ],
+  [
+   "b24873548_0002",
+   "A. H. Layard, Nineveh and its remains, vol. 2 (1854 ed.)",
+   "pd",
+   "en"
+  ],
+  [
+   "recordsofpastbei01sociuoft",
+   "S. Birch (ed.), Records of the past, vol. 1: Assyrian texts (1873)",
+   "pd",
+   "en"
+  ],
+  [
+   "recordsofpastbei03sociuoft",
+   "S. Birch (ed.), Records of the past, vol. 3: Assyrian texts (1874)",
+   "pd",
+   "en"
+  ],
+  [
+   "recordsofpastbei05sociuoft",
+   "S. Birch (ed.), Records of the past, vol. 5: Assyrian texts (1875)",
+   "pd",
+   "en"
+  ],
+  [
+   "recordsofpastbei09sociiala",
+   "S. Birch (ed.), Records of the past, vol. 9: Assyrian texts (1877)",
+   "pd",
+   "en"
+  ],
+  [
+   "recordsofpastbei11sociuoft",
+   "S. Birch (ed.), Records of the past, vol. 11: Assyrian texts (1878)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyofsumerak00kinguoft",
+   "L. W. King, A history of Sumer and Akkad (1910)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyofbabylon00kinguoft",
+   "L. W. King, A history of Babylon (1915)",
+   "pd",
+   "en"
+  ],
+  [
+   "chroniclesconcer01king",
+   "L. W. King, Chronicles concerning early Babylonian kings, vol. 1 (1907)",
+   "pd",
+   "en"
+  ],
+  [
+   "chroniclesconcer02king",
+   "L. W. King, Chronicles concerning early Babylonian kings, vol. 2 (1907)",
+   "pd",
+   "akk"
+  ],
+  [
+   "in.ernet.dli.2015.501677",
+   "al-Suyuti, History of the caliphs, tr. H. S. Jarrett (1881)",
+   "pd",
+   "en"
+  ],
+  [
+   "biographienmuham06ibnsuoft",
+   "Ibn Sa'd, Biographien (Tabaqat), vol. 6, ed. Sachau et al. (1905)",
+   "pd",
+   "ar"
+  ],
+  [
+   "biographien07pt1a2ibnsuoft",
+   "Ibn Sa'd, Biographien (Tabaqat), vol. 7 (1905)",
+   "pd",
+   "ar"
+  ],
+  [
+   "eclipseofabbasid00ameduoft",
+   "H. F. Amedroz and D. S. Margoliouth (eds.), The eclipse of the Abbasid caliphate, one volume (number not in the catalogue record) (1920)",
+   "pd",
+   "en"
+  ],
+  [
+   "eclipseofabbasid01ameduoft",
+   "The eclipse of the Abbasid caliphate, one volume (number not in the catalogue record) (1920)",
+   "pd",
+   "ar"
+  ],
+  [
+   "eclipseofabbasid02unse",
+   "The eclipse of the Abbasid caliphate, vol. 2 (1920)",
+   "pd",
+   "ar"
+  ],
+  [
+   "eclipseofabbasid03ameduoft",
+   "The eclipse of the Abbasid caliphate, one volume (number not in the catalogue record) (1921)",
+   "pd",
+   "ar"
+  ],
+  [
+   "eclipseofabbasid04ameduoft",
+   "The eclipse of the Abbasid caliphate, vol. 4 (1921)",
+   "pd",
+   "en"
+  ],
+  [
+   "eclipseofabbasid05ameduoft",
+   "The eclipse of the Abbasid caliphate, vol. 5 (1921)",
+   "pd",
+   "en"
+  ],
+  [
+   "eclipseofabbasid06ameduoft",
+   "The eclipse of the Abbasid caliphate, vol. 6 (1921)",
+   "pd",
+   "en"
+  ],
+  [
+   "eclipseofabbasid07ameduoft",
+   "The eclipse of the Abbasid caliphate, vol. 7 (1921)",
+   "pd",
+   "en"
+  ],
+  [
+   "bibliothecageog01goejgoog",
+   "M. J. de Goeje (ed.), Bibliotheca geographorum arabicorum, one volume (number not in the catalogue record)",
+   "pd",
+   "ar"
+  ],
+  [
+   "bibliothecageog02goejgoog",
+   "Bibliotheca geographorum arabicorum, one volume (number not in the catalogue record)",
+   "pd",
+   "ar"
+  ],
+  [
+   "bibliothecageogr03goej",
+   "Bibliotheca geographorum arabicorum, vol. 3",
+   "pd",
+   "ar"
+  ],
+  [
+   "bibliothecageogr04goejuoft",
+   "Bibliotheca geographorum arabicorum, vol. 4",
+   "pd",
+   "ar"
+  ],
+  [
+   "bibliothecageogr05goej",
+   "Bibliotheca geographorum arabicorum, vol. 5",
+   "pd",
+   "ar"
+  ],
+  [
+   "bibliothecageogr06goej",
+   "Bibliotheca geographorum arabicorum, vol. 6",
+   "pd",
+   "ar"
+  ],
+  [
+   "bibliothecageogr07goej",
+   "Bibliotheca geographorum arabicorum, vol. 7",
+   "pd",
+   "ar"
+  ],
+  [
+   "bibliothecageogr08goej",
+   "Bibliotheca geographorum arabicorum, vol. 8",
+   "pd",
+   "ar"
+  ],
+  [
+   "jacutsgeographis0001ferd",
+   "Yaqut, Mu'jam al-buldan (Jacut's geographisches Wörterbuch), ed. F. Wüstenfeld, vol. 1 (1866)",
+   "pd",
+   "ar"
+  ],
+  [
+   "jacutsgeographis0002ferd",
+   "Yaqut, Mu'jam al-buldan, vol. 2 (1867)",
+   "pd",
+   "ar"
+  ],
+  [
+   "jacutsgeographis0003ferd",
+   "Yaqut, Mu'jam al-buldan, vol. 3 (1868)",
+   "pd",
+   "ar"
+  ],
+  [
+   "b31361419_0003",
+   "Yaqut, Irshad al-arib (Dictionary of learned men), ed. D. S. Margoliouth, vol. 3 (1907-13)",
+   "pd",
+   "en"
+  ],
+  [
+   "b31361419_0004",
+   "Yaqut, Irshad al-arib, vol. 4",
+   "pd",
+   "en"
+  ],
+  [
+   "b31361419_0007",
+   "Yaqut, Irshad al-arib, vol. 7",
+   "pd",
+   "en"
+  ],
+  [
+   "b31360750_0001",
+   "Yaqut, Irshad al-arib, 2nd ed., vol. 1 (1923)",
+   "pd",
+   "en"
+  ],
+  [
+   "b31360750_0006",
+   "Yaqut, Irshad al-arib, 2nd ed., vol. 6 (1923)",
+   "pd",
+   "en"
+  ],
+  [
+   "tarkhalrusulwaal01abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 01",
+   "pd",
+   "ar"
+  ],
+  [
+   "tarkhalrusulwaal02abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 02",
+   "pd",
+   "ar"
+  ],
+  [
+   "tarkhalrusulwaal03abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 03",
+   "pd",
+   "ar"
+  ],
+  [
+   "tarkhalrusulwaal04abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 04",
+   "pd",
+   "ar"
+  ],
+  [
+   "tarkhalrusulwaal05abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 05",
+   "pd",
+   "ar"
+  ],
+  [
+   "tarkhalrusulwaal06abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 06",
+   "pd",
+   "ar"
+  ],
+  [
+   "tarkhalrusulwaal07abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 07",
+   "pd",
+   "ar"
+  ],
+  [
+   "tarkhalrusulwaal08abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 08",
+   "pd",
+   "ar"
+  ],
+  [
+   "tarkhalrusulwaal09abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 09",
+   "pd",
+   "ar"
+  ],
+  [
+   "tarkhalrusulwaal10abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 10",
+   "pd",
+   "ar"
+  ],
+  [
+   "tarkhalrusulwaal11abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 11",
+   "pd",
+   "ar"
+  ],
+  [
+   "tarkhalrusulwaal12abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 12",
+   "pd",
+   "ar"
+  ],
+  [
+   "tarkhalrusulwaal13abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 13",
+   "pd",
+   "ar"
+  ],
+  [
+   "tarkhalrusulwaal14abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 14",
+   "pd",
+   "ar"
+  ],
+  [
+   "tarkhalrusulwaal15abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 15",
+   "pd",
+   "ar"
+  ],
+  [
+   "ibnelathirichro00torngoog",
+   "Ibn al-Athir, al-Kamil fi al-tarikh (Chronicon), ed. C. J. Tornberg, one volume (number not in the catalogue record) (1851-76)",
+   "pd",
+   "ar"
+  ],
+  [
+   "ibnelathirichro01torngoog",
+   "Ibn al-Athir, al-Kamil fi al-tarikh, ed. Tornberg, one volume (number not in the catalogue record)",
+   "pd",
+   "ar"
+  ],
+  [
+   "ibnelathirichro00athgoog",
+   "Ibn al-Athir, al-Kamil fi al-tarikh, ed. Tornberg, one volume (number not in the catalogue record)",
+   "pd",
+   "ar"
+  ],
+  [
+   "ibnalathirizzaldinibnelathirich93",
+   "Ibn al-Athir, al-Kamil fi al-tarikh, ed. Tornberg, one volume (number not in the catalogue record) (1871)",
+   "pd",
+   "ar"
+  ],
+  [
+   "ibnalathirizzaldinibnelathirich61",
+   "Ibn al-Athir, al-Kamil fi al-tarikh, ed. Tornberg, one volume (number not in the catalogue record) (1871)",
+   "pd",
+   "ar"
+  ],
+  [
+   "ibnalathirizzaldinibnelathirich33",
+   "Ibn al-Athir, al-Kamil fi al-tarikh, ed. Tornberg, one volume (number not in the catalogue record) (1867)",
+   "pd",
+   "ar"
+  ],
+  [
+   "ibnalathirizzaldinibnelathirich18",
+   "Ibn al-Athir, al-Kamil fi al-tarikh, ed. Tornberg, one volume (number not in the catalogue record) (1868)",
+   "pd",
+   "ar"
+  ],
+  [
+   "ibnalathirizzaldinibnelathirich60",
+   "Ibn al-Athir, al-Kamil fi al-tarikh, ed. Tornberg, one volume (number not in the catalogue record) (1871)",
+   "pd",
+   "ar"
+  ],
+  [
+   "salnamebaghdad",
+   "Salname of the Baghdad vilayet (Ottoman yearbook)",
+   "read-only",
+   "ota"
+  ],
+  [
+   "Salname-Baghdad",
+   "Salname of the Baghdad vilayet (Ottoman yearbook), another copy",
+   "read-only",
+   "ota"
+  ],
+  [
+   "CherefNameh1-1",
+   "Sharaf Khan Bidlisi, Chèref-nâmeh ou Fastes de la nation kourde, tr. F. B. Charmoy, vol. 1 part 1 (1868-75)",
+   "read-only",
+   "fr"
+  ],
+  [
+   "CherefNameh1-2",
+   "Sharaf Khan Bidlisi, Chèref-nâmeh, tr. Charmoy, vol. 1 part 2",
+   "read-only",
+   "fr"
+  ],
+  [
+   "CherefNameh2-1",
+   "Sharaf Khan Bidlisi, Chèref-nâmeh, tr. Charmoy, vol. 2 part 1",
+   "read-only",
+   "fr"
+  ],
+  [
+   "CherefNameh2-2",
+   "Sharaf Khan Bidlisi, Chèref-nâmeh, tr. Charmoy, vol. 2 part 2",
+   "read-only",
+   "fr"
+  ],
+  [
+   "devilworshipsacr00jose",
+   "I. Joseph, Devil worship: the sacred books and traditions of the Yezidiz (1919)",
+   "read-only",
+   "en"
+  ],
+  [
+   "jstor-527914",
+   "I. Joseph, Yezidi texts (American Journal of Semitic Languages, 1909)",
+   "pd",
+   "en"
+  ],
+  [
+   "jstor-527929",
+   "I. Joseph, Yezidi texts, continued (1909)",
+   "pd",
+   "en"
+  ],
+  [
+   "urexcavations0001join",
+   "H. R. Hall and C. L. Woolley, Ur excavations, vol. 1: Al-'Ubaid (1927)",
+   "pd",
+   "en"
+  ],
+  [
+   "sumerians0000wool",
+   "C. L. Woolley, The Sumerians (1929)",
+   "read-only",
+   "en"
+  ],
+  [
+   "excavationsaturh0000wool",
+   "C. L. Woolley, The excavations at Ur and the Hebrew records (1929)",
+   "read-only",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.279422",
+   "H. R. Hall, A season's work at Ur, al-'Ubaid, Abu Shahrain (Eridu) (1930)",
+   "pd",
+   "en"
+  ],
+  [
+   "babylonian-and-assyrian-sculpture-in-the-british-museum",
+   "H. R. Hall, Babylonian and Assyrian sculpture in the British Museum (1928)",
+   "pd",
+   "en"
+  ],
+  [
+   "ancienthistoryof00hall",
+   "H. R. Hall, The ancient history of the Near East (1913)",
+   "pd",
+   "en"
+  ],
+  [
+   "urexcavations1",
+   "C. J. Gadd, L. Legrain et al., Ur excavations: texts, vol. 1: Royal inscriptions (1928)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.107198",
+   "E. A. Speiser, Mesopotamian origins (1930)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.277059",
+   "H. Frankfort, Archaeology and the Sumerian problem (1932)",
+   "read-only",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.282916",
+   "H. Frankfort, Tell Asmar, Khafaje and Khorsabad (1933)",
+   "read-only",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.282653",
+   "H. Frankfort, Progress of the work of the Oriental Institute in Iraq, 1934-35 (1936)",
+   "read-only",
+   "en"
+  ],
+  [
+   "oip43",
+   "H. Frankfort et al., The Gimilsin temple and the palace of the rulers at Tell Asmar (OIP 43, 1940)",
+   "read-only",
+   "en"
+  ],
+  [
+   "MN41560ucmf_1",
+   "E. S. Drower, The Mandaeans of Iraq and Iran (1937)",
+   "read-only",
+   "en"
+  ],
+  [
+   "dli.ministry.05103",
+   "E. S. Drower, Peacock angel (1941)",
+   "read-only",
+   "en"
+  ],
+  [
+   "arabsofcentralir04fiel",
+   "H. Field, Arabs of central Iraq (Field Museum, 1935)",
+   "read-only",
+   "en"
+  ],
+  [
+   "anthropologyofir3011fiel",
+   "H. Field, The anthropology of Iraq: the Upper Euphrates (1940)",
+   "read-only",
+   "en"
+  ],
+  [
+   "anthropologyofir3012fiel",
+   "H. Field, The anthropology of Iraq: the Lower Euphrates-Tigris region (1949)",
+   "read-only",
+   "en"
+  ],
+  [
+   "usefulplantsdrugfihoop",
+   "D. Hooper, Useful plants and drugs of Iran and Iraq (Field Museum, 1937)",
+   "read-only",
+   "en"
+  ],
+  [
+   "mesopotamia1917-1920wilson",
+   "A. T. Wilson, Mesopotamia 1917-1920: a clash of loyalties (1931)",
+   "read-only",
+   "en"
+  ],
+  [
+   "AnIntroductionToThePastAndPresentOfTheKingdomOfIraq",
+   "A committee of officials, An introduction to the past and present of the Kingdom of Iraq (Baltimore 1946)",
+   "read-only",
+   "en"
+  ],
+  [
+   "paiforce-persia-iraq-command",
+   "Paiforce: the official story of the Persia and Iraq Command, 1941-1946 (HMSO 1948)",
+   "read-only",
+   "en"
+  ],
+  [
+   "report-admin-iraq-1931",
+   "Report on the administration of Iraq for 1931 (1932)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "kurds-turks-and-arabs-politics-travel-and-research-in-north-eastern-iraq-1919-1925",
+   "C. J. Edmonds, Kurds, Turks and Arabs (1957)",
+   "read-only",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.214737",
+   "E. R. Leach, Social and economic organisation of the Rowanduz Kurds (1940)",
+   "read-only",
+   "en"
+  ],
+  [
+   "baqubahrefugeecamp",
+   "H. H. Austin, The Baqubah refugee camp (1920)",
+   "pd",
+   "en"
+  ],
+  [
+   "lelivredesavares00jahi",
+   "al-Jahiz, Kitab al-bukhala' (Le livre des avares), ed. van Vloten (1900)",
+   "pd",
+   "ar"
+  ],
+  [
+   "lelivredesbeaut00jahiuoft",
+   "al-Jahiz (attrib.), Kitab al-mahasin wa-al-addad, ed. van Vloten (1898)",
+   "pd",
+   "ar"
+  ],
+  [
+   "in.ernet.dli.2015.361370",
+   "Rafa'il Butti, al-Adab al-'asri fi al-'Iraq al-'Arabi, vol. 1 (Cairo 1923)",
+   "pd",
+   "ar"
+  ],
+  [
+   "in.ernet.dli.2015.361364",
+   "Rafa'il Butti, al-Adab al-'asri fi al-'Iraq al-'Arabi, vol. 2 (1923)",
+   "pd",
+   "ar"
+  ],
+  [
+   "iraq-1927-law-58-idara-aliwat",
+   "Iraq, Law no. 58 of 1927 on the administration of the provinces (liwa's)",
+   "official-iq",
+   "ar"
+  ],
+  [
+   "dli.ministry.04132",
+   "al-Hariri of Basra, Makamat, tr. T. Preston (1850)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.46897",
+   "H. V. Hilprecht, The excavations in Assyria and Babylonia (1904)",
+   "pd",
+   "en"
+  ],
+  [
+   "babylonianexped00archgoog",
+   "H. V. Hilprecht, The earliest version of the Babylonian deluge story (1910)",
+   "pd",
+   "en"
+  ],
+  [
+   "businessdocumen00hilpgoog",
+   "H. V. Hilprecht and A. T. Clay, Business documents of Murashû sons of Nippur (1898)",
+   "pd",
+   "en"
+  ],
+  [
+   "jstor-1005411",
+   "H. V. Hilprecht, Old Babylonian inscriptions chiefly from Nippur, part 1 (1893)",
+   "pd",
+   "en"
+  ],
+  [
+   "cultureofbabylon01legr",
+   "L. Legrain, The culture of the Babylonians from their seals, vol. 1 (1925)",
+   "pd",
+   "en"
+  ],
+  [
+   "royalinscription00legr",
+   "L. Legrain, Royal inscriptions and fragments from Nippur and Babylon (1926)",
+   "pd",
+   "en"
+  ],
+  [
+   "historicalfragme00legr",
+   "L. Legrain, Historical fragments (1922)",
+   "pd",
+   "en"
+  ],
+  [
+   "letempsdesroisdu00legr",
+   "L. Legrain, Le temps des rois d'Ur (1912)",
+   "pd",
+   "fr"
+  ],
+  [
+   "sumerianreligiou00chie",
+   "E. Chiera, Sumerian religious texts (1924)",
+   "pd",
+   "en"
+  ],
+  [
+   "legalandadminis01chiegoog",
+   "E. Chiera, Legal and administrative documents from Nippur (1914)",
+   "pd",
+   "en"
+  ],
+  [
+   "selectedtempleac00chie",
+   "E. Chiera, Selected temple accounts from Telloh, Yokha and Drehem (1922)",
+   "pd",
+   "sux"
+  ],
+  [
+   "gtu_32400004063263",
+   "E. Chiera, Joint expedition with the Iraq Museum at Nuzi, vol. 1: Inheritance texts (1927)",
+   "pd",
+   "en"
+  ],
+  [
+   "gtu_32400004063206",
+   "E. Chiera, Joint expedition with the Iraq Museum at Nuzi, vol. 2: Declarations in court (1930)",
+   "pd",
+   "en"
+  ],
+  [
+   "lacivilisationas00contuoft",
+   "G. Contenau, La civilisation assyro-babylonienne (1922)",
+   "pd",
+   "fr"
+  ],
+  [
+   "ummasousladynast00contuoft",
+   "G. Contenau, Umma sous la dynastie d'Ur (1916)",
+   "pd",
+   "fr"
+  ],
+  [
+   "contrats-et-lettres-dassyrie-et-de-babylonie",
+   "G. Contenau, Contrats et lettres d'Assyrie et de Babylonie (1926)",
+   "pd",
+   "fr"
+  ],
+  [
+   "inkutcaptivitywi00sand",
+   "E. W. C. Sandes, In Kut and captivity (1919)",
+   "pd",
+   "en"
+  ],
+  [
+   "secretsofkuttite00mous",
+   "E. O. Mousley, The secrets of a Kuttite (1921)",
+   "pd",
+   "en"
+  ],
+  [
+   "akutprisoner00bishuoft",
+   "H. C. W. Bishop, A Kut prisoner (1920)",
+   "pd",
+   "en"
+  ],
+  [
+   "mycampaign00towngoog",
+   "C. V. F. Townshend, My campaign (1920)",
+   "pd",
+   "en"
+  ],
+  [
+   "dli.ministry.01647",
+   "D. Carruthers (ed.), The desert route to India (Hakluyt Society, 1929)",
+   "pd",
+   "en"
+  ],
+  [
+   "diegrammatischen00weiluoft",
+   "G. Weil, Die grammatischen Schulen von Kufa und Basra (1913)",
+   "pd",
+   "de"
+  ],
+  [
+   "dli.ministry.18342",
+   "G. L. Bell, Palace and mosque at Ukhaidir (1914)",
+   "pd",
+   "en"
+  ],
+  [
+   "bub_gb_a9wsAAAAYAAJ",
+   "W. Andrae, Hatra (1908-12)",
+   "pd",
+   "de"
+  ],
+  [
+   "herodotus00herouoft",
+   "Herodotus, The history, tr. G. Rawlinson, vol. 1 (1910)",
+   "pd",
+   "en"
+  ],
+  [
+   "berossosunddieba00schnuoft",
+   "P. Schnabel, Berossos und die babylonisch-hellenistische Literatur (1923)",
+   "pd",
+   "de"
+  ],
+  [
+   "marchtenthousan00dakygoog",
+   "Xenophon, The march of the Ten Thousand, tr. H. G. Dakyns (1901)",
+   "pd",
+   "en"
+  ],
+  [
+   "romanhistoryofam00ammiuoft",
+   "Ammianus Marcellinus, The Roman history, tr. C. D. Yonge (1902)",
+   "pd",
+   "en"
+  ],
+  [
+   "dictionaryoftarg01jastuoft",
+   "M. Jastrow, A dictionary of the Targumim, the Talmud Babli and Yerushalmi, vol. 1 (1903)",
+   "pd",
+   "en"
+  ],
+  [
+   "dictionaryoftarg02jastuoft",
+   "M. Jastrow, A dictionary of the Targumim, the Talmud Babli and Yerushalmi, vol. 2 (1903)",
+   "pd",
+   "en"
+  ],
+  [
+   "oeuvrescomplte01saaduoft",
+   "Saadia Gaon, Oeuvres complètes, ed. J. Derenbourg, vol. 1 (1893)",
+   "pd",
+   "ar"
+  ],
+  [
+   "kitbalamnt00saaduoft",
+   "Saadia Gaon, Kitab al-amanat wa-al-i'tiqadat, ed. Landauer (1880)",
+   "pd",
+   "ar"
+  ],
+  [
+   "saadyanagenizafr00scheiala",
+   "S. Schechter, Saadyana: Geniza fragments of writings of R. Saadya Gaon (1903)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyofassyria00olms",
+   "A. T. Olmstead, History of Assyria (1923)",
+   "pd",
+   "en"
+  ],
+  [
+   "westernasiainday00olmsrich",
+   "A. T. Olmstead, Western Asia in the days of Sargon of Assyria (1908)",
+   "pd",
+   "en"
+  ],
+  [
+   "firstcampaignofs00smituoft",
+   "S. Smith, The first campaign of Sennacherib (1921)",
+   "pd",
+   "akk"
+  ],
+  [
+   "earlyhistoryofas0000sidn",
+   "S. Smith, Early history of Assyria to 1000 BC (1928)",
+   "pd",
+   "en"
+  ]
+ ]
+}

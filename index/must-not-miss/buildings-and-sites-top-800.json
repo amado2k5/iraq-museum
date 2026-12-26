@@ -1,0 +1,9043 @@
+[
+ {
+  "id": "Q5684",
+  "en": "Babylon",
+  "ar": "بابل",
+  "fr": "Babylone",
+  "desc": "capital city of Babylonia and an archaeological site in modern-day Iraq",
+  "sitelinks": 127,
+  "wiki_en": "Babylon",
+  "kind": [
+   "Q133442",
+   "Q15661340",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.5425,
+   "lon": 44.42111111111111
+  }
+ },
+ {
+  "id": "Q170047",
+  "en": "Samarra",
+  "ar": "سامراء",
+  "fr": "Samarra",
+  "desc": "city in Iraq",
+  "sitelinks": 94,
+  "wiki_en": "Samarra",
+  "kind": [
+   "Q839954",
+   "Q1549591"
+  ],
+  "coord": {
+   "lat": 34.1959,
+   "lon": 43.88568
+  }
+ },
+ {
+  "id": "Q5680",
+  "en": "Nineveh",
+  "ar": "نينوى",
+  "fr": "Ninive",
+  "desc": "ancient Assyrian city, capital of the Neo-Assyrian Empire",
+  "sitelinks": 88,
+  "wiki_en": "Nineveh",
+  "kind": [
+   "Q15661340",
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.366667,
+   "lon": 43.15
+  }
+ },
+ {
+  "id": "Q5699",
+  "en": "Ur",
+  "ar": "أور",
+  "fr": "Ur",
+  "desc": "ancient Mesopotamian city-state",
+  "sitelinks": 87,
+  "wiki_en": "Ur",
+  "kind": [
+   "Q15661340",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 30.962222,
+   "lon": 46.104444
+  }
+ },
+ {
+  "id": "Q200200",
+  "en": "Assur",
+  "ar": "آشور",
+  "fr": "Assur",
+  "desc": "archaeological site in Iraq, former capital of Assyria",
+  "sitelinks": 81,
+  "wiki_en": "Assur",
+  "kind": [
+   "Q486972",
+   "Q839954",
+   "Q15661340"
+  ],
+  "coord": {
+   "lat": 35.456666666667,
+   "lon": 43.2625
+  }
+ },
+ {
+  "id": "Q168518",
+  "en": "Uruk",
+  "ar": "الوركاء",
+  "fr": "Uruk",
+  "desc": "ancient city of Sumer and Babylonia",
+  "sitelinks": 75,
+  "wiki_en": "Uruk",
+  "kind": [
+   "Q15661340",
+   "Q839954",
+   "Q3247173"
+  ],
+  "coord": {
+   "lat": 31.3259,
+   "lon": 45.6374
+  }
+ },
+ {
+  "id": "Q192541",
+  "en": "Ctesiphon",
+  "ar": "قطيسفون",
+  "fr": "Ctésiphon",
+  "desc": "capital of the Iranian empire in the Parthian and Sasanian eras in present Iraq",
+  "sitelinks": 75,
+  "wiki_en": "Ctesiphon",
+  "kind": [
+   "Q15661340",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.093611,
+   "lon": 44.580833
+  }
+ },
+ {
+  "id": "Q188395",
+  "en": "Nippur",
+  "ar": "نفر",
+  "fr": "Nippur",
+  "desc": "ancient city in modern day Iraq",
+  "sitelinks": 68,
+  "wiki_en": "Nippur",
+  "kind": [
+   "Q839954",
+   "Q15661340"
+  ],
+  "coord": {
+   "lat": 32.126111111111,
+   "lon": 45.230833333333
+  }
+ },
+ {
+  "id": "Q466614",
+  "en": "Hatra",
+  "ar": "مملكة الحضر",
+  "fr": "Hatra",
+  "desc": "ancient city in northern Iraq",
+  "sitelinks": 64,
+  "wiki_en": "Hatra",
+  "kind": [
+   "Q839954",
+   "Q15661340",
+   "Q133442"
+  ],
+  "coord": {
+   "lat": 35.588055555556,
+   "lon": 42.718333333333
+  }
+ },
+ {
+  "id": "Q237614",
+  "en": "Nimrud",
+  "ar": "كالح",
+  "fr": "Nimroud",
+  "desc": "ancient Assyrian city",
+  "sitelinks": 61,
+  "wiki_en": "Nimrud",
+  "kind": [
+   "Q839954",
+   "Q15661340"
+  ],
+  "coord": {
+   "lat": 36.098055555556,
+   "lon": 43.328888888889
+  }
+ },
+ {
+  "id": "Q210065",
+  "en": "Eridu",
+  "ar": "إريدو",
+  "fr": "Eridu",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 53,
+  "wiki_en": "Eridu",
+  "kind": [
+   "Q839954",
+   "Q15661340"
+  ],
+  "coord": {
+   "lat": 30.82604,
+   "lon": 45.994627
+  }
+ },
+ {
+  "id": "Q838359",
+  "en": "Imam Ali Mosque",
+  "ar": "العتبة العلوية المقدسة",
+  "fr": "mosquée de l'imam Ali",
+  "desc": "shrine of Ali ibn Abi Talib in Najaf, Iraq",
+  "sitelinks": 52,
+  "wiki_en": "Imam Ali Shrine",
+  "kind": [
+   "Q32815",
+   "Q162875",
+   "Q2319498"
+  ],
+  "coord": {
+   "lat": 31.996111111111,
+   "lon": 44.314166666667
+  }
+ },
+ {
+  "id": "Q244746",
+  "en": "Larsa",
+  "ar": "لارسا",
+  "fr": "Larsa",
+  "desc": "human settlement",
+  "sitelinks": 47,
+  "wiki_en": "Larsa",
+  "kind": [
+   "Q486972",
+   "Q839954",
+   "Q54050"
+  ],
+  "coord": {
+   "lat": 31.285833333333,
+   "lon": 45.853611111111
+  }
+ },
+ {
+  "id": "Q253208",
+  "en": "Dur-Sharrukin",
+  "ar": "دور شروكين",
+  "fr": "Dur-Sharrukin",
+  "desc": "Assyrian capital in the time of Sargon II",
+  "sitelinks": 47,
+  "wiki_en": "Dur-Sharrukin",
+  "kind": [
+   "Q486972",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.50953,
+   "lon": 43.22931
+  }
+ },
+ {
+  "id": "Q501259",
+  "en": "Isin",
+  "ar": "إيسن",
+  "fr": "Isin",
+  "desc": "ancient city in Mesopotamia",
+  "sitelinks": 46,
+  "wiki_en": "Isin",
+  "kind": [
+   "Q486972",
+   "Q839954",
+   "Q133442"
+  ],
+  "coord": {
+   "lat": 31.93351249,
+   "lon": 45.28520718
+  }
+ },
+ {
+  "id": "Q619707",
+  "en": "Sippar",
+  "ar": "سيبار",
+  "fr": "Sippar",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 45,
+  "wiki_en": "Sippar",
+  "kind": [
+   "Q486972",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.058829,
+   "lon": 44.252153
+  }
+ },
+ {
+  "id": "Q1136681",
+  "en": "Seleucia",
+  "ar": "سلوقية",
+  "fr": "Séleucie du Tigre",
+  "desc": "capital of the Seleucid Empire",
+  "sitelinks": 45,
+  "wiki_en": "Seleucia",
+  "kind": [
+   "Q839954",
+   "Q15661340"
+  ],
+  "coord": {
+   "lat": 33.1,
+   "lon": 44.52
+  }
+ },
+ {
+  "id": "Q740952",
+  "en": "Umma",
+  "ar": "اوما",
+  "fr": "Umma",
+  "desc": "ancient Human Settlement",
+  "sitelinks": 44,
+  "wiki_en": "Umma",
+  "kind": [
+   "Q486972",
+   "Q839954",
+   "Q133442"
+  ],
+  "coord": {
+   "lat": 31.6674,
+   "lon": 45.8877
+  }
+ },
+ {
+  "id": "Q593115",
+  "en": "Great Mosque of Samarra",
+  "ar": "المسجد الجامع في سامراء",
+  "fr": "Grande Mosquée de Samarra",
+  "desc": "mosque in Iraq",
+  "sitelinks": 43,
+  "wiki_en": "Great Mosque of Samarra",
+  "kind": [
+   "Q473972",
+   "Q32815",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.206195,
+   "lon": 43.87985
+  }
+ },
+ {
+  "id": "Q375685",
+  "en": "Eshnunna",
+  "ar": "إشنونة",
+  "fr": "Eshnunna",
+  "desc": "Sumerian city-state",
+  "sitelinks": 42,
+  "wiki_en": "Eshnunna",
+  "kind": [
+   "Q486972",
+   "Q839954",
+   "Q133442"
+  ],
+  "coord": {
+   "lat": 33.75,
+   "lon": 44.75
+  }
+ },
+ {
+  "id": "Q909799",
+  "en": "Shanidar Cave",
+  "ar": "كهف شاندر",
+  "fr": "Shanidar",
+  "desc": "archaeological site",
+  "sitelinks": 42,
+  "wiki_en": "Shanidar Cave",
+  "kind": [
+   "Q35509",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.8006,
+   "lon": 44.2433
+  }
+ },
+ {
+  "id": "Q392725",
+  "en": "Shuruppak",
+  "ar": "شوروباك",
+  "fr": "Shuruppak",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 40,
+  "wiki_en": "Shuruppak",
+  "kind": [
+   "Q839954",
+   "Q486972"
+  ],
+  "coord": {
+   "lat": 31.777363888889,
+   "lon": 45.509761111111
+  }
+ },
+ {
+  "id": "Q309484",
+  "en": "Al-Askari Shrine",
+  "ar": "العتبة العسكرية المقدسة",
+  "fr": "mosquée d'Or",
+  "desc": "religious historical complex in Samarra, Iraq",
+  "sitelinks": 39,
+  "wiki_en": "Al-Askari Shrine",
+  "kind": [
+   "Q32815",
+   "Q697295",
+   "Q162875"
+  ],
+  "coord": {
+   "lat": 34.198889,
+   "lon": 43.873611
+  }
+ },
+ {
+  "id": "Q1000577",
+  "en": "Jarmo",
+  "ar": "جرمو",
+  "fr": "Jarmo",
+  "desc": "archeological site located in northern Iraq",
+  "sitelinks": 38,
+  "wiki_en": "Jarmo",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.555797222222225,
+   "lon": 44.93029166666667
+  }
+ },
+ {
+  "id": "Q773704",
+  "en": "Imam Husayn Mausoleum",
+  "ar": "العتبة الحسينية المقدسة",
+  "fr": "mosquée de l'imam Hussein",
+  "desc": "burial site of Husayn ibn Ali, the third Imam of Islam, in the city of Karbala, Iraq",
+  "sitelinks": 36,
+  "wiki_en": "Imam Husayn Shrine",
+  "kind": [
+   "Q32815",
+   "Q162875",
+   "Q2319498"
+  ],
+  "coord": {
+   "lat": 32.616388888889,
+   "lon": 44.0325
+  }
+ },
+ {
+  "id": "Q310799",
+  "en": "Al-Hirah",
+  "ar": "الحيرة",
+  "fr": "Al-Hira",
+  "desc": "ancient city in Mesopotamia",
+  "sitelinks": 35,
+  "wiki_en": "Al-Hira",
+  "kind": [
+   "Q2974842",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 31.98,
+   "lon": 44.39
+  }
+ },
+ {
+  "id": "Q625134",
+  "en": "Borsippa",
+  "ar": "بورسيبا",
+  "fr": "Borsippa",
+  "desc": "ancient Babylonian city",
+  "sitelinks": 35,
+  "wiki_en": "Borsippa",
+  "kind": [
+   "Q486972",
+   "Q839954",
+   "Q15661340"
+  ],
+  "coord": {
+   "lat": 32.391997222222,
+   "lon": 44.341688888889
+  }
+ },
+ {
+  "id": "Q853946",
+  "en": "Girsu",
+  "ar": "جيرسو",
+  "fr": "Girsu",
+  "desc": "ancient Sumerian city",
+  "sitelinks": 35,
+  "wiki_en": "Girsu",
+  "kind": [
+   "Q486972",
+   "Q839954",
+   "Q15661340"
+  ],
+  "coord": {
+   "lat": 31.56526,
+   "lon": 46.18964
+  }
+ },
+ {
+  "id": "Q285788",
+  "en": "Etemenanki",
+  "ar": "إيتيمينانكي",
+  "fr": "Etemenanki",
+  "desc": "ruined ziggurat",
+  "sitelinks": 34,
+  "wiki_en": "Etemenanki",
+  "kind": [
+   "Q839954",
+   "ziggurat"
+  ],
+  "coord": {
+   "lat": 32.536388888889,
+   "lon": 44.420833333333
+  }
+ },
+ {
+  "id": "Q5599605",
+  "en": "Great Mosque of al-Nuri",
+  "ar": "الجامع الكبير النوري",
+  "fr": "Grande mosquée d'al-Nuri",
+  "desc": "mosque in Iraq",
+  "sitelinks": 34,
+  "wiki_en": "Great Mosque of al-Nuri, Mosul",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.343193,
+   "lon": 43.126872
+  }
+ },
+ {
+  "id": "Q346445",
+  "en": "Adab",
+  "ar": "أداب",
+  "fr": "Adab",
+  "desc": "city in Sumer",
+  "sitelinks": 33,
+  "wiki_en": "Adab (city)",
+  "kind": [
+   "Q755017",
+   "Q839954",
+   "Q15661340"
+  ],
+  "coord": {
+   "lat": 31.95,
+   "lon": 45.966667
+  }
+ },
+ {
+  "id": "Q1486703",
+  "en": "Taq-i Kisra",
+  "ar": "إيوان المدائن",
+  "fr": "Taq-i Kisra",
+  "desc": "Sassanid-era Persian monument in modern Iraq",
+  "sitelinks": 33,
+  "wiki_en": "Taq Kasra",
+  "kind": [
+   "Q53536964",
+   "Q839954",
+   "Q2319498"
+  ],
+  "coord": {
+   "lat": 33.093722222222,
+   "lon": 44.580722222222
+  }
+ },
+ {
+  "id": "Q154116",
+  "en": "Al-Kadhimiya Mosque",
+  "ar": "العتبة الكاظمية المقدسة",
+  "fr": "mausolée d' Al-Kadhimiya",
+  "desc": "shrine mosque of Imams Musa al-Kadhim and Muhammad al-Jawad in Kadhimiya, Baghdad",
+  "sitelinks": 32,
+  "wiki_en": "Al-Kazimiyya Mosque",
+  "kind": [
+   "Q32815",
+   "Q162875",
+   "Q2319498"
+  ],
+  "coord": {
+   "lat": 33.37997,
+   "lon": 44.33796
+  }
+ },
+ {
+  "id": "Q622719",
+  "en": "Dur-Kurigalzu",
+  "ar": "زقورة عقرقوف",
+  "fr": "Dûr-Kurigalzu",
+  "desc": "Archaeological site in Iraq",
+  "sitelinks": 28,
+  "wiki_en": "Dur-Kurigalzu",
+  "kind": [
+   "Q839954",
+   "Q82794",
+   "Q486972"
+  ],
+  "coord": {
+   "lat": 33.35372,
+   "lon": 44.20229
+  }
+ },
+ {
+  "id": "Q334716",
+  "en": "Abu Hanifa Mosque",
+  "ar": "جامع الإمام الأعظم",
+  "fr": "mosquée Abu Hanifa",
+  "desc": "mosque",
+  "sitelinks": 27,
+  "wiki_en": "Abu Hanifa Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.37198056,
+   "lon": 44.35840556
+  }
+ },
+ {
+  "id": "Q584605",
+  "en": "Nuzi",
+  "ar": "نوزي",
+  "fr": "Nuzi",
+  "desc": "ancient Mesopotamian city",
+  "sitelinks": 27,
+  "wiki_en": "Nuzi",
+  "kind": [
+   "Q515",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.302494444444,
+   "lon": 44.247622222222
+  }
+ },
+ {
+  "id": "Q588192",
+  "en": "Tell Leilan",
+  "ar": "تل ليلان",
+  "fr": "Tell Leilan",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 25,
+  "wiki_en": "Tell Leilan",
+  "kind": [
+   "Q839954",
+   "Q755017",
+   "Q532"
+  ],
+  "coord": {
+   "lat": 36.9572,
+   "lon": 41.5053
+  }
+ },
+ {
+  "id": "Q672905",
+  "en": "Arrapha",
+  "ar": "عرفة، العراق",
+  "fr": "Arrapha",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 25,
+  "wiki_en": "Arrapḫa",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.45,
+   "lon": 44.38333333
+  }
+ },
+ {
+  "id": "Q1372270",
+  "en": "Bad-tibira",
+  "ar": "باد تيبيرا",
+  "fr": "Bad-Tibira",
+  "desc": "human settlement",
+  "sitelinks": 25,
+  "wiki_en": "Bad-tibira",
+  "kind": [
+   "Q486972",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 31.382777777778,
+   "lon": 46.004444444444
+  }
+ },
+ {
+  "id": "Q706970",
+  "en": "Eanna",
+  "ar": "معبد إينا",
+  "fr": "Eanna",
+  "desc": "Ancient Sumerian temple in Uruk",
+  "sitelinks": 24,
+  "wiki_en": "Eanna",
+  "kind": [
+   "Q44539",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 31.322222,
+   "lon": 45.636111
+  }
+ },
+ {
+  "id": "Q1193666",
+  "en": "Dilbat",
+  "ar": "دلبات",
+  "fr": "Dilbat",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 24,
+  "wiki_en": "Dilbat",
+  "kind": [
+   "Q486972",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.15,
+   "lon": 44.5
+  }
+ },
+ {
+  "id": "Q342799",
+  "en": "Jemdet Nasr",
+  "ar": "جمدة نصر",
+  "fr": "Djemdet Nasr",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 23,
+  "wiki_en": "Jemdet Nasr",
+  "kind": [
+   "Q755017",
+   "Q839954",
+   "Q3247173"
+  ],
+  "coord": {
+   "lat": 32.717778,
+   "lon": 44.779444
+  }
+ },
+ {
+  "id": "Q1287526",
+  "en": "Opis",
+  "ar": "أوبيس",
+  "fr": "Opis",
+  "desc": "ancient city of Mesopotamia",
+  "sitelinks": 23,
+  "wiki_en": "Opis",
+  "kind": [
+   "Q839954",
+   "Q15661340"
+  ],
+  "coord": {
+   "lat": 33.1815,
+   "lon": 44.6991
+  }
+ },
+ {
+  "id": "Q2627750",
+  "en": "Anah",
+  "ar": "عانة",
+  "fr": "Anah",
+  "desc": "human settlement in Iraq",
+  "sitelinks": 23,
+  "wiki_en": "Anah",
+  "kind": [
+   "Q486972",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.368611111111,
+   "lon": 41.981944444444
+  }
+ },
+ {
+  "id": "Q3906396",
+  "en": "Great Mosque of Kufa",
+  "ar": "مسجد الكوفة",
+  "fr": "Grande mosquée de Koufa",
+  "desc": "historic mosque in Kufa, Iraq — home to the mihrab of Imam Ali and the shrines of Muslim ibn Aqil and Hani ibn Urwah",
+  "sitelinks": 23,
+  "wiki_en": "Great Mosque of Kufa",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 32.02861111,
+   "lon": 44.40083333
+  }
+ },
+ {
+  "id": "Q4120608",
+  "en": "Dair Mar Elia",
+  "ar": "دير مار إيليا",
+  "fr": "monastère de Saint-Élie de Mossoul",
+  "desc": "abandoned Christian monastery in Iraq",
+  "sitelinks": 22,
+  "wiki_en": "Monastery of Saint Elijah",
+  "kind": [
+   "Q44613",
+   "Q109607"
+  ],
+  "coord": {
+   "lat": 36.2924,
+   "lon": 43.131
+  }
+ },
+ {
+  "id": "Q262432",
+  "en": "Der",
+  "ar": "دير",
+  "fr": "Der",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 21,
+  "wiki_en": "Der (Sumer)",
+  "kind": [
+   "Q839954",
+   "Q133442"
+  ],
+  "coord": {
+   "lat": 33.12361111111111,
+   "lon": 45.93138888888889
+  }
+ },
+ {
+  "id": "Q3250647",
+  "en": "Al Abbas Mosque",
+  "ar": "العتبة العباسية",
+  "fr": "mosquée Al Abbas",
+  "desc": "shrine of Abbas ibn Ali in Karbala, Iraq",
+  "sitelinks": 21,
+  "wiki_en": "Al-Abbas Shrine",
+  "kind": [
+   "Q32815",
+   "Q162875",
+   "Q2319498"
+  ],
+  "coord": {
+   "lat": 32.61718889,
+   "lon": 44.03621667
+  }
+ },
+ {
+  "id": "Q1096108",
+  "en": "Kutha",
+  "ar": "كوثى",
+  "fr": "Kouta",
+  "desc": "archaeological site in Babil Governorate, Iraq",
+  "sitelinks": 20,
+  "wiki_en": "Kutha",
+  "kind": [
+   "Q755017",
+   "Q839954",
+   "Q515"
+  ],
+  "coord": {
+   "lat": 32.76002778,
+   "lon": 44.61286111
+  }
+ },
+ {
+  "id": "Q1462261",
+  "en": "Wasit",
+  "ar": "واسط",
+  "fr": "Wasit",
+  "desc": "extinct city in Iraq",
+  "sitelinks": 20,
+  "wiki_en": "Wasit",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.18911111111111,
+   "lon": 46.28172222222222
+  }
+ },
+ {
+  "id": "Q1659846",
+  "en": "Balawat",
+  "ar": "بلاوات",
+  "fr": "Balawat",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 20,
+  "wiki_en": "Balawat",
+  "kind": [
+   "Q486972",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.21666667,
+   "lon": 43.41666667
+  }
+ },
+ {
+  "id": "Q607583",
+  "en": "Tepe Gawra",
+  "ar": "تيبي غاورا",
+  "fr": "Tepe Gawra",
+  "desc": "archeological site in Iraq",
+  "sitelinks": 19,
+  "wiki_en": "Tepe Gawra",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.483,
+   "lon": 43.25
+  }
+ },
+ {
+  "id": "Q657272",
+  "en": "Tell Bi'a",
+  "ar": "تل البيعة",
+  "fr": "Tell Bi'a",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 19,
+  "wiki_en": "Tuttul",
+  "kind": [
+   "Q755017",
+   "Q839954",
+   "Q532"
+  ],
+  "coord": {
+   "lat": 35.9575,
+   "lon": 39.0475
+  }
+ },
+ {
+  "id": "Q387292",
+  "en": "Mosul Museum",
+  "ar": "متحف الموصل",
+  "fr": "musée de Mossoul",
+  "desc": "archaeological museum in Mosul, Iraq",
+  "sitelinks": 18,
+  "wiki_en": "Mosul Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 36.33785888888889,
+   "lon": 43.139405
+  }
+ },
+ {
+  "id": "Q1183843",
+  "en": "Marad",
+  "ar": "ماراد",
+  "fr": "Marad",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 18,
+  "wiki_en": "Marad",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.0928,
+   "lon": 44.7833
+  }
+ },
+ {
+  "id": "Q2062054",
+  "en": "Mar Mattai monastery",
+  "ar": "دير مار متي",
+  "fr": "monastère Mor Mattay",
+  "desc": "Monastery in Iraq",
+  "sitelinks": 18,
+  "wiki_en": "Mor Mattai Monastery",
+  "kind": [
+   "Q44613"
+  ],
+  "coord": {
+   "lat": 36.49,
+   "lon": 43.442778
+  }
+ },
+ {
+  "id": "Q2829204",
+  "en": "Anbar",
+  "ar": "الأنبار",
+  "fr": "Al-Anbar",
+  "desc": "former town in Al Anbar, Iraq",
+  "sitelinks": 18,
+  "wiki_en": "Anbar (town)",
+  "kind": [
+   "Q15661340",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.375,
+   "lon": 43.716666666667
+  }
+ },
+ {
+  "id": "Q19414891",
+  "en": "Sulaymaniyah Museum",
+  "ar": "متحف السليمانية",
+  "fr": "musée Sulaymaniyah",
+  "desc": "Archaeological museum in Kurdistan Region, Iraq",
+  "sitelinks": 18,
+  "wiki_en": "Sulaymaniyah Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 35.557569,
+   "lon": 45.425819
+  }
+ },
+ {
+  "id": "Q1074177",
+  "en": "Zabala",
+  "ar": "زابالا",
+  "fr": "Zabalam",
+  "desc": "human settlement",
+  "sitelinks": 17,
+  "wiki_en": "Zabala (Sumer)",
+  "kind": [
+   "Q486972",
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 31.7433,
+   "lon": 45.8767
+  }
+ },
+ {
+  "id": "Q1309624",
+  "en": "Limes Arabicus",
+  "ar": "الليمس العربي",
+  "fr": "Limes Arabicus",
+  "desc": "desert frontier of the Roman Empire",
+  "sitelinks": 17,
+  "wiki_en": "Limes Arabicus",
+  "kind": [
+   "Q146924",
+   "Q839954",
+   "Q2973801"
+  ]
+ },
+ {
+  "id": "Q7885943",
+  "en": "holiest sites in Islam",
+  "ar": "الأماكن المقدسة في الإسلام",
+  "fr": "lieux saints de l'islam",
+  "desc": "Sites of great importance to the religion of Islam and Muslims",
+  "sitelinks": 17,
+  "wiki_en": "Holiest sites in Islam",
+  "kind": [
+   "Q98929991",
+   "Q13226383",
+   "Q105889895"
+  ]
+ },
+ {
+  "id": "Q19968534",
+  "en": "Bash Tapia Castle",
+  "ar": "قلعة الموصل",
+  "fr": "forteresse Bash Tapia",
+  "desc": "castle in Iraq",
+  "sitelinks": 16,
+  "wiki_en": "Bash Tapia Castle",
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 36.3554,
+   "lon": 43.1216
+  }
+ },
+ {
+  "id": "Q22686625",
+  "en": "Abu Delf Mosque",
+  "ar": "جامع أبو دلف",
+  "fr": "mosquée Abou Doulaf",
+  "desc": "old mosque built in Samarra in 859",
+  "sitelinks": 16,
+  "wiki_en": "Abu Dulaf Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 34.36081,
+   "lon": 43.80187
+  }
+ },
+ {
+  "id": "Q28114309",
+  "en": "Basrah Museum",
+  "ar": "متحف البصرة الحضاري",
+  "fr": "musée de Bassorah",
+  "desc": "museum in Basrah",
+  "sitelinks": 16,
+  "wiki_en": "Basrah Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 30.4973844,
+   "lon": 47.8609902
+  }
+ },
+ {
+  "id": "Q195286",
+  "en": "Tell al-Rimah",
+  "ar": "تل الرماح",
+  "fr": "Tell Rimah",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 15,
+  "wiki_en": "Tell al-Rimah",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.1333,
+   "lon": 42.5167
+  }
+ },
+ {
+  "id": "Q1305112",
+  "en": "Khafajah",
+  "ar": "خفاجة",
+  "fr": "Khafadje",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 15,
+  "wiki_en": "Khafajah",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.75,
+   "lon": 44.75
+  }
+ },
+ {
+  "id": "Q1407266",
+  "en": "Baghdad Tower",
+  "ar": "برج بغداد",
+  "fr": "tour Bagdad",
+  "desc": "tower located in central Baghdad",
+  "sitelinks": 15,
+  "wiki_en": "Baghdad Tower",
+  "kind": [
+   "Q12518"
+  ],
+  "coord": {
+   "lat": 33.30333333333333,
+   "lon": 44.35416666666667
+  }
+ },
+ {
+  "id": "Q195128",
+  "en": "Abu Salabikh",
+  "ar": "أبو صلابيخ",
+  "fr": "Abu Salabikh",
+  "desc": "human settlement",
+  "sitelinks": 14,
+  "wiki_en": "Abu Salabikh",
+  "kind": [
+   "Q486972",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.266667,
+   "lon": 45.083333
+  }
+ },
+ {
+  "id": "Q567931",
+  "en": "Median Wall",
+  "ar": "الجدار الميدي",
+  "desc": "wall built to the north of Babylon",
+  "sitelinks": 14,
+  "wiki_en": "Median Wall",
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q934579",
+  "en": "Mar Behnam Monastery",
+  "ar": "دير مار بهنام",
+  "fr": "monastère des Saints Behnam et Sarah",
+  "desc": "syriac Catholic Monastery in Iraq",
+  "sitelinks": 14,
+  "wiki_en": "Mar Behnam Monastery",
+  "kind": [
+   "Q44613"
+  ],
+  "coord": {
+   "lat": 36.137778,
+   "lon": 43.406389
+  }
+ },
+ {
+  "id": "Q1325641",
+  "en": "Umm al-Qura Mosque",
+  "ar": "جامع أم القرى",
+  "desc": "mosque in Baghdad, Iraq",
+  "sitelinks": 14,
+  "wiki_en": "Umm al-Qura Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.337711,
+   "lon": 44.296058
+  }
+ },
+ {
+  "id": "Q1744863",
+  "en": "Tell Arpachiyah",
+  "ar": "تل عربجية",
+  "fr": "Tell Arpachiyah",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 14,
+  "wiki_en": "Tell Arpachiyah",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.4833,
+   "lon": 42.95
+  }
+ },
+ {
+  "id": "Q2571655",
+  "en": "Delal Bridge",
+  "ar": "جسر دلال",
+  "fr": "Pira Delal",
+  "desc": "bridge over the Khabur",
+  "sitelinks": 14,
+  "wiki_en": "Delal Bridge",
+  "kind": [
+   "Q12280",
+   "Q839954",
+   "Q1223230"
+  ],
+  "coord": {
+   "lat": 37.136111,
+   "lon": 42.695
+  }
+ },
+ {
+  "id": "Q12204233",
+  "en": "AlKhulafa Mosque",
+  "ar": "جامع الخلفاء",
+  "desc": "mosque in Baghdad, Iraq",
+  "sitelinks": 14,
+  "wiki_en": "Al-Khulafa Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.33912319667201,
+   "lon": 44.39769119058063
+  }
+ },
+ {
+  "id": "Q12204304",
+  "en": "Mosque of the Prophet Yunus",
+  "ar": "جامع النبي يونس",
+  "desc": "mosque in Nineveh, Mosul",
+  "sitelinks": 14,
+  "wiki_en": "Al-Nabi Yunus Mosque",
+  "kind": [
+   "Q32815",
+   "Q173387"
+  ],
+  "coord": {
+   "lat": 36.3479529,
+   "lon": 43.1595347
+  }
+ },
+ {
+  "id": "Q2733421",
+  "en": "Hassuna",
+  "ar": "حسونة",
+  "fr": "Hassuna",
+  "desc": "archeological site",
+  "sitelinks": 13,
+  "wiki_en": "Tell Hassuna",
+  "kind": [
+   "Q755017",
+   "Q839954",
+   "Q3247173"
+  ],
+  "coord": {
+   "lat": 36.166667,
+   "lon": 43.1
+  }
+ },
+ {
+  "id": "Q3014063",
+  "en": "Ennigaldi-Nanna's museum",
+  "ar": "متحف اينغالدي نانس",
+  "fr": "musée d'Ennigaldi-Nanna",
+  "desc": "museum in Ur, thought to be the first by some historians",
+  "sitelinks": 13,
+  "wiki_en": "Ennigaldi-Nanna's museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 30.961667,
+   "lon": 46.105278
+  }
+ },
+ {
+  "id": "Q10424690",
+  "en": "Baghdadi Museum",
+  "ar": "المتحف البغدادي",
+  "desc": "history museum in Baghdad, Iraq",
+  "sitelinks": 13,
+  "wiki_en": "Baghdadi Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 33.3401,
+   "lon": 44.3895
+  }
+ },
+ {
+  "id": "Q911895",
+  "en": "Kuara",
+  "ar": "كوارا",
+  "fr": "Kuara",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 12,
+  "wiki_en": "Tell al-Lahm",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 30.83333333,
+   "lon": 46.33333333
+  }
+ },
+ {
+  "id": "Q1355473",
+  "en": "Sayidat al-Nejat Cathedral in Baghdad",
+  "ar": "كنيسة سيدة النجاة",
+  "fr": "cathédrale Notre-Dame-de-l'Intercession de Bagdad",
+  "desc": "cathedral of the Antiochian Catholic Church located in Baghdad",
+  "sitelinks": 12,
+  "wiki_en": "Sayidat al-Nejat Cathedral",
+  "kind": [
+   "Q16970",
+   "Q56242215"
+  ],
+  "coord": {
+   "lat": 33.30694444,
+   "lon": 44.42583333
+  }
+ },
+ {
+  "id": "Q3818869",
+  "en": "Tarbisu",
+  "ar": "تاربيسو",
+  "fr": "Tarbisu",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 12,
+  "wiki_en": "Tarbiṣu",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.3833,
+   "lon": 43.1167
+  }
+ },
+ {
+  "id": "Q3820171",
+  "en": "Choga Mami",
+  "ar": "تشوغا مامي",
+  "fr": "Choga Mami",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 12,
+  "wiki_en": "Choga Mami",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.88333,
+   "lon": 45.44999
+  }
+ },
+ {
+  "id": "Q4277572",
+  "en": "Malgium",
+  "ar": "مالغيوم",
+  "fr": "Malgium",
+  "desc": "◌ِArchaeological site in Iraq",
+  "sitelinks": 12,
+  "wiki_en": "Malgium",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.561388888888885,
+   "lon": 45.1
+  }
+ },
+ {
+  "id": "Q7697547",
+  "en": "Tell es-Sawwan",
+  "ar": "تل الصوان",
+  "fr": "Tell es-Sawwan",
+  "desc": "neolithic site in Iraq",
+  "sitelinks": 12,
+  "wiki_en": "Tell es-Sawwan",
+  "kind": [
+   "Q486972",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.1167,
+   "lon": 43.9
+  }
+ },
+ {
+  "id": "Q12204298",
+  "en": "Saint George Mosque",
+  "ar": "جامع النبي جرجيس",
+  "desc": "Mosque in Mosul, Iraq",
+  "sitelinks": 12,
+  "wiki_en": "Al-Nabi Jirjis Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.344531,
+   "lon": 43.130503
+  }
+ },
+ {
+  "id": "Q41314028",
+  "en": "Qalatga Darband",
+  "ar": "قلعة دربند",
+  "fr": "Qalatga Darband",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 12,
+  "wiki_en": "Qalatga Darband",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.2135,
+   "lon": 44.9773
+  }
+ },
+ {
+  "id": "Q928706",
+  "en": "Jerf al-Ahmar",
+  "ar": "جرف الأحمر",
+  "fr": "Jerf el Ahmar",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 11,
+  "wiki_en": "Jerf el Ahmar",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.38333333,
+   "lon": 38.18055556
+  }
+ },
+ {
+  "id": "Q1029757",
+  "en": "Camp Ashraf",
+  "ar": "معسكر أشرف",
+  "fr": "camp Ashraf",
+  "desc": "former headquarters of the People's Mojahedin Organization of Iran located in Iraq",
+  "sitelinks": 11,
+  "wiki_en": "Camp Ashraf",
+  "kind": [
+   "Q13226383",
+   "Q1198413"
+  ],
+  "coord": {
+   "lat": 34.06361111111111,
+   "lon": 44.57333333333334
+  }
+ },
+ {
+  "id": "Q1147286",
+  "en": "Tell Sabi Abyad",
+  "ar": "تل صبي أبيض",
+  "fr": "Tell Sabi Abyad",
+  "desc": "archaeological site in ar-Raqqah, Syria",
+  "sitelinks": 11,
+  "wiki_en": "Tell Sabi Abyad",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.504,
+   "lon": 39.093
+  }
+ },
+ {
+  "id": "Q3462642",
+  "en": "Al-Sahlah Mosque",
+  "ar": "مسجد السهلة",
+  "fr": "mosquée Al-Sahlah",
+  "desc": "mosque in Iraq",
+  "sitelinks": 11,
+  "wiki_en": "Al-Sahlah Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 32.039,
+   "lon": 44.3797
+  }
+ },
+ {
+  "id": "Q4703121",
+  "en": "Al-Rahman Mosque",
+  "ar": "جامع الرحمن",
+  "desc": "incomplete mosque in Baghdad, Iraq",
+  "sitelinks": 11,
+  "wiki_en": "Al-Rahman Mosque, Baghdad",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.3117,
+   "lon": 44.3495
+  }
+ },
+ {
+  "id": "Q12204184",
+  "en": "Mosque of Ahmadiyah",
+  "ar": "جامع الأحمدية",
+  "desc": "old Iraqi mosque and school built in the Ottoman Empire in 1796",
+  "sitelinks": 11,
+  "wiki_en": "Mosque-Madrasa of al-Ahmadiyya",
+  "kind": [
+   "Q32815",
+   "Q3914"
+  ],
+  "coord": {
+   "lat": 33.34361111111111,
+   "lon": 44.38583333333333
+  }
+ },
+ {
+  "id": "Q12204296",
+  "en": "Mosul Grand Mosque",
+  "ar": "جامع الموصل الكبير",
+  "fr": "grande mosquée de Mossoul",
+  "desc": "mosque in Iraq",
+  "sitelinks": 11,
+  "wiki_en": "Mosul Grand Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.3575,
+   "lon": 43.141666666667
+  }
+ },
+ {
+  "id": "Q19960324",
+  "en": "Jalil Khayat Mosque",
+  "ar": "جامع جليل الخياط",
+  "desc": "modern mosque in Erbil, Kurdistan, Iraq",
+  "sitelinks": 11,
+  "wiki_en": "Jalil Khayat Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.201065,
+   "lon": 44.018547
+  }
+ },
+ {
+  "id": "Q20406162",
+  "en": "Great Mosque",
+  "ar": "الجامع الكبير",
+  "desc": "mosque in Aqrah, Duhok Governate, Iraq",
+  "sitelinks": 11,
+  "wiki_en": "Great Mosque, Aqrah",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.4822,
+   "lon": 42.4201
+  }
+ },
+ {
+  "id": "Q20410450",
+  "en": "Al-Maqam Mosque",
+  "ar": "جامع المقام",
+  "desc": "Mosque in Iraq",
+  "sitelinks": 11,
+  "wiki_en": "Al-Maqam Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 30.5217,
+   "lon": 47.8373
+  }
+ },
+ {
+  "id": "Q25490472",
+  "en": "Yarim Tepe",
+  "ar": "ياريم تبة",
+  "fr": "Yarim Tepe",
+  "desc": "archaeological site of six tells in the Sinjar valley in northern Iraq",
+  "sitelinks": 11,
+  "wiki_en": "Yarim Tepe",
+  "kind": [
+   "Q839954",
+   "Q755017"
+  ],
+  "coord": {
+   "lat": 36.32045,
+   "lon": 42.3675
+  }
+ },
+ {
+  "id": "Q40376648",
+  "en": "Salman Al-Farsi Mosque",
+  "ar": "مرقد سلمان الفارسي",
+  "desc": "mosque located in the village of Salman Pak, Iraq",
+  "sitelinks": 11,
+  "wiki_en": "Mosque of Salman al-Farsi",
+  "kind": [
+   "Q32815",
+   "Q697295",
+   "Q162875"
+  ],
+  "coord": {
+   "lat": 33.098333333333336,
+   "lon": 44.58111111111111
+  }
+ },
+ {
+  "id": "Q6931750",
+  "en": "Mudhafaria Minaret",
+  "ar": "المنارة المظفرية",
+  "fr": "Minaret de Mudhafaria",
+  "desc": "created in the time of Muzaffar Eldin Kokbury",
+  "sitelinks": 10,
+  "wiki_en": "Mudhafaria Minaret",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 36.18751,
+   "lon": 43.99979
+  }
+ },
+ {
+  "id": "Q12186500",
+  "en": "Sheikh Abdul Qader al-Jilani Mosque",
+  "ar": "الحضرة القادرية",
+  "desc": "The tomb of Sheikh Abdul Qader al-Gilani in Baghdad",
+  "sitelinks": 10,
+  "wiki_en": "Hadhrat al-Qadiriyya",
+  "kind": [
+   "Q32815",
+   "Q162875"
+  ],
+  "coord": {
+   "lat": 33.33645,
+   "lon": 44.40799
+  }
+ },
+ {
+  "id": "Q12204223",
+  "en": "Haydar-Khana Mosque",
+  "ar": "جامع الحيدرخانة",
+  "desc": "old Iraqi mosque built in the Ottoman Empire in Baghdad in 1819",
+  "sitelinks": 10,
+  "wiki_en": "Haydar-Khana Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.342545,
+   "lon": 44.389423
+  }
+ },
+ {
+  "id": "Q12204245",
+  "en": "Al-Sarai Mosque",
+  "ar": "جامع السراي",
+  "desc": "mosque in Baghdad, Iraq",
+  "sitelinks": 10,
+  "wiki_en": "Al-Sarai Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.3417,
+   "lon": 44.3867
+  }
+ },
+ {
+  "id": "Q12241633",
+  "en": "Alasifia school",
+  "ar": "مدرسة الآصفية",
+  "desc": "old Iraqi School and mosque built in the Ottoman Empire in 1608",
+  "sitelinks": 10,
+  "wiki_en": "Mosque-Madrasa of al-Asifyah",
+  "kind": [
+   "Q32815",
+   "Q3914"
+  ],
+  "coord": {
+   "lat": 33.3775393,
+   "lon": 44.3706411
+  }
+ },
+ {
+  "id": "Q12242708",
+  "en": "Imam Ali Mosque",
+  "ar": "جامع خطوة الإمام علي",
+  "desc": "first Islamic mosque outside Mecca and Medina",
+  "sitelinks": 10,
+  "wiki_en": "Imam Ali Mosque (Basra)",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 30.39966,
+   "lon": 47.73386
+  }
+ },
+ {
+  "id": "Q12242723",
+  "en": "Al-Hannanah Mosque",
+  "ar": "مسجد الحنانة",
+  "desc": "shi'ite Mosque in Iraq",
+  "sitelinks": 10,
+  "wiki_en": "Al-Hannanah Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 32.005,
+   "lon": 44.334444444444
+  }
+ },
+ {
+  "id": "Q15144945",
+  "en": "Tell Asmar Hoard",
+  "ar": "كنز تل أسمر",
+  "desc": "collection of mesopotamian statues",
+  "sitelinks": 10,
+  "wiki_en": "Tell Asmar Hoard",
+  "kind": [
+   "Q41176",
+   "Q164099",
+   "Q2277510"
+  ]
+ },
+ {
+  "id": "Q17064815",
+  "en": "Jerwan",
+  "ar": "جراونة",
+  "fr": "Jerwan",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 10,
+  "wiki_en": "Jerwan",
+  "kind": [
+   "Q839954",
+   "Q474"
+  ],
+  "coord": {
+   "lat": 36.66972222,
+   "lon": 43.39361111
+  }
+ },
+ {
+  "id": "Q20717633",
+  "en": "Abbasid Samarra",
+  "ar": "سامراء العباسية",
+  "desc": "Abbasid capital city",
+  "sitelinks": 10,
+  "wiki_en": "Abbasid Samarra",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.361666666666665,
+   "lon": 43.801944444444445
+  }
+ },
+ {
+  "id": "Q22689849",
+  "en": "Zumurrud Khatun Mosque",
+  "ar": "جامع زمرد خاتون",
+  "desc": "Zumarad Khatoon's Shrine in Baghdad, The minaret of the mosque is considered built during the time of Seljuq dynasty in 12th century",
+  "sitelinks": 10,
+  "wiki_en": "Zumurrud Khatun Mosque and Mausoleum",
+  "kind": [
+   "Q162875",
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.331626,
+   "lon": 44.372893
+  }
+ },
+ {
+  "id": "Q25462694",
+  "en": "Mosque of 17 Ramadan",
+  "ar": "جامع 17 رمضان",
+  "desc": "mosque in Baghdad",
+  "sitelinks": 10,
+  "wiki_en": "17th of Ramadan Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.31486762444343,
+   "lon": 44.42210868922105
+  }
+ },
+ {
+  "id": "Q165841",
+  "en": "Kar-Tukulti-Ninurta",
+  "ar": "تلول العقر",
+  "fr": "Kar-Tukulti-Ninurta",
+  "desc": "historical Mesopotamian settlement",
+  "sitelinks": 9,
+  "wiki_en": "Kar-Tukulti-Ninurta",
+  "kind": [
+   "Q839954",
+   "Q486972",
+   "Q15661340"
+  ],
+  "coord": {
+   "lat": 35.49583333,
+   "lon": 43.26944444
+  }
+ },
+ {
+  "id": "Q2273816",
+  "en": "Tell Shemshara",
+  "ar": "تل شمشارة",
+  "fr": "Shusharra",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 9,
+  "wiki_en": "Tell Shemshara",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.20071,
+   "lon": 44.93825
+  }
+ },
+ {
+  "id": "Q2302612",
+  "en": "Kurdish Textile and Cultural Museum",
+  "ar": "متحف النسيج و التراث الكردي",
+  "desc": "museum in Iraqi Kurdistan Region about Kurdish heritage",
+  "sitelinks": 9,
+  "wiki_en": "Kurdish Textile and Cultural Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 36.190123,
+   "lon": 44.009739
+  }
+ },
+ {
+  "id": "Q3523239",
+  "en": "M'lefaat",
+  "ar": "ملفعات",
+  "fr": "M'lefaat",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 9,
+  "wiki_en": "M'lefaat",
+  "kind": [
+   "Q839954",
+   "Q755017"
+  ],
+  "coord": {
+   "lat": 36.3,
+   "lon": 43.55
+  }
+ },
+ {
+  "id": "Q6756164",
+  "en": "Al Khalani Mosque",
+  "ar": "جامع الخلاني",
+  "desc": "Old Mosque in Baghdad",
+  "sitelinks": 9,
+  "wiki_en": "Al-Khilani Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.3335,
+   "lon": 44.4052
+  }
+ },
+ {
+  "id": "Q6898335",
+  "en": "Monastery of Saint John of Dailam",
+  "ar": "دير ناقورتايا",
+  "fr": "monastère Saint-Jean-de-Dailam",
+  "desc": "syriac Orthodox Monastery in Iraq",
+  "sitelinks": 9,
+  "wiki_en": "Monastery of Saint John of Dailam",
+  "kind": [
+   "Q44613"
+  ],
+  "coord": {
+   "lat": 36.29972222,
+   "lon": 43.37333333
+  }
+ },
+ {
+  "id": "Q12204185",
+  "en": "Azbak Mosque",
+  "ar": "جامع الأزبك",
+  "desc": "old Iraqi mosque built in the Ottoman Empire in 1682",
+  "sitelinks": 9,
+  "wiki_en": "Uzbek Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.3463,
+   "lon": 44.3833
+  }
+ },
+ {
+  "id": "Q19894581",
+  "en": "Saint Ahoadamah Church, Tikrit",
+  "ar": "الكنيسة الخضراء",
+  "fr": "église Saint-Ahoudemmeh de Tikrit",
+  "desc": "church building in Tikrit, Iraq",
+  "sitelinks": 9,
+  "wiki_en": "Church of Saint Ahudemmeh, Tikrit",
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q20031993",
+  "en": "Tal Afar Citadel",
+  "ar": "قلعة تلعفر",
+  "desc": "citadel of Tal Afar, Iraq",
+  "sitelinks": 9,
+  "wiki_en": "Tal Afar Citadel",
+  "kind": [
+   "Q245016",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.374552,
+   "lon": 42.45428
+  }
+ },
+ {
+  "id": "Q22686775",
+  "en": "Al-Wazeer Mosque",
+  "ar": "جامع الوزير",
+  "desc": "mosque in Baghdad - Iraq",
+  "sitelinks": 9,
+  "wiki_en": "Al-Wazeer Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.3392,
+   "lon": 44.3885
+  }
+ },
+ {
+  "id": "Q24247948",
+  "en": "Our Lady of the Hour Church",
+  "ar": "كنيسة اللاتين",
+  "fr": "église Notre-Dame de l'Heure",
+  "desc": "church in Mosul, Iraq",
+  "sitelinks": 9,
+  "wiki_en": "Our Lady of the Hour Church",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.34055556,
+   "lon": 43.12722222
+  }
+ },
+ {
+  "id": "Q28716288",
+  "en": "Erbil Civilization Museum",
+  "ar": "متحف أربيل الحضاري",
+  "desc": "archaeological museum in Kurdistan Region, Iraq",
+  "sitelinks": 9,
+  "wiki_en": "Erbil Civilization Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 36.17739444,
+   "lon": 44.01324722
+  }
+ },
+ {
+  "id": "Q65007941",
+  "en": "Kemune",
+  "ar": "كيموني",
+  "fr": "Kemune",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 9,
+  "wiki_en": "Kemune",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.783917,
+   "lon": 42.72875
+  }
+ },
+ {
+  "id": "Q106864613",
+  "en": "Amna Suraka",
+  "ar": "متحف الأمن الأحمر",
+  "desc": "museum in Sulaimaniyya, Kurdistan Region of Iraq",
+  "sitelinks": 9,
+  "wiki_en": "Amna Suraka",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 35.562222222222225,
+   "lon": 45.425555555555555
+  }
+ },
+ {
+  "id": "Q3944781",
+  "en": "Sherwana Castle",
+  "ar": "قلعة شيروانة",
+  "fr": "château de Sherwana",
+  "desc": "palace-fortification in Iraq",
+  "sitelinks": 8,
+  "wiki_en": "Sherwana Castle",
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 34.607,
+   "lon": 45.3133
+  }
+ },
+ {
+  "id": "Q5989794",
+  "en": "Ibrahim Pasha Baban",
+  "ar": "جامع السليمانية الكبير",
+  "desc": "It is one of Iraq's historic archaeological mosques. It was built by Prince Ibrahim Pasha Baban in 1784 . The Mosque of Sulaymaniyah is the first mosque established in the city of Sulaymaniyah",
+  "sitelinks": 8,
+  "wiki_en": "Great Mosque of Sulaymaniyah",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.558,
+   "lon": 45.4405
+  }
+ },
+ {
+  "id": "Q12204202",
+  "en": "Pasha Mosque, Mosul",
+  "ar": "جامع الباشا",
+  "desc": "mosque in Mosul, Iraq",
+  "sitelinks": 8,
+  "wiki_en": "Al-Basha Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.34327777777778,
+   "lon": 43.13605555555556
+  }
+ },
+ {
+  "id": "Q12204288",
+  "en": "Al Mardiyah Mosque",
+  "ar": "جامع المرادية",
+  "desc": "old mosque in Baghdad, built in the reign of the Ottoman Empirein in 1570",
+  "sitelinks": 8,
+  "wiki_en": "Al-Muradiyya Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.34545072489544,
+   "lon": 44.38482641902379
+  }
+ },
+ {
+  "id": "Q12204301",
+  "en": "Mosque of the Prophet Shith",
+  "ar": "جامع النبي شيت",
+  "desc": "former mosque in Mosul, Iraq",
+  "sitelinks": 8,
+  "wiki_en": "Al-Nabi Shith Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.33468,
+   "lon": 43.135398
+  }
+ },
+ {
+  "id": "Q12204368",
+  "en": "Mosque of Morgan",
+  "ar": "جامع مرجان",
+  "desc": "old Iraqi mosque and school built in the era of the Galleria in 1356",
+  "sitelinks": 8,
+  "wiki_en": "Mirjan Mosque",
+  "kind": [
+   "Q32815",
+   "Q3914"
+  ],
+  "coord": {
+   "lat": 33.339,
+   "lon": 44.3935
+  }
+ },
+ {
+  "id": "Q15841331",
+  "en": "Qermez Dere",
+  "ar": "قرمز ديري",
+  "fr": "Qermez Dere",
+  "desc": "early Neolithic settlement in Iraq",
+  "sitelinks": 8,
+  "wiki_en": "Qermez Dere",
+  "kind": [
+   "Q839954",
+   "Q755017"
+  ],
+  "coord": {
+   "lat": 36.51666667,
+   "lon": 42.83333333
+  }
+ },
+ {
+  "id": "Q20410224",
+  "en": "Great Mosque of Amadiya",
+  "ar": "جامع العمادية الكبير",
+  "desc": "mosque in Amadiya, Kurdistan, Iraq",
+  "sitelinks": 8,
+  "wiki_en": "Great Mosque of Amedi",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 37.09388888888889,
+   "lon": 43.48833333333334
+  }
+ },
+ {
+  "id": "Q25404315",
+  "en": "Qasr Shemamok",
+  "ar": "قصر شماموك",
+  "fr": "Qasr Shemamok",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 8,
+  "wiki_en": "Qasr Shemamok",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.10561,
+   "lon": 43.75245
+  }
+ },
+ {
+  "id": "Q25450071",
+  "en": "Sultan Wais Mosque",
+  "ar": "جامع السلطان ويس",
+  "desc": "mosque in Iraq",
+  "sitelinks": 8,
+  "wiki_en": "Sultan Wais Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.3455215,
+   "lon": 43.1234394
+  }
+ },
+ {
+  "id": "Q28716432",
+  "en": "Mausoleum of Umar Suhrawardi",
+  "ar": "جامع الشيخ عمر السهروردي",
+  "fr": "mausolée d'Omar Sohrawardi",
+  "desc": "monument in Baghdad",
+  "sitelinks": 8,
+  "wiki_en": "Mausoleum of Umar Suhrawardi",
+  "kind": [
+   "Q32815",
+   "Q162875"
+  ],
+  "coord": {
+   "lat": 33.35055556,
+   "lon": 44.40194444
+  }
+ },
+ {
+  "id": "Q29514035",
+  "en": "Al-Nukhailah Mosque",
+  "ar": "مسجد النخيلة",
+  "desc": "Holy site in Al Kifl, Iraq",
+  "sitelinks": 8,
+  "wiki_en": "Al-Nukhailah Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 32.2267908,
+   "lon": 44.367054
+  }
+ },
+ {
+  "id": "Q31077481",
+  "en": "al-Hamra Mosque",
+  "ar": "مسجد الحمراء",
+  "desc": "mosque in Kufa",
+  "sitelinks": 8,
+  "wiki_en": "Al-Hamra Mosque (Kufa)",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 32.04,
+   "lon": 44.4052
+  }
+ },
+ {
+  "id": "Q104176940",
+  "en": "Qalat-i Dinka",
+  "ar": "قلعة دنكه",
+  "fr": "Qalat-i Dinka",
+  "desc": "◌ِNeo-Assyrian archaeological site in Iraq",
+  "sitelinks": 8,
+  "wiki_en": "Qalat-i Dinka",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.136944,
+   "lon": 45.1325
+  }
+ },
+ {
+  "id": "Q167727",
+  "en": "Zawi Chemi",
+  "fr": "Zawi Chemi",
+  "desc": "prehistoric settlement",
+  "sitelinks": 7,
+  "kind": [
+   "Q839954",
+   "Q486972"
+  ],
+  "coord": {
+   "lat": 36.78166667,
+   "lon": 44.27888889
+  }
+ },
+ {
+  "id": "Q1716909",
+  "en": "Tell ‘Uqayr",
+  "ar": "تل عقير",
+  "fr": "Tell Uqair",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 7,
+  "wiki_en": "Tell Uqair",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.7833,
+   "lon": 44.6833
+  }
+ },
+ {
+  "id": "Q4117297",
+  "en": "Mar Oraha Monastery",
+  "ar": "دير مار أوراها",
+  "desc": "chaldean Catholic Monastery in Iraq",
+  "sitelinks": 7,
+  "wiki_en": "Mar Oraha Monastery",
+  "kind": [
+   "Q44613"
+  ],
+  "coord": {
+   "lat": 36.544722,
+   "lon": 43.145556
+  }
+ },
+ {
+  "id": "Q4950065",
+  "en": "Bouqras",
+  "ar": "بقرص",
+  "fr": "Bouqras",
+  "desc": "neolithic tell in Syria",
+  "sitelinks": 7,
+  "wiki_en": "Bouqras",
+  "kind": [
+   "Q755017",
+   "Q839954",
+   "Q532"
+  ],
+  "coord": {
+   "lat": 35.016667,
+   "lon": 40.383333
+  }
+ },
+ {
+  "id": "Q7525818",
+  "en": "Sippar-Amnanum",
+  "ar": "سيبار أمنانوم",
+  "fr": "Tell ed-Der",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 7,
+  "wiki_en": "Sippar-Amnanum",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.09979,
+   "lon": 44.29833
+  }
+ },
+ {
+  "id": "Q11935295",
+  "en": "Mardaman",
+  "ar": "مردمان",
+  "fr": "Mardaman",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 7,
+  "wiki_en": "Mardaman",
+  "kind": [
+   "Q515",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.958778055556,
+   "lon": 42.7215
+  }
+ },
+ {
+  "id": "Q12185312",
+  "en": "Umayyad Mosque of Mosul",
+  "ar": "الجامع الأموي",
+  "desc": "historic mosque in Mosul, Iraq",
+  "sitelinks": 7,
+  "wiki_en": "Umayyad Mosque of Mosul",
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204308",
+  "en": "Um al-Tabboul Mosque",
+  "ar": "جامع أم الطبول",
+  "desc": "modern mosque in Baghdad, built in 1968",
+  "sitelinks": 7,
+  "wiki_en": "Umm al-Tabul Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.2871208425391,
+   "lon": 44.34414418125619
+  }
+ },
+ {
+  "id": "Q12204312",
+  "en": "Buratha Mosque",
+  "ar": "جامع براثا",
+  "desc": "historic mosque Baghdad, Iraq",
+  "sitelinks": 7,
+  "wiki_en": "Buratha Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.35094444,
+   "lon": 44.36102778
+  }
+ },
+ {
+  "id": "Q12204323",
+  "en": "Hamu al-Qadu Mosque",
+  "ar": "جامع حمو القدو",
+  "desc": "historic mosque in Mosul, Iraq",
+  "sitelinks": 7,
+  "wiki_en": "Hamu al-Qadu Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.345,
+   "lon": 43.13452777777778
+  }
+ },
+ {
+  "id": "Q12236352",
+  "en": "St. Gregory the Great Armenian Church",
+  "ar": "كنيسة غريغور الأرمنية",
+  "desc": "church building in Iraq",
+  "sitelinks": 7,
+  "wiki_en": "St. Gregory Armenian Church",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.330108,
+   "lon": 44.414344
+  }
+ },
+ {
+  "id": "Q20410382",
+  "en": "Al-Kawaz Mosque",
+  "ar": "جامع الكواز",
+  "desc": "ancient mosque in Basra, Iraq",
+  "sitelinks": 7,
+  "wiki_en": "Al-Kawaz Mosque",
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686661",
+  "en": "Al-Sarraji Mosque",
+  "ar": "جامع السراجي",
+  "desc": "ancient mosque in Basra, Iraq",
+  "sitelinks": 7,
+  "wiki_en": "Al-Sarraji Mosque",
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25450322",
+  "en": "Imam al-Baher Mosque",
+  "ar": "جامع الإمام الباهر",
+  "desc": "historic mosque in Mosul, Iraq",
+  "sitelinks": 7,
+  "wiki_en": "Imam al-Baher Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.345305555555555,
+   "lon": 43.119527777777776
+  }
+ },
+ {
+  "id": "Q25450463",
+  "en": "Mosque of Sayed Sultan Ali",
+  "ar": "جامع سيد سلطان علي",
+  "desc": "old Iraqi mosque built in the Ottoman Empire in 1590",
+  "sitelinks": 7,
+  "wiki_en": "Sayyid Sultan Ali Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.3324,
+   "lon": 44.3983
+  }
+ },
+ {
+  "id": "Q28714673",
+  "en": "Al-Shawy Mosque",
+  "ar": "جامع الشاوي",
+  "desc": "mosque in Baghdad, Iraq",
+  "sitelinks": 7,
+  "wiki_en": "Al-Shawy Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.3255,
+   "lon": 44.3971
+  }
+ },
+ {
+  "id": "Q56235267",
+  "en": "Bestansur",
+  "ar": "بستان سور",
+  "desc": "Neolithic site in Iraq",
+  "sitelinks": 7,
+  "wiki_en": "Bestansur",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.376666666667,
+   "lon": 45.645555555556
+  }
+ },
+ {
+  "id": "Q104874183",
+  "en": "Khinnis Reliefs",
+  "ar": "نقوش خنس",
+  "fr": "Reliefs de Khinis",
+  "desc": "Assyrian rock relief in Iraq",
+  "sitelinks": 7,
+  "wiki_en": "Khinnis Reliefs",
+  "kind": [
+   "Q22022298",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.7586668,
+   "lon": 43.4254424
+  }
+ },
+ {
+  "id": "Q3338309",
+  "en": "Tell Ishchali",
+  "ar": "تل إشجالي",
+  "fr": "Nerebtum",
+  "desc": "site of an ancient Babylonian city",
+  "sitelinks": 6,
+  "wiki_en": "Tell Ishchali",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.3031,
+   "lon": 44.5843
+  }
+ },
+ {
+  "id": "Q3412496",
+  "en": "Qizkapan",
+  "ar": "كهف قزقابان",
+  "fr": "grotte de Qizkapan",
+  "desc": "rock relief in Iraq",
+  "sitelinks": 6,
+  "wiki_en": "Qyzqapan",
+  "kind": [
+   "Q839954",
+   "Q22022298",
+   "Q1404229"
+  ],
+  "coord": {
+   "lat": 35.809928,
+   "lon": 45.006846
+  }
+ },
+ {
+  "id": "Q3782401",
+  "en": "Hajji Muhammad",
+  "ar": "حجي محمد (قرية)",
+  "fr": "Haggi Muhammad",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 6,
+  "wiki_en": "Hadji Muhammed",
+  "kind": [
+   "Q839954",
+   "Q755017",
+   "Q3247173"
+  ],
+  "coord": {
+   "lat": 31.32438,
+   "lon": 45.63652
+  }
+ },
+ {
+  "id": "Q4405697",
+  "en": "Al-Aqiser",
+  "ar": "كنيسة الأقيصر",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 6,
+  "wiki_en": "Al-Aqiser",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.4975,
+   "lon": 43.57527778
+  }
+ },
+ {
+  "id": "Q4665225",
+  "en": "Abdul-Aziz al-Samarrai Mosque",
+  "ar": "مسجد عبد العزيز السامرائي",
+  "desc": "mosque in Fallujah, Al Anbar, Iraq",
+  "sitelinks": 6,
+  "wiki_en": "Abdul-Aziz al-Samarrai Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.345,
+   "lon": 43.7865
+  }
+ },
+ {
+  "id": "Q20381045",
+  "en": "Al-Imam Muhsin Mosque",
+  "ar": "جامع الإمام محسن",
+  "desc": "mosque in Mosul, Iraq",
+  "sitelinks": 6,
+  "wiki_en": "Al-Imam Muhsin Mosque",
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689855",
+  "en": "Mausoleum of Talha ibn 'Ubayd Allah",
+  "ar": "مرقد ومسجد طلحة بن عبيد الله",
+  "desc": "Iraqi Mausoleum",
+  "sitelinks": 6,
+  "wiki_en": "Mausoleum of Talha ibn 'Ubayd Allah",
+  "kind": [
+   "Q32815",
+   "Q162875"
+  ],
+  "coord": {
+   "lat": 30.3987366,
+   "lon": 47.7399359
+  }
+ },
+ {
+  "id": "Q22689898",
+  "en": "Ahmad ibn Hanbal Mosque",
+  "ar": "مسجد أحمد بن حنبل",
+  "desc": "Shrine and mosque of Ahmad ibn Hanbal",
+  "sitelinks": 6,
+  "wiki_en": "Mausoleum of Ahmad ibn Hanbal",
+  "kind": [
+   "Q32815",
+   "Q381885"
+  ],
+  "coord": {
+   "lat": 33.34444444444444,
+   "lon": 44.38805555555555
+  }
+ },
+ {
+  "id": "Q28715077",
+  "en": "Khalidiya Khanqah Mosque and Tekke",
+  "ar": "جامع وتكية خانقاه الخالدية",
+  "desc": "sufi lodge and mosque located in Iraqi Kurdistan",
+  "sitelinks": 6,
+  "wiki_en": "Khalidiya Khanqah Mosque and Tekke",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.1888883,
+   "lon": 44.0110142
+  }
+ },
+ {
+  "id": "Q30314152",
+  "en": "Darb Zubayda",
+  "ar": "درب زبيدة",
+  "desc": "Islamic pilgrimage and trade route",
+  "sitelinks": 6,
+  "wiki_en": "Zubaydah Trail",
+  "kind": [
+   "Q337912",
+   "Q34442",
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q42839071",
+  "en": "The mosque of the prophet Daniel",
+  "ar": "جامع النبي دانيال",
+  "desc": "mosque built on a tomb that some believe that includes the body of the Prophet Daniel, the mosque is located within the citadel of Kirkuk",
+  "sitelinks": 6,
+  "wiki_en": "Mosque of the Prophet Daniel, Kirkuk",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.4687559,
+   "lon": 44.3955293
+  }
+ },
+ {
+  "id": "Q65151623",
+  "en": "Tell Kunara",
+  "ar": "تل كوناره",
+  "fr": "Kunara",
+  "desc": "◌ِAkkadian-Lullubian archaeological site in Iraq",
+  "sitelinks": 6,
+  "wiki_en": "Tell Kunara",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.519444444444446,
+   "lon": 45.35944444444444
+  }
+ },
+ {
+  "id": "Q100258244",
+  "en": "Central Bank of Iraq Tower",
+  "ar": "مبنى البنك المركزي العراقي",
+  "desc": "skyscraper in Iraq",
+  "sitelinks": 6,
+  "wiki_en": "Central Bank of Iraq Tower",
+  "kind": [
+   "Q11303",
+   "Q18761864"
+  ],
+  "coord": {
+   "lat": 33.28897222222222,
+   "lon": 44.3845
+  }
+ },
+ {
+  "id": "Q107423789",
+  "en": "Kurd's Heritage Museum (Sulaymaniyah)",
+  "ar": "متحف التراث الكردي",
+  "desc": "History museum about Kurd's heritage",
+  "sitelinks": 6,
+  "wiki_en": "Kurd's Heritage Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 35.556332,
+   "lon": 45.44016
+  }
+ },
+ {
+  "id": "Q112666371",
+  "en": "Al-Arba'een Mosque",
+  "ar": "جامع الأربعين شهيدا",
+  "desc": "mosque in Tikrit, Iraq",
+  "sitelinks": 6,
+  "wiki_en": "Al-Arba'een Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 34.598888888888894,
+   "lon": 43.67611111111111
+  }
+ },
+ {
+  "id": "Q3127717",
+  "en": "Haradum",
+  "ar": "حرضوم",
+  "fr": "Harradum",
+  "desc": "human settlement in Iraq",
+  "sitelinks": 5,
+  "wiki_en": "Haradum",
+  "kind": [
+   "Q839954",
+   "Q486972"
+  ],
+  "coord": {
+   "lat": 34.433333,
+   "lon": 41.6
+  }
+ },
+ {
+  "id": "Q3411130",
+  "en": "Puzrish-Dagan",
+  "ar": "تل دريهم",
+  "fr": "Puzrish-Dagan",
+  "desc": "Archaeological site in Iraq",
+  "sitelinks": 5,
+  "wiki_en": "Puzrish-Dagan",
+  "kind": [
+   "Q839954",
+   "Q486972"
+  ],
+  "coord": {
+   "lat": 32.05815151289538,
+   "lon": 45.289011554498444
+  }
+ },
+ {
+  "id": "Q3481186",
+  "en": "Shaduppum",
+  "ar": "تل حرمل",
+  "fr": "Shaduppum",
+  "desc": "Archaeological site in Baghdad",
+  "sitelinks": 5,
+  "wiki_en": "Shaduppum",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.36666667,
+   "lon": 44.46666667
+  }
+ },
+ {
+  "id": "Q3482023",
+  "en": "Shibaniba",
+  "ar": "شيبانيبا",
+  "fr": "Shibaniba",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 5,
+  "wiki_en": "Shibaniba",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.4333484,
+   "lon": 43.3478443
+  }
+ },
+ {
+  "id": "Q3640384",
+  "en": "Birtha",
+  "ar": "بيرثا (بلاد ما بين النهرين)",
+  "fr": "Birtha",
+  "desc": "archaeological site",
+  "sitelinks": 5,
+  "wiki_en": "Birtha (Mesopotamia)",
+  "kind": [
+   "Q839954",
+   "Q486972"
+  ],
+  "coord": {
+   "lat": 33.088406,
+   "lon": 45.036438
+  }
+ },
+ {
+  "id": "Q4860065",
+  "en": "Barda Balka",
+  "ar": "باردا بالكا",
+  "fr": "Barda Balka",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 5,
+  "wiki_en": "Barda Balka",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.55,
+   "lon": 44.86666666666667
+  }
+ },
+ {
+  "id": "Q5687554",
+  "en": "Hazar Merd Cave",
+  "ar": "كهف هزار مرد",
+  "desc": "group of Paleolithic cave sites excavated by Dorothy Garrod in 1928",
+  "sitelinks": 5,
+  "wiki_en": "Hazar Merd Cave",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.482222,
+   "lon": 45.277222
+  }
+ },
+ {
+  "id": "Q5989037",
+  "en": "Kanzad Castle",
+  "ar": "قلعة خانزاد",
+  "fr": "Château de Xanzad",
+  "desc": "historical castle in Iraq",
+  "sitelinks": 5,
+  "wiki_en": "Xanzad Castle",
+  "kind": [
+   "Q23413",
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 36.354123583397104,
+   "lon": 44.179121913429874
+  }
+ },
+ {
+  "id": "Q12236331",
+  "en": "St Mary al-Tahira Church, Bakhdida",
+  "ar": "كنيسة الطاهرة الكبرى",
+  "desc": "church building in Nineveh Governorate, Iraq",
+  "sitelinks": 5,
+  "wiki_en": "Al-Tahira Syriac Catholic Church",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.27048333333333,
+   "lon": 43.377116666666666
+  }
+ },
+ {
+  "id": "Q12241706",
+  "en": "Khidr Elias Shrine",
+  "ar": "مدرسة محمد امين السويدي",
+  "desc": "shrine in Baghdad, Iraq",
+  "sitelinks": 5,
+  "wiki_en": "Khidr Elias Shrine",
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12242715",
+  "en": "Al Haj Bonnea Mosque",
+  "ar": "جامع الحاج بنية",
+  "desc": "Modern Mosque in Baghdad built in 1971",
+  "sitelinks": 5,
+  "wiki_en": "Ibn Bunniyya Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.32370529448405,
+   "lon": 44.383568003677624
+  }
+ },
+ {
+  "id": "Q17119019",
+  "en": "Tell Maghzaliyah",
+  "ar": "تل المغزالية",
+  "fr": "Magzalia",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 5,
+  "wiki_en": "Tell Maghzaliyah",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.38,
+   "lon": 42.44
+  }
+ },
+ {
+  "id": "Q20410169",
+  "en": "Al-Aquli Mosque",
+  "ar": "جامع العاقولي",
+  "desc": "Old historical Baghdadi mosque built during the Ilkhanid period",
+  "sitelinks": 5,
+  "wiki_en": "Al-Aquli Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.3425,
+   "lon": 44.3912
+  }
+ },
+ {
+  "id": "Q20424971",
+  "en": "Shabandar Mosque",
+  "ar": "مسجد الشابندر",
+  "desc": "old mosque built during the era of the Ottoman Empire in 1902 and located in the Adhamiya district of Baghdad, Iraq",
+  "sitelinks": 5,
+  "wiki_en": "Shabandar Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.3713614,
+   "lon": 44.355322
+  }
+ },
+ {
+  "id": "Q22685009",
+  "en": "Great Mosque of Kirkuk Citadel",
+  "ar": "الجامع الكبير في القلعة",
+  "desc": "1237 mosque in Kirkuk Citadel",
+  "sitelinks": 5,
+  "wiki_en": "Great Mosque of the Citadel",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.46885531231138,
+   "lon": 44.3945810554677
+  }
+ },
+ {
+  "id": "Q22686887",
+  "en": "Atta Mosque",
+  "ar": "جامع عطا",
+  "desc": "historical mosque in Baghdad, Iraq",
+  "sitelinks": 5,
+  "wiki_en": "Atta Mosque",
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686980",
+  "en": "Joshua Mosque",
+  "ar": "جامع ومرقد النبي يوشع",
+  "desc": "Mosque built next to the shrine of the Prophet Joshua on the side of Karkh from Baghdad",
+  "sitelinks": 5,
+  "wiki_en": "Tomb of Joshua the High Priest",
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28716074",
+  "en": "Adile Hatun Mosque",
+  "ar": "جامع عادلة خاتون",
+  "desc": "ottoman era mosque in Baghdad, Iraq",
+  "sitelinks": 5,
+  "wiki_en": "Adila Khatun Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.3520126615308,
+   "lon": 44.379085192228374
+  }
+ },
+ {
+  "id": "Q42331281",
+  "en": "Al-Musta'sim Billah Mosque",
+  "ar": "مسجد المستعصم بالله",
+  "desc": "historic mosque in Baghdad, Iraq",
+  "sitelinks": 5,
+  "wiki_en": "Al-Musta'sim Billah Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.3714557,
+   "lon": 44.3632855
+  }
+ },
+ {
+  "id": "Q98640602",
+  "en": "Church of Mārt Meskinta in Mosul",
+  "ar": "كنيسة القديسة مسكنتة الكلدانية",
+  "desc": "chaldean Catholic church in Iraq",
+  "sitelinks": 5,
+  "wiki_en": "Mart Meskinta Chaldean Church",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.338586,
+   "lon": 43.125639
+  }
+ },
+ {
+  "id": "Q113159165",
+  "en": "Rabana-Merquly",
+  "ar": "ربنا-مرقولي",
+  "desc": "archaeological landscape in Iraq",
+  "sitelinks": 5,
+  "wiki_en": "Rabana-Merquly",
+  "kind": [
+   "Q1129474",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.744155,
+   "lon": 45.23703305555556
+  }
+ },
+ {
+  "id": "Q4120424",
+  "en": "Sidekan",
+  "ar": "سيدكان",
+  "desc": "archaeological site in Kurdistan",
+  "sitelinks": 4,
+  "wiki_en": "Sidekan",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.8,
+   "lon": 44.6
+  }
+ },
+ {
+  "id": "Q7697400",
+  "en": "Tell Halula",
+  "ar": "تل حلولا",
+  "fr": "Tell Halula",
+  "desc": "ancient tell in Syria",
+  "sitelinks": 4,
+  "wiki_en": "Tell Halula",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.416667,
+   "lon": 38.166667
+  }
+ },
+ {
+  "id": "Q7697518",
+  "en": "Tell Taya",
+  "ar": "تل الطايع",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 4,
+  "wiki_en": "Tell Taya",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.3326,
+   "lon": 42.4937
+  }
+ },
+ {
+  "id": "Q7801976",
+  "en": "Tikrit Museum",
+  "ar": "متحف تكريت",
+  "desc": "Museum in Tikrit, Iraq",
+  "sitelinks": 4,
+  "wiki_en": "Tikrit Museum",
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q11735703",
+  "en": "Karim Shahir",
+  "fr": "Karim Shahir",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 4,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.55,
+   "lon": 44.96666666666667
+  }
+ },
+ {
+  "id": "Q12204224",
+  "ar": "جامع الخاصكي",
+  "sitelinks": 4,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204225",
+  "ar": "جامع الخاتون",
+  "sitelinks": 4,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204236",
+  "en": "Al-Raabiya Mosque",
+  "ar": "جامع الرابعية",
+  "desc": "mosque in Mosul, Iraq",
+  "sitelinks": 4,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.3396,
+   "lon": 43.1286
+  }
+ },
+ {
+  "id": "Q12204270",
+  "en": "Al Asafi Mosque",
+  "ar": "جامع العسافي",
+  "desc": "Old mosque built in the era of the Kingdom of Iraq in 1956",
+  "sitelinks": 4,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.37755555555555,
+   "lon": 44.373194444444444
+  }
+ },
+ {
+  "id": "Q12204310",
+  "en": "Ziwani Mosque",
+  "ar": "جامع الزيواني",
+  "desc": "mosque in Mosul, Iraq",
+  "sitelinks": 4,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20409925",
+  "ar": "جامع الراشد الشمالي القديم",
+  "sitelinks": 4,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410822",
+  "ar": "جامع عمر بن الخطاب",
+  "sitelinks": 4,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410890",
+  "en": "Qumaria Mosque",
+  "ar": "جامع قمرية",
+  "desc": "old mosque in Baghdad was built in the era of the Abbasid state in 1228",
+  "sitelinks": 4,
+  "wiki_en": "Qamariyya Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.33972222222222,
+   "lon": 44.38305555555556
+  }
+ },
+ {
+  "id": "Q20410939",
+  "ar": "جامع محمد الفاتح",
+  "sitelinks": 4,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20425170",
+  "ar": "مسجد علي حسين الراشد",
+  "sitelinks": 4,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22685001",
+  "en": "Khurmal Grand Mosque",
+  "ar": "الجامع الكبير",
+  "desc": "mosque in Iraq",
+  "sitelinks": 4,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686636",
+  "en": "Basrah Great Mosque",
+  "ar": "جامع البصرة الكبير",
+  "sitelinks": 4,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 30.5007,
+   "lon": 47.8164
+  }
+ },
+ {
+  "id": "Q22686674",
+  "en": "Shaykh Rajab Mosque",
+  "ar": "جامع الشيخ رجب",
+  "desc": "Iraqi mosque",
+  "sitelinks": 4,
+  "wiki_en": "Shaykh Rajab Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 34.4676122,
+   "lon": 41.9151267
+  }
+ },
+ {
+  "id": "Q22686675",
+  "en": "Siraj al-Din Mosque",
+  "ar": "جامع الشيخ سراج الدين",
+  "desc": "mamluk mosque in Baghdad, Iraq",
+  "sitelinks": 4,
+  "wiki_en": "Siraj al-Din Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.3371,
+   "lon": 44.4035
+  }
+ },
+ {
+  "id": "Q22686782",
+  "ar": "جامع باب سليمان",
+  "sitelinks": 4,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25450633",
+  "en": "Aghawat Mosque",
+  "ar": "جامع الأغوات",
+  "desc": "mosque in Iraq",
+  "sitelinks": 4,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.3446,
+   "lon": 43.1366
+  }
+ },
+ {
+  "id": "Q26821309",
+  "en": "Imam Mosa Al Kadhim Grand Mousque",
+  "ar": "جامع الإمام موسى الكاظم",
+  "desc": "mosque in Basra, Iraq",
+  "sitelinks": 4,
+  "wiki_en": "Imam Mosa Al Kadhim Grand Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 30.5011,
+   "lon": 47.7821
+  }
+ },
+ {
+  "id": "Q26879363",
+  "en": "Mosque Scorpio",
+  "ar": "جامع العقرب",
+  "desc": "mosque in Basra, Iraq",
+  "sitelinks": 4,
+  "wiki_en": "Al-Ajbal Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 30.48232,
+   "lon": 47.83015
+  }
+ },
+ {
+  "id": "Q28716225",
+  "en": "Imam Ali Al Sharqi Mosque",
+  "ar": "مسجد الإمام علي الشرقي",
+  "desc": "mosque in the Maysan Governorate, Iraq",
+  "sitelinks": 4,
+  "wiki_en": "Imam Ali Al Sharqi Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 32.1190478,
+   "lon": 46.73058
+  }
+ },
+ {
+  "id": "Q28716348",
+  "en": "Abd Al-Karim Qasim Museum",
+  "ar": "متحف عبد الكريم قاسم",
+  "fr": "Musée Abd Al-Karim Qasim",
+  "desc": "new Museum in Baghdad presents the personal belongings of former prime minister of Iraq, Abd Al-Karim Qasim",
+  "sitelinks": 4,
+  "wiki_en": "Abd al-Karim Qasim Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 33.3272,
+   "lon": 44.4054
+  }
+ },
+ {
+  "id": "Q28716402",
+  "en": "Museum of Samerra",
+  "ar": "متحف سامراء",
+  "desc": "archaeology and History Museum in Samarra, Iraq",
+  "sitelinks": 4,
+  "wiki_en": "Museum of Samarra",
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q28717311",
+  "en": "Al Qirtas Mosque",
+  "ar": "مسجد القرطاس",
+  "desc": "Mosque in Az Zubait City of southern Iraq",
+  "sitelinks": 4,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q29513778",
+  "ar": "جامع الفقير",
+  "sitelinks": 4,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q30687866",
+  "en": "Qushla",
+  "ar": "المدرسة الموفقية",
+  "desc": "building in Baghdad, Iraq",
+  "sitelinks": 4,
+  "wiki_en": "Qushla",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 33.3412,
+   "lon": 44.386
+  }
+ },
+ {
+  "id": "Q40377727",
+  "ar": "جامع العزيز الحكيم",
+  "sitelinks": 4,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q96398487",
+  "en": "Pashime",
+  "ar": "باشيم",
+  "desc": "settlement in Maysan Governorate, Iraq",
+  "sitelinks": 4,
+  "wiki_en": "Pashime",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.39388888888889,
+   "lon": 47.14805555555556
+  }
+ },
+ {
+  "id": "Q98608783",
+  "en": "Al-Tahera Syriac Catholic church in Mosul",
+  "ar": "كنيسة الطاهرة, الموصل",
+  "desc": "Syriac Catholic church in Mosul, Iraq",
+  "sitelinks": 4,
+  "wiki_en": "Al-Tahera Church, Mosul",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.344556,
+   "lon": 43.132639
+  }
+ },
+ {
+  "id": "Q106638932",
+  "en": "Syriac Heritage Museum",
+  "ar": "متحف التراث السریاني في أربيل",
+  "desc": "cultural history museum in Kurdistan Region, Iraq",
+  "sitelinks": 4,
+  "wiki_en": "Syriac Heritage Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 36.23422222222222,
+   "lon": 43.98872222222222
+  }
+ },
+ {
+  "id": "Q112663867",
+  "en": "Baghdad Planetarium",
+  "ar": "القبة الفلكية",
+  "desc": "Planetarium in Al-Zawra Park in Baghdad",
+  "sitelinks": 4,
+  "wiki_en": "Baghdad Planetarium",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 33.320694311902145,
+   "lon": 44.37897914232859
+  }
+ },
+ {
+  "id": "Q114342026",
+  "en": "Church of the Virgin Mary",
+  "ar": "كنيسة القديسة مريم العذراء للأرمن الأرثوذكس",
+  "desc": "a church in central Baghdad",
+  "sitelinks": 4,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.34552650004618,
+   "lon": 44.386221088141376
+  }
+ },
+ {
+  "id": "Q116207309",
+  "en": "Erbil Stones and Gems Museum",
+  "ar": "متحف الأحجار الكریمة في قلعة أربيل",
+  "desc": "Museum in Erbil, Iraq",
+  "sitelinks": 4,
+  "wiki_en": "Erbil Stones and Gems Museum",
+  "kind": [
+   "Q41176",
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 36.19018,
+   "lon": 44.00932
+  }
+ },
+ {
+  "id": "Q125447828",
+  "en": "Arif Agha Mosque",
+  "ar": "مسجد عارف آغا",
+  "desc": "historic mosque in Iraq",
+  "sitelinks": 4,
+  "wiki_en": "Arif Agha Mosque, Iraq",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.3444444,
+   "lon": 44.3880556
+  }
+ },
+ {
+  "id": "Q612123",
+  "en": "Temple of Anu-Adad",
+  "fr": "Temple d'Anu-Adad",
+  "desc": "ancient site in Iraq",
+  "sitelinks": 3,
+  "kind": [
+   "Q44539",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.458557,
+   "lon": 43.258288
+  }
+ },
+ {
+  "id": "Q2390471",
+  "en": "Tall Bazi",
+  "ar": "تل بازي",
+  "fr": "Tall Bazi",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 3,
+  "wiki_en": "Tall Bazi",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.42730556,
+   "lon": 38.2765
+  }
+ },
+ {
+  "id": "Q3457442",
+  "ar": "جامع النداء",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6756179",
+  "ar": "جامع علي الموسوي",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6983182",
+  "en": "Naysān",
+  "ar": "نايسان (العراق)",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 3,
+  "wiki_en": "Naysān (Iraq)",
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q7697916",
+  "en": "Telul eth-Thalathat",
+  "ar": "تلول الثلاثات",
+  "fr": "Telul eth-Thalathat",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 3,
+  "wiki_en": "Telul eth-Thalathat",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.5667,
+   "lon": 42.5333
+  }
+ },
+ {
+  "id": "Q12204216",
+  "ar": "جامع الحاج أمين جلبي",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204273",
+  "ar": "جامع العلي",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.328332,
+   "lon": 43.093448
+  }
+ },
+ {
+  "id": "Q12204276",
+  "ar": "جامع العمري",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204307",
+  "ar": "جامع اليقظة",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.3325,
+   "lon": 43.10777778
+  }
+ },
+ {
+  "id": "Q12204314",
+  "ar": "جامع بكر أفندي",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204326",
+  "ar": "جامع خزام",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204346",
+  "ar": "جامع عبد الله بك",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16679232",
+  "en": "Tell Banat",
+  "ar": "تل بنات (سوريا)",
+  "fr": "Tell Banat",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 3,
+  "wiki_en": "Tell Banat",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.45,
+   "lon": 38.28333333333333
+  }
+ },
+ {
+  "id": "Q19521286",
+  "en": "Al-Tahera Chaldaean church in Mosul",
+  "ar": "كاتدرائية الطاهرة للكلدان",
+  "fr": "église de la Vierge Marie de Mossoul",
+  "desc": "church building in Mosul, Iraq",
+  "sitelinks": 3,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.353102,
+   "lon": 43.123242
+  }
+ },
+ {
+  "id": "Q20409634",
+  "ar": "جامع أبو الزهراء الصادق الأمين",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20409650",
+  "ar": "جامع ذي المنارتين",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20409871",
+  "ar": "جامع الخشيرم",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410206",
+  "ar": "جامع العشرة المبشرة",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410364",
+  "ar": "جامع القيوم",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410681",
+  "en": "Great Mosque of Duhok",
+  "ar": "جامع دهوك الكبير",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410871",
+  "en": "Fattah Pasha Mosque",
+  "ar": "جامع فتاح باشا",
+  "desc": "Old Mosque in Baghdad built in 1943",
+  "sitelinks": 3,
+  "wiki_en": "Fattah Pasha Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.37233,
+   "lon": 44.34881
+  }
+ },
+ {
+  "id": "Q20410907",
+  "ar": "جامع مالك بن أنس",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410923",
+  "ar": "جامع محمد الخلف القديم",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20411013",
+  "en": "Manoura Khatoun Mosque",
+  "ar": "جامع منورة خاتون",
+  "desc": "old mosque of Baghdad's ancient mosques, built by Manoura Khatoun, wife of the Ottoman governor Suleiman Pasha al-Saghir, located on the Rusafa side of the city of Baghdad",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20424958",
+  "ar": "مسجد السميط",
+  "desc": "mosque in Iraq",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20425017",
+  "ar": "مسجد القطانة",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22685005",
+  "ar": "الجامع الكبير",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686628",
+  "ar": "جامع أبي الخفيف",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686667",
+  "ar": "جامع السيف",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686673",
+  "en": "Shaykh Junayd al-Baghdadi Mosque",
+  "ar": "جامع الشيخ جنيد البغدادي",
+  "fr": "mosquée cheikh Junayd al-Baghdadi",
+  "desc": "mosque in Baghdad",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686686",
+  "ar": "جامع العرب",
+  "desc": "mosque in Iraq",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686723",
+  "en": "Great Mosque of Koya",
+  "ar": "جامع المفتي",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686749",
+  "ar": "جامع النجادة",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 30.391277193019754,
+   "lon": 47.70576784963631
+  }
+ },
+ {
+  "id": "Q22686781",
+  "en": "Wafaaia Mosque",
+  "ar": "جامع الوفائية",
+  "desc": "mosque and ancient school in Baghdad",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686803",
+  "ar": "جامع جوارتا الكبير",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686815",
+  "ar": "جامع حمزة الفداغ",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686933",
+  "ar": "جامع مالك بن أنس",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686977",
+  "ar": "جامع ومرقد الإمام قاسم",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689903",
+  "ar": "مسجد الإبراهيم",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689916",
+  "ar": "مسجد الحسي",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689917",
+  "ar": "مسجد الزهير",
+  "desc": "mosque in Iraq",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689959",
+  "ar": "مسجد ومرقد حبيب العجمي",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25450068",
+  "ar": "جامع التوكندي",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25451018",
+  "en": "Ayub Bey al-Jalili Mosque",
+  "ar": "جامع أيوب بك الجليلي",
+  "desc": "mosque in Mosul, Iraq",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25451019",
+  "ar": "جامع الجويجي",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25451916",
+  "ar": "جامع حمزة الفوقاني",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25451917",
+  "ar": "جامع باب الطويل",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25451922",
+  "ar": "جامع مناوي لجم الصغير",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25451924",
+  "ar": "مسجد حمو الصراف",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25452389",
+  "ar": "جامع أم النعاج",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25453961",
+  "ar": "مسجد ومرقد الشيخ علي",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25454889",
+  "ar": "جامع ديانا الكبير",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25454891",
+  "ar": "جامع راوندوز الكبير",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25454896",
+  "ar": "مرقد ومسجد الشيخ معصوم",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25463582",
+  "ar": "الجامع الكبير",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28548305",
+  "ar": "جامع بالكيان القديم",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28548571",
+  "ar": "جامع خانقا كفري",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28714456",
+  "ar": "جامع حمدان البلد",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28714835",
+  "ar": "مرقد ومسجد صدر الدين",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28714836",
+  "en": "Al Khalidiya mosque",
+  "ar": "جامع الإحسائي (التكية الخالدية)",
+  "desc": "mosque located in Baghdad, Iraq",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815",
+   "Q125626250"
+  ]
+ },
+ {
+  "id": "Q28715048",
+  "ar": "مسجد الشيخ محمد البلقيسي",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28715781",
+  "en": "Shaykh Al-Tusi mosque",
+  "ar": "مسجد الشيخ الطوسي",
+  "fr": "mosquée du cheikh Al-Toussi",
+  "desc": "mosque in Najaf, Iraq",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28716442",
+  "en": "Fadl Mosque",
+  "ar": "جامع الفضل",
+  "desc": "mosque in Iraq",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28716585",
+  "ar": "جامع الكرناوي",
+  "desc": "mosque in Iraq",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28717264",
+  "ar": "جامع القدس",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28717281",
+  "ar": "مسجد الدليجان",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28717310",
+  "ar": "مسجد ابن غانم",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28929971",
+  "ar": "مسجد ومدرسة الحاج زكر",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q29513837",
+  "ar": "جامع أم مسجد",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q30082541",
+  "ar": "جامع الشيخ عبدال",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q30082825",
+  "ar": "جامع عمر الأسود",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q30082826",
+  "ar": "جامع الشيخ محمد",
+  "desc": "mosque in Iraq",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q30082828",
+  "ar": "جامع الحامدين",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q30082829",
+  "ar": "جامع الحاج منصور",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q30082831",
+  "ar": "جامع جمشيد",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q30082837",
+  "ar": "جامع قضيب البان",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q30082838",
+  "ar": "مسجد ومرقد عيسى الجيلاني",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q30082991",
+  "ar": "جامع نعمان باشا",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q30314671",
+  "ar": "جامع عويسيان",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q30314751",
+  "ar": "مسجد الحاج عبد القادر سعيد الدباغ",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.18926111111111,
+   "lon": 44.008522222222226
+  }
+ },
+ {
+  "id": "Q31794260",
+  "en": "Sarvjak Castle",
+  "ar": "قلعة سروجك",
+  "desc": "historical castle in Iraq",
+  "sitelinks": 3,
+  "wiki_en": "Srochik Castle",
+  "kind": [
+   "Q486972",
+   "Q23413",
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 35.6833,
+   "lon": 45.3
+  }
+ },
+ {
+  "id": "Q35584087",
+  "ar": "جامع المأمون",
+  "desc": "mosque in Iraq",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q35584545",
+  "ar": "مسجد شمس الدين الأموي",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q35584552",
+  "ar": "مسجد اليتيم",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q35584607",
+  "ar": "مسجد المحكمة",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q35584616",
+  "ar": "جامع الشهوان",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q40377711",
+  "ar": "جامع العشرة المبشرين",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q40378530",
+  "en": "Alnoor Mosque",
+  "ar": "مسجد النور",
+  "desc": "New Mosque in Iraq",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q40380630",
+  "ar": "مسجد بلد السيد",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q40380642",
+  "ar": "جامع حمدان البز",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q40380760",
+  "en": "Mohamed Jolly Mosque",
+  "ar": "جامع جولي",
+  "desc": "Old Mosque in Erbil Built in 1884",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q54870558",
+  "en": "Bishr al-Hafi Mosque",
+  "ar": "مسجد بشر الحافي",
+  "desc": "One of the old mosques in Baghdad, it is located on the Rusafa side of Baghdad in Al-Hara district",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q68096498",
+  "ar": "مسجد السليمانية (بغداد)",
+  "desc": "mosque in Baghdad, Iraq",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.342333333333336,
+   "lon": 44.38513888888889
+  }
+ },
+ {
+  "id": "Q85775545",
+  "en": "Lagaba",
+  "ar": "لاغابا",
+  "fr": "Lagaba",
+  "desc": "ancient city in southern Mesopotamia",
+  "sitelinks": 3,
+  "wiki_en": "Lagaba",
+  "kind": [
+   "Q839954",
+   "Q15661340"
+  ]
+ },
+ {
+  "id": "Q97622927",
+  "en": "Chaldean Saint Joseph Cathedral Baghdad",
+  "desc": "Catholic Cathedral with Chaldean Rite in Baghdad, Iraq",
+  "sitelinks": 3,
+  "wiki_en": "Chaldean Cathedral of St. Joseph",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.301398,
+   "lon": 44.428137
+  }
+ },
+ {
+  "id": "Q98967700",
+  "en": "Mar Gorgis Cathedral",
+  "ar": "كاتدرائية مار كوركيس",
+  "sitelinks": 3,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 37.141,
+   "lon": 42.6776666666667
+  }
+ },
+ {
+  "id": "Q110853381",
+  "en": "Tell Zurghul",
+  "ar": "تل زرغل",
+  "fr": "Tell Zurghul",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 3,
+  "wiki_en": "Tell Zurghul",
+  "kind": [
+   "Q839954",
+   "Q21157127"
+  ],
+  "coord": {
+   "lat": 31.376816598801824,
+   "lon": 46.495727550021954
+  }
+ },
+ {
+  "id": "Q112672745",
+  "en": "Sayyidah Zaynab Mosque",
+  "ar": "مسجد السيدة زينب (سنجار)",
+  "desc": "Mosque in Sinjar, Ninawa, Iraq",
+  "sitelinks": 3,
+  "wiki_en": "Sayyidah Zaynab Mosque (Sinjar)",
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q112918870",
+  "en": "Anatha",
+  "desc": "ancient city near the Euphrates, the site of modern Anah",
+  "sitelinks": 3,
+  "wiki_en": "Anat (ancient city)",
+  "kind": [
+   "Q15661340",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.372222,
+   "lon": 41.9875
+  }
+ },
+ {
+  "id": "Q123739167",
+  "en": "Mashhad Radd al-Shams",
+  "ar": "مشهد رد الشمس",
+  "desc": "mosque in Hillah, Babil Province, Iraq",
+  "sitelinks": 3,
+  "wiki_en": "Mashhad Radd al-Shams",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33,
+   "lon": 44
+  }
+ },
+ {
+  "id": "Q124309295",
+  "en": "Tell Dehaila",
+  "ar": "تل دحيلة",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 3,
+  "wiki_en": "Tell Dehaila",
+  "kind": [
+   "Q839954",
+   "Q755017",
+   "Q1708422"
+  ],
+  "coord": {
+   "lat": 30.966666666666665,
+   "lon": 45.78888888888889
+  }
+ },
+ {
+  "id": "Q125343267",
+  "en": "Tell Muhammad",
+  "ar": "تل محمد",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 3,
+  "wiki_en": "Tell Muhammad",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.3,
+   "lon": 44.46944444444445
+  }
+ },
+ {
+  "id": "Q7395927",
+  "en": "Sabata",
+  "fr": "Sabata",
+  "desc": "ancient city in Sittacene, Ancient Assyria, also spelled Sabdata",
+  "sitelinks": 2,
+  "wiki_en": "Sabata (city)",
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q10516123",
+  "en": "Memorial of Halabja",
+  "ar": "متحف ضحايا القصف الكيميائي",
+  "fr": "musée de Halabja",
+  "desc": "memorial in Irak",
+  "sitelinks": 2,
+  "kind": [
+   "Q33506",
+   "Q5003624"
+  ]
+ },
+ {
+  "id": "Q12180374",
+  "en": "Umm Dabaghiyah",
+  "ar": "أم الدباغية",
+  "fr": "Umm Dabaghiyah",
+  "desc": "Wikimedia list article",
+  "sitelinks": 2,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.50492923551474,
+   "lon": 42.300711892172906
+  }
+ },
+ {
+  "id": "Q12204189",
+  "ar": "جامع الإمام أحمد بن حنبل",
+  "desc": "mosque in Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204221",
+  "ar": "جامع الحي القيوم",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204242",
+  "ar": "جامع الزهراء الكبير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204264",
+  "en": "Al-Adliya Mosque",
+  "ar": "جامع العادلية",
+  "desc": "mosque located in Baghdad, Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.33687,
+   "lon": 44.39302
+  }
+ },
+ {
+  "id": "Q12204280",
+  "en": "alqublania mosque",
+  "ar": "جامع القبلانية",
+  "desc": "old mosque was hidden and its structure disappeared, leaving only a room overlooking the market",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204283",
+  "ar": "جامع الكبيسي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.246144,
+   "lon": 44.309852
+  }
+ },
+ {
+  "id": "Q12204322",
+  "en": "Hussain Pasha Mosque",
+  "ar": "جامع حسين باشا",
+  "desc": "old Iraqi mosque built in the Ottoman Empire in Baghdad in 1674",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204324",
+  "ar": "جامع حنان",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204342",
+  "en": "Saleh Effendi Mosque",
+  "ar": "جامع صالح أفندي",
+  "desc": "Old Mosque in Baghdad built in 1961",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204350",
+  "en": "Ali Effendi Mosque",
+  "ar": "جامع علي أفندي",
+  "desc": "Old Mosque in Baghdad built in 1711",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12232925",
+  "en": "Zakho Fort",
+  "ar": "قشلة زاخو",
+  "fr": "fort de Zakho",
+  "sitelinks": 2,
+  "kind": [
+   "Q41176",
+   "Q23413"
+  ]
+ },
+ {
+  "id": "Q12242672",
+  "ar": "مسجد آل جميل",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12242673",
+  "en": "Shakir Afandi Mosque",
+  "ar": "مسجد آل شاكر أفندي",
+  "desc": "Old Mosque in Baghdad built in the Ottoman Empire",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12242730",
+  "ar": "مسجد الرأس",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12242749",
+  "en": "Al  Chunizia Mosque",
+  "ar": "مسجد الشونيزية",
+  "desc": "Old Mosque in Baghdad",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16119969",
+  "en": "Zarb Castle",
+  "ar": "قلعة ذرب",
+  "desc": "historical castle in Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 32.24738888888889,
+   "lon": 45.04288888888889
+  }
+ },
+ {
+  "id": "Q20409614",
+  "ar": "جامع آل هميم",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20409668",
+  "ar": "جامع أهل البيت",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20409840",
+  "ar": "جامع الحق",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20409857",
+  "ar": "جامع الحمد",
+  "desc": "mosque in Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20409889",
+  "en": "Al Caliphate Mosque",
+  "ar": "جامع الخليفة",
+  "desc": "Old Mosque built in Iraq the reign of Omar bin Abdul Aziz",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20409910",
+  "en": "Al - Dahan Mosque",
+  "ar": "جامع الدهان",
+  "desc": "Old Mosque in Baghdad built in 1953",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20409948",
+  "ar": "جامع الرحمن الرحيم",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20409965",
+  "ar": "جامع الرضوان",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410057",
+  "en": "Jāmiʻ al-Shaykh ʻAbd al-Qādir al-Kīlānī",
+  "ar": "جامع الشيخ عبد القادر الكيلاني",
+  "desc": "Baghdad, Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410113",
+  "ar": "جامع الصديقة عائشة",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410276",
+  "ar": "جامع الفاروق",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410293",
+  "ar": "جامع الفرج",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410308",
+  "ar": "جامع الفرقان",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410327",
+  "ar": "جامع القاضي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410345",
+  "ar": "جامع القدس",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410399",
+  "ar": "جامع المجيد",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410416",
+  "ar": "جامع المجيدية",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410487",
+  "ar": "جامع المقدادية الكبير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410505",
+  "ar": "جامع النائب",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410573",
+  "ar": "جامع اولي العزم",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.4266948,
+   "lon": 43.2914204
+  }
+ },
+ {
+  "id": "Q20410608",
+  "ar": "جامع ثويني السعدون",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410663",
+  "ar": "جامع دلي باش",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410719",
+  "ar": "جامع صلاح الدين الأيوبي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410736",
+  "ar": "جامع صهيب بن سنان",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410754",
+  "ar": "جامع عباد الرحمن",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410771",
+  "ar": "جامع عبد الله بن أم مكتوم",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410805",
+  "ar": "جامع عروة بن الزبير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410853",
+  "ar": "جامع فاطمة الزهراء",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410958",
+  "ar": "جامع مصطفى بك",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410977",
+  "ar": "جامع معاوية بن أبي سفيان",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410996",
+  "ar": "جامع منهاج النبوة",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20411029",
+  "ar": "جامع هارون الرشيد",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20422496",
+  "ar": "مسجد كامل جوير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20422500",
+  "ar": "مسجد محمد الألفي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20422522",
+  "ar": "مسجد معمر بن راشد",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20422528",
+  "ar": "مسجد ملا حمادي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20422531",
+  "ar": "مسجد ملا خطاب",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20422556",
+  "ar": "مسجد وتكية الشيخ عبد الكريم القطب",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20422569",
+  "ar": "مسجد ومرقد المستعصم بالله",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20424875",
+  "ar": "مسجد أحمد المكي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20424879",
+  "ar": "مسجد ابن عيد",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20424886",
+  "ar": "مسجد الأباريقي",
+  "desc": "mosque in Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20424944",
+  "ar": "مسجد الخشنام",
+  "desc": "mosque in Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20424983",
+  "ar": "مسجد الشيخ جرجيس",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20424986",
+  "ar": "مسجد الشيخ جلال",
+  "desc": "mosque in Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20425000",
+  "ar": "مسجد الشيخ كنعان",
+  "desc": "mosque in Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20425003",
+  "ar": "مسجد الصديق",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20425023",
+  "ar": "مسجد الكوت",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20425112",
+  "ar": "مسجد حسن بك",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20425117",
+  "ar": "مسجد حي الأندلس",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20425157",
+  "ar": "مسجد عبد الله بن عمر",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20425192",
+  "ar": "مسجد قرية كلوب",
+  "desc": "mosque in Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686627",
+  "ar": "جامع أبو موسى الأشعري",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686629",
+  "ar": "جامع أسماء الله الحسنى",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686632",
+  "ar": "جامع الأبرار",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686634",
+  "ar": "جامع الأورفلي",
+  "desc": "mosque in Baghdad - Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686635",
+  "ar": "جامع الإسكندرية الكبير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686638",
+  "ar": "جامع التقوى",
+  "desc": "mosque in Al Anbar Governorate, Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686639",
+  "ar": "جامع التقوى",
+  "desc": "mosque in Baghdad",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.2406796,
+   "lon": 44.3742138
+  }
+ },
+ {
+  "id": "Q22686641",
+  "en": "Al Takarta Mosque",
+  "ar": "جامع التكارتة",
+  "desc": "Old Mosque in Baghdad built in 1838",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.341604945562,
+   "lon": 44.37782747479217
+  }
+ },
+ {
+  "id": "Q22686642",
+  "ar": "جامع الحاج أمين",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686643",
+  "ar": "جامع الحاج مصطفى آل قيردار",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686644",
+  "ar": "جامع الحاجة مقبولة",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686645",
+  "ar": "جامع الحسن بن علي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686646",
+  "en": "Great Mosque of Hillah",
+  "ar": "جامع الحلة الكبير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 32.478509,
+   "lon": 44.423075
+  }
+ },
+ {
+  "id": "Q22686652",
+  "ar": "جامع الخنيني",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686654",
+  "ar": "جامع الدولة الكبير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686657",
+  "ar": "جامع الرحمن",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686658",
+  "en": "Great Mosque of Ramadi",
+  "ar": "جامع الرمادي الكبير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686664",
+  "en": "Al Sur Mosque",
+  "ar": "جامع السور",
+  "desc": "old mosque in Baghdad built in 1963",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686665",
+  "ar": "جامع السيد أحمد خانقا",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686669",
+  "en": "Shabandar Mosque",
+  "ar": "جامع الشابندر",
+  "desc": "mosque in Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686670",
+  "ar": "جامع الشهيد خميس",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686671",
+  "ar": "جامع الشهيد مجيد",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686672",
+  "ar": "جامع الشيخ جكري",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686677",
+  "ar": "جامع الشيخ محمد حسام الدين الحاج كوثر",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686678",
+  "ar": "جامع الشيخ موسى الجبوري",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686680",
+  "ar": "جامع الصادق الأمين",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686682",
+  "ar": "جامع الصالح",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686683",
+  "ar": "جامع الصالحين",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686684",
+  "ar": "جامع الصوفية",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686688",
+  "ar": "جامع العلي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686689",
+  "ar": "جامع الفاروق",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686701",
+  "ar": "جامع القهار",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686713",
+  "ar": "جامع اللطيف الخبير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686715",
+  "ar": "جامع المتقين",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686716",
+  "ar": "جامع المصرف",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686729",
+  "ar": "جامع المقداد بن عمرو",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686735",
+  "ar": "جامع المنارة",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686743",
+  "en": "Mansuriya Grand Mosque",
+  "ar": "جامع المنصورية الكبير",
+  "desc": "old mosque in Diyala built in 1570",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686753",
+  "ar": "جامع النقشبندي",
+  "desc": "mosque in Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686761",
+  "ar": "جامع النور",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686768",
+  "ar": "جامع الوارث",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686784",
+  "ar": "جامع باشا",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686789",
+  "ar": "جامع بايز أغا",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686797",
+  "ar": "جامع بديع السموات والأرض",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686808",
+  "ar": "جامع حاج جودت رفعت الاسعدي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686822",
+  "ar": "جامع حي المعلمين",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686829",
+  "ar": "جامع عمر أبي حفصة",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686836",
+  "ar": "جامع زاخو الكبير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686841",
+  "ar": "جامع سعد بن أبي وقاص",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686843",
+  "ar": "جامع سعد بن معاذ",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686844",
+  "ar": "جامع سهيل بن عمرو",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686851",
+  "ar": "جامع سوق الشيوخ",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686856",
+  "ar": "جامع شيخ عثمان طويلة",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686866",
+  "ar": "جامع عبد الرحمن الشمري",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686869",
+  "ar": "جامع عبد الله بن الزبير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686877",
+  "ar": "جامع عبد الله بن عباس",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686884",
+  "ar": "جامع عبد الله بن عباس",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686888",
+  "ar": "جامع علي بك الجلالي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686890",
+  "ar": "جامع عمار بن ياسر",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686897",
+  "ar": "جامع عمر بن عبد العزيز",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686902",
+  "ar": "جامع فالح باشا الكبير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686917",
+  "ar": "جامع كفري الكبير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686935",
+  "ar": "جامع مجيد بك",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686937",
+  "ar": "جامع محمد الغوث",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686941",
+  "ar": "جامع محمد عارف",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686944",
+  "en": "Mosque of Mahmoud Pasha Aljaf",
+  "ar": "جامع محمود باشا الجاف",
+  "desc": "old mosque in Diyala built in 1893",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686948",
+  "ar": "جامع ملا احمد كرده",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686951",
+  "ar": "جامع ملا جامي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686955",
+  "ar": "جامع مولانا خالد النقشبندي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686959",
+  "ar": "جامع نفتلي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686961",
+  "ar": "جامع وتكية السيد علي ابو علوك",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686965",
+  "ar": "جامع وتكية الشيخ رشيد الشيخ كاكه",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686969",
+  "ar": "جامع وتكية الشيخ عبد الباقي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686973",
+  "ar": "جامع وتكية الشيخ فتاح",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22688578",
+  "en": "shrine of Abo El Hussein El Nouri",
+  "ar": "ضريح الشيخ أبي الحسين النوري",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815",
+   "Q697295"
+  ]
+ },
+ {
+  "id": "Q22689900",
+  "ar": "مسجد أسماء خانم",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689901",
+  "ar": "مسجد أمين خليل الباجه جي",
+  "desc": "mosque in Baghdad - Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689902",
+  "ar": "مسجد ابو حنيفة",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689913",
+  "ar": "مسجد الحاج رؤوف",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689914",
+  "ar": "مسجد الحاج نعمان الباجه جي",
+  "desc": "mosque in Baghdad - Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689918",
+  "ar": "مسجد الست نفيسة",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.34042626901745,
+   "lon": 44.37986289540147
+  }
+ },
+ {
+  "id": "Q22689919",
+  "ar": "مسجد السيد ابراهيم",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689920",
+  "en": "Sheikh Bashar Mosque",
+  "ar": "مسجد الشيخ بشار",
+  "desc": "old Iraqi mosque built in the Ottoman Empire in 1837",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.3379121,
+   "lon": 44.3847549
+  }
+ },
+ {
+  "id": "Q22689921",
+  "ar": "مسجد الشيخ علي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689922",
+  "en": "Soufarin Mosque",
+  "ar": "مسجد الصفارين",
+  "desc": "old Iraqi mosque built in the Ottoman Empire",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689929",
+  "ar": "مسجد المفتي",
+  "desc": "mosque in Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689930",
+  "ar": "مسجد النجادة",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689936",
+  "ar": "مسجد ثريا",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689937",
+  "ar": "مسجد حاجي حان",
+  "desc": "Iraqi mosque",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689938",
+  "ar": "مسجد خانقاه الحاج ملا علي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689939",
+  "ar": "مسجد خانم",
+  "desc": "mosque in Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689942",
+  "ar": "مسجد عدوان",
+  "desc": "mosque in Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689948",
+  "ar": "مسجد فالح باشا الصغير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689950",
+  "ar": "مسجد قيس بن ثابت",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689953",
+  "ar": "مسجد محمد رسول الله",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689954",
+  "ar": "مسجد معروف اغا",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689955",
+  "ar": "مسجد ناودي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689957",
+  "ar": "مسجد وتكية محي الدين البرزنجي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25380898",
+  "sitelinks": 2,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q25453958",
+  "ar": "مسجد ومدرسة بيارة",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25454536",
+  "ar": "مسجد ملا أمين رستم",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25454537",
+  "ar": "جامع ملا حسين بسكندي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25454821",
+  "ar": "جامع خانقاه الحموي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25454826",
+  "ar": "مسجد ملكندي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25454881",
+  "ar": "مسجد الحاج مولود",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25462943",
+  "ar": "جامع بلك",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28714593",
+  "ar": "جامع الهيتاوين",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28714628",
+  "en": "Grand Mosque of Kut",
+  "ar": "جامع الكوت الكبير",
+  "desc": "old Iraqi mosque built in the Ottoman Empire in 1855",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28714629",
+  "en": "Great Mosque of Nu'maniyah",
+  "ar": "جامع النعمانية الكبير",
+  "desc": "old Iraqi mosque built in the Ottoman Empire in 1855",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28714630",
+  "ar": "جامع السكوتي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28714632",
+  "ar": "جامع المسيب الكبير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28714863",
+  "en": "Al Hay Great Mosque",
+  "ar": "جامع الحي الكبير",
+  "desc": "old Iraqi mosque built in the Ottoman Empire in 1803",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28714894",
+  "ar": "جامع ملا أسعد",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28714986",
+  "ar": "جامع الخفافين",
+  "desc": "mosque in Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28715062",
+  "en": "Great Mosque of Samawah",
+  "ar": "جامع السماوة الكبير",
+  "desc": "old Iraqi mosque built in the Ottoman Empire in 1896",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28715063",
+  "en": "Grand Mosque of Diwaniyah",
+  "ar": "جامع الديوانية الكبير",
+  "desc": "old Iraqi mosque built in the Ottoman Empire in 1859",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28715143",
+  "ar": "مسجد الخضراء",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28715822",
+  "ar": "مسجد عمران بن شاهين",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28716222",
+  "ar": "جامع النور الكبير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28716228",
+  "ar": "جامع العمارة الكبير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28716230",
+  "ar": "مسجد ثأر الله",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28716614",
+  "ar": "جامع الشيخ عباس الكبير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28716648",
+  "ar": "مسجد السبزواري",
+  "desc": "mosque in Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28716670",
+  "en": "The mosque of Sheikh Al-Ansari",
+  "ar": "مسجد الشيخ الأنصاري",
+  "desc": "mosque located in Huwaish locality in Najaf, Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28716671",
+  "ar": "جامع الرحباوي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28716833",
+  "en": "Tell al-Dhiba'i",
+  "ar": "تل الضباعي",
+  "fr": "Tell al-Dhiba'i",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 2,
+  "wiki_en": "Tell al-Dhiba'i",
+  "kind": [
+   "Q839954",
+   "Q21157127"
+  ],
+  "coord": {
+   "lat": 33.31,
+   "lon": 44.48
+  }
+ },
+ {
+  "id": "Q28717349",
+  "ar": "مسجد خربانه",
+  "desc": "mosque in Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28717350",
+  "ar": "جامع باشا",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28717406",
+  "ar": "جامع الزهراء الكبير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28717440",
+  "ar": "جامع كونة جمعة",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28717461",
+  "ar": "جامع الربيعي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28717587",
+  "ar": "متحف القلعة",
+  "sitelinks": 2,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q28717612",
+  "ar": "مسجد الخضراء",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28746333",
+  "ar": "جامع بلدروز القديم",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28929981",
+  "ar": "جامع الحاجة حليمة",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q29513910",
+  "ar": "مسجد عبد الكريم الجيلي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q29513936",
+  "ar": "مسجد الشاكري",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q29514045",
+  "ar": "جامع كردلان",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q30314501",
+  "ar": "جامع الحسينية",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q30314517",
+  "ar": "مسجد قاميشان",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q30314646",
+  "ar": "مسجد وتكية آلتي برماق",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.1887753,
+   "lon": 44.0098065
+  }
+ },
+ {
+  "id": "Q30314753",
+  "ar": "مسجد شيخ يوسف",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q40377077",
+  "en": "Khan al-Atshan",
+  "ar": "خان عطشان",
+  "desc": "archaeological landmark in Karbala, Iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q839954",
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 32.3498,
+   "lon": 44.017
+  }
+ },
+ {
+  "id": "Q40377563",
+  "ar": "مسجد الكبير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q40377570",
+  "ar": "جامع زيارة تورا",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q44001337",
+  "en": "Grand Mosque of Latifiya",
+  "ar": "جامع اللطيفية الكبير",
+  "desc": "old Iraqi mosque built in the era of the Kingdom of Iraq in 1958",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q54887627",
+  "en": "Al-Hurr ibn Yazid Al-Tamimi Mosque",
+  "ar": "مسجد الحر الرياحي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815",
+   "Q162875"
+  ],
+  "coord": {
+   "lat": 32.6513,
+   "lon": 43.985
+  }
+ },
+ {
+  "id": "Q60572462",
+  "ar": "جامع قنبر علي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q97645722",
+  "en": "Saint John the Baptist Cathedral, Ankawa",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.232072,
+   "lon": 43.993503
+  }
+ },
+ {
+  "id": "Q98917963",
+  "en": "Mart Shmoni Church (Ankawa)",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.234961,
+   "lon": 43.988194
+  }
+ },
+ {
+  "id": "Q98967699",
+  "ar": "كاتدرائية مريم العذراء",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.7606111111111,
+   "lon": 43.8951388888889
+  }
+ },
+ {
+  "id": "Q98967701",
+  "ar": "كنيسة مار ايث الاها",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.8619444444444,
+   "lon": 42.985
+  }
+ },
+ {
+  "id": "Q99066558",
+  "ar": "كنيسة مريم العذراء الكلدانية",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 30.500008,
+   "lon": 47.814308
+  }
+ },
+ {
+  "id": "Q109260815",
+  "en": "Tikrit Castle",
+  "ar": "قلعة تكريت",
+  "sitelinks": 2,
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 34.601684,
+   "lon": 43.693905
+  }
+ },
+ {
+  "id": "Q117814609",
+  "ar": "سور تكريت",
+  "sitelinks": 2,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.60278,
+   "lon": 43.68577
+  }
+ },
+ {
+  "id": "Q125447682",
+  "en": "Tell Yelkhi",
+  "ar": "تل يلخي",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 2,
+  "wiki_en": "Tell Yelkhi",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.285555555555554,
+   "lon": 45.00138888888889
+  }
+ },
+ {
+  "id": "Q127601871",
+  "en": "Eastern Mosque of Hit",
+  "ar": "جامع هيت الشرقي",
+  "desc": "mosque in hīt, iraq",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q130548341",
+  "en": "Tell al-Hawa",
+  "ar": "تل الهوى (العراق)",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 2,
+  "wiki_en": "Tell al-Hawa",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.80277777777778,
+   "lon": 42.46805555555556
+  }
+ },
+ {
+  "id": "Q131304415",
+  "en": "Dhi Qar",
+  "ar": "ذي قار",
+  "sitelinks": 2,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q137823269",
+  "en": "Tell Abu al-Dhahab",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 2,
+  "wiki_en": "Tell Abu al-Dhahab",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 30.73788888888889,
+   "lon": 46.692499999999995
+  }
+ },
+ {
+  "id": "Q6007493",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6770577",
+  "ar": "دير العذارى",
+  "sitelinks": 1,
+  "kind": [
+   "Q44613"
+  ]
+ },
+ {
+  "id": "Q11904567",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.351778,
+   "lon": 43.601068
+  }
+ },
+ {
+  "id": "Q12199789",
+  "ar": "بوابة أدد",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954",
+   "Q53060"
+  ]
+ },
+ {
+  "id": "Q12203041",
+  "en": "Tell al-'Abr",
+  "ar": "تل العبر",
+  "desc": "Archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.681666666666665,
+   "lon": 38.08777777777778
+  }
+ },
+ {
+  "id": "Q12204277",
+  "ar": "جامع الفتاح",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204366",
+  "ar": "جامع محمد رسول الله",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12212325",
+  "ar": "دير اللج",
+  "sitelinks": 1,
+  "kind": [
+   "Q44613"
+  ]
+ },
+ {
+  "id": "Q12212373",
+  "ar": "دير عبد يشوع",
+  "sitelinks": 1,
+  "kind": [
+   "Q44613"
+  ]
+ },
+ {
+  "id": "Q12212400",
+  "ar": "دير مار كوركيس",
+  "sitelinks": 1,
+  "kind": [
+   "Q44613"
+  ]
+ },
+ {
+  "id": "Q12212413",
+  "ar": "دير هند الصغرى",
+  "sitelinks": 1,
+  "kind": [
+   "Q44613"
+  ]
+ },
+ {
+  "id": "Q12212415",
+  "ar": "دير هند الكبرى",
+  "sitelinks": 1,
+  "kind": [
+   "Q44613"
+  ]
+ },
+ {
+  "id": "Q12217227",
+  "ar": "سور الموصل",
+  "desc": "building in Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q12234973",
+  "ar": "كعك السيد",
+  "sitelinks": 1,
+  "kind": [
+   "Q41176",
+   "Q4830453"
+  ],
+  "coord": {
+   "lat": 33.33608373966264,
+   "lon": 44.39593186779711
+  }
+ },
+ {
+  "id": "Q15882688",
+  "en": "Tell Baqrta",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.95185,
+   "lon": 43.90963333333333
+  }
+ },
+ {
+  "id": "Q16121188",
+  "en": "Al-Qasim Green University",
+  "ar": "جامعة القاسم الخضراء",
+  "desc": "University in Al Qasim, Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q3918",
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q19713831",
+  "ar": "دير كعب",
+  "sitelinks": 1,
+  "kind": [
+   "Q44613"
+  ]
+ },
+ {
+  "id": "Q19728974",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20411045",
+  "ar": "جامع وتكية السيد محمد نجيب الجباري",
+  "desc": "mosque in Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q21076451",
+  "desc": "building in Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q22686692",
+  "en": "Al-Farooq Mosque",
+  "ar": "جامع الفاروق",
+  "desc": "mosque in Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.6445,
+   "lon": 42.8237
+  }
+ },
+ {
+  "id": "Q22686862",
+  "ar": "جامع صندل",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.2014,
+   "lon": 44.2253
+  }
+ },
+ {
+  "id": "Q22686915",
+  "ar": "جامع قلعة صالح الكبير",
+  "desc": "mosque in Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686946",
+  "ar": "جامع معاذ بن جبل",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22947388",
+  "ar": "كنيسة الشهيد القديس يوحنا",
+  "desc": "church building in Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q25110442",
+  "en": "St. George's Church",
+  "desc": "Chaldean Catholic church in Ankawa, Iraq",
+  "sitelinks": 1,
+  "wiki_en": "St. George's Church, Ankawa",
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q25247353",
+  "en": "Tell Malhat ed-Deru",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "wiki_en": "Haddu",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.93,
+   "lon": 40.347
+  }
+ },
+ {
+  "id": "Q25451782",
+  "ar": "الزندان",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q25625032",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ]
+ },
+ {
+  "id": "Q28716305",
+  "en": "Duhok National Museum",
+  "ar": "متحف دهوك الوطني",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q28716306",
+  "en": "Nasiriyah Civilization Museum",
+  "ar": "متحف الناصرية الحضاري",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q28716328",
+  "ar": "متحف السماوة",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q28716332",
+  "ar": "متحف كرميان للفولكلور",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q28716494",
+  "en": "Old Baghdad Governorate Building",
+  "ar": "مبنى متصرفية لواء بغداد",
+  "desc": "Old building in Baghdad",
+  "sitelinks": 1,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q28716799",
+  "en": "Iraqi Post Museum",
+  "ar": "متحف البريد العراقي",
+  "desc": "museum located in Baghdad, inaugurated in 1989, the museum contains most of Iraq's postal service publications and stamps",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q28717493",
+  "ar": "الجامع الكبير",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28717580",
+  "ar": "جامع البدراوي",
+  "desc": "mosque in Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28717585",
+  "ar": "المتحف الإنثوغرافي",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q28929973",
+  "ar": "قائمة مساجد محافظة صلاح الدين",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28929974",
+  "ar": "مسجد زيد بن صوحان",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28929975",
+  "ar": "مسجد الجوهرجي",
+  "desc": "mosque in Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28929976",
+  "ar": "جامع القبلة",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28929978",
+  "ar": "مسجد الهندي",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q29513975",
+  "ar": "جامع الملاك",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q34851049",
+  "en": "Bit shu-tum",
+  "desc": "warehouse built by Hammurabi",
+  "sitelinks": 1,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q35583437",
+  "ar": "مسجد الشيخ الطريحي",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q40376491",
+  "ar": "برج الزوراء",
+  "sitelinks": 1,
+  "kind": [
+   "Q12518"
+  ],
+  "coord": {
+   "lat": 33.3098449387416,
+   "lon": 44.37679954727063
+  }
+ },
+ {
+  "id": "Q40378337",
+  "ar": "المسجد الصفوي الجامع",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q54900591",
+  "ar": "مسجد وتكية الخليفة إسماعيل",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q56304495",
+  "en": "Abu Tbeirah",
+  "fr": "Abu Tbeirah",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q60572052",
+  "ar": "مسجد أبو سيفين",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q60572365",
+  "ar": "متحف الطفل العراقي",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q60572442",
+  "ar": "مسجد خضر بك",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q60572464",
+  "ar": "مسجد نعيمة الجيبجي",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q61043434",
+  "ar": "مسجد الرواس",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q62843122",
+  "en": "Qal'at Sefid",
+  "ar": "قلعة سفيد (مندلي)",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 33.73333,
+   "lon": 45.555
+  }
+ },
+ {
+  "id": "Q62843538",
+  "ar": "المغيثة",
+  "sitelinks": 1,
+  "kind": [
+   "Q1081138",
+   "Q4835091",
+   "Q43483"
+  ]
+ },
+ {
+  "id": "Q85805471",
+  "en": "Tell Kashkashok",
+  "ar": "أخبر كاشكاشوك",
+  "fr": "Tell Kashkashok",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "wiki_en": "Tell Kashkashok",
+  "kind": [
+   "Q839954",
+   "Q21157127"
+  ],
+  "coord": {
+   "lat": 36.638796130555555,
+   "lon": 40.6390309
+  }
+ },
+ {
+  "id": "Q86671898",
+  "en": "Masna’a",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q97653420",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.31305,
+   "lon": 44.440561
+  }
+ },
+ {
+  "id": "Q98380470",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.346017,
+   "lon": 44.386633
+  }
+ },
+ {
+  "id": "Q98400513",
+  "en": "Amna Suraka",
+  "ar": "آمنه سوركه",
+  "desc": "Museum",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506",
+   "Q40357"
+  ]
+ },
+ {
+  "id": "Q98412877",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.2503783,
+   "lon": 44.3855539
+  }
+ },
+ {
+  "id": "Q98412879",
+  "ar": "كاتدرائية مار زيا",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.31637,
+   "lon": 44.38974
+  }
+ },
+ {
+  "id": "Q98412880",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.305042,
+   "lon": 44.453003
+  }
+ },
+ {
+  "id": "Q98428985",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.309444,
+   "lon": 44.434722
+  }
+ },
+ {
+  "id": "Q98446495",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.3013975,
+   "lon": 44.4281369
+  }
+ },
+ {
+  "id": "Q98446496",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.300583,
+   "lon": 44.446444
+  }
+ },
+ {
+  "id": "Q98498527",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.2560822,
+   "lon": 44.0033259
+  }
+ },
+ {
+  "id": "Q98807020",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.341308,
+   "lon": 43.125289
+  }
+ },
+ {
+  "id": "Q98825781",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.363,
+   "lon": 43.14075
+  }
+ },
+ {
+  "id": "Q98833968",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.374193,
+   "lon": 43.136406
+  }
+ },
+ {
+  "id": "Q98835837",
+  "ar": "كنيسة شمعون الصفا",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.338017,
+   "lon": 43.125994
+  }
+ },
+ {
+  "id": "Q98907243",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.256082,
+   "lon": 44.003326
+  }
+ },
+ {
+  "id": "Q98936348",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.3518666666667,
+   "lon": 43.3824472222222
+  }
+ },
+ {
+  "id": "Q98936350",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.2521318,
+   "lon": 44.0027955
+  }
+ },
+ {
+  "id": "Q98936352",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.233394,
+   "lon": 43.988183
+  }
+ },
+ {
+  "id": "Q98955427",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.2344775,
+   "lon": 43.9936137
+  }
+ },
+ {
+  "id": "Q99186395",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 30.518313,
+   "lon": 47.836938
+  }
+ },
+ {
+  "id": "Q100257904",
+  "ar": "جامع المأمون",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q105109794",
+  "en": "Shrine of Raban Boya",
+  "fr": "Sanctuaire de Rabban Boya",
+  "desc": "archeological site and high place for pilgrimage in Kurdistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q106520011",
+  "en": "Tell Abu Marya",
+  "fr": "Tell Abu Marya",
+  "desc": "a locality in the Sinjar Mountains in northwestern Iraq that corresponds to the ancient Mesopotamian city of Apqu",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.4299785,
+   "lon": 42.5972406
+  }
+ },
+ {
+  "id": "Q107573062",
+  "en": "Illusion Museum Erbil",
+  "desc": "museum in Arbil, Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q108142297",
+  "en": "Usu Aska",
+  "ar": "أوسو و أسكا",
+  "fr": "Usu Aska",
+  "desc": "Neo-Assyrian archaeological site in Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.21435349997192,
+   "lon": 44.9909870163503
+  }
+ },
+ {
+  "id": "Q108142747",
+  "en": "Rabana rock relief",
+  "ar": "النحت الصخري في جبل ربنه",
+  "desc": "Rock-relief at Raban, Sulaymaniyah, Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q22022298",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.760775,
+   "lon": 45.21843888888889
+  }
+ },
+ {
+  "id": "Q108860639",
+  "en": "Qimmat Merquli",
+  "ar": "قمة ميرقولي",
+  "fr": "Qimmat Merquli",
+  "desc": "Parthian rock-relief",
+  "sitelinks": 1,
+  "kind": [
+   "Q22022298",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.749719444444445,
+   "lon": 45.23031944444445
+  }
+ },
+ {
+  "id": "Q108861369",
+  "en": "Rock relief of Naram-Suen, Sulaymaniyah",
+  "desc": "Rock-relief depicting a victorious king trampling on enemies",
+  "sitelinks": 1,
+  "kind": [
+   "Q22022298",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.218938888888886,
+   "lon": 45.41385277777778
+  }
+ },
+ {
+  "id": "Q108861386",
+  "en": "Darband-i Belula",
+  "fr": "Darband-i Belula",
+  "desc": "Rock-relief depicting a victorious king or local ruler trampling on enemies",
+  "sitelinks": 1,
+  "kind": [
+   "Q22022298",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.94706388888889,
+   "lon": 45.73261388888889
+  }
+ },
+ {
+  "id": "Q109259098",
+  "ar": "قلعة دوين",
+  "sitelinks": 1,
+  "kind": [
+   "Q1081138"
+  ],
+  "coord": {
+   "lat": 36.4633,
+   "lon": 44.1331
+  }
+ },
+ {
+  "id": "Q109259108",
+  "ar": "قلعة إيج",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ]
+ },
+ {
+  "id": "Q109299891",
+  "ar": "قصر النجمي",
+  "sitelinks": 1,
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 32.54586817992851,
+   "lon": 45.142776257198435
+  }
+ },
+ {
+  "id": "Q112029459",
+  "en": "Az-Zahra'a Mosque (Basrah-Zubayr)",
+  "ar": "مسجد الزهراء (البصرة - الزبير)",
+  "desc": "mosque for Shia community in Zubayr, Basrah, Iraq, founded in 1945",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q112246696",
+  "en": "Royal Dastjerd",
+  "ar": "دسكرة الملك",
+  "desc": "archaeological city in Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.93951,
+   "lon": 44.92584
+  }
+ },
+ {
+  "id": "Q113579018",
+  "en": "Democrat Castle",
+  "desc": "former headquarters of the Democratic Party of Iranian Kurdistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q13226383",
+   "Q1198413"
+  ],
+  "coord": {
+   "lat": 36.064463370958535,
+   "lon": 44.603616126321064
+  }
+ },
+ {
+  "id": "Q113633622",
+  "en": "Church of the Divine Wisdom",
+  "ar": "كنيسة الحكمة الإلهية",
+  "desc": "a church in north of Baghdad",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.38510812791082,
+   "lon": 44.36660875605812
+  }
+ },
+ {
+  "id": "Q113876309",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q114677462",
+  "en": "Al-Jawahiri House",
+  "ar": "بيت الجواهري",
+  "sitelinks": 1,
+  "kind": [
+   "Q2087181"
+  ],
+  "coord": {
+   "lat": 33.297896401424126,
+   "lon": 44.35565480167186
+  }
+ },
+ {
+  "id": "Q115707024",
+  "en": "T1 oil station",
+  "ar": "مجمع تي وان",
+  "desc": "Iraqi Oil station in Anbar",
+  "sitelinks": 1,
+  "kind": [
+   "Q13226383"
+  ],
+  "coord": {
+   "lat": 34.226591,
+   "lon": 41.33054
+  }
+ },
+ {
+  "id": "Q115908806",
+  "ar": "منزل بدر شاكر السياب",
+  "sitelinks": 1,
+  "kind": [
+   "Q7743",
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 30.45850957637194,
+   "lon": 48.00871047260537
+  }
+ },
+ {
+  "id": "Q116225120",
+  "en": "Tikrit Grand Mosque",
+  "ar": "جامع تكريت الكبير",
+  "desc": "Iraqi important mosque in Tikrit",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 34.598872,
+   "lon": 43.674268
+  }
+ },
+ {
+  "id": "Q117034219",
+  "en": "Mar Gorgis Church (Dora)",
+  "ar": "كنيسة مار كوركيس (الدورة)",
+  "desc": "a Church in Dora area of Baghdad",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.25041020454558,
+   "lon": 44.385511672401606
+  }
+ },
+ {
+  "id": "Q117356041",
+  "ar": "مسجد عائشة الحيدري",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.37094444444445,
+   "lon": 44.36125
+  }
+ },
+ {
+  "id": "Q118278840",
+  "ar": "خان المشاهدة",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.65538,
+   "lon": 44.20038
+  }
+ },
+ {
+  "id": "Q118842124",
+  "en": "Anu District",
+  "desc": "district in Uruk with a temple dedicated to Anu",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 31.3233,
+   "lon": 45.6351
+  }
+ },
+ {
+  "id": "Q118848997",
+  "en": "Irigal",
+  "desc": "Temple in Uruk dedicated to Ninirigal",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 31.322,
+   "lon": 45.6365
+  }
+ },
+ {
+  "id": "Q120648006",
+  "ar": "بيت تراث الموصل",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 36.35286973471708,
+   "lon": 43.12465810327803
+  }
+ },
+ {
+  "id": "Q120920040",
+  "en": "al-Musallakhah",
+  "ar": "المصلخة",
+  "desc": "archaeological site",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954",
+   "Q532"
+  ],
+  "coord": {
+   "lat": 35.092952,
+   "lon": 43.510814
+  }
+ },
+ {
+  "id": "Q121334647",
+  "ar": "جامع بنات الحسن",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.331786,
+   "lon": 44.407793
+  }
+ },
+ {
+  "id": "Q121597289",
+  "ar": "جامع السجادة النبوية",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.471857906478256,
+   "lon": 44.402850684654744
+  }
+ },
+ {
+  "id": "Q122456088",
+  "en": "St Thomas Chaldean Church (Basra)",
+  "ar": "كنيسة مار توما الكلدانية (البصرة)",
+  "desc": "Chaldean Church in Basra of Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 30.50117,
+   "lon": 47.81316
+  }
+ },
+ {
+  "id": "Q124059345",
+  "ar": "خان ياسين الخضيري",
+  "sitelinks": 1,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q124059390",
+  "ar": "عمارة الدامرجي",
+  "sitelinks": 1,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q131638554",
+  "en": "the Sacred Heart of Jesus church",
+  "desc": "Armenian catholic church in Baghdad",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.30748188888889,
+   "lon": 44.403134111111115
+  }
+ },
+ {
+  "id": "Q132235710",
+  "ar": "مفتول الدريهمية",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 30.373211733748054,
+   "lon": 47.723142807556926
+  }
+ },
+ {
+  "id": "Q133573273",
+  "en": "Saruchawa Mosque",
+  "desc": "mosque in Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.67066666666667,
+   "lon": 44.55686111111111
+  }
+ },
+ {
+  "id": "Q135056598",
+  "ar": "تل قصر ثامر",
+  "sitelinks": 1,
+  "kind": [
+   "Q183366",
+   "Q54050",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 30.737386781439934,
+   "lon": 46.5059318625513
+  }
+ },
+ {
+  "id": "Q135441002",
+  "en": "Tell Suleimah",
+  "desc": "settlement in Diyala Governorate",
+  "sitelinks": 1,
+  "wiki_en": "Tell Suleimah",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.1675,
+   "lon": 45.10305555555556
+  }
+ },
+ {
+  "id": "Q135831075",
+  "en": "Alsadr Host",
+  "ar": "مضيف آل الصدر",
+  "desc": "Service locations affiliated with the Shiite National Movement in Iraq, Syria, and Iran, Lebanon",
+  "sitelinks": 1,
+  "kind": [
+   "Q205398",
+   "Q32815",
+   "Q141140"
+  ],
+  "coord": {
+   "lat": 32.0066587,
+   "lon": 44.3339733
+  }
+ },
+ {
+  "id": "Q136238470",
+  "en": "Bab Salmiti",
+  "ar": "باب سالميتي",
+  "desc": "southern Iraq historical site in Basarah",
+  "sitelinks": 1,
+  "kind": [
+   "Q1081138"
+  ],
+  "coord": {
+   "lat": 30.533333333333335,
+   "lon": 46.9
+  }
+ },
+ {
+  "id": "Q136297958",
+  "en": "al Izziyyah",
+  "ar": "العزية (العراق)",
+  "desc": "southwestern Iraq area of Najaf Kaza",
+  "sitelinks": 1,
+  "kind": [
+   "Q4835091",
+   "Q1081138"
+  ],
+  "coord": {
+   "lat": 31.956119273245697,
+   "lon": 44.17063859446887
+  }
+ },
+ {
+  "id": "Q136375264",
+  "en": "Tall Rufha",
+  "ar": "تل رفحة",
+  "desc": "Hill in Nukhayb nahia western iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q54050",
+   "Q1081138"
+  ],
+  "coord": {
+   "lat": 32.242595088765405,
+   "lon": 43.03955832868615
+  }
+ },
+ {
+  "id": "Q138135674",
+  "en": "Qaryat Dijlah",
+  "ar": "قرية دجلة",
+  "desc": "Iraqi Entertainment complex by Tigris in Baghdad",
+  "sitelinks": 1,
+  "kind": [
+   "Q1497364"
+  ],
+  "coord": {
+   "lat": 33.29246250454752,
+   "lon": 44.43713906875603
+  }
+ },
+ {
+  "id": "Q139784348",
+  "en": "Istablat",
+  "ar": "إسطبلات",
+  "desc": "Iraqi ancient site",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.08464855275667,
+   "lon": 43.915481325144704
+  }
+ },
+ {
+  "id": "Q141605330",
+  "en": "Hawler Motor City",
+  "desc": "Commercial and motorsport investment project in Erbil",
+  "sitelinks": 1,
+  "kind": [
+   "Q1497364"
+  ]
+ },
+ {
+  "id": "Q141681491",
+  "ar": "جامع الحبيطي",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141723867",
+  "ar": "كنيسة أم المعونة الدائمة",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q141813871",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q142153972",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 33.32011111111111,
+   "lon": 44.4205
+  }
+ },
+ {
+  "id": "Q5942573",
+  "desc": "building in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q41176",
+   "Q3918"
+  ],
+  "coord": {
+   "lat": 32.616367,
+   "lon": 44.032303
+  }
+ },
+ {
+  "id": "Q28929972",
+  "ar": "جامع نور الدين البريفكاني",
+  "desc": "mosque in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q59655345",
+  "en": "Tell Umm al-Aqarib",
+  "fr": "Tell Umm al-Aqarib",
+  "desc": "archaeological site located in the Eastern Dhi Qar Governorate of Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954",
+   "Q755017",
+   "Q486972"
+  ],
+  "coord": {
+   "lat": 31.622262,
+   "lon": 45.932591
+  }
+ },
+ {
+  "id": "Q66057981",
+  "en": "Al-Mutawakkiliyya",
+  "desc": "part of a World Heritage site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.341,
+   "lon": 43.8235
+  }
+ },
+ {
+  "id": "Q66057983",
+  "en": "Samarra Centre Zone",
+  "desc": "part of a World Heritage site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.2263,
+   "lon": 43.8826
+  }
+ },
+ {
+  "id": "Q66057984",
+  "en": "Samarra South Zone",
+  "desc": "part of a World Heritage site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.1226,
+   "lon": 43.9306
+  }
+ },
+ {
+  "id": "Q66057985",
+  "en": "al-Istablat",
+  "desc": "part of a World Heritage site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.0803,
+   "lon": 43.9156
+  }
+ },
+ {
+  "id": "Q66057986",
+  "en": "al-Quwayr",
+  "desc": "part of a World Heritage site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.2321,
+   "lon": 43.8399
+  }
+ },
+ {
+  "id": "Q66057987",
+  "en": "Qubbat al-Sulaibiyya",
+  "desc": "part of a World Heritage site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.2277,
+   "lon": 43.7989
+  }
+ },
+ {
+  "id": "Q66057988",
+  "en": "al-Ma'shuq",
+  "desc": "part of a World Heritage site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.242,
+   "lon": 43.8095
+  }
+ },
+ {
+  "id": "Q66057989",
+  "en": "Tell Umm al-Sakhr",
+  "desc": "part of a World Heritage site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.2666,
+   "lon": 43.8018
+  }
+ },
+ {
+  "id": "Q66057990",
+  "en": "al-Huwaysilat Upper",
+  "desc": "part of a World Heritage site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.2945,
+   "lon": 43.7888
+  }
+ },
+ {
+  "id": "Q66057991",
+  "en": "al-Huwaysilat Lower",
+  "desc": "part of a World Heritage site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.2991,
+   "lon": 43.7893
+  }
+ },
+ {
+  "id": "Q80112185",
+  "en": "Baghdadi Museum",
+  "desc": "is a local history museum located in and about the capital city of Baghdad, Iraq.[1] It was established in 1970",
+  "sitelinks": 0,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q98469687",
+  "en": "Square Temple",
+  "desc": "temple at Tell Asmar, possibly dedicated to the god Abu",
+  "sitelinks": 0,
+  "kind": [
+   "Q44539",
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q99867230",
+  "en": "Lagash",
+  "fr": "Lagash",
+  "desc": "archaeological site in Ash Shatrah, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 31.411389,
+   "lon": 46.407222
+  }
+ },
+ {
+  "id": "Q100329356",
+  "en": "Babylon",
+  "fr": "Babylone",
+  "desc": "archaeological site of ancient Babylon, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.541780555556,
+   "lon": 44.431644444444
+  }
+ },
+ {
+  "id": "Q102885646",
+  "en": "archaeological site of Kish",
+  "fr": "site archéologique de Kish",
+  "desc": "archaeological site in Babylon Governorate, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.55,
+   "lon": 44.65
+  }
+ },
+ {
+  "id": "Q105008802",
+  "en": "Tell Babil",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954",
+   "Q755017"
+  ],
+  "coord": {
+   "lat": 32.565629,
+   "lon": 44.42467
+  }
+ },
+ {
+  "id": "Q106353248",
+  "en": "Girsu Bridge",
+  "desc": "archaeological remains of a bridge dating to the third millennium BCE",
+  "sitelinks": 0,
+  "kind": [
+   "Q12280",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 31.5620799,
+   "lon": 46.1813735
+  }
+ },
+ {
+  "id": "Q108047701",
+  "en": "Songor",
+  "fr": "Songor",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.17,
+   "lon": 45
+  }
+ },
+ {
+  "id": "Q108147445",
+  "en": "Bazyan",
+  "fr": "Bazyan",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.637374,
+   "lon": 44.972631
+  }
+ },
+ {
+  "id": "Q108147515",
+  "en": "Spy Hasar",
+  "fr": "Spy Hasar",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.536833333333334,
+   "lon": 44.834694444444445
+  }
+ },
+ {
+  "id": "Q109680516",
+  "en": "Palegawra",
+  "fr": "Palegawra",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.59988888888889,
+   "lon": 45.14519444444444
+  }
+ },
+ {
+  "id": "Q109702988",
+  "en": "Gird Banahilk",
+  "fr": "Gird Banahilk",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.666666666666664,
+   "lon": 44.53333333333333
+  }
+ },
+ {
+  "id": "Q109703396",
+  "en": "Tell al-Khan",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.3,
+   "lon": 43.55
+  }
+ },
+ {
+  "id": "Q109703398",
+  "en": "Tell Matarrah",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.383333,
+   "lon": 44.366667
+  }
+ },
+ {
+  "id": "Q113159129",
+  "en": "Merquly",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.744155,
+   "lon": 45.237033
+  }
+ },
+ {
+  "id": "Q113159142",
+  "en": "Rabana",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.75634,
+   "lon": 45.220753
+  }
+ },
+ {
+  "id": "Q118296188",
+  "en": "Assur, Ziggurat of Ashur",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954",
+   "ziggurat"
+  ],
+  "coord": {
+   "lat": 35.459724,
+   "lon": 43.261059
+  }
+ },
+ {
+  "id": "Q120689096",
+  "en": "Basrah Adventist church",
+  "desc": "Seventh-day Adventist church in Basrah, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 30.513,
+   "lon": 47.8449
+  }
+ },
+ {
+  "id": "Q123909252",
+  "en": "Ain Sinu",
+  "desc": "ancient Roman fort in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.3689927,
+   "lon": 42.1768996
+  }
+ },
+ {
+  "id": "Q124356253",
+  "en": "Ziggurat at Nippur",
+  "desc": "Ziggurat sacred to Enlil at ancient Nippur",
+  "sitelinks": 0,
+  "kind": [
+   "ziggurat",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.1290943683,
+   "lon": 45.2328579252
+  }
+ },
+ {
+  "id": "Q125525603",
+  "en": "Edanna",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q130558770",
+  "en": "Shara Temple at Umma",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954",
+   "Q44539"
+  ],
+  "coord": {
+   "lat": 31.6678479795,
+   "lon": 45.887425241
+  }
+ },
+ {
+  "id": "Q131414346",
+  "en": "Tell Shmet",
+  "desc": "archaeological site located in Iraq's Dhi-Qar (Nasiriyah) province in the sub-district of Al-Faji",
+  "sitelinks": 0,
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 31.7475,
+   "lon": 45.8324
+  }
+ },
+ {
+  "id": "Q131751489",
+  "en": "Kanispan",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.592794,
+   "lon": 43.615409
+  }
+ },
+ {
+  "id": "Q133132919",
+  "en": "Warka",
+  "desc": "archeological site of what was the ancient city of Uruk and the town of Kula",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 31.3259,
+   "lon": 45.6374
+  }
+ },
+ {
+  "id": "Q133455889",
+  "en": "Gird-i Rostam",
+  "desc": "archaeological site in Iraqi Kurdistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.7528,
+   "lon": 45.9157
+  }
+ },
+ {
+  "id": "Q134352211",
+  "en": "Zarzi rock shelter",
+  "desc": "rock shelter and archaeological site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q1149405",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.81579166666667,
+   "lon": 45.023519444444446
+  }
+ },
+ {
+  "id": "Q135488468",
+  "en": "Mar Gabriel and Mar Abraham Monastery",
+  "ar": "دير الأعلى",
+  "desc": "monastery in Mosul, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q44613"
+  ]
+ },
+ {
+  "id": "Q135647983",
+  "en": "Tell Abu Dhahir",
+  "desc": "ancient settlement on the Tigris River 90 km NW of Mosul, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954",
+   "Q755017"
+  ],
+  "coord": {
+   "lat": 36.836683,
+   "lon": 42.486373
+  }
+ },
+ {
+  "id": "Q135650960",
+  "en": "Khirbet Hatara",
+  "sitelinks": 0,
+  "kind": [
+   "Q27916659",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.64823,
+   "lon": 42.969041
+  }
+ },
+ {
+  "id": "Q138646760",
+  "desc": "mosque in Baghdad, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.3392592614332,
+   "lon": 44.3837175589163
+  }
+ },
+ {
+  "id": "Q138646761",
+  "desc": "mosque in Baghdad, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.3402481,
+   "lon": 44.3888893
+  }
+ },
+ {
+  "id": "Q138646779",
+  "desc": "mosque in Basra, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 30.3889340087596,
+   "lon": 47.7054350772949
+  }
+ },
+ {
+  "id": "Q138646780",
+  "desc": "mosque in Basra, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 30.3912065,
+   "lon": 47.705507
+  }
+ },
+ {
+  "id": "Q138646781",
+  "desc": "mosque in Basra, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 30.3908410514502,
+   "lon": 47.6986625728695
+  }
+ },
+ {
+  "id": "Q138646782",
+  "desc": "mosque in Basra, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 30.3934076956075,
+   "lon": 47.7043859033586
+  }
+ },
+ {
+  "id": "Q138646783",
+  "desc": "mosque in Basra, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 30.3919758,
+   "lon": 47.707919
+  }
+ },
+ {
+  "id": "Q138646784",
+  "desc": "mosque in Basra, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 30.3910848,
+   "lon": 47.708261
+  }
+ },
+ {
+  "id": "Q138646785",
+  "desc": "mosque in Basra, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 30.3851136,
+   "lon": 47.7035886
+  }
+ },
+ {
+  "id": "Q138646786",
+  "desc": "mosque in Basra, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 30.3884451,
+   "lon": 47.7074161
+  }
+ },
+ {
+  "id": "Q138646787",
+  "desc": "mosque in Basra, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 30.5004063,
+   "lon": 47.8126259
+  }
+ },
+ {
+  "id": "Q138646855",
+  "desc": "mosque in Kirkuk, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.4711278228363,
+   "lon": 44.3998808001646
+  }
+ },
+ {
+  "id": "Q138646946",
+  "desc": "mosque in Najaf, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 31.9952864741469,
+   "lon": 44.3091861029658
+  }
+ },
+ {
+  "id": "Q138647690",
+  "desc": "museum in Baghdad, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 33.3398802350655,
+   "lon": 44.3903669351446
+  }
+ },
+ {
+  "id": "Q138647694",
+  "desc": "museum in Karbala, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 32.6226677370617,
+   "lon": 44.0419505906259
+  }
+ },
+ {
+  "id": "Q138647695",
+  "desc": "museum in Karbala, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 32.6173693,
+   "lon": 44.0367661
+  }
+ },
+ {
+  "id": "Q138647696",
+  "desc": "museum in Karbala, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 32.616167846664,
+   "lon": 44.0320388955065
+  }
+ },
+ {
+  "id": "Q138647707",
+  "desc": "museum in Najaf, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 31.9950913356862,
+   "lon": 44.3093742057892
+  }
+ },
+ {
+  "id": "Q139901467",
+  "en": "Palace of Hawsh Korw",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954",
+   "Q16560"
+  ],
+  "coord": {
+   "lat": 34.57158611111111,
+   "lon": 45.47239444444445
+  }
+ },
+ {
+  "id": "Q140609018",
+  "en": "Gird-I Matrab",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.937044,
+   "lon": 43.916852
+  }
+ },
+ {
+  "id": "Q141224441",
+  "en": "Great Mosque of Erbil",
+  "desc": "grand mosque in Erbil, Iraq, built in 1797",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.19145647275322,
+   "lon": 44.00977656741423
+  }
+ },
+ {
+  "id": "Q141270137",
+  "en": "Dar al-Alim",
+  "desc": "building in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q41176",
+   "Q2385804"
+  ]
+ },
+ {
+  "id": "Q141271154",
+  "en": "'Ami Qumuriyya Mosque",
+  "desc": "mosque in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141271323",
+  "en": "Al-Khaffafin Mosque",
+  "desc": "mosque in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.33779444444444,
+   "lon": 44.39062222222222
+  }
+ },
+ {
+  "id": "Q141271729",
+  "en": "Houses of Baghdad",
+  "desc": "buildings in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q41176",
+   "Q3947"
+  ]
+ },
+ {
+  "id": "Q141282295",
+  "en": "Mosque of Ziyad",
+  "desc": "mosque in Basra, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141323434",
+  "en": "Religious buildings of Islam in Iraq",
+  "desc": "archaeological sites in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q141324161",
+  "en": "Mosque of Darb Zubayda",
+  "desc": "mosque in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141324644",
+  "en": "Government House",
+  "desc": "building in Kufa, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q141327534",
+  "en": "Fort Shalmaneser",
+  "desc": "Neo-Assyrian fortress",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954",
+   "Q81669",
+   "Q1785071"
+  ],
+  "coord": {
+   "lat": 36.0940793273,
+   "lon": 43.3466614293
+  }
+ },
+ {
+  "id": "Q141334264",
+  "en": "Istabulat palace",
+  "desc": "building in Samarra, Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q41176",
+   "Q16560"
+  ]
+ },
+ {
+  "id": "Q141341778",
+  "ar": "جامع سوق العلوة",
+  "sitelinks": 0,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q141355804",
+  "ar": "جامع العنبار",
+  "desc": "mosque in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141356363",
+  "ar": "جامع باب الطوب",
+  "desc": "mosque in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141356516",
+  "ar": "جامع زقاق الحصن",
+  "desc": "mosque in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141356759",
+  "ar": "جامع القلعة",
+  "desc": "mosque in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141357131",
+  "ar": "جامع العباس",
+  "desc": "mosque in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141357407",
+  "ar": "جامع الصابونجي",
+  "desc": "mosque in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141357442",
+  "ar": "جامع الشيخ عجيل",
+  "desc": "mosque in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141368520",
+  "ar": "جامع محمد نجيب الجادر",
+  "desc": "mosque in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141368632",
+  "ar": "جامع الأحبيطي",
+  "desc": "mosque in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141478271",
+  "en": "Mosque of Wasit",
+  "desc": "mosque in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141485314",
+  "en": "Festival mosques of Samarra",
+  "desc": "mosques used on festival days",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141485324",
+  "en": "Desert castle of Ukhaydir",
+  "desc": "Abbasid palace",
+  "sitelinks": 0,
+  "kind": [
+   "Q23413",
+   "Q16560"
+  ]
+ },
+ {
+  "id": "Q141499648",
+  "en": "Great Mosque of Basra",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141527463",
+  "en": "Mosque of the Artuqids",
+  "desc": "mosque in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141536799",
+  "en": "Great Mosque of Nur al-Din",
+  "desc": "mosque in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141539554",
+  "ar": "مسجد ملا جمعة العفان",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141539617",
+  "ar": "جامع حسيبة الباجة جي",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141539638",
+  "ar": "جامع عاتكة الكيلاني",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ }
+]

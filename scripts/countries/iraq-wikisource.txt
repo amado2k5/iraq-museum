@@ -1,0 +1,25 @@
+ar	قانون حق المؤلف لسنة 1971 (العراق) مع تعديلات سلطة الائتلاف المؤقتة	1
+ar	أمر سلطة الائتلاف المؤقتة رقم 83 بتعديل قانون حق المؤلف	0
+ar	قانون العقوبات العراقي رقم 111 لسنة 1969	1
+ar	نزهة المشتاق في تاريخ يهود العراق	2
+ar	نحن في بغداد	0
+ar	كيف نحن في العراق ؟	0
+ar	السجن في بغداد	0
+ar	الحرية في سياسة المستعمرين	0
+ar	الأمة العربية ماضيها وباقيها	0
+ar	بين الروح والجسد	1
+ar	نظرة إجمالية في حياة المتنبي	1
+ar	نفح الطيب في الخطابة والخطيب	1
+ar	المطلقة	0
+ar	لو	0
+en	Constitution of Iraq	0
+en	The Commercial Future of Baghdad	0
+en	United Nations Security Council Resolution 660	0
+en	United Nations Security Council Resolution 661	0
+en	United Nations Security Council Resolution 662	0
+en	United Nations Security Council Resolution 665	0
+en	United Nations Security Council Resolution 678	0
+en	United Nations Security Council Resolution 687	0
+en	United Nations Security Council Resolution 688	0
+en	United Nations Security Council Resolution 986	0
+en	United Nations Security Council Resolution 1483	0

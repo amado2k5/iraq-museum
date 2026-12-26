@@ -1,0 +1,5 @@
+# Hugging Face datasets for Iraq ("<owner/name> <folder>"); Hub search API, 26 Dec 2026. Open card licences only.
+# Left out: NC sets (ArSyra Iraqi, factlogic Iraqi Arabic corpora, TurkmenSpeech), a Syriac manuscript-photo set whose CC BY card
+# does not match the holding library's rights (HMML Vööbus collection), and MIT/Apache sets derived from CC BY-SA corpora.
+NuBerea/noldeke-syriac-grammar noldeke-syriac-grammar
+Tarik4/Kurdish_Sorani_Corpus kurdish-sorani-corpus

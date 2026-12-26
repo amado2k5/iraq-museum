@@ -1,0 +1,4 @@
+# Mendeley Data datasets for Iraq ("<id> <version> <folder>"); found through DataCite (prefix 10.17632), 26 Dec 2026.
+# Left out: NC/ND sets, medical and engineering sets, fake-news and handwriting sets (off topic for a museum).
+mtgsrjyw74 2 mesopotamian-lowlands-loess-dust-late-glacial
+zwk58c3ry7 1 shatt-al-arab-estuary-hydrochemistry

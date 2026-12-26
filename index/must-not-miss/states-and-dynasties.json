@@ -1,0 +1,1414 @@
+[
+ {
+  "id": "Q35355",
+  "en": "Sumer",
+  "ar": "سومر",
+  "fr": "Sumer",
+  "desc": "ancient Mesopotamian civilization from 5500 to 1800 BC",
+  "sitelinks": 143,
+  "wiki_en": "Sumer",
+  "kind": [
+   "Q465299",
+   "Q28171280",
+   "Q1292119",
+   "Q11042"
+  ],
+  "from": -5500,
+  "to": -1900,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q207330",
+  "en": "Lagash",
+  "ar": "لجش",
+  "fr": "Lagash",
+  "desc": "ancient Mesopotamian city-state",
+  "sitelinks": 61,
+  "wiki_en": "Lagash",
+  "kind": [
+   "Q3024240",
+   "Q133442"
+  ],
+  "from": -2500,
+  "to": -2000,
+  "rulers_found": 1
+ },
+ {
+  "id": "Q4461035",
+  "en": "Akkadian Empire",
+  "ar": "الإمبراطورية الأكدية",
+  "fr": "Empire akkadien",
+  "desc": "ancient empire in the Mesopotamia (2334–2154 BC)",
+  "sitelinks": 91,
+  "wiki_en": "Akkadian Empire",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -2334,
+  "to": -2154,
+  "capital": [
+   "Akkad"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q723587",
+  "en": "Third Dynasty of Ur",
+  "ar": "الإمبراطورية السومرية",
+  "fr": "troisième dynastie d'Ur",
+  "desc": "royal dynasty in Mesopotamia",
+  "sitelinks": 49,
+  "wiki_en": "Third Dynasty of Ur",
+  "kind": [
+   "Q164950",
+   "Q3024240"
+  ],
+  "from": -2112,
+  "to": -2004,
+  "rulers_found": 4
+ },
+ {
+  "id": "Q41137",
+  "en": "Assyrian Empire",
+  "ar": "آشور",
+  "fr": "Assyrie",
+  "desc": "major Mesopotamian East Semitic kingdom",
+  "sitelinks": 118,
+  "wiki_en": "Assyria",
+  "kind": [
+   "Q3024240",
+   "Q48349"
+  ],
+  "from": -2025,
+  "to": -609,
+  "capital": [
+   "Assur",
+   "Ekallatum",
+   "Nineveh",
+   "Tell Leilan"
+  ],
+  "rulers_found": 116
+ },
+ {
+  "id": "Q47690",
+  "en": "Babylonia",
+  "ar": "بلاد بابل",
+  "fr": "Babylonie",
+  "desc": "ancient Amorite-Akkadian state in Mesopotamia",
+  "sitelinks": 100,
+  "wiki_en": "Babylonia",
+  "kind": [
+   "Q7275",
+   "Q3024240",
+   "Q3502482",
+   "Q28171280"
+  ],
+  "from": -1900,
+  "to": -539,
+  "capital": [
+   "Babylon"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q733897",
+  "en": "Old Babylonian Empire",
+  "ar": "الإمبراطورية البابلية القديمة",
+  "fr": "première dynastie de Babylone",
+  "desc": "c. 1894 BC – c. 1595 BC dynasty of Babylonia",
+  "sitelinks": 39,
+  "wiki_en": "First dynasty of Babylon",
+  "kind": [
+   "Q164950",
+   "Q7275",
+   "Q3024240"
+  ],
+  "from": -1830,
+  "to": -1750,
+  "capital": [
+   "Babylon"
+  ],
+  "rulers_found": 4
+ },
+ {
+  "id": "Q1977088",
+  "en": "Sealand",
+  "fr": "Pays de la Mer",
+  "desc": "historic region of Mesopotamia",
+  "sitelinks": 14,
+  "wiki_en": "Sealand (Mesopotamia)",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -1686,
+  "to": -1460,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q178665",
+  "en": "Mitanni",
+  "ar": "ميتاني",
+  "fr": "Mitanni",
+  "desc": "state in northern Syria and south-east Anatolia from ca. 1500 BC–1300 BC",
+  "sitelinks": 79,
+  "wiki_en": "Mitanni",
+  "kind": [
+   "Q3024240",
+   "Q417175"
+  ],
+  "from": -1650,
+  "to": -1260,
+  "capital": [
+   "Tell el Fakhariya"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q624887",
+  "en": "Neo-Babylonian Empire",
+  "ar": "الإمبراطورية البابلية الحديثة",
+  "fr": "empire néo-babylonien",
+  "desc": "former empire",
+  "sitelinks": 59,
+  "wiki_en": "Neo-Babylonian Empire",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -626,
+  "to": -539,
+  "capital": [
+   "Babylon"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q93180",
+  "en": "Seleucid Empire",
+  "ar": "الإمبراطورية السلوقية",
+  "fr": "royaume séleucide",
+  "desc": "Hellenistic-era Greek state in Western Asia (312–63 BC)",
+  "sitelinks": 96,
+  "wiki_en": "Seleucid Empire",
+  "kind": [
+   "Q3932025",
+   "Q48349",
+   "Q1088391",
+   "Q3024240"
+  ],
+  "from": -312,
+  "to": -63,
+  "capital": [
+   "Seleucia",
+   "Babylon",
+   "Antioch",
+   "Lysimachia"
+  ],
+  "rulers_found": 76
+ },
+ {
+  "id": "Q705904",
+  "en": "Seleucid dynasty",
+  "ar": "السلالة السلوقية",
+  "fr": "Séleucides",
+  "desc": "ruling dynasty in Hellenistic Syria, Mesopotamia, Iran",
+  "sitelinks": 29,
+  "wiki_en": "Seleucid dynasty",
+  "kind": [
+   "Q164950"
+  ],
+  "from": -305,
+  "rulers_found": 44
+ },
+ {
+  "id": "Q1986139",
+  "en": "Parthian Empire",
+  "ar": "الإمبراطورية الفرثية",
+  "fr": "Empire parthe",
+  "desc": "second ancient Iranian Empire (247 BC–224 AD)",
+  "sitelinks": 99,
+  "wiki_en": "Parthian Empire",
+  "kind": [
+   "Q3024240",
+   "Q48349",
+   "Q816829"
+  ],
+  "from": -247,
+  "to": 224,
+  "capital": [
+   "Nisa",
+   "Ctesiphon",
+   "Seleucia",
+   "Hecatompylos"
+  ],
+  "rulers_found": 22
+ },
+ {
+  "id": "Q1062946",
+  "en": "Characene",
+  "ar": "مملكة ميسان",
+  "fr": "Characène",
+  "desc": "state within the Parthian Empire (141 BC-222 AD)",
+  "sitelinks": 20,
+  "wiki_en": "Characene",
+  "kind": [
+   "Q3024240",
+   "Q417175",
+   "Q1371288"
+  ],
+  "from": -141,
+  "to": 222,
+  "capital": [
+   "Charax Spasinu"
+  ],
+  "rulers_found": 20
+ },
+ {
+  "id": "Q6412538",
+  "en": "Kingdom of Araba",
+  "ar": "مملكة عربايا",
+  "fr": "Royaume de Hatra",
+  "desc": "2nd-century Arab kingdom",
+  "sitelinks": 9,
+  "wiki_en": "Kingdom of Hatra",
+  "kind": [
+   "Q417175",
+   "Q3024240"
+  ],
+  "from": 200,
+  "to": 241,
+  "capital": [
+   "Hatra"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q83891",
+  "en": "Sasanian Empire",
+  "ar": "الإمبراطورية الساسانية",
+  "fr": "Empire sassanide",
+  "desc": "last pre-Islamic Iranian empire (224–651 AD)",
+  "sitelinks": 108,
+  "wiki_en": "Sasanian Empire",
+  "kind": [
+   "Q83311",
+   "Q3024240",
+   "Q816829"
+  ],
+  "from": 224,
+  "to": 651,
+  "capital": [
+   "Istakhr",
+   "Ctesiphon"
+  ],
+  "rulers_found": 57
+ },
+ {
+  "id": "Q943191",
+  "en": "Lakhmids",
+  "ar": "مناذرة",
+  "fr": "Lakhmides",
+  "desc": "ancient Arab monarchy",
+  "sitelinks": 43,
+  "wiki_en": "Lakhmid kingdom",
+  "kind": [
+   "Q13417114",
+   "Q4204501"
+  ],
+  "from": 268,
+  "to": 602,
+  "capital": [
+   "Al-Hirah"
+  ],
+  "rulers_found": 8
+ },
+ {
+  "id": "Q12490507",
+  "en": "Rashidun Caliphate",
+  "ar": "الخلافة الراشدة",
+  "fr": "califat rachidun",
+  "desc": "first caliphate established after the death of the Islamic prophet Muhammad (632–661)",
+  "sitelinks": 77,
+  "wiki_en": "Rashidun Caliphate",
+  "kind": [
+   "Q4204060",
+   "Q1323642",
+   "Q3024240"
+  ],
+  "from": 632,
+  "to": 661,
+  "capital": [
+   "Medina",
+   "Kufa"
+  ],
+  "rulers_found": 18
+ },
+ {
+  "id": "Q8575586",
+  "en": "Umayyad Caliphate",
+  "ar": "الدولة الأموية",
+  "fr": "Califat omeyyade",
+  "zgh": "ⵜⴰⵅⴰⵍⴰⴼⵉⵜ ⵏ ⴰⵢⵜ ⵓⵎⴰⵢⵢⴰ",
+  "desc": "second Islamic caliphate (661–750 CE)",
+  "sitelinks": 91,
+  "wiki_en": "Umayyad Caliphate",
+  "kind": [
+   "Q1323642",
+   "caliphate",
+   "Q3024240",
+   "Q3624078"
+  ],
+  "from": 661,
+  "to": 750,
+  "capital": [
+   "Damascus",
+   "Harran"
+  ],
+  "rulers_found": 21
+ },
+ {
+  "id": "Q12536",
+  "en": "Abbasid Caliphate",
+  "ar": "الدولة العباسية",
+  "fr": "califat abbasside",
+  "desc": "third Islamic caliphate (750–1517)",
+  "sitelinks": 127,
+  "wiki_en": "Abbasid Caliphate",
+  "kind": [
+   "caliphate",
+   "Q7275",
+   "Q3024240",
+   "Q4204060"
+  ],
+  "from": 750,
+  "to": 1258,
+  "capital": [
+   "Samarra",
+   "Hashimiyya",
+   "Baghdad",
+   "Baghdad"
+  ],
+  "rulers_found": 120
+ },
+ {
+  "id": "Q4437641",
+  "en": "Abbasids",
+  "ar": "بنو العباس",
+  "fr": "Abbassides",
+  "desc": "Muslim Hijaz dynasty",
+  "sitelinks": 53,
+  "wiki_en": "Abbasid dynasty",
+  "kind": [
+   "Q164950",
+   "Q133311"
+  ],
+  "from": 750,
+  "to": 1517,
+  "rulers_found": 64
+ },
+ {
+  "id": "Q837187",
+  "en": "Hamdanid dynasty",
+  "ar": "الدولة الحمدانية",
+  "fr": "Hamdanides",
+  "desc": "Shia Islamic state in northern Mesopotamia and Syria from 890 to 1004",
+  "sitelinks": 38,
+  "wiki_en": "Hamdanid dynasty",
+  "kind": [
+   "Q164950",
+   "Q3024240"
+  ],
+  "from": 890,
+  "to": 1004,
+  "capital": [
+   "Aleppo"
+  ],
+  "rulers_found": 12
+ },
+ {
+  "id": "Q273874",
+  "en": "Buyid dynasty",
+  "ar": "الدولة البويهية",
+  "fr": "Bouyides",
+  "desc": "Iranian dynasty ruling of central and western Iran (934–1062)",
+  "sitelinks": 52,
+  "wiki_en": "Buyid dynasty",
+  "kind": [
+   "Q164950",
+   "Q3024240",
+   "Q417175"
+  ],
+  "from": 934,
+  "to": 1062,
+  "capital": [
+   "Shiraz",
+   "Ray",
+   "Baghdad",
+   "Hamadan"
+  ],
+  "rulers_found": 10
+ },
+ {
+  "id": "Q1760404",
+  "en": "Uqaylid dynasty",
+  "ar": "الدولة العقيلية",
+  "fr": "Uqaylides",
+  "desc": "Arab dynasty from 990 to 1096",
+  "sitelinks": 20,
+  "wiki_en": "Uqaylid dynasty",
+  "kind": [
+   "Q164950",
+   "Q3024240"
+  ],
+  "from": 990,
+  "to": 1096,
+  "rulers_found": 1
+ },
+ {
+  "id": "Q12229205",
+  "en": "Uyunid Emirate",
+  "ar": "الدولة العيونية",
+  "fr": "émirat uyunide",
+  "sitelinks": 7,
+  "wiki_en": "Uyunid Emirate",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1076,
+  "to": 1238,
+  "capital": [
+   "Al-Ahsa City",
+   "Qatif",
+   "Al-Ahsa City"
+  ],
+  "rulers_found": 5
+ },
+ {
+  "id": "Q189545",
+  "en": "Zengid dynasty",
+  "ar": "الدولة الزنكية",
+  "fr": "Zengides",
+  "desc": "Oghuz Turk dynasty 1127-1250, founded by Imad ad-Din Zengi",
+  "sitelinks": 47,
+  "wiki_en": "Zengid dynasty",
+  "kind": [
+   "Q164950",
+   "Q3024240"
+  ],
+  "from": 1127,
+  "to": 1250,
+  "capital": [
+   "Mosul",
+   "Damascus",
+   "Aleppo"
+  ],
+  "rulers_found": 5
+ },
+ {
+  "id": "Q5740166",
+  "en": "Abbasid Caliphate of Cairo",
+  "ar": "الخلافة العباسية في مصر",
+  "sitelinks": 5,
+  "kind": [
+   "Q3024240",
+   "caliphate",
+   "Q48349"
+  ],
+  "from": 1261,
+  "to": 1543,
+  "capital": [
+   "Cairo"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q799040",
+  "en": "Bahdinan",
+  "ar": "بهدينانيون",
+  "fr": "Bahdinan",
+  "desc": "former country",
+  "sitelinks": 15,
+  "wiki_en": "Bahdinan",
+  "kind": [
+   "Q3024240",
+   "Q189898",
+   "Q782614"
+  ],
+  "from": 1276,
+  "capital": [
+   "Amedi"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12560",
+  "en": "Ottoman Empire",
+  "ar": "الدولة العثمانية",
+  "fr": "Empire ottoman",
+  "desc": "empire with the monarchs from the Ottoman dynasty (1299–1922)",
+  "sitelinks": 213,
+  "wiki_en": "Ottoman Empire",
+  "kind": [
+   "Q48349",
+   "Q3024240",
+   "Q12759805"
+  ],
+  "from": 1299,
+  "to": 1922,
+  "capital": [
+   "Q768506",
+   "Q40738",
+   "Q43387",
+   "Constantinople"
+  ],
+  "rulers_found": 69
+ },
+ {
+  "id": "Q866716",
+  "en": "Jalayirid Sultanate",
+  "ar": "الدولة الجلائرية",
+  "fr": "Jalayirides",
+  "desc": "Shia Muslim Turco-Mongol Sultanate",
+  "sitelinks": 39,
+  "wiki_en": "Jalayirid Sultanate",
+  "kind": [
+   "Q3024240",
+   "Q12759805"
+  ],
+  "from": 1335,
+  "to": 1432,
+  "capital": [
+   "Baghdad",
+   "Tabriz",
+   "Basra"
+  ],
+  "rulers_found": 2
+ },
+ {
+  "id": "Q324470",
+  "en": "Qara Qoyunlu",
+  "ar": "قره قويونلو",
+  "fr": "Qara Qoyunlu",
+  "desc": "Persianate Muslim Turkoman monarchy (1374–1468)",
+  "sitelinks": 60,
+  "wiki_en": "Qara Qoyunlu",
+  "kind": [
+   "Q3024240",
+   "Q1250464",
+   "Q48349"
+  ],
+  "from": 1375,
+  "to": 1468,
+  "capital": [
+   "Tabriz",
+   "Q695365",
+   "Mosul"
+  ],
+  "rulers_found": 4
+ },
+ {
+  "id": "Q555994",
+  "en": "Aq Qoyunlu",
+  "ar": "آق قويونلو",
+  "fr": "Aq Qoyunlu",
+  "desc": "historical state that ruled Eastern Anatolia, Azerbaijan, and Iran (1378–1503)",
+  "sitelinks": 58,
+  "wiki_en": "Aq Qoyunlu",
+  "kind": [
+   "Q3024240",
+   "Q1250464"
+  ],
+  "from": 1378,
+  "to": 1508,
+  "capital": [
+   "Diyarbakır",
+   "Tabriz",
+   "Baghdad"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q4116181",
+  "en": "Jabrids",
+  "ar": "الدولة الجبرية",
+  "desc": "Arab dynasty in eastern Arabia (1417–1526)",
+  "sitelinks": 9,
+  "wiki_en": "Jabrids",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1417,
+  "to": 1526,
+  "capital": [
+   "Al-Ahsa City"
+  ],
+  "rulers_found": 9
+ },
+ {
+  "id": "Q56376885",
+  "en": "Bani Khalid Emirate",
+  "ar": "الإمارة الخالدية الأولى",
+  "fr": "Émirat Bani Khalid",
+  "desc": "state that arose in the eastern region of the Saudi Arabia Peninsula",
+  "sitelinks": 8,
+  "wiki_en": "Bani Khalid Emirate",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1669,
+  "to": 1796,
+  "capital": [
+   "Al-Mubarraz"
+  ],
+  "rulers_found": 2
+ },
+ {
+  "id": "Q6745731",
+  "en": "Mamluk rule in Iraq",
+  "ar": "مماليك العراق",
+  "desc": "1704–1831 Georgian Mamluk dynasty under the Ottomans",
+  "sitelinks": 20,
+  "wiki_en": "Mamluk dynasty of Iraq",
+  "kind": [
+   "Q164950"
+  ],
+  "from": 1704,
+  "to": 1831,
+  "capital": [
+   "Baghdad"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q111822288",
+  "en": "Second Bani Khalid Emirate",
+  "ar": "الإمارة الخالدية الثانية",
+  "desc": "former state in the east of the Saudi Arabia Peninsula, founded by Majid bin Urayer and lasted between (1819 - 1830)",
+  "sitelinks": 2,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1819,
+  "to": 1830,
+  "capital": [
+   "Al-Ahsa City"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q106391158",
+  "en": "Kurdish state (1918–1919)",
+  "ar": "الدولة الكردية",
+  "desc": "autonomous government in Southern Kurdistan that existed from October 1918 to June 1919",
+  "sitelinks": 6,
+  "wiki_en": "Kurdish state (1918–1919)",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1918,
+  "to": 1919,
+  "capital": [
+   "Sulaymaniyah"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q146720",
+  "en": "Mandatory Iraq",
+  "ar": "الانتداب البريطاني على العراق",
+  "fr": "mandat britannique de Mésopotamie",
+  "desc": "former country",
+  "sitelinks": 37,
+  "wiki_en": "Mandatory Iraq",
+  "kind": [
+   "Q3024240",
+   "Q164142"
+  ],
+  "from": 1920,
+  "to": 1932,
+  "capital": [
+   "Baghdad"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q149805",
+  "en": "Kingdom of Iraq",
+  "ar": "المملكة العراقية",
+  "fr": "royaume d'Irak",
+  "desc": "independent Iraqi monarchy (1932–1958)",
+  "sitelinks": 48,
+  "wiki_en": "Kingdom of Iraq",
+  "kind": [
+   "Q3024240",
+   "Q417175"
+  ],
+  "from": 1921,
+  "to": 1958,
+  "capital": [
+   "Baghdad"
+  ],
+  "rulers_found": 7
+ },
+ {
+  "id": "Q149832",
+  "en": "Kingdom of Kurdistan",
+  "ar": "مملكة كردستان",
+  "fr": "Royaume du Kurdistan",
+  "desc": "former country",
+  "sitelinks": 27,
+  "wiki_en": "Kingdom of Kurdistan",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1922,
+  "to": 1924,
+  "capital": [
+   "Sulaymaniyah"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q796",
+  "en": "Iraq",
+  "ar": "العراق",
+  "fr": "Irak",
+  "zgh": "ⵄⵉⵔⴰⵇ",
+  "desc": "sovereign state in Western Asia",
+  "sitelinks": 351,
+  "wiki_en": "Iraq",
+  "kind": [
+   "Q3624078",
+   "Q6256"
+  ],
+  "from": 1932,
+  "capital": [
+   "Baghdad"
+  ],
+  "rulers_found": 1171
+ },
+ {
+  "id": "Q146713",
+  "en": "Arab Federation",
+  "ar": "الاتحاد العربي",
+  "fr": "Fédération arabe d'Irak et de Jordanie",
+  "desc": "short-lived country that was formed in 1958 from the union of Iraq and Jordan",
+  "sitelinks": 37,
+  "wiki_en": "Arab Federation",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1958,
+  "to": 1958,
+  "capital": [
+   "Baghdad"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3041595",
+  "en": "First Republic of Iraq",
+  "ar": "الجمهورية العراقية",
+  "fr": "république d'Irak",
+  "desc": "state forged in 1958 in Iraq and ended in 1968",
+  "sitelinks": 21,
+  "wiki_en": "First Republic of Iraq",
+  "kind": [
+   "Q3024240",
+   "Q7275"
+  ],
+  "from": 1958,
+  "to": 1968,
+  "capital": [
+   "Baghdad"
+  ],
+  "rulers_found": 4
+ },
+ {
+  "id": "Q132690253",
+  "en": "Second Iraqi Republic",
+  "ar": "الجمهورية العراقية",
+  "sitelinks": 3,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1963,
+  "to": 1968,
+  "capital": [
+   "Baghdad"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q965174",
+  "en": "Coalition Provisional Authority",
+  "ar": "سلطة الائتلاف المؤقتة",
+  "fr": "Autorité provisoire de la coalition",
+  "desc": "2003–2004 transitional government of Iraq",
+  "sitelinks": 25,
+  "wiki_en": "Coalition Provisional Authority",
+  "kind": [
+   "Q3024240",
+   "Q59281"
+  ],
+  "from": 2003,
+  "to": 2004,
+  "capital": [
+   "Baghdad"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11767",
+  "en": "Mesopotamia",
+  "ar": "بلاد الرافدين",
+  "fr": "Mésopotamie",
+  "desc": "historical region within the Tigris–Euphrates river system",
+  "sitelinks": 179,
+  "wiki_en": "Mesopotamia",
+  "kind": [
+   "Q1129474",
+   "Q28171280",
+   "Q1620908",
+   "Q3502482"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q149747",
+  "en": "Adiabene",
+  "ar": "حدياب",
+  "fr": "Adiabène",
+  "desc": "kingdom in northern Mesopotamia (c.164 BC - c. 379 AD)",
+  "sitelinks": 39,
+  "wiki_en": "Adiabene",
+  "kind": [
+   "Q1371288",
+   "Q3024240"
+  ],
+  "capital": [
+   "Erbil"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q444641",
+  "en": "Dulaim",
+  "ar": "دليم",
+  "desc": "Arab tribe, in Iraq, Syria, Kuwait, and Jordan",
+  "sitelinks": 7,
+  "wiki_en": "Dulaim",
+  "kind": [
+   "Q41710",
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2096441",
+  "en": "Subartu",
+  "ar": "سوبارتو",
+  "fr": "Subartu",
+  "desc": "Bronze age city-state mentioned in the Armana Letters",
+  "sitelinks": 25,
+  "wiki_en": "Subartu",
+  "kind": [
+   "Q3024240"
+  ],
+  "to": -7,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2704114",
+  "en": "Mutayr",
+  "ar": "مطير",
+  "fr": "Mutayr",
+  "desc": "Wikimedia list article",
+  "sitelinks": 10,
+  "wiki_en": "Mutayr",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3827613",
+  "en": "Harb (tribe)",
+  "ar": "حرب",
+  "desc": "Arab tribe",
+  "sitelinks": 5,
+  "wiki_en": "Harb (tribe)",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q4702306",
+  "en": "Al-Bu Nasir",
+  "ar": "ألبو ناصر",
+  "desc": "Iraqi tribe to whom Saadam Hussein is related",
+  "sitelinks": 5,
+  "wiki_en": "Al-Bu Nasir",
+  "kind": [
+   "Q133311",
+   "Q101352"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q5686295",
+  "en": "Malekshahi Kurdish tribe",
+  "ar": "الملكشاهية",
+  "fr": "Malekshahi",
+  "desc": "tribe of Iran",
+  "sitelinks": 4,
+  "wiki_en": "Malekshahi (tribe)",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6441874",
+  "en": "Şêxbizin (tribe)",
+  "desc": "Kurdish tribe, originally from East Kurdistan",
+  "sitelinks": 5,
+  "wiki_en": "Şêxbizin (tribe)",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6917604",
+  "en": "Becwanî",
+  "fr": "Becwanî",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6926109",
+  "en": "Brûkan",
+  "fr": "Brûkan",
+  "desc": "Tribe from Northern Kurdistan",
+  "sitelinks": 2,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6928134",
+  "en": "Bîdrî",
+  "fr": "Bîdrî",
+  "desc": "Arabic-speaking tribe in Northern Kurdistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6928797",
+  "en": "Bûgon",
+  "fr": "Bûgon",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6935061",
+  "en": "Delo",
+  "fr": "Delo",
+  "desc": "Tribu kurde",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6938727",
+  "en": "Dizeyî",
+  "fr": "Dizeyî",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6952060",
+  "en": "Gergerî",
+  "fr": "Gergerî",
+  "desc": "Shabak tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6952551",
+  "en": "Gewdan",
+  "fr": "Gewdan",
+  "desc": "Tribe in southern Kurdistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6998330",
+  "en": "Mîran",
+  "fr": "Mîran",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7022851",
+  "en": "Qasimlû",
+  "fr": "Qasimlû",
+  "desc": "tribe of the Kurmanj people",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7028067",
+  "en": "Qerçor",
+  "fr": "Qerçor",
+  "desc": "Kurdish tribe",
+  "sitelinks": 2,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7029664",
+  "en": "Qiliçan",
+  "fr": "Qiliçan",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7045746",
+  "en": "Sarlî",
+  "fr": "Sarlî",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7058821",
+  "en": "Surchi",
+  "desc": "Kurdish tribe",
+  "sitelinks": 2,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7065648",
+  "en": "Tirkan",
+  "fr": "Tirkan",
+  "desc": "Middle Eastern tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q8071867",
+  "en": "Zikirti",
+  "desc": "ancient kingdom",
+  "sitelinks": 9,
+  "wiki_en": "Zikirti",
+  "kind": [
+   "Q1250464"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11908102",
+  "en": "Shayban",
+  "ar": "بنو شيبان",
+  "desc": "arab tribe",
+  "sitelinks": 11,
+  "wiki_en": "Banu Shayban",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11926991",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11946366",
+  "sitelinks": 1,
+  "kind": [
+   "Q82794",
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11946377",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12193211",
+  "ar": "المشاهدة",
+  "sitelinks": 1,
+  "kind": [
+   "Q211503",
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q13176471",
+  "en": "Zêbarî",
+  "fr": "Zêbarî",
+  "desc": "Kurdish tribe in Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q16160998",
+  "en": "Al-Ubaid",
+  "fr": "Al-Obaidi",
+  "desc": "Arab tribe in Iraq",
+  "sitelinks": 1,
+  "wiki_en": "Al-Obaidi",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q21076435",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q104900495",
+  "en": "Al Janabiyoon",
+  "ar": "الجنابيون (عشيرة)",
+  "desc": "Arabic tribe who live mainly in Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q109998980",
+  "en": "Hababa",
+  "desc": "Yazidi tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q131919857",
+  "en": "Sheikhan principality",
+  "ar": "إمارة شيخان",
+  "desc": "yazidi Kurdish principality",
+  "sitelinks": 6,
+  "wiki_en": "Sheikhan principality",
+  "kind": [
+   "Q6501447",
+   "Q3024240",
+   "Q133311",
+   "Q2742167"
+  ],
+  "capital": [
+   "Ain Sifni",
+   "Ba'adra"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q139549019",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q142109712",
+  "ar": "البغزات",
+  "sitelinks": 0,
+  "kind": [
+   "Q41710",
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q142395750",
+  "en": "Al-Juhaish",
+  "ar": "قبيلة الجحيش",
+  "desc": "Arab tribe of Zubayd in Iraq",
+  "sitelinks": 0,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1774915",
+  "en": "Hashemites",
+  "ar": "الهاشميون في الأردن",
+  "fr": "Hachémites",
+  "desc": "the royal family",
+  "sitelinks": 50,
+  "wiki_en": "Hashemites",
+  "kind": [
+   "Q164950"
+  ],
+  "to": 1962,
+  "rulers_found": 69
+ },
+ {
+  "id": "Q2224891",
+  "en": "Sargonid dynasty",
+  "ar": "السلالة السرجونية",
+  "fr": "dynastie sargonide",
+  "desc": "final ruling dynasty of Assyria, founded 722 BC",
+  "sitelinks": 14,
+  "wiki_en": "Sargonid dynasty",
+  "kind": [
+   "Q164950"
+  ],
+  "rulers_found": 4
+ },
+ {
+  "id": "Q5326679",
+  "en": "Early Kassite rulers",
+  "ar": "الحكام الكيشيون الأوائل",
+  "desc": "ancient Dynasty of rulers",
+  "sitelinks": 4,
+  "wiki_en": "Early Kassite rulers",
+  "kind": [
+   "Q164950"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7066974",
+  "en": "Torinî",
+  "fr": "Torinî",
+  "desc": "Kurdish noble family",
+  "sitelinks": 0,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12194605",
+  "en": "Hashemite dynasty of Iraq",
+  "ar": "الهاشميون في العراق",
+  "desc": "Wikimedia list article",
+  "sitelinks": 1,
+  "kind": [
+   "Q164950"
+  ],
+  "to": 1958,
+  "rulers_found": 4
+ },
+ {
+  "id": "Q17145636",
+  "en": "Hakim family",
+  "ar": "آل الحكيم",
+  "desc": "family",
+  "sitelinks": 3,
+  "wiki_en": "Hakim family",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 3
+ },
+ {
+  "id": "Q104782566",
+  "en": "Al-Shahristani family",
+  "ar": "آل الشهرستاني",
+  "fr": "famille Chahristani",
+  "sitelinks": 3,
+  "wiki_en": "Al-Shahristani family",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 3
+ },
+ {
+  "id": "Q105081246",
+  "en": "Chaldean dynasty",
+  "ar": "السلالة الكلدانية",
+  "fr": "dynastie chaldéenne",
+  "desc": "Kings of Babylon, 626 BC – 539 BC",
+  "sitelinks": 10,
+  "wiki_en": "Chaldean dynasty",
+  "kind": [
+   "Q164950"
+  ],
+  "rulers_found": 2
+ },
+ {
+  "id": "Q136512359",
+  "en": "Al-Muhammad (Al-Jarba)",
+  "ar": "آل محمد (الجربا)",
+  "desc": "The ruling family of the Shammar tribe",
+  "sitelinks": 0,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 1
+ }
+]

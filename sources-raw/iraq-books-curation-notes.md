@@ -1,0 +1,557 @@
+# Iraq: Internet Archive book list, curation notes
+
+Written 26 December 2026 by the books helper of the Iraq ground work. The list is `scripts/countries/iraq-books.json` (536 items). Each line below gives the identifier, the status, the catalogue year, the label and the one-line reason it was chosen.
+
+## How the list was made
+
+- About 400 hand-written advanced-search queries (excavators, travellers, cuneiform editions, Bible and Babel, Syriac and Jewish Babylonia, Arabic classics, Ottoman, British, Kurdish, Yazidi, Mandaean, the monarchy), sorted by downloads, read by hand.
+- One copy per work: the scan with page images and a PDF, from a university library where there was a choice (uoft, Google Books, Cornell, DLI).
+- Every identifier checked on `archive.org/metadata/<id>`: 539 checked, 3 dropped (2 lending-only Wellcome volumes, 1 with no PDF), 0 hit the hard block, none over 2 GB.
+- Status is set by the catalogue date, not by the label: pd before 1931; crown-expired for UK Crown publications of 1945 or earlier; us-gov; official-iq; read-only for 1931 or later, archive files and undated items.
+- Where I knew a catalogue date was wrong I set read-only by hand (Woolley's popular books with a 1929 date on later reprints; the Ur Excavations volumes the Internet Archive dates 1927 but which appeared 1934-76 were left out).
+- Volume numbers come from the item's `volume` field; where the catalogue gives none the label says so.
+
+## Gaps
+
+- Persian: no public-domain Persian work on Iraq turned up beyond Baha'i items, which were left out of scope.
+- Ottoman salnames: only two undated copies of the Baghdad salname were found (read-only until dated); Mosul and Basra salnames are not on the Internet Archive under those names.
+- Arabic printed books of the monarchy are thin on the Internet Archive; the ACO selection (400 volumes, most printed in Baghdad, Najaf and Mosul) covers them.
+
+## Items
+
+- `discoveriesinrui00laya` (pd, 1853): A. H. Layard, Discoveries in the ruins of Nineveh and Babylon (1853). Layard's second expedition: Nineveh, Nimrud, Babylon, the Yazidis and Kurdistan
+- `asshurlandofnimr00rass` (pd, 1897): H. Rassam, Asshur and the land of Nimrod (1897). Mosul-born excavator of Nineveh and Balawat; Ashurbanipal's library
+- `reportsofmagicia00thomuoft` (pd, 1900): R. C. Thompson, The reports of the magicians and astrologers of Nineveh and Babylon, vol. 1 (1900). Cuneiform edition of Assyrian scholarly reports
+- `reportsofmagicia01thomuoft` (pd, 1900): R. C. Thompson, The reports of the magicians and astrologers of Nineveh and Babylon, vol. 2 (1900). Translations of the reports
+- `narrativeofjourn00rich` (pd, 1839): C. J. Rich, Narrative of a journey to the site of Babylon in 1811 (1839). First survey of Babylon's ruins and of Persepolis
+- `memoironruinsba00richgoog` (pd, 1818): C. J. Rich, Memoir on the ruins of Babylon (1818). Founding description of the site of Babylon
+- `secondmemoirofba00rich` (pd, 1818): C. J. Rich, Second memoir on Babylon (1818). Rich's answer to Rennell on Babylon's topography
+- `mediababylonpers00ragouoft` (pd, 1889): Z. A. Ragozin, Media, Babylon and Persia (1889). Popular history of the Neo-Babylonian and Achaemenid periods
+- `bagdadbabylonnin00hediuoft` (pd, 1918): S. Hedin, Bagdad, Babylon, Ninive (1918). A traveller's account of Iraq in 1916, during the First World War
+- `niniveundbabylo00bezo` (pd, 1909): C. Bezold, Ninive und Babylon (1909). Illustrated survey of Assyria and Babylonia by a leading Assyriologist
+- `ninevehitspalace00bono_0` (pd, 1852): J. Bonomi, Nineveh and its palaces (1852). The discoveries of Botta and Layard, with many engravings
+- `mbottasletterso00bottgoog` (pd, 1850): P. E. Botta, Letters on the discoveries at Nineveh (1850). The first excavator of Khorsabad on his finds
+- `india.history.resource.112262` (pd, 1849): P. E. Botta and E. Flandin, Monument de Ninive, vol. 1 (1849). The plates of Sargon's palace at Khorsabad
+- `india.history.resource.112264` (pd, 1849): P. E. Botta and E. Flandin, Monument de Ninive, vol. 2 (1849). The plates of Sargon's palace at Khorsabad
+- `travelsresearche00loft` (pd, 1857): W. K. Loftus, Travels and researches in Chaldaea and Susiana (1857). Excavations at Warka (Uruk), Larsa and Susa
+- `ldpd_10797913_000` (pd, 1914): R. Koldewey, The excavations at Babylon (1914). The German excavator's report on Babylon, the Ishtar Gate and the Processional Way
+- `wiedererstehende00kold` (pd, 1913): R. Koldewey, Das wieder erstehende Babylon (1913). German original of Koldewey's report
+- `nippurorexplorat01pete` (pd, 1897): J. P. Peters, Nippur, or Explorations and adventures on the Euphrates, vol. 1 (1897). Narrative of the first American excavation in Iraq
+- `nippurorexplorat02pete` (pd, 1897): J. P. Peters, Nippur, vol. 2 (1897). Second volume of the Nippur narrative
+- `palestinesyriawi00karl` (pd, 1906): K. Baedeker, Palestine and Syria, with the chief routes through Mesopotamia and Babylonia (1906). Travellers' routes to Mosul, Baghdad and Babylon before 1914
+- `aramaicincantati00montuoft` (pd, 1913): J. A. Montgomery, Aramaic incantation texts from Nippur (1913). Jewish, Mandaic and Syriac magic bowls of late antique Iraq
+- `letterstocassit00radagoog` (pd, 1908): H. Radau, Letters to Cassite kings from the temple archives of Nippur (1908). Kassite-period letters from Nippur
+- `sumerianhymnsan00radagoog` (pd, 1911): H. Radau, Sumerian hymns and prayers to god Nin-Ib from the temple library of Nippur (1911). Sumerian religious texts from Nippur
+- `cu31924019176217` (pd, 1903): H. V. Hilprecht, Explorations in Bible lands during the 19th century (1903). The history of excavation in Assyria and Babylonia to 1900
+- `greatcylinderins01pricuoft` (pd, 1899): I. M. Price, The great cylinder inscriptions A and B of Gudea, part 1 (1899). Gudea of Lagash's building hymn, from Tello
+- `greatcylinderins02pricuoft` (pd, 1899): I. M. Price, The great cylinder inscriptions A and B of Gudea, part 2 (1899). Transliteration and translation
+- `urdynastytablets00niesuoft` (pd, 1920): J. B. Nies, Ur dynasty tablets from Tello and Drehem (1920). Ur III administrative texts
+- `nouvellesfouille00crosuoft` (pd, 1910): G. Cros, Nouvelles fouilles de Tello (1910). French excavations at Girsu (Tello), 1903-1909
+- `selectedtempleac00chieuoft` (pd, 1921): E. Chiera, Selected temple accounts from Telloh, Yokha and Drehem (1921). Ur III temple accounts
+- `cataloguedesanti00muse_0` (pd, 1902): L. Heuzey, Catalogue des antiquités chaldéennes du Louvre (1902). The Tello sculptures in the Louvre
+- `in.ernet.dli.2015.175502` (pd, 1929): C. L. Woolley, Ur of the Chaldees (1929). Woolley's popular account of seven years at Ur
+- `diearchaischenis00andr` (pd, 1922): W. Andrae, Die archaischen Ischtar-Tempel in Assur (1922). Excavation report of the early Ishtar temples at Assur
+- `diestelenreiheni00andruoft` (pd, 1913): W. Andrae, Die Stelenreihen in Assur (1913). The rows of stelae of Assyrian kings and officials at Assur
+- `bub_gb_ANg4AQAAMAAJ` (pd, 1908): W. Andrae, Hatra, vol. 1 (1908). The German survey of Hatra
+- `festungswerke-von-assur` (pd, 1913): W. Andrae, Die Festungswerke von Assur (1913). The fortifications of Assur
+- `bub_gb_ZZ9Bk-QJIkoC` (pd, 1863): J. Oppert and J. Ménant, Grande inscription du palais de Khorsabad (1863). Sargon II's great inscription
+- `onkhorsabadinsc00hincgoog` (pd, 1850): E. Hincks, On the Khorsabad inscriptions (1850). A founding paper of cuneiform decipherment
+- `thechaldeanaccou00smituoft` (pd, 1876): G. Smith, The Chaldean account of Genesis (1876). The flood tablet and Babylonian creation stories from Nineveh
+- `assyrianeponymca00smitiala` (pd, 1875): G. Smith, The Assyrian eponym canon (1875). Assyrian chronology
+- `assyriandiscove00smitgoog` (pd, 1875): G. Smith, Assyrian discoveries (1875). Smith's 1873-74 excavations at Nineveh
+- `bismyaorlostcity00bankuoft` (pd, 1912): E. J. Banks, Bismya, or the lost city of Adab (1912). American excavation at Adab, 1903-04, and Ottoman Iraq
+- `byniletigrisnarr01budguoft` (pd, 1920): E. A. W. Budge, By Nile and Tigris, vol. 1 (1920). British Museum acquisitions in Iraq, 1886-1913
+- `reportonexcavati01mack` (pd, 1925): E. Mackay, Report on the excavation of the "A" cemetery at Kish (1925). Field Museum-Oxford excavations at Kish
+- `sumerianpalaceac12mack` (pd, 1929): E. Mackay, A Sumerian palace and the "A" cemetery at Kish (1929). Kish palace A
+- `fieldmuseumoxfor28fiel` (pd, 1929): H. Field, The Field Museum-Oxford University expedition to Kish (1929). Physical anthropology of the Kish expedition
+- `archaologischere01sarr` (pd, 1911): F. Sarre and E. Herzfeld, Archäologische Reise im Euphrat- und Tigris-Gebiet, vol. 1 (1911). The survey of Islamic monuments of Iraq and Syria, 1907-08
+- `archaologischere02sarr` (pd, 1911): F. Sarre and E. Herzfeld, Archäologische Reise im Euphrat- und Tigris-Gebiet, vol. 2 (1911). Volume 2 of the survey
+- `samarraaufnahme00herzgoog` (pd, 1907): E. Herzfeld, Samarra: Aufnahmen und Untersuchungen (1907). First study of the Abbasid capital Samarra
+- `ppn-1881021734` (pd, 1930): E. Herzfeld, Die vorgeschichtlichen Töpfereien von Samarra (1930). The prehistoric Samarra ware
+- `jstor-1797631` (pd, 1841): W. Ainsworth, Notes of an excursion to Kal'ah Sherkat and to al-Hadhr (1841). Early visit to Assur and Hatra
+- `travelsingeorgia01port` (pd, 1821): R. Ker Porter, Travels in Georgia, Persia, Armenia, ancient Babylonia, vol. 1 (1821). Traveller and artist in Baghdad and Babylon, 1817-20
+- `travelsingeorgia02port` (pd, 1821): R. Ker Porter, Travels, vol. 2 (1821). Babylon, Baghdad and the Tigris
+- `travelsinmesopot01buck` (pd, 1827): J. S. Buckingham, Travels in Mesopotamia, vol. 1 (1827). Aleppo to Mosul and Baghdad in 1816
+- `travelsinmesopot02buck` (pd, 1827): J. S. Buckingham, Travels in Mesopotamia, vol. 2 (1827). Baghdad and Babylon
+- `personalnarrativ00alberich` (pd, 1827): G. Keppel (Albemarle), Personal narrative of a journey from India to England by Bussorah, Bagdad (1827). Basra, Baghdad and Babylon in 1824
+- `b28773263_0001` (pd, 1792): C. Niebuhr, Travels through Arabia and other countries in the East, vol. 1 (1792). The Danish expedition of 1761-67
+- `b28773263_0002` (pd, 1792): C. Niebuhr, Travels through Arabia and other countries in the East, vol. 2 (1792). Basra, Baghdad, Mosul and Hilla in 1765-66
+- `voyagedemniebuhr02nieb` (pd, 1780): C. Niebuhr, Voyage en Arabie et en d'autres pays de l'Orient, vol. 2 (1780). French edition with the Iraq journey
+- `narrativeofeuphr00ches` (pd, 1868): F. R. Chesney, Narrative of the Euphrates expedition (1868). Narrative of the survey
+- `narrativeatwoye00fletgoog` (pd, 1850): J. P. Fletcher, Narrative of a two years' residence at Nineveh, one volume (number not in the catalogue record) (1850). An Anglican missionary in Mosul and among the Assyrians
+- `narrativeatwoye01fletgoog` (pd, 1850): J. P. Fletcher, Narrative of a two years' residence at Nineveh, one volume (number not in the catalogue record) (1850). Second volume
+- `nestorianstheirr01badg` (pd, 1852): G. P. Badger, The Nestorians and their rituals, vol. 1 (1852). Mission to Mosul and the Church of the East, 1842-44
+- `historyofartinch01perruoft` (pd, 1884): G. Perrot and C. Chipiez, A history of art in Chaldaea and Assyria, vol. 1 (1884). Classic survey of Mesopotamian art
+- `historyofartinch02perr` (pd, 1884): G. Perrot and C. Chipiez, A history of art in Chaldaea and Assyria, vol. 2 (1884). Vol. 2
+- `passingempiresb00mcclgoog` (pd, 1900): G. Maspero, The passing of the empires, 850-330 BC (1900). Assyria, Babylon and Persia
+- `lesinscriptionsd00thuruoft` (pd, 1905): F. Thureau-Dangin, Les inscriptions de Sumer et d'Akkad (1905). The royal inscriptions of Sumer and Akkad
+- `diesumerischenun00thuruoft` (pd, 1907): F. Thureau-Dangin, Die sumerischen und akkadischen Königsinschriften (1907). German edition, the standard corpus of its time
+- `rituelsaccadiens00thuruoft` (pd, 1921): F. Thureau-Dangin, Rituels accadiens (1921). Babylonian temple rituals
+- `cataloguedescyli02mus` (pd, 1920): L. Delaporte, Catalogue des cylindres orientaux du Louvre, vol. 2 (1920). Mesopotamian cylinder seals
+- `zumbronzetorvonb00unge` (pd, 1913): E. Unger, Zum Bronzetor von Balawat (1913). The Balawat gates of Shalmaneser III
+- `reliefsteleadadn00ungeuoft` (pd, 1916): E. Unger, Reliefstele Adadniraris III aus Saba'a und Semiramis (1916). Adad-nirari III's stele
+- `dasstadtbildvona0027unge` (pd, 1929): E. Unger, Das Stadtbild von Assur (1929). The city plan of Assur
+- `babylonisches-schrifttum` (pd, 1921): E. Unger, Babylonisches Schrifttum (1921). Babylonian writing and literature
+- `inscriptionsmand00pognuoft` (pd, 1898): H. Pognon, Inscriptions mandaïtes des coupes de Khouabir (1898). Mandaic incantation bowls from southern Iraq
+- `linscriptiondeb00senngoog` (pd, 1879): H. Pognon, L'inscription de Bavian (1879). Sennacherib's canal inscription at Bavian (Khinis)
+- `tablettessumri00genouoft` (pd, 1909): H. de Genouillac, Tablettes sumériennes archaïques (1909). Early Dynastic Lagash texts
+- `babylonianepicof00languoft` (pd, 1923): S. Langdon, The Babylonian epic of creation (1923). Enuma elish
+- `sumerianepicpar00langgoog` (pd, 1915): S. Langdon, Sumerian epic of paradise, the flood and the fall of man (1915). Sumerian literary texts from Nippur
+- `cu31924026807028` (pd, 1909): S. Langdon, Sumerian and Babylonian psalms (1909). Liturgical texts
+- `cu31924029165914` (pd, 1914): S. Langdon, Tammuz and Ishtar (1914). Babylonian religion
+- `TheCuneiformInscriptionsOfWesternAsiaVolume1Part1Of12_201301` (pd, 1861): H. C. Rawlinson, The cuneiform inscriptions of Western Asia, vol. 1 (1861). The British Museum's founding corpus of Mesopotamian inscriptions
+- `rawlinson-wai-4` (pd, 1875): H. C. Rawlinson, The cuneiform inscriptions of Western Asia, vol. 4 (1875). Religious texts from Nineveh
+- `alphabetischesve00stra` (pd, 1886): J. N. Strassmaier, Alphabetisches Verzeichniss der assyrischen und akkadischen Wörter (1886). Word index to the Western Asia volumes
+- `keilinschriftlic1v2schr` (pd, 1889): E. Schrader (ed.), Keilinschriftliche Bibliothek, vols. 1-2 (1889-90). Transliterated and translated Assyrian and Babylonian historical texts
+- `ha1keilinschriftl03schr` (pd, 1889): E. Schrader (ed.), Keilinschriftliche Bibliothek, vol. 3. Babylonian historical texts
+- `keilinschriftlic3v5schr` (pd, 1889): E. Schrader (ed.), Keilinschriftliche Bibliothek, vols. 3-5. Historical texts and the Amarna letters
+- `te1keilinschriftlic06schr` (pd, 1889): E. Schrader (ed.), Keilinschriftliche Bibliothek, vol. 6. Myths and epics
+- `cuneiforminscrip01schruoft` (pd, 1885): E. Schrader, The cuneiform inscriptions and the Old Testament, vol. 1 (1885). The Bible-and-Babel debate, first phase
+- `cuneiforminscrip02schruoft` (pd, 1885): E. Schrader, The cuneiform inscriptions and the Old Testament, vol. 2 (1885). Vol. 2
+- `diekeilinschrift03schr` (pd, 1902): E. Schrader, Die Keilinschriften und das Alte Testament, 3rd ed. (1902). Winckler and Zimmern's revision
+- `babylonianmagics00kinguoft` (pd, 1896): L. W. King, Babylonian magic and sorcery (1896). The 'prayers of the lifting of the hand'
+- `the-seven-tablets-of-creation.-vol.-1` (pd, 1902): L. W. King, The seven tablets of creation, vol. 1 (1902). Enuma elish from the Nineveh tablets
+- `the-seven-tablets-of-creation.-vol.-2` (pd, 1902): L. W. King, The seven tablets of creation, vol. 2 (1902). The cuneiform texts
+- `cu31924026972400` (pd, 1889): C. Bezold, Catalogue of the cuneiform tablets in the Kouyunjik collection of the British Museum (1889). The library of Ashurbanipal catalogued
+- `babylonianbounda00brituoft` (pd, 1912): L. W. King, Babylonian boundary-stones and memorial tablets in the British Museum (1912). Kassite kudurrus
+- `firststepsinassy00kinguoft` (pd, 1898): L. W. King, First steps in Assyrian (1898). Primer of Akkadian and the cuneiform script
+- `inthelightoflege00pincuoft` (pd, 1908): T. G. Pinches, The Old Testament in the light of the historical records of Assyria and Babylonia (1908). The Bible-and-Babel debate
+- `TheReligionOfBabyloniaAndAssyria` (pd, 1906): T. G. Pinches, The religion of Babylonia and Assyria (1906). Short survey of Mesopotamian religion
+- `codeofhammurabik00harpuoft` (pd, 1904): R. F. Harper, The Code of Hammurabi, king of Babylon (1904). Text and translation of the Code
+- `cu31924083983944` (pd, 1901): R. F. Harper, Assyrian and Babylonian literature: selected translations (1901). Anthology of translations
+- `assyrianbabyloni01harp` (pd, 1892): R. F. Harper, Assyrian and Babylonian letters of the Kouyunjik collection, part a (1892). Neo-Assyrian royal correspondence
+- `assyrianbabyloni03harp` (pd, 1892): R. F. Harper, Assyrian and Babylonian letters, part b (1892). Neo-Assyrian royal correspondence
+- `assyrianbabyloni00harprich` (pd, 1902): R. F. Harper, Assyrian and Babylonian letters, part c (1902). Neo-Assyrian royal correspondence
+- `babylonianassyri00johnuoft` (pd, 1904): C. H. W. Johns, Babylonian and Assyrian laws, contracts and letters (1904). Law and daily life in Mesopotamia
+- `assyriandeedsdoc02john` (pd, 1898): C. H. W. Johns, Assyrian deeds and documents, vol. 2 (1898). Neo-Assyrian legal texts from Nineveh
+- `assyriandeedsdoc03john` (pd, 1898): C. H. W. Johns, Assyrian deeds and documents, vol. 3 (1898). Neo-Assyrian legal texts from Nineveh
+- `assyriandoomsday00johnuoft` (pd, 1901): C. H. W. Johns, An Assyrian doomsday book (1901). The Harran census
+- `oldestcodeoflaws00hammiala` (pd, 1903): C. H. W. Johns, The oldest code of laws in the world (1903). First English translation of Hammurabi's code
+- `oldtestamentinli1jere` (pd, 1911): A. Jeremias, The Old Testament in the light of the ancient East, vol. 1 (1911). Pan-Babylonism in the Babel-Bible debate
+- `oldtestamentinli2jere` (pd, 1911): A. Jeremias, The Old Testament in the light of the ancient East, vol. 2 (1911). Vol. 2
+- `anoldbabylonianv00jastuoft` (pd, 1920): M. Jastrow and A. T. Clay, An Old Babylonian version of the Gilgamesh epic (1920). The Yale and Pennsylvania tablets
+- `babylonianassyri00wilsuoft` (pd, 1901): E. Wilson (ed.), Babylonian and Assyrian literature (1901). Early English renderings of Gilgamesh ('Izdubar') and other texts
+- `babylonianstoryo00brituoft` (pd, 1920): British Museum, The Babylonian story of the Deluge and the Epic of Gilgamish (1920). Budge's guide to the Nineveh flood tablet
+- `ashurversionofse00luck` (pd, 1921): D. D. Luckenbill, The Ashur version of the seven tablets of creation (1921). The Assyrian Enuma elish from Assur
+- `diekosmologieder00jensuoft` (pd, 1890): P. Jensen, Die Kosmologie der Babylonier (1890). Babylonian cosmology
+- `dasgilgameschepo01jensuoft` (pd, 1906): P. Jensen, Das Gilgamesch-Epos in der Weltliteratur, vol. 1 (1906). The Gilgamesh epic and world literature
+- `assyriangrammarw00deliuoft` (pd, 1889): F. Delitzsch, Assyrian grammar (1889). Grammar of Akkadian
+- `sumerischesgloss00deliuoft` (pd, 1914): F. Delitzsch, Sumerisches Glossar (1914). Sumerian glossary
+- `babelbible1903deli` (pd, 1903): F. Delitzsch, Babel and Bible (1903). The lectures that started the Babel-Bible controversy (1902)
+- `assyrischelesest00deli` (pd, 1900): F. Delitzsch, Assyrische Lesestücke (1900). Akkadian reader with cuneiform texts
+- `religionofbabylo00jastuoft` (pd, 1898): M. Jastrow, The religion of Babylonia and Assyria (1898). Standard survey of its time
+- `aspectsofreligio00jast` (pd, 1911): M. Jastrow, Aspects of religious belief and practice in Babylonia and Assyria (1911). Lectures on Mesopotamian religion
+- `civilizationofba00jastuoft` (pd, 1915): M. Jastrow, The civilization of Babylonia and Assyria (1915). Illustrated survey of the civilization
+- `historyofbabylon01rogeuoft` (pd, 1901): R. W. Rogers, A history of Babylonia and Assyria, vol. 1 (1901). History of decipherment and of the kingdoms
+- `AHistoryOfVabyloniaAndAssyriaVolIi` (pd, 1900): R. W. Rogers, A history of Babylonia and Assyria, vol. 2 (1900). Vol. 2
+- `cuneiformparalle00rogerich` (pd, 1912): R. W. Rogers, Cuneiform parallels to the Old Testament (1912). Texts quoted in the Babel-Bible debate
+- `in.ernet.dli.2015.532619` (pd, 1926): D. D. Luckenbill, Ancient records of Assyria and Babylonia, vol. 1 (1926). English translations of the Assyrian royal inscriptions to Sargon II
+- `in.ernet.dli.2015.532630` (pd, 1927): D. D. Luckenbill, Ancient records of Assyria and Babylonia, vol. 2 (1927). Sennacherib to the end of Assyria
+- `personalnamesfro01clayuoft` (pd, 1912): A. T. Clay, Personal names from cuneiform inscriptions of the Cassite period (1912). Kassite onomastics
+- `empireofamorites00clayuoft` (pd, 1919): A. T. Clay, The empire of the Amorites (1919). The Amorites of Mesopotamia
+- `hebrewdelugestor00clayuoft` (pd, 1922): A. T. Clay, A Hebrew deluge story in cuneiform (1922). Atrahasis fragments
+- `serababylonianex01univuoft` (pd, 1893): The Babylonian Expedition of the University of Pennsylvania, Series A, vol. ser. A, vol. 1 (1893). Cuneiform texts from Nippur
+- `babylonianexpedi03univuoft` (pd, 1904): The Babylonian Expedition of the University of Pennsylvania, Series D, vol. 3 (1904). Researches and treatises
+- `babylonianexpedi04univuoft` (pd, 1904): The Babylonian Expedition of the University of Pennsylvania, Series D, vol. 4 (1904). Researches and treatises
+- `serababylonianex09univuoft` (pd, 1893): The Babylonian Expedition of the University of Pennsylvania, Series A, vol. ser. A, vol. 9. Cuneiform texts from Nippur
+- `serababylonianex15univuoft` (pd, 1893): The Babylonian Expedition of the University of Pennsylvania, Series A, vol. ser. A, vol. 15. Cuneiform texts from Nippur
+- `babylonianexpedi20univuoft` (pd, 1893): The Babylonian Expedition of the University of Pennsylvania, Series A, vol. 20. Cuneiform texts from Nippur
+- `serababylonianex31univuoft` (pd, 1893): The Babylonian Expedition of the University of Pennsylvania, Series A, vol. ser. A, vol. 31. Cuneiform texts from Nippur
+- `sap1babylonianex17univuoft` (pd, 1893): The Babylonian Expedition of the University of Pennsylvania, Series A, vol. ser. A, vol. 17, pt.1. Cuneiform texts from Nippur
+- `cu31924026432488` (pd, 1893): The Babylonian Expedition of the University of Pennsylvania, Series A, one volume (number not in the catalogue record) (1893). Cuneiform texts from Nippur
+- `miscellaneousbab00bartuoft` (pd, 1918): G. A. Barton, Miscellaneous Babylonian inscriptions (1918). Sumerian religious texts
+- `archaeologybible00bartuoft` (pd, 1916): G. A. Barton, Archaeology and the Bible (1916). Bible and Mesopotamian archaeology
+- `historybabyloni00winc` (pd, 1907): H. Winckler, The history of Babylonia and Assyria (1907). Translated history
+- `diekeilschriftt00wincgoog` (pd, 1889): H. Winckler, Die Keilschrifttexte Sargons (1889). Sargon II's inscriptions
+- `keilinschriftlic00wincuoft` (pd, 1909): H. Winckler, Keilinschriftliches Textbuch zum Alten Testament (1909). Cuneiform texts for Bible study
+- `diegesetzehamm1904hamm` (pd, 1904): H. Winckler, Die Gesetze Hammurabis (1904). German edition of Hammurabi's laws
+- `diekeilinschrift00weis` (pd, 1911): F. H. Weissbach, Die Keilinschriften der Achämeniden (1911). Trilingual Achaemenid inscriptions, Babylonian versions included
+- `assurbanipalundd00streuoft` (pd, 1916): M. Streck, Assurbanipal und die letzten assyrischen Könige, part a (1916). Ashurbanipal's inscriptions
+- `assurbanipalundd01streuoft` (pd, 1916): M. Streck, Assurbanipal und die letzten assyrischen Könige, part b (1916). Ashurbanipal's inscriptions
+- `diealtelandscha00stregoog` (pd, 1900): M. Streck, Die alte Landschaft Babylonien nach den arabischen Geographen (1900). Babylonia's ancient sites in the Arabic geographers
+- `dasgilgameschepo00ungn` (pd, 1911): A. Ungnad and H. Gressmann, Das Gilgamesch-Epos (1911). German translation
+- `diereligionderba00ungnuoft` (pd, 1921): A. Ungnad, Die Religion der Babylonier und Assyrer (1921). Religious texts in translation
+- `selectedbabyloni00ungnuoft` (pd, 1907): A. Ungnad, Selected Babylonian business and legal documents of the Hammurabi period (1907). Old Babylonian legal texts
+- `assyrischerechts00kohluoft` (pd, 1913): J. Kohler and A. Ungnad, Assyrische Rechtsurkunden (1913). Neo-Assyrian legal documents
+- `b24876392` (pd, 1877): F. Lenormant, Chaldean magic (1877). Early study of Mesopotamian magic
+- `lesyzidizpis00mnuoft` (pd, 1892): J. Ménant, Les Yézidiz (1892). Early history of the Yazidis
+- `documentsjuridiq00oppe` (pd, 1877): J. Oppert and J. Ménant, Documents juridiques de l'Assyrie et de la Chaldée (1877). Legal texts
+- `biblemonumentspr00bosc` (pd, 1895): W. St C. Boscawen, The Bible and the monuments (1895). The Bible-and-Babel debate
+- `fromunderdustofa00boscuoft` (pd, 1886): W. St C. Boscawen, From under the dust of ages (1886). Lectures on Assyrian discoveries
+- `materialsforsume00prinuoft` (pd, 1908): J. D. Prince, Materials for a Sumerian lexicon (1908). Sumerian lexicon
+- `sumeriantabletsf00bedauoft` (pd, 1915): C. L. Bedale, Sumerian tablets from Umma (1915). Ur III texts from Umma
+- `concisedictionar01muss` (pd, 1905): W. Muss-Arnolt, A concise dictionary of the Assyrian language, vol. 1 (1905). Akkadian dictionary
+- `concisedictionar02muss` (pd, 1905): W. Muss-Arnolt, A concise dictionary of the Assyrian language, vol. 2 (1905). Vol. 2
+- `keilschrifttexte-aus-assur-religiosen-inhalts-erster-band-autographien` (pd, 1919): E. Ebeling, Keilschrifttexte aus Assur religiösen Inhalts, vol. 1 (1919). Religious texts from the Assur excavations
+- `gtu_32400005669209_1` (pd, 1926): H. Gressmann and E. Ebeling (eds.), Altorientalische Texte zum Alten Testament (1926). Anthology of Near Eastern texts
+- `geschichtedesalt00ebeluoft` (pd, 1929): E. Ebeling, Geschichte des alten Morgenlandes (1929). Short history of the ancient Near East
+- `earlydynastiesof00gadduoft` (pd, 1921): C. J. Gadd, The early dynasties of Sumer and Akkad (1921). The Sumerian King List and early dynasties
+- `ur-excavation-texts-i.-royal-inscriptions.-plates` (pd, 1928): C. J. Gadd and L. Legrain, Ur excavation texts I: Royal inscriptions (1928). The royal inscriptions from Ur
+- `historyofesarhad00budguoft` (pd, 1880): E. A. W. Budge, The history of Esarhaddon, king of Assyria (1880). Esarhaddon's inscriptions
+- `fivegreatmonarch01rawluoft` (read-only, undated): G. Rawlinson, The five great monarchies of the ancient Eastern world, vol. 1 (1900). Chaldaea, Assyria, Babylon, Media and Persia
+- `sevengreatmonarc02rawl` (pd, 1880): G. Rawlinson, The seven great monarchies, vol. 2 (1880). Includes Parthia and the Sasanians
+- `historyofbabylon00gooduoft` (pd, 1909): G. S. Goodspeed, A history of the Babylonians and Assyrians (1909). Standard textbook history
+- `storyofchaldeafr00rago` (pd, 1886): Z. A. Ragozin, The story of Chaldea (1886). Popular history of early Mesopotamia
+- `storyofparthia00rawl` (pd, 1903): G. Rawlinson, The story of Parthia (1903). The Parthians, whose capital was Ctesiphon
+- `dli.ministry.06363` (pd, 1873): G. Rawlinson, The sixth great oriental monarchy: Parthia (1873). Full history of Parthia
+- `geschichtebabylo00hommuoft` (pd, 1885): F. Hommel, Geschichte Babyloniens und Assyriens (1885). German history of Babylonia and Assyria
+- `ancienthebrewtra00homm` (pd, 1897): F. Hommel, The ancient Hebrew tradition as illustrated by the monuments (1897). The Babel-Bible debate, a conservative voice
+- `devilsevilspirit01thomuoft` (pd, 1903): R. C. Thompson, The devils and evil spirits of Babylonia, vol. 1 (1903). Incantation texts
+- `devilsevilspirit02thomuoft` (pd, 1903): R. C. Thompson, The devils and evil spirits of Babylonia, vol. 2 (1903). Vol. 2
+- `semiticmagicitso00thomuoft` (pd, 1908): R. C. Thompson, Semitic magic (1908). Magic from Babylon to modern Iraq
+- `b31357337` (pd, 1924): R. C. Thompson, The Assyrian herbal (1924). Assyrian medicine and plants
+- `ParthiansSassanidsAndArabs` (pd, 1908): H. S. Williams (ed.), The historians' history of the world, vol. 8: Parthians, Sassanids and Arabs (1908). Anthology of sources on Parthian, Sasanian and Abbasid Iraq
+- `india.history.resource.87033` (pd, 1879): T. Nöldeke, Geschichte der Perser und Araber zur Zeit der Sasaniden, aus der Chronik des Tabari (1879). Al-Tabari's Sasanian history translated; Ctesiphon and al-Hira
+- `lempiredessassa00chrigoog` (pd, 1907): A. Christensen, L'empire des Sassanides (1907). The Sasanian state and people
+- `diedynastiederla00rothuoft` (pd, 1899): G. Rothstein, Die Dynastie der Lahmiden in al-Hira (1899). The Lakhmid kings of al-Hira
+- `houseofseleucus01bevauoft` (pd, 1902): E. R. Bevan, The house of Seleucus, vol. 1 (1902). The Seleucids and Seleucia on the Tigris
+- `TheHouseOfSeleucusVolII` (pd, 1902): E. R. Bevan, The house of Seleucus, vol. 2 (1902). Vol. 2
+- `babelundbibel00deli` (pd, 1902): F. Delitzsch, Babel und Bibel: ein Vortrag (1902). The first Babel-Bible lecture, German original
+- `zweitervortragb02deligoog` (pd, 1903): F. Delitzsch, Zweiter Vortrag über Babel und Bibel (1903). The second lecture
+- `babelundbibelein00deliuoft` (pd, 1904): F. Delitzsch, Babel und Bibel: ein Rückblick und Ausblick (1904). Delitzsch's reply to his critics
+- `bibelundbabelein00knuoft` (pd, 1902): E. König, Bibel und Babel (1902). A theologian's answer to Delitzsch
+- `babylonischassyri00bezo` (pd, 1904): C. Bezold, Die babylonisch-assyrischen Keilinschriften und ihre Bedeutung für das Alte Testament (1904). An Assyriologist's view in the debate
+- `highercriticism00saycuoft` (pd, 1894): A. H. Sayce, The 'higher criticism' and the verdict of the monuments (1894). Sayce in the Bible-and-monuments debate
+- `babylonianinflue00palm` (pd, 1897): A. S. Palmer, Babylonian influence on the Bible and popular beliefs (1897). Tehom and Tiamat
+- `journeysinpersia01birduoft` (pd, 1891): I. L. Bird, Journeys in Persia and Kurdistan, vol. 1 (1891). Baghdad and the road to Kurdistan in 1890
+- `drgrantmountainn00laurrich` (pd, 1853): T. Laurie, Dr. Grant and the mountain Nestorians (1853). The Assyrians of Hakkari and northern Iraq before 1843
+- `cu31924028549925` (pd, 1914): W. A. Wigram and E. T. A. Wigram, The cradle of mankind: life in eastern Kurdistan (1914). Assyrian Christians, Kurds and Yazidis of northern Iraq
+- `adictionarydial00maclgoog` (pd, 1901): A. J. Maclean, A dictionary of the dialects of vernacular Syriac (1901). Neo-Aramaic of the Assyrians of Kurdistan, Urmia and Mosul
+- `grammarofdialect00macl` (pd, 1895): A. J. Maclean, Grammar of the dialects of vernacular Syriac (1895). Neo-Aramaic grammar
+- `eastsyriandailyo00macluoft` (pd, 1894): A. J. Maclean, East Syrian daily offices (1894). The liturgy of the Church of the East
+- `bookofgovernorsh01thomuoft` (pd, 1893): E. A. W. Budge (ed.), The Book of Governors of Thomas of Marga, vol. 1 (1893). Syriac text: monastic history of Beth Abe, near Aqra, 9th century
+- `bookofgovernors02thomuoft` (pd, 1893): E. A. W. Budge (ed.), The Book of Governors of Thomas of Marga, vol. 2 (1893). English translation
+- `lechristianisme00labogoog` (pd, 1904): J. Labourt, Le christianisme dans l'empire perse sous la dynastie sassanide (1904). The Church of the East under the Sasanians, Seleucia-Ctesiphon
+- `detimotheoinesto00labo` (pd, 1904): J. Labourt, De Timotheo I, Nestorianorum patriarcha (1904). Patriarch Timothy I in Abbasid Baghdad
+- `DasBuchDerSynhados` (pd, 1900): O. Braun, Das Buch der Synhados (Synodicon orientale) (1900). The synods of the Church of the East, 410-775, at Seleucia-Ctesiphon
+- `auszgeaussyris00hoff` (pd, 1880): G. Hoffmann, Auszüge aus syrischen Akten persischer Märtyrer (1880). Historical geography of Sasanian Iraq from the martyr acts
+- `histoiredemarja00chab` (pd, 1895): J.-B. Chabot, Histoire de Mar Jabalaha III et du moine Rabban Çauma (1895). The Uyghur patriarch in Ilkhanid Baghdad and Maragha
+- `historiesofrabba01budg` (pd, 1902): E. A. W. Budge, The histories of Rabban Hormizd the Persian and Rabban Bar-Idta (1902). Founders of the monastery near Alqosh
+- `histoiredumoiner00kald` (pd, 1900): J. Chabot (tr.), Histoire du moine Rabban Youssef Bousnaya (1900). East Syriac monastic life in northern Mesopotamia
+- `lexiconsyriacum01hassuoft` (pd, 1901): Hassan bar Bahlul, Lexicon syriacum, vol. 1 (1901). Syriac-Arabic lexicon of 10th-century Baghdad
+- `lexiconsyriacum02hassuoft` (pd, 1901): Hassan bar Bahlul, Lexicon syriacum, vol. 2 (1901). Vol. 2
+- `lexiconsyriacum03hassuoft` (pd, 1901): Hassan bar Bahlul, Lexicon syriacum, vol. 3 (1901). Vol. 3
+- `lalittraturesy00duva` (pd, 1900): R. Duval, La littérature syriaque (1900). Survey of Syriac literature
+- `lelivredelachast00ishduoft` (pd, 1896): J.-B. Chabot (ed.), Le livre de la chasteté of Ishodenah of Basra (1896). East Syriac monastic biographies
+- `liberscholiorumt00theo` (pd, 1910): Theodore bar Konai, Liber scholiorum (1910). Syriac encyclopaedia from Kashkar, 8th century
+- `bookofreligionem00aliiuoft` (pd, 1922): Ali ibn Rabban al-Tabari, The book of religion and empire, tr. A. Mingana (1922). A 9th-century Abbasid court text
+- `nestorians00grangoog` (pd, 1841): A. Grant, The Nestorians, or the lost tribes (1841). An American physician among the Assyrians of Hakkari and Mosul
+- `oldestchristianp0000emha` (pd, 1926): W. C. Emhardt and G. M. Lamsa, The oldest Christian people (1926). The Assyrians after the First World War
+- `historyoftalmud1v2rodk` (pd, 1903): M. L. Rodkinson, The history of the Talmud (1903). The making of the Babylonian Talmud
+- `manualofaramaicl00marguoft` (pd, 1910): M. L. Margolis, A manual of the Aramaic language of the Babylonian Talmud (1910). Jewish Babylonian Aramaic
+- `cu31924068095417` (pd, 1900): C. Levias, A grammar of the Aramaic idiom contained in the Babylonian Talmud (1900). Jewish Babylonian Aramaic
+- `responsaofbabylo00manniala` (pd, 1919): J. Mann, The responsa of the Babylonian Geonim as a source of Jewish history (1919). The Geonim of Sura and Pumbedita
+- `babylonischegeon00pozn` (pd, 1914): S. Poznanski, Babylonische Geonim im nachgaonäischen Zeitalter (1914). Baghdad's Jewish academies after 1040
+- `diejudeninbabyl00funkgoog` (pd, 1902): S. Funk, Die Juden in Babylonien 200-500, vol. 1 (1902). Jewish Babylonia under the Sasanians
+- `diejudeninbabyl01funkgoog` (pd, 1908): S. Funk, Die Juden in Babylonien 200-500, vol. 2 (1908). Vol. 2
+- `dieentstehungdes00funk` (pd, 1910): S. Funk, Die Entstehung des Talmuds (1910). The making of the Talmud
+- `itineraryofrabbi01benjuoft` (read-only, undated): M. N. Adler (ed.), The itinerary of Benjamin of Tudela, part a. Baghdad's Jews and the exilarch in the 1160s
+- `itineraryofrabbi02benjuoft` (read-only, undated): M. N. Adler (ed.), The itinerary of Benjamin of Tudela, part b. Hebrew text
+- `10239844bsb` (pd, 1856): A. Benisch (tr.), Travels of Rabbi Petachia of Ratisbon (1856). A 12th-century Jewish traveller in Baghdad and at the tombs of Ezekiel and Ezra
+- `beitrgezurgeog00berl` (pd, 1883): A. Berliner, Beiträge zur Geographie und Ethnographie Babyloniens im Talmud und Midrasch (1883). Talmudic place names of Babylonia
+- `selectionsfroman00tabauoft` (pd, 1902): R. Brünnow (ed.), Selections from the Annals of Tabari (1902). Arabic reader from al-Tabari, the historian of Baghdad
+- `ilattrkhalabar00agoog` (pd, 1897): Arib ibn Sa'd, Silat Tarikh al-Tabari, ed. de Goeje (1897). The continuation of al-Tabari for Baghdad, 903-932
+- `ibn-abi-tahir-Tayfur-tarikh-baghdad-german` (pd, 1908): Ibn Abi Tahir Tayfur, Kitab Baghdad, ed. and tr. H. Keller (1908). The oldest surviving history of Baghdad (al-Ma'mun's reign)
+- `originsofislamic01albauoft` (pd, 1916): al-Baladhuri, Futuh al-buldan, tr. P. K. Hitti, vol. 1 (1916). The conquest of Iraq, the founding of Kufa, Basra and Wasit
+- `originsofislamic02albauoft` (pd, 1916): al-Baladhuri, Futuh al-buldan, tr. F. C. Murgotten, vol. 2 (1924). The eastern conquests and the Sawad
+- `travelsofibnjuba05ibnjuoft` (pd, 1907): Ibn Jubayr, Rihla, ed. W. Wright and M. J. de Goeje (1907). Baghdad, Mosul, Kufa and Hilla in 1184
+- `ldpd_5998008_002` (pd, 1874): Ibn Battuta, Voyages, ed. and tr. Defrémery and Sanguinetti, vol. 2 (1874). Basra, Kufa, Najaf, Baghdad and Mosul in 1327
+- `lesprairiesdor01masduoft` (pd, 1861): al-Mas'udi, Les prairies d'or, ed. and tr. Barbier de Meynard, vol. 1 (1861). Muruj al-dhahab: the Baghdad historian's world history
+- `lesprairiesdor02masuuoft` (pd, 1861): al-Mas'udi, Les prairies d'or, vol. 2 (1863). Vol. 2
+- `lesprairiesdor03masuuoft` (pd, 1861): al-Mas'udi, Les prairies d'or, vol. 3 (1864). Vol. 3
+- `lesprairiesdor04masuuoft` (pd, 1861): al-Mas'udi, Les prairies d'or, vol. 4 (1865). Vol. 4: the Umayyads and Iraq
+- `lesprairiesdor05masuuoft` (pd, 1861): al-Mas'udi, Les prairies d'or, vol. 5 (1869). Vol. 5
+- `lesprairiesdor06masuuoft` (pd, 1861): al-Mas'udi, Les prairies d'or, vol. 6 (1871). Vol. 6: the early Abbasids
+- `lesprairiesdor07masuuoft` (pd, 1861): al-Mas'udi, Les prairies d'or, vol. 7 (1873). Vol. 7: al-Ma'mun to al-Mu'tamid
+- `lesprairiesdor08masuuoft` (pd, 1861): al-Mas'udi, Les prairies d'or, vol. 8 (1874). Vol. 8: the caliphs to 947
+- `lesprairiesdor09masuuoft` (pd, 1861): al-Mas'udi, Les prairies d'or, vol. 9 (1877). Index
+- `kitabalfihrist00ibna` (pd, 1871): Ibn al-Nadim, Kitab al-Fihrist, ed. G. Flügel (1871). Catalogue of books known in 10th-century Baghdad
+- `lelivredesavares00jahiuoft` (pd, 1900): al-Jahiz, Kitab al-Bukhala, ed. G. van Vloten (1900). Jahiz of Basra on misers: society of Abbasid Iraq
+- `alkitbalmusammb00vlotgoog` (pd, 1898): al-Jahiz (attrib.), Kitab al-Mahasin wa-al-addad, ed. van Vloten (1898). Abbasid adab
+- `india.history.resource.41158` (pd, 1843): Ibn Khallikan, Biographical dictionary, tr. de Slane, vol. 1 (1843). Wafayat al-a'yan by the Erbil-born judge
+- `india.history.resource.41157` (pd, 1843): Ibn Khallikan, Biographical dictionary, vol. 2 (1843). Vol. 2
+- `india.history.resource.53346` (pd, 1868): Ibn Khallikan, Biographical dictionary, vol. 3 (1868). Vol. 3
+- `india.history.resource.53344` (pd, 1871): Ibn Khallikan, Biographical dictionary, vol. 4 (1871). Vol. 4
+- `aljuzalhadiwaali00abuauoft` (pd, 1888): Abu al-Faraj al-Isfahani, Kitab al-Aghani, vol. 21, ed. R. Brünnow (1888). Songs and singers of Abbasid Baghdad
+- `tabletalkofmesop00tanu` (pd, 1922): al-Tanukhi, The table-talk of a Mesopotamian judge, tr. D. S. Margoliouth (1922). Anecdotes of 10th-century Basra and Baghdad
+- `alfakhrhistoir00muamuoft` (pd, 1910): Ibn al-Tiqtaqa, Al-Fakhri, tr. E. Amar (1910). History of the caliphate and vizierate, written in Mosul in 1302
+- `alfakhrfaladbal00unkngoog` (pd, 1860): Ibn al-Tiqtaqa, Al-Fakhri, ed. W. Ahlwardt (1860). Arabic text
+- `kitabalbuldan00yaquuoft` (pd, 1861): al-Ya'qubi, Kitab al-Buldan, ed. Juynboll (1861). Description of Baghdad and Samarra by a 9th-century eyewitness
+- `kitabalakhbaralt00ahmauoft` (pd, 1888): al-Dinawari, Kitab al-Akhbar al-tiwal, ed. Guirgass (1888). Early Abbasid universal history, Sasanian Iraq and the conquest
+- `kamilofelmubarra01mubauoft` (pd, 1874): al-Mubarrad, al-Kamil, ed. W. Wright, vol. 1 (1874). The Basra grammarian's anthology
+- `kamilofelmubarra02mubauoft` (pd, 1874): al-Mubarrad, al-Kamil, vol. 2 (1874). Vol. 2
+- `assembliesofalha00hari` (pd, 1897): al-Hariri of Basra, The assemblies, tr. Chenery and Steingass (1898). The Maqamat, set in Basra
+- `makamatorrhetori00hariiala` (pd, 1850): al-Hariri of Basra, Makamat, tr. T. Preston (1850). Earlier English translation
+- `in.ernet.dli.2015.361422` (pd, 1884): al-Mutanabbi, Diwan, with al-Wahidi's commentary (1884). The Kufa-born poet
+- `10249670bsb` (pd, 1824): J. von Hammer-Purgstall (tr.), Motenebbi, der grösste arabische Dichter (1824). German translation of al-Mutanabbi
+- `diwandesabunuw00abunuoft` (pd, 1855): A. von Kremer (ed.), Diwan des Abu Nuwas (1855). The poet of Harun al-Rashid's Baghdad
+- `alhamasah0000abuu` (pd, 1910): al-Buhturi, al-Hamasa (1910). Anthology by the poet of Samarra
+- `lesstatutsgouver00mawauoft` (pd, 1915): al-Mawardi, Les statuts gouvernementaux, tr. E. Fagnan (1915). Al-Ahkam al-sultaniyya, the Baghdad jurist on the caliphate
+- `tarkhiguzdao00hamd` (pd, 1910): Hamd Allah Mustawfi, Tarikh-i guzida, ed. E. G. Browne (1910). Ilkhanid history including Baghdad after 1258
+- `TheGeographicalPartOFTheNuzhatAlQulub` (pd, 1919): Hamd Allah Mustawfi, The geographical part of the Nuzhat al-qulub, tr. G. Le Strange (1919). Ilkhanid geography of Iraq-i Arab
+- `in.ernet.dli.2015.322662` (pd, 1886): al-Suyuti, Tarikh al-khulafa (1886). History of the caliphs
+- `kitbalkharj00dagoog` (pd, 1896): Yahya ibn Adam, Kitab al-Kharaj, ed. Juynboll (1896). Land tax of the Sawad of Iraq
+- `firakiiraq0001su` (pd, 1918): Süleyman Nazif, Firak-ı Irak (1918). An Ottoman poet-governor of Baghdad and Mosul mourns the loss of Iraq
+- `hattsaltanatbada008800` (pd, 1915): P. Rohrbach, Hatt-ı saltanat: Bağdat demiryolu (1915). The Baghdad Railway in Ottoman Turkish
+- `bwb_KV-749-818` (pd, 1925): S. H. Longrigg, Four centuries of modern Iraq (1925). Ottoman Iraq 1534-1900, the standard history
+- `histoiredebagdad00huaruoft` (pd, 1901): C. Huart, Histoire de Bagdad dans les temps modernes (1901). Ottoman and Mamluk Baghdad from Turkish chronicles
+- `landsofeasternca00lest` (pd, 1905): G. Le Strange, The lands of the eastern caliphate (1905). Historical geography of medieval Iraq
+- `bub_gb_rdcoAAAAYAAJ` (pd, 1900): G. Le Strange, Baghdad during the Abbasid caliphate (1900). The topography of Abbasid Baghdad from Arabic sources
+- `lapassiondalhosa02massuoft` (pd, 1922): L. Massignon, La passion d'al-Hosayn ibn Mansour al-Hallaj, vol. 2 (1922). The Baghdad mystic executed in 922
+- `kitbalawsn00usaiuoft` (pd, 1913): al-Hallaj, Kitab al-Tawasin, ed. L. Massignon (1913). Al-Hallaj's own text
+- `essaisurlesorigi00massuoft` (pd, 1922): L. Massignon, Essai sur les origines du lexique technique de la mystique musulmane (1922). Early Sufism in Basra and Baghdad
+- `TheBagdadAirMail` (pd, 1929): R. Hill, The Baghdad air mail (1929). The RAF desert air route, Cairo to Baghdad, in the 1920s
+- `turkeygreatpower00earlrich` (pd, 1923): E. M. Earle, Turkey, the great powers and the Bagdad Railway (1923). Imperial rivalry over the railway to Baghdad
+- `caliphateitsrise00muiruoft` (pd, 1898): W. Muir, The caliphate, its rise, decline and fall (1898). Narrative history to 1258
+- `geschichtedercha01weiluoft` (pd, 1846): G. Weil, Geschichte der Chalifen, vol. 1 (1846). History of the caliphs from Arabic sources
+- `geschichtedercha02weiluoft` (pd, 1846): G. Weil, Geschichte der Chalifen, vol. 2 (1848). The Abbasids of Baghdad
+- `geschichtedercha03weiluoft` (pd, 1846): G. Weil, Geschichte der Chalifen, vol. 3 (1851). Abbasids to 1258
+- `india.history.resource.71129` (pd, 1860): G. Weil, Geschichte der Chalifen, vol. 4 (1860). The Abbasid caliphate in Egypt
+- `culturgeschichte00kremuoft` (pd, 1875): A. von Kremer, Culturgeschichte des Orients unter den Chalifen (1875-77). Civilization of the Abbasid caliphate
+- `orientundercalip00kremrich` (pd, 1920): A. von Kremer, The Orient under the caliphs, tr. S. Khuda Bukhsh (1920). English translation
+- `abulksimeinbagd00mezgoog` (pd, 1902): A. Mez (ed.), Abulkasim, ein bagdader Sittenbild (1902). A 10th-century picture of Baghdad society
+- `kpbc.umk.pl.Magazyn_182_08_HD_006_208018` (pd, 1922): A. Mez, Die Renaissance des Islams (1922). Abbasid civilization in the 10th century
+- `mohammadandynast00lane` (pd, 1894): S. Lane-Poole, The Mohammadan dynasties (1894). Dynastic tables: Abbasids, Buyids, Seljuks, Jalayirids, Turkmen
+- `literaryhistoryo00nichuoft` (pd, 1907): R. A. Nicholson, A literary history of the Arabs (1907). The Abbasid literary world
+- `in.ernet.dli.2015.77417` (pd, 1929): L. Massignon (ed.), Annuaire du monde musulman (1929). Statistics of the Muslim world, Iraq included
+- `sixvoyagesJohnB00Tave` (pd, 1678): J.-B. Tavernier, The six voyages (1678). Baghdad, Basra and Mosul in the 17th century
+- `bub_gb_Rf_QVsjgjocC` (pd, 1843): P. della Valle, Viaggi, vol. 1 (1843). Baghdad and Babylon in 1616
+- `travelsofpedrote09teix` (pd, 1902): P. Teixeira, Travels, tr. W. F. Sinclair (1902). Basra to Baghdad and the desert in 1604
+- `journeythrougha00kinngoog` (pd, 1818): J. M. Kinneir, Journey through Asia Minor, Armenia and Koordistan (1818). Kurdistan and Mosul in 1813-14
+- `mesopotamiaassyr00frasuoft` (pd, 1841): J. B. Fraser, Mesopotamia and Assyria from the earliest ages (1841). Survey history and description
+- `travelstocityca00wellgoog` (pd, 1840): J. R. Wellsted, Travels to the city of the caliphs (1840). Basra and Baghdad in the 1830s
+- `throughturkisha00cowpgoog` (pd, 1894): H. S. Cowper, Through Turkish Arabia (1894). The desert route to Baghdad and Basra
+- `vommittelmeerzu00oppegoog` (pd, 1899): M. von Oppenheim, Vom Mittelmeer zum Persischen Golf, vol. 1 (1899). Through Mesopotamia in 1893
+- `vommittelmeerzu01oppegoog` (pd, 1899): M. von Oppenheim, Vom Mittelmeer zum Persischen Golf, one volume (number not in the catalogue record) (1900). Vol. 2
+- `reiseinsyrienund00sach` (pd, 1883): E. Sachau, Reise in Syrien und Mesopotamien (1883). Northern Mesopotamia, Mosul and the Assyrian villages in 1879-80
+- `laturquiedasieg00cuingoog` (pd, 1890): V. Cuinet, La Turquie d'Asie, one volume (number not in the catalogue record) (1890). Ottoman administrative geography and statistics
+- `laturquiedasieg01cuingoog` (pd, 1890): V. Cuinet, La Turquie d'Asie, one volume (number not in the catalogue record) (1891). Vol. 2
+- `laturquiedasieg02cuingoog` (pd, 1890): V. Cuinet, La Turquie d'Asie, one volume (number not in the catalogue record) (1892). Vol. 3
+- `in.ernet.dli.2015.206964` (pd, 1908): J. G. Lorimer, Gazetteer of the Persian Gulf, Oman and Central Arabia, vol. 2: geographical (1908). Basra, Turkish Iraq and the Shatt al-Arab, entry by entry
+- `in.ernet.dli.2015.206963` (pd, 1915): J. G. Lorimer, Gazetteer of the Persian Gulf, vol. 1: historical, part a (1915). History of Turkish Iraq and the Gulf
+- `in.ernet.dli.2015.206962` (pd, 1915): J. G. Lorimer, Gazetteer of the Persian Gulf, vol. 1: historical, part b (1915). History of Turkish Iraq and the Gulf
+- `ldpd_6885554_000` (pd, 1887): J. Dieulafoy, La Perse, la Chaldée et la Susiane (1887). A French traveller in Baghdad and southern Iraq, 1881-82
+- `BSG_4GSUP51RES` (pd, 1887): H. Binder, Au Kurdistan, en Mésopotamie et en Perse (1887). Kurdistan and Mosul in 1885
+- `sealcylindersofw00warduoft` (pd, 1910): W. H. Ward, The seal cylinders of western Asia (1910). Mesopotamian cylinder seals
+- `palacemosqueatuk00belluoft` (pd, 1914): G. L. Bell, Palace and mosque at Ukhaidir (1914). The early Abbasid palace in the desert near Karbala
+- `amurathtoamurath00bell` (pd, 1911): G. L. Bell, Amurath to Amurath (1911). Gertrude Bell's journey down the Euphrates and up the Tigris, 1909
+- `reviewofciviladm00iraqrich` (pd, 1920): G. L. Bell, Review of the civil administration of Mesopotamia (1920). The British administration's own account (Cmd. 1061)
+- `highlandregiment00blamuoft` (pd, 1918): H. J. Blampied, With a Highland regiment in Mesopotamia, 1916-1917 (1918). A soldier's memoir of the campaign
+- `ABriefOutlineOfTheCampaignInMesopotamia19141918` (pd, 1926): R. Evans, A brief outline of the campaign in Mesopotamia, 1914-1918 (1926). Short military history
+- `tomesopotamiakur00soanuoft` (pd, 1914): E. B. Soane, To Mesopotamia and Kurdistan in disguise (1912). Baghdad, Sulaymaniyah and the Kurds before 1914
+- `cataloguegreekco00brit` (pd, 1922): G. F. Hill, Catalogue of the Greek coins of Arabia, Mesopotamia and Persia in the British Museum (1922). Seleucid, Parthian and Characene coinage
+- `in.ernet.dli.2015.227118` (crown-expired, 1923): F. J. Moberly, The campaign in Mesopotamia 1914-1918, vol. 1 (1923). British official history
+- `campaigninmesopo02mobe` (crown-expired, 1923): F. J. Moberly, The campaign in Mesopotamia 1914-1918, vol. 2 (1924). British official history: Kut
+- `in.ernet.dli.2015.210668` (crown-expired, 1925): F. J. Moberly, The campaign in Mesopotamia 1914-1918, vol. 3 (1925). British official history: Baghdad 1917
+- `in.ernet.dli.2015.210669` (crown-expired, 1927): F. J. Moberly, The campaign in Mesopotamia 1914-1918, vol. 4 (1927). British official history: 1917-18
+- `fromgulftoararat00hubbrich` (pd, 1917): G. E. Hubbard, From the Gulf to Ararat (1916). The Turco-Persian frontier commission of 1913-14
+- `longroadtobaghda00canduoft` (pd, 1919): E. Candler, The long road to Baghdad, vol. 1 (1919). A war correspondent with the Mesopotamian campaign
+- `longroadtobaghda02cand` (pd, 1919): E. Candler, The long road to Baghdad, vol. 2 (1919). Vol. 2
+- `in.ernet.dli.2015.208331` (pd, 1928): A. T. Wilson, The Persian Gulf (1928). History of the Gulf and Basra
+- `in.ernet.dli.2015.77288` (pd, 1930): A. T. Wilson, Loyalties: Mesopotamia 1914-1917 (1930). The acting civil commissioner's history, a British perspective
+- `insurrection-mesopotamia` (pd, 1922): A. Haldane, The insurrection in Mesopotamia, 1920 (1922). The British commander's account of the 1920 revolt (one perspective)
+- `tradeofiraqinanc00ghanrich` (pd, 1922): Y. R. Ghanima, The trade of Iraq in ancient and modern times (1922). By a Baghdadi Jewish author
+- `32882019285959-asurveyofthefau` (pd, 1923): A survey of the fauna of Iraq (1923). Natural history of Iraq by the Mesopotamia Expeditionary Force
+- `in.ernet.dli.2015.172807` (crown-expired, 1921): V. H. W. Dowson, Dates and date cultivation of Iraq, part 1 (1921). The date palm economy
+- `report-admin-iraq-1920-27` (crown-expired, 1928): Report on the administration of Iraq, 1920-1927 (1928). British mandate report to the League of Nations
+- `bub_gb_y9bfAAAAMAAJ` (pd, 1903): B. Meissner, Neuarabische Geschichten aus dem Iraq (1903). Baghdad Arabic folk tales
+- `beitrgezurkunde00weisgoog` (pd, 1908): F. H. Weissbach, Beiträge zur Kunde des Irak-Arabischen (1908). Iraqi Arabic texts and grammar
+- `daswohnhausinbag01reut` (pd, 1910): O. Reuther, Das Wohnhaus in Bagdad und anderen Städten des Irak (1910). The traditional courtyard house of Baghdad
+- `handbkmesopotamiavol2` (crown-expired, 1917): Admiralty, A handbook of Mesopotamia, vol. 2 (1917). Iraq, the lower Karun and Basra
+- `incloudsabovebag00tennrich` (pd, 1920): J. E. Tennant, In the clouds above Baghdad (1920). The Royal Flying Corps in Mesopotamia
+- `fromgallipolitob00ewinuoft` (pd, 1917): W. Ewing, From Gallipoli to Baghdad (1917). A chaplain's account
+- `beyondbaghdad00thomuoft` (pd, 1919): E. J. Thompson, The Leicestershires beyond Baghdad (1919). A regimental chaplain's account
+- `arab-tribes-of-the-baghdad-wilayat` (crown-expired, 1918): Tables and family trees of the Arab tribes of the Baghdad wilayat (1918). British intelligence tribal survey
+- `memoirofrevhenry00tyle` (pd, 1859): W. S. Tyler, Memoir of Rev. Henry Lobdell, missionary at Mosul (1859). American mission in Mosul in the 1850s
+- `grammairedelalan00rhet` (pd, 1912): J. Rhétoré, Grammaire de la langue soureth ou chaldéen vulgaire (1912). Neo-Aramaic of the Mosul plain
+- `skizzedesfellich00sachuoft` (pd, 1895): E. Sachau, Skizze des Fellichi-Dialekts von Mosul (1895). Neo-Aramaic of the villages around Mosul
+- `travelsinassyria00buck` (pd, 1829): J. S. Buckingham, Travels in Assyria, Media and Persia (1829). Baghdad and the Tigris in 1816
+- `APersonalNarrativeOfTheEuphratesExpeditionVol1` (pd, 1888): W. F. Ainsworth, A personal narrative of the Euphrates expedition, vol. 1 (1888). The 1835-37 survey
+- `personalnarrativ02ainsuoft` (pd, 1888): W. F. Ainsworth, A personal narrative of the Euphrates expedition, vol. 2 (1888). Vol. 2
+- `bedouintribesofe00blunrich` (pd, 1879): A. Blunt, Bedouin tribes of the Euphrates (1879). The Shammar and Anaza of the Jazira
+- `twoyearsinkurdis00hayw` (pd, 1921): W. R. Hay, Two years in Kurdistan (1921). A British political officer in Erbil, 1918-20
+- `vocabulariesengl00grearich` (crown-expired, 1920): Admiralty, Vocabularies: English, Arabic, Persian, Turkish, Armenian, Kurdish (1920). Wartime phrasebook for Mesopotamia
+- `dictionnairekur00justgoog` (pd, 1879): A. Jaba and F. Justi, Dictionnaire kurde-français (1879). Kurdish lexicon
+- `kurdischegramma00justgoog` (pd, 1880): F. Justi, Kurdische Grammatik (1880). Kurdish grammar
+- `rosettaproject_kmr_multiple-1` (pd, 1913): E. B. Soane, Grammar of the Kurmanji or Kurdish language (1913). Kurmanji grammar
+- `notesonkurdishdi0000soan` (pd, 1912): E. B. Soane, Notes on Kurdish dialects (1912). Sorani and other dialects of Iraqi Kurdistan
+- `kurdischetexte00coqgoog` (pd, 1903): A. von Le Coq, Kurdische Texte (1903). Kurdish folk texts
+- `dasjohannesbuchd01lidzuoft` (pd, 1905): M. Lidzbarski, Das Johannesbuch der Mandäer, vol. 1 (1905). Mandaic text of the Book of John
+- `dasjohannesbuchd02lidzuoft` (pd, 1905): M. Lidzbarski, Das Johannesbuch der Mandäer, vol. 2 (1915). Translation
+- `mandaschelitur00lidzuoft` (pd, 1920): M. Lidzbarski, Mandäische Liturgien (1920). Mandaean liturgy
+- `ginzderschatzode0000unse` (pd, 1925): M. Lidzbarski, Ginza, der Schatz, oder das grosse Buch der Mandäer (1925). The Mandaean holy book in translation
+- `gnosticjohnbapti00mead` (pd, 1924): G. R. S. Mead, The Gnostic John the Baptizer (1924). Selections from the Mandaean books
+- `bub_gb_HpZwlQ3FTLAC` (pd, 1896): M. Lidzbarski, Die neu-aramäischen Handschriften der Königlichen Bibliothek zu Berlin (1896). Neo-Aramaic texts from Alqosh and the Mosul plain
+- `in.ernet.dli.2015.323655` (pd, 1925): Kitab fi al-Najaf al-ashraf (1925). A Najaf imprint on the shrine city
+- `iraq-administration-1920-1922` (crown-expired, 1920): Report on Iraq administration, October 1920-March 1922. British mandate report
+- `iraq-administration-1922-1923` (crown-expired, 1922): Report on Iraq administration, April 1922-March 1923. British mandate report
+- `iraq-administration-1923-1924` (crown-expired, 1923): Report on Iraq administration, April 1923-December 1924. British mandate report
+- `iraq-administration-1925` (crown-expired, 1925): Report on Iraq administration, 1925. British mandate report
+- `iraq-administration-1926` (crown-expired, 1926): Report on Iraq administration, 1926. British mandate report
+- `report-admin-iraq-1928` (crown-expired, 1929): Report on the administration of Iraq for 1928 (1929). British mandate report to the League of Nations
+- `report-admin-iraq-1930` (crown-expired, 1931): Report on the administration of Iraq for 1930 (1931). British mandate report to the League of Nations
+- `report-admin-iraq-1932` (crown-expired, 1933): Special report on the progress of Iraq, 1920-1931 / report for 1932 (1933). The last mandate report
+- `militaryreportiraqarea6` (crown-expired, 1923): General Staff, Military report on Iraq, area 6: Lower Euphrates (1923). Tribes, towns and routes of the middle Euphrates
+- `treaty-united-kingdom-and-iraq` (crown-expired, 1927): Treaty between the United Kingdom and Iraq (1927). Command paper
+- `nglo-iraq-treaty-of-alliance` (read-only, 1930): The Kurds' position and the Anglo-Iraq treaty of alliance, 1926 (National Archives file). British file on the Kurds and the 1926 treaty
+- `anglo-iraq-treaty` (read-only, 1932): Anglo-Iraq treaty negotiations, 1932 (National Archives file). The end of the mandate
+- `personalities-in-iraq` (read-only, 1940): Report on leading personalities in Iraq, 1940-1958 (National Archives file). British biographical notes on the monarchy's elite
+- `in.ernet.dli.2015.70325` (pd, 1927): Lady Bell (ed.), The letters of Gertrude Bell, vol. 1 (1927). Bell's letters, including Baghdad 1916-26
+- `in.ernet.dli.2015.210996` (pd, 1927): Lady Bell (ed.), The letters of Gertrude Bell, vol. 2 (1927). The founding of the Iraqi state and the Iraq Museum
+- `travelsinkoordis01frasuoft` (pd, 1840): J. B. Fraser, Travels in Koordistan, Mesopotamia, etc., vol. 1 (1840). Kurdistan and Baghdad in 1834-35
+- `travelsinkoordi02frasuoft` (pd, 1840): J. B. Fraser, Travels in Koordistan, Mesopotamia, etc., vol. 2 (1840). Vol. 2
+- `in.ernet.dli.2015.83070` (crown-expired, 1915): The Arab of Mesopotamia (Basra, 1915). British handbook of tribes and customs
+- `in.ernet.dli.2015.55027` (read-only, 1937): P. W. Ireland, Iraq: a study in political development (1937). The mandate and the monarchy
+- `in.ernet.dli.2015.55028` (read-only, 1935): H. A. Foster, The making of modern Iraq (1935). The founding of the state
+- `dli.ernet.527248` (read-only, 1938): G. Buchanan, The tragedy of Mesopotamia (1938). A critic of the British administration
+- `restorationanci00willgoog` (pd, 1903): W. Willcocks, The restoration of the ancient irrigation works on the Tigris (1903). Irrigation of Mesopotamia
+- `peace-handbooks-v11-turkey-in-asia2` (crown-expired, 1920): Foreign Office, Peace handbooks vol. 11: Turkey in Asia, part 2 (1920). Arabia and Mesopotamia handbooks for the peace conference
+- `BaghdadSketches` (read-only, 1937): F. Stark, Baghdad sketches (1937). Baghdad in the early monarchy
+- `transferofassyri00unit` (us-gov, 1944): US Office of Strategic Services, The transfer of the Assyrians of Iraq (1944). American analysis of the Assyrian question
+- `iraq-social-matters` (us-gov, 1943): US Department of State, Iraq social matters: Assyrians, Kurds, Zionism (1943). American diplomatic file
+- `assyrianpersonal00talluoft` (pd, 1914): K. Tallqvist, Assyrian personal names (1914). Neo-Assyrian onomastics
+- `narrativeofresi01rich` (pd, 1836): C. J. Rich, Narrative of a residence in Koordistan and on the site of ancient Nineveh, vol. 1 (1836). Baghdad Resident's journeys in Kurdistan and Mosul, 1820
+- `narrativeofresi02rich` (pd, 1836): C. J. Rich, Narrative of a residence in Koordistan, vol. 2 (1836). Mosul, Nineveh and the voyage down the Tigris
+- `b30455121_0001` (pd, 1850): F. R. Chesney, The expedition for the survey of the rivers Euphrates and Tigris, vol. 1 (1850). The Euphrates Expedition, 1835-37: geography and history
+- `b30455121_0002` (pd, 1850): F. R. Chesney, The expedition for the survey of the rivers Euphrates and Tigris, vol. 2 (1850). Vol. 2
+- `journeysinpersia02birduoft` (pd, 1891): I. L. Bird, Journeys in Persia and Kurdistan, vol. 2 (1891). Kurdistan and the Assyrians
+- `nestorianstheirr02badg` (pd, 1852): G. P. Badger, The Nestorians and their rituals, vol. 2 (1852). The rituals of the Church of the East
+- `in.gov.ignca.21211` (pd, 1920): E. A. W. Budge, By Nile and Tigris, vol. 2 (1920). Vol. 2
+- `b24873548_0001` (pd, 1854): A. H. Layard, Nineveh and its remains, vol. 1 (1854 ed.). Nimrud and Nineveh, the Yazidis and the Assyrian Christians
+- `b24873548_0002` (pd, 1854): A. H. Layard, Nineveh and its remains, vol. 2 (1854 ed.). Vol. 2
+- `recordsofpastbei01sociuoft` (pd, 1873): S. Birch (ed.), Records of the past, vol. 1: Assyrian texts (1873). Early English translations of Assyrian texts
+- `recordsofpastbei03sociuoft` (pd, 1873): S. Birch (ed.), Records of the past, vol. 3: Assyrian texts (1874). Assyrian and Babylonian texts
+- `recordsofpastbei05sociuoft` (pd, 1873): S. Birch (ed.), Records of the past, vol. 5: Assyrian texts (1875). Assyrian and Babylonian texts
+- `recordsofpastbei09sociiala` (pd, 1874): S. Birch (ed.), Records of the past, vol. 9: Assyrian texts (1877). Assyrian and Babylonian texts
+- `recordsofpastbei11sociuoft` (pd, 1873): S. Birch (ed.), Records of the past, vol. 11: Assyrian texts (1878). Assyrian and Babylonian texts
+- `historyofsumerak00kinguoft` (pd, 1910): L. W. King, A history of Sumer and Akkad (1910). The early city-states of southern Iraq
+- `historyofbabylon00kinguoft` (pd, 1915): L. W. King, A history of Babylon (1915). Babylon to the Persian conquest
+- `chroniclesconcer01king` (pd, 1907): L. W. King, Chronicles concerning early Babylonian kings, vol. 1 (1907). Babylonian chronicles: studies
+- `chroniclesconcer02king` (pd, 1907): L. W. King, Chronicles concerning early Babylonian kings, vol. 2 (1907). Texts and translations
+- `in.ernet.dli.2015.501677` (pd, 1881): al-Suyuti, History of the caliphs, tr. H. S. Jarrett (1881). English translation of Tarikh al-khulafa
+- `biographienmuham06ibnsuoft` (pd, 1905): Ibn Sa'd, Biographien (Tabaqat), vol. 6, ed. Sachau et al. (1905). The Companions and scholars who settled in Kufa
+- `biographien07pt1a2ibnsuoft` (pd, 1905): Ibn Sa'd, Biographien (Tabaqat), vol. 7 (1905). The scholars of Basra and Baghdad
+- `eclipseofabbasid00ameduoft` (pd, 1920): H. F. Amedroz and D. S. Margoliouth (eds.), The eclipse of the Abbasid caliphate, one volume (number not in the catalogue record) (1920). Miskawayh and his continuators: Buyid Baghdad
+- `eclipseofabbasid01ameduoft` (pd, 1920): The eclipse of the Abbasid caliphate, one volume (number not in the catalogue record) (1920). Arabic text, Miskawayh's Tajarib al-umam
+- `eclipseofabbasid02unse` (pd, 1920): The eclipse of the Abbasid caliphate, vol. 2 (1920). Arabic text
+- `eclipseofabbasid03ameduoft` (pd, 1920): The eclipse of the Abbasid caliphate, one volume (number not in the catalogue record) (1921). Arabic text, Rudhrawari and Hilal al-Sabi
+- `eclipseofabbasid04ameduoft` (pd, 1920): The eclipse of the Abbasid caliphate, vol. 4 (1921). English translation
+- `eclipseofabbasid05ameduoft` (pd, 1920): The eclipse of the Abbasid caliphate, vol. 5 (1921). English translation
+- `eclipseofabbasid06ameduoft` (pd, 1920): The eclipse of the Abbasid caliphate, vol. 6 (1921). English translation
+- `eclipseofabbasid07ameduoft` (pd, 1920): The eclipse of the Abbasid caliphate, vol. 7 (1921). Index
+- `bibliothecageog01goejgoog` (pd, 1870): M. J. de Goeje (ed.), Bibliotheca geographorum arabicorum, one volume (number not in the catalogue record). The Arabic geographers: al-Istakhri
+- `bibliothecageog02goejgoog` (pd, 1870): Bibliotheca geographorum arabicorum, one volume (number not in the catalogue record). Ibn Hawqal
+- `bibliothecageogr03goej` (pd, 1870): Bibliotheca geographorum arabicorum, vol. 3. al-Muqaddasi
+- `bibliothecageogr04goejuoft` (pd, 1870): Bibliotheca geographorum arabicorum, vol. 4. Indices and glossary
+- `bibliothecageogr05goej` (pd, 1870): Bibliotheca geographorum arabicorum, vol. 5. Ibn al-Faqih
+- `bibliothecageogr06goej` (pd, 1870): Bibliotheca geographorum arabicorum, vol. 6. Ibn Khurradadhbih and Qudama
+- `bibliothecageogr07goej` (pd, 1870): Bibliotheca geographorum arabicorum, vol. 7. Ibn Rusta and al-Ya'qubi
+- `bibliothecageogr08goej` (pd, 1870): Bibliotheca geographorum arabicorum, vol. 8. al-Mas'udi's Tanbih
+- `jacutsgeographis0001ferd` (pd, 1866): Yaqut, Mu'jam al-buldan (Jacut's geographisches Wörterbuch), ed. F. Wüstenfeld, vol. 1 (1866). The geographical dictionary: every town of Iraq
+- `jacutsgeographis0002ferd` (pd, 1867): Yaqut, Mu'jam al-buldan, vol. 2 (1867). Vol. 2
+- `jacutsgeographis0003ferd` (pd, 1868): Yaqut, Mu'jam al-buldan, vol. 3 (1868). Vol. 3
+- `b31361419_0003` (pd, 1907): Yaqut, Irshad al-arib (Dictionary of learned men), ed. D. S. Margoliouth, vol. 3 (1907-13). Biographies of Baghdad's men of letters
+- `b31361419_0004` (pd, 1907): Yaqut, Irshad al-arib, vol. 4. Vol.
+- `b31361419_0007` (pd, 1907): Yaqut, Irshad al-arib, vol. 7. Vol.
+- `b31360750_0001` (pd, 1923): Yaqut, Irshad al-arib, 2nd ed., vol. 1 (1923). Vol.
+- `b31360750_0006` (pd, 1923): Yaqut, Irshad al-arib, 2nd ed., vol. 6 (1923). Vol.
+- `tarkhalrusulwaal01abaruoft` (pd, 1879): al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 01. The Leiden edition of the history written in Baghdad: the conquest of Iraq, Kufa and Basra, the Abbasids
+- `tarkhalrusulwaal02abaruoft` (pd, 1879): al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 02. The Leiden edition of the history written in Baghdad: the conquest of Iraq, Kufa and Basra, the Abbasids
+- `tarkhalrusulwaal03abaruoft` (pd, 1879): al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 03. The Leiden edition of the history written in Baghdad: the conquest of Iraq, Kufa and Basra, the Abbasids
+- `tarkhalrusulwaal04abaruoft` (pd, 1879): al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 04. The Leiden edition of the history written in Baghdad: the conquest of Iraq, Kufa and Basra, the Abbasids
+- `tarkhalrusulwaal05abaruoft` (pd, 1879): al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 05. The Leiden edition of the history written in Baghdad: the conquest of Iraq, Kufa and Basra, the Abbasids
+- `tarkhalrusulwaal06abaruoft` (pd, 1879): al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 06. The Leiden edition of the history written in Baghdad: the conquest of Iraq, Kufa and Basra, the Abbasids
+- `tarkhalrusulwaal07abaruoft` (pd, 1879): al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 07. The Leiden edition of the history written in Baghdad: the conquest of Iraq, Kufa and Basra, the Abbasids
+- `tarkhalrusulwaal08abaruoft` (pd, 1879): al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 08. The Leiden edition of the history written in Baghdad: the conquest of Iraq, Kufa and Basra, the Abbasids
+- `tarkhalrusulwaal09abaruoft` (pd, 1879): al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 09. The Leiden edition of the history written in Baghdad: the conquest of Iraq, Kufa and Basra, the Abbasids
+- `tarkhalrusulwaal10abaruoft` (pd, 1879): al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 10. The Leiden edition of the history written in Baghdad: the conquest of Iraq, Kufa and Basra, the Abbasids
+- `tarkhalrusulwaal11abaruoft` (pd, 1879): al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 11. The Leiden edition of the history written in Baghdad: the conquest of Iraq, Kufa and Basra, the Abbasids
+- `tarkhalrusulwaal12abaruoft` (pd, 1879): al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 12. The Leiden edition of the history written in Baghdad: the conquest of Iraq, Kufa and Basra, the Abbasids
+- `tarkhalrusulwaal13abaruoft` (pd, 1879): al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 13. The Leiden edition of the history written in Baghdad: the conquest of Iraq, Kufa and Basra, the Abbasids
+- `tarkhalrusulwaal14abaruoft` (pd, 1879): al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 14. The Leiden edition of the history written in Baghdad: the conquest of Iraq, Kufa and Basra, the Abbasids
+- `tarkhalrusulwaal15abaruoft` (pd, 1879): al-Tabari, Tarikh al-rusul wa-al-muluk (Annales), ed. M. J. de Goeje et al., Leiden 1879-1901, Toronto vol. 15. The Leiden edition of the history written in Baghdad: the conquest of Iraq, Kufa and Basra, the Abbasids
+- `ibnelathirichro00torngoog` (pd, 1851): Ibn al-Athir, al-Kamil fi al-tarikh (Chronicon), ed. C. J. Tornberg, one volume (number not in the catalogue record) (1851-76). The universal chronicle by the Mosul historian: Abbasid Baghdad, the Zangids of Mosul
+- `ibnelathirichro01torngoog` (pd, 1851): Ibn al-Athir, al-Kamil fi al-tarikh, ed. Tornberg, one volume (number not in the catalogue record). Vol.
+- `ibnelathirichro00athgoog` (pd, 1851): Ibn al-Athir, al-Kamil fi al-tarikh, ed. Tornberg, one volume (number not in the catalogue record). Vol.
+- `ibnalathirizzaldinibnelathirich93` (pd, 1871): Ibn al-Athir, al-Kamil fi al-tarikh, ed. Tornberg, one volume (number not in the catalogue record) (1871). Vol.
+- `ibnalathirizzaldinibnelathirich61` (pd, 1871): Ibn al-Athir, al-Kamil fi al-tarikh, ed. Tornberg, one volume (number not in the catalogue record) (1871). Vol.
+- `ibnalathirizzaldinibnelathirich33` (pd, 1867): Ibn al-Athir, al-Kamil fi al-tarikh, ed. Tornberg, one volume (number not in the catalogue record) (1867). Vol.
+- `ibnalathirizzaldinibnelathirich18` (pd, 1868): Ibn al-Athir, al-Kamil fi al-tarikh, ed. Tornberg, one volume (number not in the catalogue record) (1868). Vol.
+- `ibnalathirizzaldinibnelathirich60` (pd, 1871): Ibn al-Athir, al-Kamil fi al-tarikh, ed. Tornberg, one volume (number not in the catalogue record) (1871). Vol.
+- `salnamebaghdad` (read-only, undated): Salname of the Baghdad vilayet (Ottoman yearbook). Ottoman provincial yearbook: officials, schools and statistics of Baghdad
+- `Salname-Baghdad` (read-only, undated): Salname of the Baghdad vilayet (Ottoman yearbook), another copy. Ottoman provincial yearbook of Baghdad
+- `CherefNameh1-1` (read-only, undated): Sharaf Khan Bidlisi, Chèref-nâmeh ou Fastes de la nation kourde, tr. F. B. Charmoy, vol. 1 part 1 (1868-75). The 1597 history of the Kurdish princely houses, including those of Iraqi Kurdistan
+- `CherefNameh1-2` (read-only, undated): Sharaf Khan Bidlisi, Chèref-nâmeh, tr. Charmoy, vol. 1 part 2. Vol.
+- `CherefNameh2-1` (read-only, undated): Sharaf Khan Bidlisi, Chèref-nâmeh, tr. Charmoy, vol. 2 part 1. Vol.
+- `CherefNameh2-2` (read-only, undated): Sharaf Khan Bidlisi, Chèref-nâmeh, tr. Charmoy, vol. 2 part 2. Vol.
+- `devilworshipsacr00jose` (read-only, undated): I. Joseph, Devil worship: the sacred books and traditions of the Yezidiz (1919). English translation of the Yazidi sacred books; the title is the author's 1919 wording
+- `jstor-527914` (pd, 1909): I. Joseph, Yezidi texts (American Journal of Semitic Languages, 1909). Arabic texts of the Yazidi books with translation
+- `jstor-527929` (pd, 1909): I. Joseph, Yezidi texts, continued (1909). Second part
+- `urexcavations0001join` (pd, 1927): H. R. Hall and C. L. Woolley, Ur excavations, vol. 1: Al-'Ubaid (1927). The first volume of the Ur reports
+- `sumerians0000wool` (read-only, 1929): C. L. Woolley, The Sumerians (1929). A general account
+- `excavationsaturh0000wool` (read-only, 1929): C. L. Woolley, The excavations at Ur and the Hebrew records (1929). Ur and the Bible debate
+- `in.ernet.dli.2015.279422` (pd, 1930): H. R. Hall, A season's work at Ur, al-'Ubaid, Abu Shahrain (Eridu) (1930). The 1919 British Museum season
+- `babylonian-and-assyrian-sculpture-in-the-british-museum` (pd, 1928): H. R. Hall, Babylonian and Assyrian sculpture in the British Museum (1928). The Assyrian palace reliefs
+- `ancienthistoryof00hall` (pd, 1913): H. R. Hall, The ancient history of the Near East (1913). Standard history including Mesopotamia
+- `urexcavations1` (pd, 1928): C. J. Gadd, L. Legrain et al., Ur excavations: texts, vol. 1: Royal inscriptions (1928). Cuneiform texts from Ur
+- `in.ernet.dli.2015.107198` (pd, 1930): E. A. Speiser, Mesopotamian origins (1930). Early peoples of Mesopotamia
+- `in.ernet.dli.2015.277059` (read-only, 1932): H. Frankfort, Archaeology and the Sumerian problem (1932). Oriental Institute, Chicago
+- `in.ernet.dli.2015.282916` (read-only, 1933): H. Frankfort, Tell Asmar, Khafaje and Khorsabad (1933). Oriental Institute excavations in Iraq
+- `in.ernet.dli.2015.282653` (read-only, 1936): H. Frankfort, Progress of the work of the Oriental Institute in Iraq, 1934-35 (1936). Diyala excavations
+- `oip43` (read-only, 1940): H. Frankfort et al., The Gimilsin temple and the palace of the rulers at Tell Asmar (OIP 43, 1940). The Oriental Institute publishes its OIP volumes as free PDFs; status set by date
+- `MN41560ucmf_1` (read-only, 1937): E. S. Drower, The Mandaeans of Iraq and Iran (1937). The standard ethnography of the Mandaeans
+- `dli.ministry.05103` (read-only, 1941): E. S. Drower, Peacock angel (1941). The Yazidis of Sinjar and Shaykhan
+- `arabsofcentralir04fiel` (read-only, 1935): H. Field, Arabs of central Iraq (Field Museum, 1935). Tribes of the Kish area
+- `anthropologyofir3011fiel` (read-only, 1940): H. Field, The anthropology of Iraq: the Upper Euphrates (1940). Field Museum survey
+- `anthropologyofir3012fiel` (read-only, 1949): H. Field, The anthropology of Iraq: the Lower Euphrates-Tigris region (1949). Field Museum survey
+- `usefulplantsdrugfihoop` (read-only, 1937): D. Hooper, Useful plants and drugs of Iran and Iraq (Field Museum, 1937). Plants and folk medicine
+- `mesopotamia1917-1920wilson` (read-only, 1931): A. T. Wilson, Mesopotamia 1917-1920: a clash of loyalties (1931). The civil commissioner on the 1920 revolt and the mandate, a British perspective
+- `AnIntroductionToThePastAndPresentOfTheKingdomOfIraq` (read-only, 1946): A committee of officials, An introduction to the past and present of the Kingdom of Iraq (Baltimore 1946). An Iraqi official account of the monarchy
+- `paiforce-persia-iraq-command` (read-only, 1948): Paiforce: the official story of the Persia and Iraq Command, 1941-1946 (HMSO 1948). Crown publication over 50 years old
+- `report-admin-iraq-1931` (crown-expired, 1932): Report on the administration of Iraq for 1931 (1932). British mandate report to the League of Nations
+- `kurds-turks-and-arabs-politics-travel-and-research-in-north-eastern-iraq-1919-1925` (read-only, 1957): C. J. Edmonds, Kurds, Turks and Arabs (1957). A British officer in Sulaymaniyah and Kirkuk, 1919-25
+- `in.ernet.dli.2015.214737` (read-only, 1940): E. R. Leach, Social and economic organisation of the Rowanduz Kurds (1940). Anthropology of Iraqi Kurdistan
+- `baqubahrefugeecamp` (pd, 1920): H. H. Austin, The Baqubah refugee camp (1920). Assyrian and Armenian refugees in Iraq, 1918-20
+- `lelivredesavares00jahi` (pd, 1900): al-Jahiz, Kitab al-bukhala' (Le livre des avares), ed. van Vloten (1900). The Basran master's anecdotes of misers
+- `lelivredesbeaut00jahiuoft` (pd, 1898): al-Jahiz (attrib.), Kitab al-mahasin wa-al-addad, ed. van Vloten (1898). Basran adab
+- `in.ernet.dli.2015.361370` (pd, 1923): Rafa'il Butti, al-Adab al-'asri fi al-'Iraq al-'Arabi, vol. 1 (Cairo 1923). Modern Iraqi literature, by an Iraqi author
+- `in.ernet.dli.2015.361364` (pd, 1923): Rafa'il Butti, al-Adab al-'asri fi al-'Iraq al-'Arabi, vol. 2 (1923). Vol. 2
+- `iraq-1927-law-58-idara-aliwat` (official-iq, 1927): Iraq, Law no. 58 of 1927 on the administration of the provinces (liwa's). An official text of the Iraqi state
+- `dli.ministry.04132` (pd, 1850): al-Hariri of Basra, Makamat, tr. T. Preston (1850). The Basran maqamat in English
+- `in.ernet.dli.2015.46897` (pd, 1904): H. V. Hilprecht, The excavations in Assyria and Babylonia (1904). History of excavation in Iraq
+- `babylonianexped00archgoog` (pd, 1910): H. V. Hilprecht, The earliest version of the Babylonian deluge story (1910). A Nippur tablet and the flood debate
+- `businessdocumen00hilpgoog` (pd, 1898): H. V. Hilprecht and A. T. Clay, Business documents of Murashû sons of Nippur (1898). Persian-era archive from Nippur
+- `jstor-1005411` (pd, 1893): H. V. Hilprecht, Old Babylonian inscriptions chiefly from Nippur, part 1 (1893). Nippur texts
+- `cultureofbabylon01legr` (pd, 1925): L. Legrain, The culture of the Babylonians from their seals, vol. 1 (1925). Seals in the Penn Museum
+- `royalinscription00legr` (pd, 1926): L. Legrain, Royal inscriptions and fragments from Nippur and Babylon (1926). Royal inscriptions
+- `historicalfragme00legr` (pd, 1922): L. Legrain, Historical fragments (1922). Nippur historical texts
+- `letempsdesroisdu00legr` (pd, 1912): L. Legrain, Le temps des rois d'Ur (1912). The Ur III state
+- `sumerianreligiou00chie` (pd, 1924): E. Chiera, Sumerian religious texts (1924). Sumerian texts from Nippur
+- `legalandadminis01chiegoog` (pd, 1914): E. Chiera, Legal and administrative documents from Nippur (1914). Isin-Larsa period documents
+- `selectedtempleac00chie` (pd, 1922): E. Chiera, Selected temple accounts from Telloh, Yokha and Drehem (1922). Ur III archives
+- `gtu_32400004063263` (pd, 1927): E. Chiera, Joint expedition with the Iraq Museum at Nuzi, vol. 1: Inheritance texts (1927). Nuzi near Kirkuk
+- `gtu_32400004063206` (pd, 1930): E. Chiera, Joint expedition with the Iraq Museum at Nuzi, vol. 2: Declarations in court (1930). Nuzi near Kirkuk
+- `lacivilisationas00contuoft` (pd, 1922): G. Contenau, La civilisation assyro-babylonienne (1922). French survey
+- `ummasousladynast00contuoft` (pd, 1916): G. Contenau, Umma sous la dynastie d'Ur (1916). Umma in the Ur III period
+- `contrats-et-lettres-dassyrie-et-de-babylonie` (pd, 1926): G. Contenau, Contrats et lettres d'Assyrie et de Babylonie (1926). Louvre cuneiform texts
+- `inkutcaptivitywi00sand` (pd, 1919): E. W. C. Sandes, In Kut and captivity (1919). The siege of Kut and the prisoners' march
+- `secretsofkuttite00mous` (pd, 1922): E. O. Mousley, The secrets of a Kuttite (1921). Siege diary
+- `akutprisoner00bishuoft` (pd, 1920): H. C. W. Bishop, A Kut prisoner (1920). Captivity after Kut
+- `mycampaign00towngoog` (pd, 1920): C. V. F. Townshend, My campaign (1920). The commander at Kut, a British perspective
+- `dli.ministry.01647` (pd, 1929): D. Carruthers (ed.), The desert route to India (Hakluyt Society, 1929). Eighteenth-century travellers between Aleppo and Basra
+- `diegrammatischen00weiluoft` (pd, 1913): G. Weil, Die grammatischen Schulen von Kufa und Basra (1913). The Kufan and Basran schools of grammar
+- `dli.ministry.18342` (pd, 1914): G. L. Bell, Palace and mosque at Ukhaidir (1914). The early Islamic palace near Karbala
+- `bub_gb_a9wsAAAAYAAJ` (pd, 1908): W. Andrae, Hatra (1908-12). The German Assur expedition's survey of Hatra
+- `herodotus00herouoft` (pd, 1910): Herodotus, The history, tr. G. Rawlinson, vol. 1 (1910). Book 1 on Babylon
+- `berossosunddieba00schnuoft` (pd, 1923): P. Schnabel, Berossos und die babylonisch-hellenistische Literatur (1923). The Babylonian priest-historian's fragments
+- `marchtenthousan00dakygoog` (pd, 1901): Xenophon, The march of the Ten Thousand, tr. H. G. Dakyns (1901). Cunaxa and the march up the Tigris
+- `romanhistoryofam00ammiuoft` (pd, 1902): Ammianus Marcellinus, The Roman history, tr. C. D. Yonge (1902). Julian's campaign to Ctesiphon in 363
+- `dictionaryoftarg01jastuoft` (pd, 1903): M. Jastrow, A dictionary of the Targumim, the Talmud Babli and Yerushalmi, vol. 1 (1903). The language of the Babylonian Talmud
+- `dictionaryoftarg02jastuoft` (pd, 1903): M. Jastrow, A dictionary of the Targumim, the Talmud Babli and Yerushalmi, vol. 2 (1903). Vol. 2
+- `oeuvrescomplte01saaduoft` (pd, 1893): Saadia Gaon, Oeuvres complètes, ed. J. Derenbourg, vol. 1 (1893). The Gaon of Sura: Arabic Torah translation
+- `kitbalamnt00saaduoft` (pd, 1880): Saadia Gaon, Kitab al-amanat wa-al-i'tiqadat, ed. Landauer (1880). Judeo-Arabic philosophy written in Baghdad
+- `saadyanagenizafr00scheiala` (pd, 1903): S. Schechter, Saadyana: Geniza fragments of writings of R. Saadya Gaon (1903). The Gaon of Sura
+- `historyofassyria00olms` (pd, 1923): A. T. Olmstead, History of Assyria (1923). Standard history
+- `westernasiainday00olmsrich` (pd, 1908): A. T. Olmstead, Western Asia in the days of Sargon of Assyria (1908). Sargon II
+- `firstcampaignofs00smituoft` (pd, 1921): S. Smith, The first campaign of Sennacherib (1921). Edition of a royal inscription
+- `earlyhistoryofas0000sidn` (pd, 1927): S. Smith, Early history of Assyria to 1000 BC (1928). Standard history

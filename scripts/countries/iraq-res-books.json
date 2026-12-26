@@ -1,0 +1,467 @@
+{
+ "note": "Internet Archive items for iraq.islam.museum resolved by the source resolver (26 December 2026) from the Gemini book leads (sources-raw/gemini-1-iraq.jsonl) and the ChatGPT catalogue: every identifier checked with /metadata/<id>, and wrong Gemini identifiers replaced through advancedsearch (Tabari, Ibn al-Athir, Yaqut, Ibn Khurradadhbih, Miskawayh; see sources-raw/iraq-sources-resolution.md). 'pd' = published before 1931 per the item's metadata. books.py skips any file another manifest already holds, so the archive.org books helper's list and this one cannot download the same file twice.",
+ "items": [
+  [
+   "tarkhalrusulwaal01abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-l-muluk (Annales), ed. de Goeje et al., Leiden 1879-1901, volume 1 (University of Toronto scan)",
+   "pd",
+   "ara"
+  ],
+  [
+   "tarkhalrusulwaal02abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-l-muluk (Annales), ed. de Goeje et al., Leiden 1879-1901, volume 2 (University of Toronto scan)",
+   "pd",
+   "ara"
+  ],
+  [
+   "tarkhalrusulwaal03abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-l-muluk (Annales), ed. de Goeje et al., Leiden 1879-1901, volume 3 (University of Toronto scan)",
+   "pd",
+   "ara"
+  ],
+  [
+   "tarkhalrusulwaal04abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-l-muluk (Annales), ed. de Goeje et al., Leiden 1879-1901, volume 4 (University of Toronto scan)",
+   "pd",
+   "ara"
+  ],
+  [
+   "tarkhalrusulwaal05abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-l-muluk (Annales), ed. de Goeje et al., Leiden 1879-1901, volume 5 (University of Toronto scan)",
+   "pd",
+   "ara"
+  ],
+  [
+   "tarkhalrusulwaal06abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-l-muluk (Annales), ed. de Goeje et al., Leiden 1879-1901, volume 6 (University of Toronto scan)",
+   "pd",
+   "ara"
+  ],
+  [
+   "tarkhalrusulwaal07abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-l-muluk (Annales), ed. de Goeje et al., Leiden 1879-1901, volume 7 (University of Toronto scan)",
+   "pd",
+   "ara"
+  ],
+  [
+   "tarkhalrusulwaal08abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-l-muluk (Annales), ed. de Goeje et al., Leiden 1879-1901, volume 8 (University of Toronto scan)",
+   "pd",
+   "ara"
+  ],
+  [
+   "tarkhalrusulwaal09abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-l-muluk (Annales), ed. de Goeje et al., Leiden 1879-1901, volume 9 (University of Toronto scan)",
+   "pd",
+   "ara"
+  ],
+  [
+   "tarkhalrusulwaal10abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-l-muluk (Annales), ed. de Goeje et al., Leiden 1879-1901, volume 10 (University of Toronto scan)",
+   "pd",
+   "ara"
+  ],
+  [
+   "tarkhalrusulwaal11abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-l-muluk (Annales), ed. de Goeje et al., Leiden 1879-1901, volume 11 (University of Toronto scan)",
+   "pd",
+   "ara"
+  ],
+  [
+   "tarkhalrusulwaal12abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-l-muluk (Annales), ed. de Goeje et al., Leiden 1879-1901, volume 12 (University of Toronto scan)",
+   "pd",
+   "ara"
+  ],
+  [
+   "tarkhalrusulwaal13abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-l-muluk (Annales), ed. de Goeje et al., Leiden 1879-1901, volume 13 (University of Toronto scan)",
+   "pd",
+   "ara"
+  ],
+  [
+   "tarkhalrusulwaal14abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-l-muluk (Annales), ed. de Goeje et al., Leiden 1879-1901, volume 14 (University of Toronto scan)",
+   "pd",
+   "ara"
+  ],
+  [
+   "tarkhalrusulwaal15abaruoft",
+   "al-Tabari, Tarikh al-rusul wa-l-muluk (Annales), ed. de Goeje et al., Leiden 1879-1901, volume 15 (University of Toronto scan)",
+   "pd",
+   "ara"
+  ],
+  [
+   "originsofislamic00balarich",
+   "al-Baladhuri, The Origins of the Islamic State (Futuh al-buldan), trans. P. K. Hitti, 1916",
+   "pd",
+   "eng"
+  ],
+  [
+   "ibnelathirichro00athgoog",
+   "Ibn al-Athir, al-Kamil fi l-ta'rikh (Ibn-el-Athiri Chronicon), ed. C. J. Tornberg, Leiden/Uppsala 1851-1876, one volume (IA scan; volume as in the item title)",
+   "pd",
+   "ara"
+  ],
+  [
+   "ibnelathirichro00torngoog",
+   "Ibn al-Athir, al-Kamil fi l-ta'rikh (Ibn-el-Athiri Chronicon), ed. C. J. Tornberg, Leiden/Uppsala 1851-1876, one volume (IA scan; volume as in the item title)",
+   "pd",
+   "ara"
+  ],
+  [
+   "ibnelathirichro01torngoog",
+   "Ibn al-Athir, al-Kamil fi l-ta'rikh (Ibn-el-Athiri Chronicon), ed. C. J. Tornberg, Leiden/Uppsala 1851-1876, one volume (IA scan; volume as in the item title)",
+   "pd",
+   "ara"
+  ],
+  [
+   "kamil-Tornberg",
+   "Ibn al-Athir, al-Kamil fi l-ta'rikh (Ibn-el-Athiri Chronicon), ed. C. J. Tornberg, Leiden/Uppsala 1851-1876, one volume (IA scan; volume as in the item title)",
+   "pd",
+   "ara"
+  ],
+  [
+   "bub_gb_6_fIQBZaBVAC",
+   "Ibn al-Athir, al-Kamil fi l-ta'rikh (Ibn-el-Athiri Chronicon), ed. C. J. Tornberg, Leiden/Uppsala 1851-1876, one volume (IA scan; volume as in the item title)",
+   "pd",
+   "ara"
+  ],
+  [
+   "bub_gb_CQLSlKfKrxcC",
+   "Ibn al-Athir, al-Kamil fi l-ta'rikh (Ibn-el-Athiri Chronicon), ed. C. J. Tornberg, Leiden/Uppsala 1851-1876, one volume (IA scan; volume as in the item title)",
+   "pd",
+   "ara"
+  ],
+  [
+   "bub_gb_8UGkDsf47jsC",
+   "Ibn al-Athir, al-Kamil fi l-ta'rikh (Ibn-el-Athiri Chronicon), ed. C. J. Tornberg, Leiden/Uppsala 1851-1876, one volume (IA scan; volume as in the item title)",
+   "pd",
+   "ara"
+  ],
+  [
+   "bub_gb_5FjhtFoxqVYC",
+   "Ibn al-Athir, al-Kamil fi l-ta'rikh (Ibn-el-Athiri Chronicon), ed. C. J. Tornberg, Leiden/Uppsala 1851-1876, one volume (IA scan; volume as in the item title)",
+   "pd",
+   "ara"
+  ],
+  [
+   "bub_gb_jSKNAQgaryoC",
+   "Ibn al-Athir, al-Kamil fi l-ta'rikh (Ibn-el-Athiri Chronicon), ed. C. J. Tornberg, Leiden/Uppsala 1851-1876, one volume (IA scan; volume as in the item title)",
+   "pd",
+   "ara"
+  ],
+  [
+   "bub_gb_LYdWDFRs8UAC",
+   "Ibn al-Athir, al-Kamil fi l-ta'rikh (Ibn-el-Athiri Chronicon), ed. C. J. Tornberg, Leiden/Uppsala 1851-1876, one volume (IA scan; volume as in the item title)",
+   "pd",
+   "ara"
+  ],
+  [
+   "bub_gb_pNkqniR4h0YC",
+   "Ibn al-Athir, al-Kamil fi l-ta'rikh (Ibn-el-Athiri Chronicon), ed. C. J. Tornberg, Leiden/Uppsala 1851-1876, one volume (IA scan; volume as in the item title)",
+   "pd",
+   "ara"
+  ],
+  [
+   "bub_gb_42kk4mA6RbUC",
+   "Ibn al-Athir, al-Kamil fi l-ta'rikh (Ibn-el-Athiri Chronicon), ed. C. J. Tornberg, Leiden/Uppsala 1851-1876, one volume (IA scan; volume as in the item title)",
+   "pd",
+   "ara"
+  ],
+  [
+   "bub_gb_TCK8bAgtu8sC",
+   "Ibn al-Athir, al-Kamil fi l-ta'rikh (Ibn-el-Athiri Chronicon), ed. C. J. Tornberg, Leiden/Uppsala 1851-1876, one volume (IA scan; volume as in the item title)",
+   "pd",
+   "ara"
+  ],
+  [
+   "bub_gb_cbjAPsUP50sC",
+   "Ibn al-Athir, al-Kamil fi l-ta'rikh (Ibn-el-Athiri Chronicon), ed. C. J. Tornberg, Leiden/Uppsala 1851-1876, one volume (IA scan; volume as in the item title)",
+   "pd",
+   "ara"
+  ],
+  [
+   "in.ernet.dli.2015.70330",
+   "Yaqut, Mu'jam al-buldan (Jacut's Geographisches Wörterbuch), ed. F. Wüstenfeld, Leipzig 1866-1873, volume 1",
+   "pd",
+   "ara"
+  ],
+  [
+   "in.ernet.dli.2015.70331",
+   "Yaqut, Mu'jam al-buldan (Jacut's Geographisches Wörterbuch), ed. F. Wüstenfeld, Leipzig 1866-1873, volume 2",
+   "pd",
+   "ara"
+  ],
+  [
+   "in.ernet.dli.2015.70332",
+   "Yaqut, Mu'jam al-buldan (Jacut's Geographisches Wörterbuch), ed. F. Wüstenfeld, Leipzig 1866-1873, volume 3",
+   "pd",
+   "ara"
+  ],
+  [
+   "in.ernet.dli.2015.70333",
+   "Yaqut, Mu'jam al-buldan (Jacut's Geographisches Wörterbuch), ed. F. Wüstenfeld, Leipzig 1866-1873, volume 4",
+   "pd",
+   "ara"
+  ],
+  [
+   "in.ernet.dli.2015.70334",
+   "Yaqut, Mu'jam al-buldan (Jacut's Geographisches Wörterbuch), ed. F. Wüstenfeld, Leipzig 1866-1873, volume 5",
+   "pd",
+   "ara"
+  ],
+  [
+   "in.ernet.dli.2015.70335",
+   "Yaqut, Mu'jam al-buldan (Jacut's Geographisches Wörterbuch), ed. F. Wüstenfeld, Leipzig 1866-1873, volume 6",
+   "pd",
+   "ara"
+  ],
+  [
+   "almujalladalsbi00goejgoog",
+   "Ibn Rusta, al-A'laq al-nafisa, and al-Ya'qubi, Kitab al-buldan (Bibliotheca Geographorum Arabicorum VII), ed. de Goeje, Leiden 1892",
+   "pd",
+   "ara"
+  ],
+  [
+   "bibliothecageogr06goej",
+   "Ibn Khurradadhbih, Kitab al-masalik wa-l-mamalik, and Qudama (Bibliotheca Geographorum Arabicorum VI), ed. de Goeje, Leiden 1889",
+   "pd",
+   "ara"
+  ],
+  [
+   "travelsofibnjuba05ibnjuoft",
+   "Ibn Jubayr, Rihla, ed. W. Wright, rev. M. J. de Goeje, Leiden 1907",
+   "pd",
+   "ara"
+  ],
+  [
+   "eclipseofabbasid01ameduoft",
+   "The Eclipse of the 'Abbasid Caliphate (Miskawayh, Tajarib al-umam, and continuations), ed. and trans. H. F. Amedroz and D. S. Margoliouth, Oxford 1920-21, volume 1",
+   "pd",
+   "eng"
+  ],
+  [
+   "eclipseofabbasid02ameduoft",
+   "The Eclipse of the 'Abbasid Caliphate (Miskawayh, Tajarib al-umam, and continuations), ed. and trans. H. F. Amedroz and D. S. Margoliouth, Oxford 1920-21, volume 2",
+   "pd",
+   "eng"
+  ],
+  [
+   "eclipseofabbasid03ameduoft",
+   "The Eclipse of the 'Abbasid Caliphate (Miskawayh, Tajarib al-umam, and continuations), ed. and trans. H. F. Amedroz and D. S. Margoliouth, Oxford 1920-21, volume 3",
+   "pd",
+   "eng"
+  ],
+  [
+   "eclipseofabbasid04ameduoft",
+   "The Eclipse of the 'Abbasid Caliphate (Miskawayh, Tajarib al-umam, and continuations), ed. and trans. H. F. Amedroz and D. S. Margoliouth, Oxford 1920-21, volume 4",
+   "pd",
+   "eng"
+  ],
+  [
+   "eclipseofabbasid05ameduoft",
+   "The Eclipse of the 'Abbasid Caliphate (Miskawayh, Tajarib al-umam, and continuations), ed. and trans. H. F. Amedroz and D. S. Margoliouth, Oxford 1920-21, volume 5",
+   "pd",
+   "eng"
+  ],
+  [
+   "eclipseofabbasid06ameduoft",
+   "The Eclipse of the 'Abbasid Caliphate (Miskawayh, Tajarib al-umam, and continuations), ed. and trans. H. F. Amedroz and D. S. Margoliouth, Oxford 1920-21, volume 6",
+   "pd",
+   "eng"
+  ],
+  [
+   "eclipseofabbasid07ameduoft",
+   "The Eclipse of the 'Abbasid Caliphate (Miskawayh, Tajarib al-umam, and continuations), ed. and trans. H. F. Amedroz and D. S. Margoliouth, Oxford 1920-21, volume 7",
+   "pd",
+   "eng"
+  ],
+  [
+   "voyagestextearab01ibnb",
+   "Ibn Battuta, Voyages, Arabic text and French translation by C. Defrémery and B. R. Sanguinetti, Paris, volume 1 (IA dates the scan 1874)",
+   "pd",
+   "fre"
+  ],
+  [
+   "voyagestextearab02ibnb",
+   "Ibn Battuta, Voyages, Arabic text and French translation by C. Defrémery and B. R. Sanguinetti, Paris, volume 2 (IA dates the scan 1874)",
+   "pd",
+   "fre"
+  ],
+  [
+   "voyagestextearab03ibnb",
+   "Ibn Battuta, Voyages, Arabic text and French translation by C. Defrémery and B. R. Sanguinetti, Paris, volume 3 (IA dates the scan 1874)",
+   "pd",
+   "fre"
+  ],
+  [
+   "voyagestextearab04ibnb",
+   "Ibn Battuta, Voyages, Arabic text and French translation by C. Defrémery and B. R. Sanguinetti, Paris, volume 4 (IA dates the scan 1874)",
+   "pd",
+   "fre"
+  ],
+  [
+   "recordsofthepast07unknuoft",
+   "Records of the Past, first series, ed. S. Birch, 1873-81 (IA scan)",
+   "pd",
+   "eng"
+  ],
+  [
+   "recordsofpastbei06sayc",
+   "Records of the Past, new series, ed. A. H. Sayce, 1889, volume as in the item",
+   "pd",
+   "eng"
+  ],
+  [
+   "assyrianbabyloni01harp",
+   "R. F. Harper, Assyrian and Babylonian Letters belonging to the Kouyunjik Collections, 1892, part 1",
+   "pd",
+   "eng"
+  ],
+  [
+   "ancient-records-of-assyria-and-babylonia-volume-1.-historical-records-of-assyria",
+   "D. D. Luckenbill, Ancient Records of Assyria and Babylonia I, Chicago 1926",
+   "pd",
+   "eng"
+  ],
+  [
+   "in.ernet.dli.2015.532630",
+   "D. D. Luckenbill, Ancient Records of Assyria and Babylonia II, Chicago 1927",
+   "pd",
+   "eng"
+  ],
+  [
+   "codeofhammurabik00harpuoft",
+   "R. F. Harper, The Code of Hammurabi, King of Babylon, Chicago 1904",
+   "pd",
+   "eng"
+  ],
+  [
+   "anoldbabylonianv00jastuoft",
+   "M. Jastrow and A. T. Clay, An Old Babylonian Version of the Gilgamesh Epic (YOS Researches IV.3), New Haven 1920",
+   "pd",
+   "eng"
+  ],
+  [
+   "serababylonianex01univuoft",
+   "The Babylonian Expedition of the University of Pennsylvania, Series A: Cuneiform Texts, volume 1, 1893",
+   "pd",
+   "eng"
+  ],
+  [
+   "lesinscriptionsd00thuruoft",
+   "F. Thureau-Dangin, Les inscriptions de Sumer et d'Akkad, Paris 1905",
+   "pd",
+   "fre"
+  ],
+  [
+   "narrativeofresid01richuoft",
+   "C. J. Rich, Narrative of a Residence in Koordistan and on the Site of Ancient Nineveh, 1836, volume 1",
+   "pd",
+   "eng"
+  ],
+  [
+   "gri_33125008734812",
+   "A. H. Layard, Nineveh and its Remains, 1849",
+   "pd",
+   "eng"
+  ],
+  [
+   "HHaAntigua90435LAYDis",
+   "A. H. Layard, Discoveries in the Ruins of Nineveh and Babylon, 1853",
+   "pd",
+   "eng"
+  ],
+  [
+   "india.history.resource.112262",
+   "P.-E. Botta and E. Flandin, Monument de Ninive I: Architecture et sculpture, Paris 1849",
+   "pd",
+   "fre"
+  ],
+  [
+   "travelsresearche00loftrich",
+   "W. K. Loftus, Travels and Researches in Chaldaea and Susiana, 1857",
+   "pd",
+   "eng"
+  ],
+  [
+   "asshurlandofnimr00rass",
+   "H. Rassam, Asshur and the Land of Nimrod, 1897",
+   "pd",
+   "eng"
+  ],
+  [
+   "nippurorexplorat01pete",
+   "J. P. Peters, Nippur, or Explorations and Adventures on the Euphrates, 1897, volume 1",
+   "pd",
+   "eng"
+  ],
+  [
+   "nippurorexplorat02pete",
+   "J. P. Peters, Nippur, or Explorations and Adventures on the Euphrates, 1897, volume 2",
+   "pd",
+   "eng"
+  ],
+  [
+   "cu31924019176217",
+   "H. V. Hilprecht (ed.), Explorations in Bible Lands during the 19th Century, 1903",
+   "pd",
+   "eng"
+  ],
+  [
+   "wiedererstehende00kold",
+   "R. Koldewey, Das wieder erstehende Babylon, Leipzig 1913",
+   "pd",
+   "ger"
+  ],
+  [
+   "archayologische4sarr",
+   "F. Sarre and E. Herzfeld, Archäologische Reise im Euphrat- und Tigris-Gebiet, 1911 (IA volume as in the item)",
+   "pd",
+   "ger"
+  ],
+  [
+   "landsofeasternca00lest",
+   "G. Le Strange, The Lands of the Eastern Caliphate, Cambridge 1905",
+   "pd",
+   "eng"
+  ],
+  [
+   "bub_gb_rdcoAAAAYAAJ",
+   "G. Le Strange, Baghdad during the Abbasid Caliphate, Oxford 1900",
+   "pd",
+   "eng"
+  ],
+  [
+   "in.ernet.dli.2015.76966",
+   "S. H. Longrigg, Four Centuries of Modern Iraq, Oxford 1925 (published before 1931; author died 1979: public domain in the US only)",
+   "pd",
+   "eng"
+  ],
+  [
+   "amurathtoamurath00bell",
+   "G. L. Bell, Amurath to Amurath, 1911",
+   "pd",
+   "eng"
+  ],
+  [
+   "in.ernet.dli.2015.206962",
+   "J. G. Lorimer, Gazetteer of the Persian Gulf, Oman and Central Arabia, vol. I part I (historical), Calcutta 1915",
+   "pd",
+   "eng"
+  ],
+  [
+   "historyofbabylon01roge",
+   "R. W. Rogers, A History of Babylonia and Assyria, 1900, volume 1",
+   "pd",
+   "eng"
+  ],
+  [
+   "archaeologyofcun00sayc",
+   "A. H. Sayce, The Archaeology of the Cuneiform Inscriptions, 1908",
+   "pd",
+   "eng"
+  ]
+ ]
+}

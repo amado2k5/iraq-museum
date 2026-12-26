@@ -1,0 +1,16 @@
+[
+ [
+  "vhmml",
+  "vhmml-iraq/vhmml_rr_fulldata.zip",
+  "https://www.vhmml.org/datasets/vhmml_rr_fulldata.zip",
+  "datasets/vhmml/vhmml_rr_fulldata.zip",
+  "CC BY 4.0 for the manuscript metadata (vHMML Data Portal: 'The manuscript metadata in vHMML Reading Room is available for reuse under ... CC BY 4.0', https://www.vhmml.org/dataPortal/dataset, read 26 Dec 2026); robots.txt Content-Signal ai-train=no (not used for model training); no images"
+ ],
+ [
+  "vhmml",
+  "vhmml-iraq/vhmml_museum_fulldata.zip",
+  "https://www.vhmml.org/datasets/vhmml_museum_fulldata.zip",
+  "datasets/vhmml/vhmml_museum_fulldata.zip",
+  "CC BY 4.0 for the metadata (the portal states CC BY 4.0 for Reading Room metadata; the Museum file is offered on the same page under the same licence heading) (vHMML Data Portal: 'The metadata (the portal states CC BY 4.0 for Reading Room metadata; the Museum file is offered on the same page under the same licence heading) in vHMML Reading Room is available for reuse under ... CC BY 4.0', https://www.vhmml.org/dataPortal/dataset, read 26 Dec 2026); robots.txt Content-Signal ai-train=no (not used for model training); no images"
+ ]
+]
