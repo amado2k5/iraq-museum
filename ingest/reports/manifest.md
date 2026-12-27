@@ -42,4 +42,4 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 ## Not copied, by the class of the ground work (own-manifest.jsonl)
 
-- read-only: 14, such as `samarra-finds/blog-boston.txt`, `samarra-finds/blog-louvre.txt`, `samarra-finds/blog2013.txt`, `samarra-finds/hansard-1919.txt`, `samarra-finds/iraqicp.txt`, `samarra-finds/law55-heritage.pdf`, `samarra-finds/lippolis.pdf`, `samarra-finds/mofa.txt`, `samarra-finds/ottoman-law.txt`, `samarra-finds/smb-exhib.txt`
+- read-only: 14, such as `blog-boston.txt`, `blog-louvre.txt`, `blog2013.txt`, `hansard-1919.txt`, `iraqicp.txt`, `law55-heritage.pdf`, `lippolis.pdf`, `mofa.txt`, `ottoman-law.txt`, `smb-exhib.txt`

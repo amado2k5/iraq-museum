@@ -325,10 +325,10 @@ use it.
 ### 2.8 Seats
 
 - **Address:** `/seat/`. **For:** to show time as a list of the cities where rule sat.
-- **Blocks:** (1) the name "Seats" and one opening line; (2) the list, in order, ruled between entries. Each
-  entry has the city, the years, one line on why it is on the list, and where true "At the same time: `<seat>`"
-  and "Rule sat outside today's Iraq, at `<city>`"; (3) "How the years were set", with the sources; (4) the
-  foot.
+- **Blocks:** (1) the name "Seats" and one opening line; (2) the list, in order, ruled between entries. Each entry has
+  the city, the years, one line on why it is on the list, which is the first sentence of its record, and where true
+  "At the same time: `<seat>`". Where rule sat outside today's Iraq, that first sentence says so and names the city;
+  (3) "How the years were set", with the sources; (4) the foot.
 - **Data:** `store.chapters`, `chapterYears`, and the record of each seat. `timelineView` is not used: this page
   lists seats, not events. **Fields:** `label`, `start`, `end`, `src` of `schema/periods.json`, the reason.
 - **Two seats at one time** are two entries. They are never drawn as one line.
@@ -340,12 +340,13 @@ use it.
 
 - **Address:** `/seat/<slug>/`. `/period/<slug>/` redirects here. **For:** which city held rule, who ruled, for
   how long, who else held rule, and what was written then.
-- **Blocks:** (1) the top. The kind line says "Seat `<n>` of `<n>`" and names the city as a link; the name of
-  the city stands in the Arabic Kufic face too; (2) "Why it is on the list", with the source of its years; (3)
-  the text; (4) "Who ruled here": the rulers in order, with their years; (5) "At the same time": the seats whose
-  years overlap; (6) "Where rule sat outside today's Iraq", when it did; (7) "What was written then": works and
-  texts; (8) what the museum holds from this seat by class, twelve of each, then "All `<n>`" to
-  `/seat/<slug>/<class>/`; (9) "The parts of the country then", with a number for each; (10) the foot.
+- **Blocks:** (1) the top. The kind line says "Seat `<n>` of `<n>`" and names the city as a link; the name of the city
+  stands in the Arabic Kufic face too; (2) "Why it is on the list", with the source of its years; (3) the text; (4)
+  "Who ruled here": the rulers in order, with their years; (5) "At the same time": the seats whose years overlap; (6)
+  no block of its own for rule that sat outside today's Iraq: the opening sentence and the text say it, and the page
+  of the state lists its capitals with their years; (7) "What was written then": works and texts; (8) what the museum
+  holds from this seat by class, twelve of each, then "All `<n>`" to `/seat/<slug>/<class>/`; (9) "The parts of the
+  country then", with a number for each; (10) the foot.
 - **Data:** `chapterView` (`record`, `years`, `groups`, `areas`, `earlier`, `later`). The rulers come from the
   edges `ruler_of` and `held_office` and from `schema/rulers.json`.
 - **Catchlines:** *Next in this series*: the next seat. *Next here*: the next seat at the same city, or the next

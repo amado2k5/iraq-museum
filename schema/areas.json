@@ -1,5 +1,5 @@
 {
- "about": "The five parts of the country, in words only (docs/engineering/01-concept.md, section 6). `units` are the governorates of schema/admin.json; a governorate is added to its part when the museum first holds a place in it.",
+ "about": "The five parts of the country, in words only (docs/engineering/01-concept.md, section 5). `units` are the governorates of schema/admin.json; a governorate is added to its part when the museum first holds a place in it.",
  "areas": [
   {
    "id": "area/south-and-marshes",
