@@ -95,8 +95,8 @@ Hatra beside Ctesiphon. Each entry gives the reason it is on the list and the so
 
 A tablet has two faces. A text in this museum has two as well. One face shows the script as text: cuneiform, Aramaic,
 Hatran, Syriac, Mandaic, Hebrew, Middle Persian, Arabic, Kurdish. The other face shows the reading in Latin letters
-and the English. A visitor **turns over**. Without scripts both faces stand one under the other. A name in another
-script is set once, on first mention, marked with its language and direction, and isolated.
+and the English. A visitor **turns over**. In print, and where the CSS is not applied, both faces stand one under the
+other. A name in another script is set once, on first mention, marked with its language and direction, and isolated.
 
 ## 7. Shape, colour, type and motion
 
@@ -110,8 +110,8 @@ script is set once, on first mention, marked with its language and direction, an
 - **Type.** One sturdy reading face with low contrast, which holds the Assyriologists' letters and subscript numbers
   (š, ṣ, ṭ, ḫ, ĝ, ₂, ₃). One plain face for the interface. Arabic in a Kufic face for names on a seat or a city, since
   Kufa gave that hand its name, and a text face for running Arabic. The measured choice is in `04-design-system.md`.
-- **Motion.** One movement, "Read on": the catchline stays where it is, and the text under it is replaced by the next
-  tablet in a cross-fade of 320 ms. Nothing slides. Turning over is a plain change of face. Both stop for a visitor
+- **Motion.** Two movements. "Read on": the catchline stays where it is, and the text under it is replaced by the next
+  tablet in a cross-fade of 320 ms. Nothing slides. Turning over is a cross-fade of 140 ms. Both stop for a visitor
   who asks for reduced motion.
 
 ## 8. The signature interactions, exactly

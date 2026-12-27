@@ -25,6 +25,8 @@ The closed list for `schema/perspectives.json`:
 - `As <tradition> tells it`: Sunni, Shi'i, Christian, Jewish, Yazidi, Mandaean tradition
 
 ## 2. The frames
+Where a row has two kinds, the first letter is the kind that the record carries, and the accounts follow its order
+(decision E28 of the engine); the second letter says only which further accounts are collected.
 
 | Subject | Kind | The agreed core is taken from | Perspectives, in this order | The museum's own words | Left to those who use them |
 |---|---|---|---|---|---|
@@ -32,15 +34,15 @@ The closed list for `schema/perspectives.json`:
 | Halabja and the Anfal, 1987 to 1988 | A | The tribunal's judgment; UN and medical reports; counts of the dead and of villages destroyed, with who counted | Finding of the Iraqi High Tribunal; Academic consensus; Official positions of Iraq and of the Kurdistan Region; Kurdish account | "the attack on Halabja with chemical weapons on 16 March 1988"; "the Anfal campaign" | "genocide" stands as the tribunal's finding, with the judgment named |
 | The war with Iran, 1980 to 1988 | A | UN resolutions and reports; counts with who counted | Findings of the Security Council; Academic consensus; Official positions of Iran and Iraq | "the war between Iraq and Iran"; "Iran's forces", "Iraq's forces" | each side's name for the war; "aggressor"; "martyr" |
 | Kuwait, 1990 and 1991; the sanctions; the fighting in the south and the north in March 1991; the marshes | A | UN resolutions; UN agency reports; counts with who counted | Findings of UN bodies; Academic consensus; Official positions of Iraq and Kuwait; Shi'i, Kurdish and Marsh Arab accounts | sent its army into Kuwait, was driven out, bombed, drained | "liberation"; "mother of battles"; "uprising" and "riot" as judgments |
-| 2003 and after | A and C | UN resolutions; official inquiries of the states that took part; counts of the dead with who counted and how | Findings of UN bodies and official inquiries; Academic consensus; Official positions of Iraq, the United Kingdom and the United States; Sunni, Shi'i, Kurdish, Christian and other accounts | "forces of a coalition led by the United States entered Iraq in March 2003 and overthrew the government"; "armed groups"; "militias" without names | "liberation"; "occupation"; "resistance"; "insurgent"; "terrorist" |
+| 2003 and after | A and C | UN resolutions; official inquiries of the states that took part; counts of the dead with who counted and how | Findings of UN bodies and official inquiries; Academic consensus or debate; Official positions of Iraq, the United Kingdom and the United States; Sunni, Shi'i, Kurdish, Christian and other accounts | "forces of a coalition led by the United States entered Iraq in March 2003 and overthrew the government"; "armed groups"; "militias" without names | "liberation"; "occupation"; "resistance"; "insurgent"; "terrorist" |
 | 2014 to 2017 | C | UN reports and Security Council resolutions; UNESCO reports on the monuments | Findings of the UN investigative team and of other UN bodies; Academic consensus; Official positions of Iraq and of the Kurdistan Region; Yazidi, Christian, Shabak, Turkmen, Sunni and Shi'i accounts | **"an armed group"**, always; took, killed, enslaved, expelled, destroyed, blew up | every name, title and term of the group itself; "caliphate"; "state" |
 | The genocide of the Yazidis | A and D | UN findings; counts of the dead, the abducted and the missing, with who counted | Finding of the UN bodies that used the word; Academic consensus; Yazidi account | "the genocide of the Yazidis, as UN bodies found it" | the group's own words for the Yazidis |
 | The damage to Mosul, Nimrud, Hatra and Nineveh | A and G | UNESCO reports; satellite surveys by academic bodies | Finding of UNESCO; Academic consensus; Official position of Iraq | destroyed, blew up, bulldozed, looted; then what is being rebuilt, and by whom | the group's own stated reasons, which are not repeated |
-| The Assyrian affair of 1933 (Simele); the Farhud of 1941; the departure of the Jews, 1950 to 1951 | A | Official reports of the time; counts with who counted | Academic consensus; Official position of Iraq; Assyrian and Jewish accounts | killed, looted, left, lost citizenship | "pogrom"; "exodus"; "expulsion" as a judgment |
+| The Assyrian affair of 1933 (Simele); the Farhud of 1941; the departure of the Jews, 1950 to 1951 | A | Official reports of the time; counts with who counted | Academic consensus or debate; Official position of Iraq; Assyrian and Jewish accounts | killed, looted, left, lost citizenship | "pogrom"; "exodus"; "expulsion" as a judgment |
 | Kirkuk and the disputed lands | B | The constitution of 2005; census records; UN reports | Finding of the UN mission; Academic debate; Official positions of Iraq and of the Kurdistan Region; Kurdish, Turkmen, Arab and Christian accounts | "the territories that the constitution calls disputed" | each side's name for the land |
 | Each community of the land | D | each community's own published sources | The community's own account first; Academic consensus beside it | the name the community uses for itself | names given by others ("devil worshippers", "Sabians" as an insult) |
 | The Flood, the Garden, Abraham at Ur, the Tower | E | what the tablets, the scriptures and the sites each hold | Academic consensus on the texts and the sites; As each tradition tells it | "is told", "the tablet says", "the site shows" | "myth", "really", "proved" |
-| The succession to the Prophet; Karbala; the shrine cities; the schools of Kufa and Basra | F | dated events from the early sources | Sunni sources first; Academic consensus; Shi'i account; each other view | killed, buried, mourned, visited | words of praise or blame for either side |
+| The succession to the Prophet; Karbala; the shrine cities; the schools of Kufa and Basra | F | dated events from the early sources | Sunni sources first; Academic consensus or debate; Shi'i account; each other view | killed, buried, mourned, visited | words of praise or blame for either side |
 | What was dug and taken, 1840s to 1930s; the looting of 2003; human remains from the royal tombs | G | each holder's own statement; the antiquities laws of the time; UNESCO and police records of returns | Holder's statement, in the agreed core; Academic consensus or debate; Official position of Iraq | excavated, divided under the law of <year>, exported, looted, returned | "gift"; "rescued"; "saved" |
 
 ## 3. The hard block in this museum
@@ -61,8 +63,8 @@ applied the same way to all of them, whatever side they fought on:
 
 ## 4. The sentences that phase B writes, as the founder decided them
 
-The founder has already decided the wording for 2014 to 2017. These forms follow it; the figures come from cited UN
-documents.
+The founder decided the wording for 2014 to 2017 and, on 26 December 2026, sentence 5. The other forms follow them;
+the figures come from cited UN documents.
 
 1. "In June 2014 an armed group took Mosul. By August it held about <share> of Iraq, by the count of <source>."
 2. "In August 2014 the armed group attacked the Yazidis of Sinjar. It killed about <number> people and abducted
@@ -71,7 +73,9 @@ documents.
 3. "Between <year> and <year> the armed group destroyed <monuments> at Mosul, Nimrud, Hatra and Nineveh (UNESCO,
    <document>)."
 4. "Iraqi forces, Kurdish forces and a coalition of states retook Mosul in July 2017."
-5. "This museum does not name armed groups of the modern period. It tells what was done, where, when and to whom."
+5. "This museum names an armed group of the modern period only if it became a government, an army or a legal party, or
+   signed a published agreement with a state, and no official list of terrorist organisations holds it. For every
+   other group it tells what was done, where, when and to whom."
 
 For 2003 to 2011 and for the years since 2017 the same form is used: "armed groups" and "militias", with dates,
 places and counts.
@@ -85,7 +89,7 @@ places and counts.
 | Who built Babylon's walls for whom: the king's inscription and the workers' rations | the royal inscriptions; the ration tablets; Academic consensus |
 | Where was Akkad | each proposed site, with its evidence |
 | The Flood: one story on many tablets and in three scriptures | the tablets; as each tradition tells it |
-| Who succeeded the Prophet | Sunni sources; Academic consensus; Shi'i account |
+| Who succeeded the Prophet | Sunni sources; Academic consensus or debate; Shi'i account |
 | The finds of Samarra abroad: on what ground they are kept outside Iraq | the antiquities laws of the time; Official position of Iraq; holders' statements |
 
 ## 6. What the check says, and what the writer does
