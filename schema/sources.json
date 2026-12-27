@@ -191,6 +191,237 @@
    "url": "https://www.iraqicp.com/index.php/sections/literature/67418-2024-10-09-10-59-48",
    "publisher": "Tareeq al-Shaab, Baghdad",
    "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/babylonian-story-of-the-deluge-1920",
+   "kind": "book",
+   "label": "The Babylonian Story of the Deluge and the Epic of Gilgamish (1920)",
+   "desc": "A guide of the British Museum to its tablets of the Flood, with a translation, by E. A. Wallis Budge",
+   "lic": "pd",
+   "url": "https://archive.org/details/babylonianstoryo00brituoft",
+   "publisher": "British Museum, London"
+  },
+  {
+   "id": "source/day-flood-story-2020",
+   "kind": "article",
+   "label": "John Day, “The Mesopotamian Origin of the Biblical Flood Story” (2020)",
+   "desc": "A study of which tablets the story of the Flood in Genesis stands closest to",
+   "lic": "read-only",
+   "url": "https://www.thetorah.com/article/the-mesopotamian-origin-of-the-biblical-flood-story",
+   "publisher": "TheTorah.com",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/holtz-flood-story-2014",
+   "kind": "article",
+   "label": "Shalom E. Holtz, “The Flood Story in Its Ancient Near Eastern Context” (2014)",
+   "desc": "A study that sets the story of the Flood in Genesis beside the tablets of Gilgamesh and Atrahasis",
+   "lic": "read-only",
+   "url": "https://www.thetorah.com/article/the-flood-story-in-its-ancient-near-eastern-context",
+   "publisher": "TheTorah.com",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/woolley-hebrew-records-1929",
+   "kind": "book",
+   "label": "C. Leonard Woolley, The Excavations at Ur and the Hebrew Records (1929)",
+   "desc": "A lecture by the excavator of Ur on the dig and the book of Genesis",
+   "lic": "read-only",
+   "url": "https://archive.org/details/excavationsaturh0000wool",
+   "publisher": "George Allen and Unwin, London",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/woolley-ur-1930",
+   "kind": "article",
+   "label": "C. Leonard Woolley, “Excavations at Ur, 1929-30”, The Museum Journal 21 (1930)",
+   "desc": "The excavator's report on the season in which he dug through the layers of clay and silt at Ur",
+   "lic": "read-only",
+   "url": "https://www.penn.museum/sites/journal/9272/",
+   "publisher": "University of Pennsylvania Museum",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/schmidt-fara-1931",
+   "kind": "article",
+   "label": "Erich Schmidt, “Excavations at Fara, 1931”, The Museum Journal 22 (1931)",
+   "desc": "The excavator's report on Fara, the ancient Shuruppak, and the layer of water-laid soil there",
+   "lic": "read-only",
+   "url": "https://www.penn.museum/sites/journal/9356/",
+   "publisher": "University of Pennsylvania Museum",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/talmud-sanhedrin",
+   "kind": "book",
+   "label": "Babylonian Talmud, Sanhedrin",
+   "desc": "The Hebrew and Aramaic text of the tractate Sanhedrin, in the edition of the Hebrew Wikisource",
+   "lic": "cc-by-sa",
+   "url": "https://www.sefaria.org/Sanhedrin",
+   "publisher": "Wikisource and Sefaria"
+  },
+  {
+   "id": "source/saadia-gaon-on-genesis",
+   "kind": "book",
+   "label": "Saadia Gaon, Commentary on Genesis",
+   "desc": "A Hebrew edition (New York, 1984) of the commentary of a head of the academy of Sura",
+   "lic": "cc-by",
+   "url": "https://www.nli.org.il/he/books/NNL_ALEPH000364627/NLI",
+   "publisher": "Sefaria"
+  },
+  {
+   "id": "source/al-tabari-annales-1",
+   "kind": "book",
+   "label": "Al-Tabari, Annales, first series, volume 1",
+   "desc": "The Arabic text of the History of al-Tabari in the Leiden edition; this volume tells the time from the creation",
+   "lic": "pd",
+   "url": "https://archive.org/details/tarkhalrusulwaal01abaruoft",
+   "publisher": "E. J. Brill, Leiden"
+  },
+  {
+   "id": "source/ginza-lidzbarski-1925",
+   "kind": "book",
+   "label": "Mark Lidzbarski, Ginza, der Schatz oder das grosse Buch der Mandäer (1925)",
+   "desc": "A German translation of the Ginza, a holy book of the Mandaeans",
+   "lic": "pd",
+   "url": "https://archive.org/details/ginzderschatzode0000unse",
+   "publisher": "Vandenhoeck and Ruprecht, Göttingen"
+  },
+  {
+   "id": "source/mlodoch-2014",
+   "kind": "book",
+   "label": "Karin Mlodoch, The Limits of Trauma Discourse: Women Anfal Survivors in Kurdistan-Iraq (2014)",
+   "desc": "A study of women who survived the Anfal campaign, with chapters on Halabja, the tribunal and remembrance",
+   "lic": "read-only",
+   "url": "https://archiv.zmo.de/publikationen/Studien_online/zmo_studien34_trauma-discourse_anfal_mlodoch_2014.pdf",
+   "publisher": "Klaus Schwarz Verlag, Berlin",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/moradi-2019",
+   "kind": "article",
+   "label": "Faraidoun Moradi and others, “Health perspectives among Halabja’s civilian survivors of sulfur mustard exposure with respiratory symptoms”, PLOS ONE 14(6) (2019)",
+   "desc": "A study by medical researchers, who interviewed sixteen registered survivors in Halabja in October 2016",
+   "lic": "cc-by",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0218648",
+   "publisher": "Public Library of Science"
+  },
+  {
+   "id": "source/hiltermann-halabja-account-1993",
+   "kind": "article",
+   "label": "A Kurdish villager's account of 1978 to 1988, as told to Joost Hiltermann, Middle East Report 181 (1993)",
+   "desc": "The life of a villager of the Halabja district, written from an interview of 1992; the names in it are changed",
+   "lic": "read-only",
+   "url": "https://www.merip.org/1993/03/the-displacement-of-urfiya-hama-ahmad/",
+   "publisher": "Middle East Research and Information Project",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/iraq-foreign-ministry-2026",
+   "kind": "web-page",
+   "label": "Ministry of Foreign Affairs of Iraq, address of the minister at Erbil, 3 August 2026",
+   "desc": "The ministry's report of an address by the foreign minister",
+   "lic": "read-only",
+   "url": "https://mofa.gov.iq/2026/63428/",
+   "publisher": "Ministry of Foreign Affairs of Iraq",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/kurdistan-region-president-2022",
+   "kind": "web-page",
+   "label": "President of the Kurdistan Region, statement of 16 March 2022",
+   "desc": "A statement on the anniversary of the attack on Halabja",
+   "lic": "read-only",
+   "url": "https://presidency.gov.krd/en/statement-by-president-nechirvan-barzani-on-the-anniversary-of-the-chemical-bombing-of-the-martyr-halabja/",
+   "publisher": "Presidency of the Kurdistan Region",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/kurdistan-region-president-2021",
+   "kind": "web-page",
+   "label": "President of the Kurdistan Region, answers to the press, 2021",
+   "desc": "A readout of a press conference on the day of early voting; the page is dated 11 October 2021",
+   "lic": "read-only",
+   "url": "https://presidency.gov.krd/en/president-nechirvan-barzani-our-message-to-iraq-is-peace-and-brotherhood",
+   "publisher": "Presidency of the Kurdistan Region",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/yezidi-texts-january-1909",
+   "kind": "article",
+   "label": "Isya Joseph, “Yezidi Texts”, American Journal of Semitic Languages and Literatures 25/2 (January 1909)",
+   "desc": "The introduction of the editor, and the Arabic of the texts that he printed",
+   "lic": "pd",
+   "url": "https://archive.org/details/jstor-527914",
+   "publisher": "University of Chicago Press"
+  },
+  {
+   "id": "source/yezidi-texts-april-1909",
+   "kind": "article",
+   "label": "Isya Joseph, “Yezidi Texts (Continued)”, American Journal of Semitic Languages and Literatures 25/3 (April 1909)",
+   "desc": "English translations of texts of the Yazidis, among them their petition of 1872",
+   "lic": "pd",
+   "url": "https://archive.org/details/jstor-527929",
+   "publisher": "University of Chicago Press"
+  },
+  {
+   "id": "source/allison-yazidis",
+   "kind": "reference",
+   "label": "Christine Allison, “Yazidis i. General”, Encyclopaedia Iranica (2004, updated 2017)",
+   "desc": "An article by a scholar of Yazidi oral tradition",
+   "lic": "read-only",
+   "url": "https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/",
+   "publisher": "Encyclopaedia Iranica Foundation",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/kokaisl-2022",
+   "kind": "article",
+   "label": "Kokaisl and others, study of Yazidi communities, Religions 13, 1071 (2022)",
+   "desc": "A study from interviews with Yazidis in Georgia, Armenia, Kazakhstan, Kyrgyzstan and Germany",
+   "lic": "cc-by",
+   "url": "https://www.mdpi.com/2077-1444/13/11/1071",
+   "publisher": "MDPI"
+  },
+  {
+   "id": "source/oguz-2016",
+   "kind": "article",
+   "label": "Oğuz, study of the Turkmen of Kirkuk, Akademik Bakış 9/18 (2016)",
+   "desc": "A study of the population and the politics of Kirkuk, with the Turkmen at its centre",
+   "lic": "read-only",
+   "url": "https://dergipark.org.tr/tr/download/article-file/313407",
+   "publisher": "Akademik Bakış",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/degerald-2018",
+   "kind": "document",
+   "label": "Michael K. Degerald, The Legibility of Power and Culture in Baʿthist Iraq from 1968-1991 (2018)",
+   "desc": "A dissertation of the University of Washington; one part is on state policy at Kirkuk",
+   "lic": "read-only",
+   "url": "https://digital.lib.washington.edu/server/api/core/bitstreams/c8e0174a-81c9-4070-b474-f51d1dcc3ae1/content",
+   "publisher": "University of Washington",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/talabany-2007",
+   "kind": "article",
+   "label": "Nouri Talabany, “Who Owns Kirkuk? The Kurdish Case”, Middle East Quarterly 14/1 (2007)",
+   "desc": "An article by a member of the parliament of the Kurdistan Region",
+   "lic": "read-only",
+   "url": "https://www.meforum.org/middle-east-quarterly/who-owns-kirkuk-the-kurdish-case",
+   "publisher": "Middle East Forum",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/turkmen-parties-2022",
+   "kind": "newspaper",
+   "label": "Statement of Turkmen parties and members of parliament, printed by Shafaq News, 3 December 2022",
+   "desc": "A joint statement on Article 140 of the constitution, in Arabic, with notes of the news agency",
+   "lic": "read-only",
+   "url": "https://shafaq.com/ar/%D8%B3%DB%8C%D8%A7%D8%B3%D8%A9/%D8%A7%D9%84-%D8%AD%D8%B2%D8%A7%D8%A8-%D9%88%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9-140-%D8%B3%D8%AA%D9%83%D9%88%D9%86-%D8%B3%D8%A8%D8%A8%D8%A7-%D9%81%D9%8A-%D8%B4%D8%B9%D8%A7%D9%84-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%87%D9%84%D9%8A%D8%A9-%D8%A8%D9%83%D8%B1%D9%83%D9%88%D9%83",
+   "publisher": "Shafaq News",
+   "terms": "Read and cited, not copied."
   }
  ]
 }

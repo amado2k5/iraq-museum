@@ -10,9 +10,10 @@
   { "from": "place/samarra", "to": "place/baghdad", "clause": "the city the court came from" },
   { "from": "place/baghdad", "to": "place/samarra", "clause": "the city the court moved to in 836" }
  ],
- "grey": {},
+ "grey": {"event/the-attack-on-halabja": "where the town lies, and its names"},
  "cards": {
-  "event/the-finds-of-samarra": "the-finds-of-samarra-abroad"
+  "event/the-finds-of-samarra": "the-finds-of-samarra-abroad",
+  "topic/the-flood": "the-flood-one-story"
  },
  "own": { "by": "Claude Fable 5.2", "written": "2026-12-26" },
  "paths": [

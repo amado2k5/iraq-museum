@@ -4,13 +4,33 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "5eb9272156aa2fcfdb8f71612d4f5e14a997ec9c2dd9a6c6b0a1f3e96870ad55",
+   "inputs": "35484564467fac230ac6601966c1ac81957550ab413d6cb4b53a18399fc17234",
    "after": ""
   },
   {
    "name": "samarra",
-   "inputs": "cf84d5b55d00ef45dcb37e8663bb693d3cf56c8b9ec78a9fca9fbbfe1bf62567",
-   "after": "52695220faefffd0751eb08ed70c005505d45330cdae8f5983fb60421f9f2404"
+   "inputs": "65ad7b830c13d62685c0781ae4902ed412d853f57d0fbee951f6d023be74a05e",
+   "after": "0e978f2b49a5a40b95b8358c3aa7bf6f9e6c884f38edbe52ccb1392c65b5b563"
+  },
+  {
+   "name": "flood-garden-abraham-tower",
+   "inputs": "80b0ae53b6b96dcb32944db9b7f1fd1029d08c60d55de18bf2d7c7eb04a1b79e",
+   "after": "cdf9e6b60e1ccb1da36f04a997120c32dfebe5c88d7349b75fc83a4679659c2b"
+  },
+  {
+   "name": "the-bath-years-halabja-anfal",
+   "inputs": "95ed458e9c18cf2729ecce571525c60608eb5e05aa0d41ef51b3dd099e0bfc6a",
+   "after": "503c08a4d2747f6751476d5e33b7d2312c2fe0ae3237301d726b6b35352b37fd"
+  },
+  {
+   "name": "communities",
+   "inputs": "25eee7c47c859f7aef3e0ac45f5fde17066e59b4763484f03fc2a9fdb5418828",
+   "after": "e46dba96a738485bf28879c555cfd253ab4bf06db11c66f80f7acc9c1ada456a"
+  },
+  {
+   "name": "kirkuk-and-the-disputed-territories",
+   "inputs": "487f90e374c84aad5dc3f43564cc505d8a2b50c7ca4cb3f2fb2304c8a5548f6f",
+   "after": "5a419d74d0ba16454e66a9a5d6e4ba6aa9e40d1cd0dc90a5452c4336cd2cd713"
   }
  ]
 }

@@ -11,6 +11,30 @@
    "run": "selected",
    "stage": "objects",
    "list": "samarra"
+  },
+  {
+   "name": "flood-garden-abraham-tower",
+   "run": "selected",
+   "stage": "library",
+   "list": "flood-garden-abraham-tower"
+  },
+  {
+   "name": "the-bath-years-halabja-anfal",
+   "run": "selected",
+   "stage": "library",
+   "list": "the-bath-years-halabja-anfal"
+  },
+  {
+   "name": "communities",
+   "run": "selected",
+   "stage": "library",
+   "list": "communities"
+  },
+  {
+   "name": "kirkuk-and-the-disputed-territories",
+   "run": "selected",
+   "stage": "library",
+   "list": "kirkuk-and-the-disputed-territories"
   }
  ]
 }

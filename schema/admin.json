@@ -24,6 +24,26 @@
    "unit": "salah-al-din",
    "kind": "governorate",
    "name": "Saladin Governorate"
+  },
+  {
+   "unit": "al-qadisiyyah",
+   "kind": "governorate",
+   "name": "Al-Qādisiyyah Governorate"
+  },
+  {
+   "unit": "halabja",
+   "kind": "governorate",
+   "name": "Halabja Governorate"
+  },
+  {
+   "unit": "nineveh",
+   "kind": "governorate",
+   "name": "Nineveh Governorate"
+  },
+  {
+   "unit": "kirkuk",
+   "kind": "governorate",
+   "name": "Kirkuk Governorate"
   }
  ]
 }
