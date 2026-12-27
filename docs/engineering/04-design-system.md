@@ -173,7 +173,21 @@ Running text (step 0) grows with the width of the screen, and every other size g
 - The header: Read, Cities, Seats, Peoples, Things, Writing, Where am I?. The field in it says "Find a name". The
   move words: Read on, Turn over.
 - The caption that says where a thing is kept: "Today at <holder>, <city>". It never has "From here." before it.
-- The footer has this museum's own words: "Colophon of the museum", "The code and the records", "Sister museums".
+- The footer has this museum's own words: "Colophon of the museum", "The code and the records", "Sister museums", and
+  "Lend a hand" for Volunteer, Shop, Donate and the address for letters.
+
+### 3.2 The emblem
+
+- Two tablets, one after the other, each with a mark in lapis. The drawing is `site/static/emblem.svg`. It stands on a
+  tile of bitumen of its own, so one drawing serves both themes. It is not redrawn, turned, coloured anew or cut.
+- ChatGPT drew it. There were two rounds for the family, and the drawing of the first round was kept for this museum.
+- It stands in the header before the name, in the footer above the groups, large on About, Volunteer and Donate, in the
+  browser tab, on the start screen of a phone, and on the preview card.
+- `favicon.svg`, `apple-touch-icon.png` and the emblem on `share.jpg` are made from it: `node tools/card.mjs`.
+- Sizes: 32 px in the header (24 px on a phone on its side), 48 px in the footer, 128 px at the right of the name of About,
+  Volunteer and Donate (88 px on a phone, 64 px where it is narrower than 384 px). It adds no height to a page. All sizes are set in `rem` and grow with the text. The browser tab shows it at 16 px.
+- It is decoration beside the name and has an empty text alternative. Its lapis marks no link: the catchline is still
+  the one blue place that leads on.
 
 ## 4. Motion
 
@@ -191,8 +205,8 @@ Running text (step 0) grows with the width of the screen, and every other size g
 
 | Screen | What changes |
 |---|---|
-| Phone, upright (320 to 430 wide) | The tablet fills the width, with a 12 px margin of `ground2`. Paragraph numbers stand above the paragraph, not in the margin. The seven header words wrap on two lines of 44 px at 320 px width; there is no menu button. |
-| Phone, on its side (740 × 360, 844 × 390) | The name and the seven header words stand on one line where they fit, and wrap to a second line where they do not. The catchlines stand side by side. |
+| Phone, upright (320 to 430 wide) | The tablet fills the width, with a 12 px margin of `ground2`. Paragraph numbers stand above the paragraph, not in the margin. The seven header words wrap on two lines of 44 px at 320 px width; there is no menu button. "Lend a hand" has a ruled row below them. |
+| Phone, on its side (740 × 360, 844 × 390) | The name and "Find" stand on the first line, the seven header words and "Lend a hand" on the second. The catchlines stand side by side. |
 | Tablet (768 to 1024) | Paragraph numbers move to the margin. Text column 46 rem at most. |
 | Laptop (1280 to 1440) | The tablet is centred, 52 rem wide. The two faces of a text may stand side by side when "Turn over" is not used. |
 | Projector (1280 × 720) | The same layout as the laptop, with the body size one step up: 20 px. |
@@ -240,8 +254,8 @@ A page about painful history carries `data-tone="quiet"`. On it:
 
 ## 9. The preview card
 
-`/share.jpg`, a JPEG of 1200 by 630 px: Clay ground, the name in Libertinus Serif, three ruled lines, and under them
-one line in lapis. A record with a picture that may be shown uses that picture, cut by the engine. A record under a
+`/share.jpg`, a JPEG of 1200 by 630 px: the tablet of the dark theme, the emblem beside the name in Libertinus Serif, the
+tagline, and under them one block in lapis. A record with a picture that may be shown uses that picture, cut by the engine. A record under a
 frame, or with a caution flag, uses `/share.jpg`.
 
 ## 10. What this design does not use

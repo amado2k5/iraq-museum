@@ -45,6 +45,7 @@ to the next. The cities are the rooms of the museum.
 
 Header words, seven: **Read** (the series), **Cities**, **Seats**, **Peoples**, **Things**, **Writing**, **Where am
 I?**, and the search field. The footer is the colophon of the museum: who built it, from what, under which licences.
+Three links below the words, "Lend a hand", lead to Volunteer, Shop and Donate (decision D12).
 
 ## 4. Time: the seats
 

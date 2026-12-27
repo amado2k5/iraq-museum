@@ -10,4 +10,4 @@ Names in Arabic script are text and not pictures, so a screen reader reads them 
 
 What does not work yet: the museum is in English only, and it has no large map that can be moved. The page of the map shows small maps with lists.
 
-To report a fault, open an issue in the repository of the museum: {{repository}}
+To report a fault, write to {{email}} or open an issue in the repository of the museum: {{repository}}

@@ -25,9 +25,18 @@ export const DESIGN = JSON.parse(readFileSync(path(ROOT, 'site', 'design.json'),
 /** The seven words of the header, in the order of the design, with their addresses. */
 export const DOORS = ['/series/', '/place/', '/seat/', '/group/', '/object/', '/script/', '/index/'].map((url, i) => [url, DESIGN.header[i]!] as const);
 export const [READ_ON, TURN_OVER] = DESIGN.moves;
-/** The eight pages about the museum, in the order of their series. */
-export const ABOUT = ['', 'method', 'sources', 'licences', 'cite', 'accessibility', 'privacy', 'data'] as const;
+/** The ten pages about the museum, in the order of their series. */
+export const ABOUT = ['', 'method', 'sources', 'licences', 'cite', 'accessibility', 'privacy', 'data', 'volunteer', 'donate'] as const;
 export const aboutUrl = (key: string): string => (key ? `/about/${key}/` : '/about/');
+
+type Giving = { email: string; shop: string; costs: string; family_volunteers: string; ways: { name: string; url: string; rhythm?: 'month' | 'both' }[] };
+/** The address of the museum for letters, the shop of the family, and the ways to give (site/giving.json). */
+export const GIVING = JSON.parse(readFileSync(path(ROOT, 'site', 'giving.json'), 'utf8')) as Giving;
+/** The three links that stand below the doors of the header and in the footer of every page. The shop is another site. */
+const HAND = [[aboutUrl('volunteer'), 'volunteer'], [GIVING.shop, 'shop'], [aboutUrl('donate'), 'donate']] as const;
+/** The emblem of the museum. It is decoration wherever the name of the museum stands beside it, so it has no words of its own. */
+export const emblem = (size: number, cls = 'emblem'): Raw => h`<img class="${cls}" src="/emblem.svg" width="${size}" height="${size}" alt="">`;
+const outside = (href: string): Raw | '' => (href.startsWith('http') ? raw(' rel="external"') : '');
 
 export const LOOK = {
   firstFonts: ['Libertinus Serif'],
@@ -74,6 +83,8 @@ export type Colophon = {
 };
 
 export type Top = {
+  /** The emblem stands large above the name. */
+  emblem?: true;
   /** The parts of the kind line: the kind of page in words, the city, the seat. */
   kind: (Raw | string | undefined | '')[];
   title: Raw | string;
@@ -95,7 +106,7 @@ export const where = (lines: readonly (Raw | string)[] | undefined): Raw | '' =>
 /** The top of a tablet. */
 export function top(o: Top, whereHere = true): Raw {
   const kind = o.kind.filter((k) => k !== undefined && k !== '');
-  return h`<div class="top"><p class="kindline">${kind.map((k, i) => h`${i ? raw(' <span class="sep" aria-hidden="true">·</span> ') : ''}${k}`)}</p>
+  return h`<div class="top">${o.emblem ? emblem(128, 'emblem-large') : ''}<p class="kindline">${kind.map((k, i) => h`${i ? raw(' <span class="sep" aria-hidden="true">·</span> ') : ''}${k}`)}</p>
 <h1>${o.title}</h1>${o.names ? h`<p class="nameline">${o.names}</p>` : ''}${o.years ? h`<p class="years">${o.years}</p>` : ''}${o.opening ? h`<p class="opening">${o.opening}</p>` : ''}${o.after ?? ''}${whereHere && o.where ? whereBlock(o.where) : ''}</div>`;
 }
 
@@ -164,15 +175,17 @@ ${head(LOOK, { early: ['/assets/theme.js', ...early], ...headOpts })}
 </head>
 <body>
 <a class="skip" href="#main">${t('c.skip')}</a>
-<header class="site-head"><a class="home" href="/"${current('/')}>${title}</a>
+<header class="site-head"><a class="home" href="/"${current('/')}>${emblem(32)}${title}</a>
 <a class="find-link" href="/search/"${current('/search/')}>${t('c.find')}</a>
 <nav class="doors" aria-label="${t('c.doors.label')}"><ul>${DOORS.map(([href, word]) => h`<li><a href="${href}"${current(href)}>${word}</a></li>`)}</ul></nav>
+<nav class="hand" aria-label="${t('c.hand')}"><ul>${HAND.map(([href, key]) => h`<li><a href="${href}"${current(href)}${outside(href)}>${t(`c.hand.${key}`)}</a></li>`)}</ul></nav>
 <form class="find" action="/search/" role="search" data-find=""><label for="find-name">${DESIGN.field}</label><input id="find-name" type="search" autocomplete="off" spellcheck="false"><button type="submit">${t('c.find')}</button></form></header>
 <main id="main" tabindex="-1">
 ${body}
 </main>
-<footer class="site-foot"><p class="foot-line">${t('c.foot.line')} ${t('c.foot.licences', textLicence(), dataTermsLine(store))}</p>
-<nav aria-label="${DESIGN.words.footer[0]}"><h2>${DESIGN.words.footer[0]}</h2><ul>${ABOUT.map((k) => h`<li><a href="${aboutUrl(k)}">${t(`c.about.${k || 'who'}.title`)}</a></li>`)}</ul></nav>
+<footer class="site-foot"><p class="foot-name">${emblem(48)}${title}</p><p class="foot-line">${t('c.foot.line')} ${t('c.foot.licences', textLicence(), dataTermsLine(store))}</p>
+<nav aria-label="${DESIGN.words.footer[0]}"><h2>${DESIGN.words.footer[0]}</h2><ul>${ABOUT.filter((k) => k !== 'volunteer' && k !== 'donate').map((k) => h`<li><a href="${aboutUrl(k)}">${t(`c.about.${k || 'who'}.title`)}</a></li>`)}</ul></nav>
+<nav aria-label="${t('c.hand')}"><h2>${t('c.hand')}</h2><ul>${HAND.map(([href, key]) => h`<li><a href="${href}"${outside(href)}>${t(`c.hand.${key}`)}</a></li>`)}<li><a href="mailto:${GIVING.email}">${GIVING.email}</a></li></ul></nav>
 <nav aria-label="${DESIGN.words.footer[1]}"><h2>${DESIGN.words.footer[1]}</h2><ul><li><a href="${repositoryUrl()}" rel="external">${t('c.foot.repository')}</a></li></ul></nav>
 <nav aria-label="${DESIGN.words.footer[2]}"><h2>${DESIGN.words.footer[2]}</h2><ul><li><a href="${parent.url}" rel="external">${parent.name}</a></li>${sisters.map((s) => h`<li><a href="${s.url}" rel="external">${s.name}</a></li>`)}</ul></nav>
 <p class="foot-switch"><button type="button" class="switch" data-switch="theme" data-dark="${themes.light}" data-light="${themes.dark}" data-name-dark="${t('c.theme.toLight')}" data-name-light="${t('c.theme.toDark')}" hidden>${themes.dark}</button></p></footer>
