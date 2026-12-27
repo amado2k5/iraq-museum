@@ -66,3 +66,8 @@ December 2026: "let us setup these accounts and secrets before we run fable, jus
   ClaudeBot rule and the one-download-per-host rule in the helper brief. Expect Syria's material to overlap Iraq's
   (the Jazira, Syriac Christianity, the Abbasid and Ottoman provinces, Mari and Ebla in the cuneiform corpora): read
   Iraq's folder rather than download again.
+
+**27 December 2026: fuller ruler lists, and no states among the events.** Wikidata often ties a ruler to a state only in words
+("third sultan of ..."), not by a formal link. `scripts/must_not_miss.py` now reads those words and follows crowned fathers and sons. Such
+rows carry `linked_by`: they are leads, to be checked against a source before a page calls the person a ruler. A name that a state shares
+with a region stands under `region:<id>`. Former states no longer stand in the list of events. Work orders written before this day quote the older counts.

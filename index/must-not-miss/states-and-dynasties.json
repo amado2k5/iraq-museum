@@ -15,7 +15,7 @@
   ],
   "from": -5500,
   "to": -1900,
-  "rulers_found": 0
+  "rulers_found": 2
  },
  {
   "id": "Q207330",
@@ -31,7 +31,7 @@
   ],
   "from": -2500,
   "to": -2000,
-  "rulers_found": 1
+  "rulers_found": 7
  },
  {
   "id": "Q4461035",
@@ -49,7 +49,7 @@
   "capital": [
    "Akkad"
   ],
-  "rulers_found": 0
+  "rulers_found": 3
  },
  {
   "id": "Q723587",
@@ -87,7 +87,7 @@
    "Nineveh",
    "Tell Leilan"
   ],
-  "rulers_found": 116
+  "rulers_found": 119
  },
  {
   "id": "Q47690",
@@ -108,7 +108,7 @@
   "capital": [
    "Babylon"
   ],
-  "rulers_found": 0
+  "rulers_found": 16
  },
  {
   "id": "Q733897",
@@ -160,6 +160,24 @@
   "to": -1260,
   "capital": [
    "Tell el Fakhariya"
+  ],
+  "rulers_found": 2
+ },
+ {
+  "id": "Q16630263",
+  "en": "Kassite dynasty",
+  "ar": "سلالة كاشيت",
+  "fr": "Dynastie kassite de Babylone",
+  "desc": "Babylonian kings",
+  "sitelinks": 13,
+  "wiki_en": "Kassite dynasty",
+  "kind": [
+   "Q164950"
+  ],
+  "from": -1595,
+  "to": -1155,
+  "capital": [
+   "Dur-Kurigalzu"
   ],
   "rulers_found": 0
  },
@@ -217,7 +235,7 @@
    "Q164950"
   ],
   "from": -305,
-  "rulers_found": 44
+  "rulers_found": 53
  },
  {
   "id": "Q1986139",
@@ -240,7 +258,7 @@
    "Seleucia",
    "Hecatompylos"
   ],
-  "rulers_found": 22
+  "rulers_found": 43
  },
  {
   "id": "Q1062946",
@@ -300,7 +318,7 @@
    "Istakhr",
    "Ctesiphon"
   ],
-  "rulers_found": 57
+  "rulers_found": 66
  },
  {
   "id": "Q943191",
@@ -319,7 +337,7 @@
   "capital": [
    "Al-Hirah"
   ],
-  "rulers_found": 8
+  "rulers_found": 11
  },
  {
   "id": "Q12490507",
@@ -363,7 +381,7 @@
    "Damascus",
    "Harran"
   ],
-  "rulers_found": 21
+  "rulers_found": 22
  },
  {
   "id": "Q12536",
@@ -403,7 +421,7 @@
   ],
   "from": 750,
   "to": 1517,
-  "rulers_found": 64
+  "rulers_found": 65
  },
  {
   "id": "Q837187",
@@ -445,7 +463,7 @@
    "Baghdad",
    "Hamadan"
   ],
-  "rulers_found": 10
+  "rulers_found": 17
  },
  {
   "id": "Q1760404",
@@ -461,7 +479,29 @@
   ],
   "from": 990,
   "to": 1096,
-  "rulers_found": 1
+  "rulers_found": 7
+ },
+ {
+  "id": "Q3708094",
+  "en": "Seljuk Empire",
+  "ar": "الدولة السلجوقية",
+  "fr": "Empire seldjoukide",
+  "desc": "Turco-Persian Sunni Muslim empire (1037–1194)",
+  "sitelinks": 82,
+  "wiki_en": "Seljuk Empire",
+  "kind": [
+   "Q3024240",
+   "Q48349"
+  ],
+  "from": 1037,
+  "to": 1194,
+  "capital": [
+   "Nishapur",
+   "Ray",
+   "Isfahan",
+   "Hamadan"
+  ],
+  "rulers_found": 12
  },
  {
   "id": "Q12229205",
@@ -501,7 +541,29 @@
    "Damascus",
    "Aleppo"
   ],
-  "rulers_found": 5
+  "rulers_found": 6
+ },
+ {
+  "id": "Q178084",
+  "en": "Ilkhanate",
+  "ar": "الدولة الإلخانية",
+  "fr": "Ilkhanat",
+  "desc": "breakaway khanate of the Mongol Empire ruler of Iran (1256–1335)",
+  "sitelinks": 76,
+  "wiki_en": "Ilkhanate",
+  "kind": [
+   "Q331644",
+   "Q2495771",
+   "Q3024240"
+  ],
+  "from": 1256,
+  "to": 1335,
+  "capital": [
+   "Maragheh",
+   "Tabriz",
+   "Q4531"
+  ],
+  "rulers_found": 2
  },
  {
   "id": "Q5740166",
@@ -581,7 +643,7 @@
    "Tabriz",
    "Basra"
   ],
-  "rulers_found": 2
+  "rulers_found": 6
  },
  {
   "id": "Q324470",
@@ -603,7 +665,7 @@
    "Q695365",
    "Mosul"
   ],
-  "rulers_found": 4
+  "rulers_found": 6
  },
  {
   "id": "Q555994",
@@ -1313,7 +1375,7 @@
    "Q164950"
   ],
   "to": 1962,
-  "rulers_found": 69
+  "rulers_found": 72
  },
  {
   "id": "Q2224891",
@@ -1373,7 +1435,7 @@
   "kind": [
    "Q8436"
   ],
-  "rulers_found": 3
+  "rulers_found": 4
  },
  {
   "id": "Q104782566",

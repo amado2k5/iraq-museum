@@ -1,40 +1,5 @@
 [
  {
-  "id": "Q12536",
-  "en": "Abbasid Caliphate",
-  "ar": "الدولة العباسية",
-  "fr": "califat abbasside",
-  "desc": "third Islamic caliphate (750–1517)",
-  "sitelinks": 127,
-  "wiki_en": "Abbasid Caliphate",
-  "kind": [
-   "caliphate",
-   "Q7275",
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 33.31527777777778,
-   "lon": 44.36611111111111
-  }
- },
- {
-  "id": "Q41137",
-  "en": "Assyrian Empire",
-  "ar": "آشور",
-  "fr": "Assyrie",
-  "desc": "major Mesopotamian East Semitic kingdom",
-  "sitelinks": 118,
-  "wiki_en": "Assyria",
-  "kind": [
-   "Q3024240",
-   "Q48349"
-  ],
-  "coord": {
-   "lat": 36,
-   "lon": 43.3
-  }
- },
- {
   "id": "Q37643",
   "en": "Gulf War",
   "ar": "حرب الخليج الثانية",
@@ -104,42 +69,6 @@
   ]
  },
  {
-  "id": "Q47690",
-  "en": "Babylonia",
-  "ar": "بلاد بابل",
-  "fr": "Babylonie",
-  "desc": "ancient Amorite-Akkadian state in Mesopotamia",
-  "sitelinks": 100,
-  "wiki_en": "Babylonia",
-  "kind": [
-   "Q7275",
-   "Q3024240",
-   "Q3502482"
-  ],
-  "coord": {
-   "lat": 32.5,
-   "lon": 44.5
-  }
- },
- {
-  "id": "Q1986139",
-  "en": "Parthian Empire",
-  "ar": "الإمبراطورية الفرثية",
-  "fr": "Empire parthe",
-  "desc": "second ancient Iranian Empire (247 BC–224 AD)",
-  "sitelinks": 99,
-  "wiki_en": "Parthian Empire",
-  "kind": [
-   "Q3024240",
-   "Q48349",
-   "Q816829"
-  ],
-  "coord": {
-   "lat": 33.09361111,
-   "lon": 44.58083333
-  }
- },
- {
   "id": "Q49100",
   "en": "Yom Kippur War",
   "ar": "حرب أكتوبر",
@@ -163,59 +92,6 @@
    "Q198",
    "Q474138"
   ]
- },
- {
-  "id": "Q93180",
-  "en": "Seleucid Empire",
-  "ar": "الإمبراطورية السلوقية",
-  "fr": "royaume séleucide",
-  "desc": "Hellenistic-era Greek state in Western Asia (312–63 BC)",
-  "sitelinks": 96,
-  "wiki_en": "Seleucid Empire",
-  "kind": [
-   "Q3932025",
-   "Q48349",
-   "Q1088391"
-  ],
-  "coord": {
-   "lat": 33.09444444444444,
-   "lon": 44.522222222222226
-  }
- },
- {
-  "id": "Q4461035",
-  "en": "Akkadian Empire",
-  "ar": "الإمبراطورية الأكدية",
-  "fr": "Empire akkadien",
-  "desc": "ancient empire in the Mesopotamia (2334–2154 BC)",
-  "sitelinks": 91,
-  "wiki_en": "Akkadian Empire",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 33.1,
-   "lon": 44.1
-  }
- },
- {
-  "id": "Q8575586",
-  "en": "Umayyad Caliphate",
-  "ar": "الدولة الأموية",
-  "fr": "Califat omeyyade",
-  "zgh": "ⵜⴰⵅⴰⵍⴰⴼⵉⵜ ⵏ ⴰⵢⵜ ⵓⵎⴰⵢⵢⴰ",
-  "desc": "second Islamic caliphate (661–750 CE)",
-  "sitelinks": 91,
-  "wiki_en": "Umayyad Caliphate",
-  "kind": [
-   "Q1323642",
-   "caliphate",
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 33.31527777777778,
-   "lon": 44.36611111111111
-  }
  },
  {
   "id": "Q183283",
@@ -245,23 +121,6 @@
   "coord": {
    "lat": 23.733333333333,
    "lon": 38.766666666667
-  }
- },
- {
-  "id": "Q178665",
-  "en": "Mitanni",
-  "ar": "ميتاني",
-  "fr": "Mitanni",
-  "desc": "state in northern Syria and south-east Anatolia from ca. 1500 BC–1300 BC",
-  "sitelinks": 79,
-  "wiki_en": "Mitanni",
-  "kind": [
-   "Q3024240",
-   "Q417175"
-  ],
-  "coord": {
-   "lat": 37.649569,
-   "lon": 39.89186
   }
  },
  {
@@ -355,23 +214,6 @@
   }
  },
  {
-  "id": "Q207330",
-  "en": "Lagash",
-  "ar": "لجش",
-  "fr": "Lagash",
-  "desc": "ancient Mesopotamian city-state",
-  "sitelinks": 61,
-  "wiki_en": "Lagash",
-  "kind": [
-   "Q3024240",
-   "Q133442"
-  ],
-  "coord": {
-   "lat": 31.411389,
-   "lon": 46.407222
-  }
- },
- {
   "id": "Q887684",
   "en": "Muslim conquest of Persia",
   "ar": "الفتح الإسلامي لفارس",
@@ -403,20 +245,6 @@
   }
  },
  {
-  "id": "Q273874",
-  "en": "Buyid dynasty",
-  "ar": "الدولة البويهية",
-  "fr": "Bouyides",
-  "desc": "Iranian dynasty ruling of central and western Iran (934–1062)",
-  "sitelinks": 52,
-  "wiki_en": "Buyid dynasty",
-  "kind": [
-   "Q164950",
-   "Q3024240",
-   "Q417175"
-  ]
- },
- {
   "id": "Q107802",
   "en": "2003 invasion of Iraq",
   "ar": "غزو العراق",
@@ -427,23 +255,6 @@
   "kind": [
    "Q467011"
   ]
- },
- {
-  "id": "Q149805",
-  "en": "Kingdom of Iraq",
-  "ar": "المملكة العراقية",
-  "fr": "royaume d'Irak",
-  "desc": "independent Iraqi monarchy (1932–1958)",
-  "sitelinks": 48,
-  "wiki_en": "Kingdom of Iraq",
-  "kind": [
-   "Q3024240",
-   "Q417175"
-  ],
-  "coord": {
-   "lat": 33.333333,
-   "lon": 44.383333
-  }
  },
  {
   "id": "Q492415",
@@ -544,56 +355,6 @@
   "kind": [
    "Q198"
   ]
- },
- {
-  "id": "Q149747",
-  "en": "Adiabene",
-  "ar": "حدياب",
-  "fr": "Adiabène",
-  "desc": "kingdom in northern Mesopotamia (c.164 BC - c. 379 AD)",
-  "sitelinks": 39,
-  "wiki_en": "Adiabene",
-  "kind": [
-   "Q1371288",
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 36.191111,
-   "lon": 44.009167
-  }
- },
- {
-  "id": "Q146713",
-  "en": "Arab Federation",
-  "ar": "الاتحاد العربي",
-  "fr": "Fédération arabe d'Irak et de Jordanie",
-  "desc": "short-lived country that was formed in 1958 from the union of Iraq and Jordan",
-  "sitelinks": 37,
-  "wiki_en": "Arab Federation",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 32.5,
-   "lon": 39
-  }
- },
- {
-  "id": "Q146720",
-  "en": "Mandatory Iraq",
-  "ar": "الانتداب البريطاني على العراق",
-  "fr": "mandat britannique de Mésopotamie",
-  "desc": "former country",
-  "sitelinks": 37,
-  "wiki_en": "Mandatory Iraq",
-  "kind": [
-   "Q3024240",
-   "Q164142"
-  ],
-  "coord": {
-   "lat": 33.33333333,
-   "lon": 44.38333333
-  }
  },
  {
   "id": "Q1348630",
@@ -799,22 +560,6 @@
   }
  },
  {
-  "id": "Q149832",
-  "en": "Kingdom of Kurdistan",
-  "ar": "مملكة كردستان",
-  "fr": "Royaume du Kurdistan",
-  "desc": "former country",
-  "sitelinks": 27,
-  "wiki_en": "Kingdom of Kurdistan",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 35.55,
-   "lon": 45.416667
-  }
- },
- {
   "id": "Q797946",
   "en": "Partition of Babylon",
   "ar": "اتفاقية قسمة بابل",
@@ -864,23 +609,6 @@
   ]
  },
  {
-  "id": "Q965174",
-  "en": "Coalition Provisional Authority",
-  "ar": "سلطة الائتلاف المؤقتة",
-  "fr": "Autorité provisoire de la coalition",
-  "desc": "2003–2004 transitional government of Iraq",
-  "sitelinks": 25,
-  "wiki_en": "Coalition Provisional Authority",
-  "kind": [
-   "Q3024240",
-   "Q59281"
-  ],
-  "coord": {
-   "lat": 33.333333333333,
-   "lon": 44.383333333333
-  }
- },
- {
   "id": "Q1330136",
   "en": "Second Battle of Fallujah",
   "ar": "معركة الفلوجة الثانية",
@@ -912,18 +640,6 @@
    "lat": 33.35,
    "lon": 43.783333
   }
- },
- {
-  "id": "Q2096441",
-  "en": "Subartu",
-  "ar": "سوبارتو",
-  "fr": "Subartu",
-  "desc": "Bronze age city-state mentioned in the Armana Letters",
-  "sitelinks": 25,
-  "wiki_en": "Subartu",
-  "kind": [
-   "Q3024240"
-  ]
  },
  {
   "id": "Q2484843",
@@ -1076,23 +792,6 @@
   }
  },
  {
-  "id": "Q3041595",
-  "en": "First Republic of Iraq",
-  "ar": "الجمهورية العراقية",
-  "fr": "république d'Irak",
-  "desc": "state forged in 1958 in Iraq and ended in 1968",
-  "sitelinks": 21,
-  "wiki_en": "First Republic of Iraq",
-  "kind": [
-   "Q3024240",
-   "Q7275"
-  ],
-  "coord": {
-   "lat": 33,
-   "lon": 44
-  }
- },
- {
   "id": "Q28169617",
   "en": "Fall of Babylon",
   "ar": "سقوط بابل",
@@ -1122,24 +821,6 @@
   "coord": {
    "lat": 35.95,
    "lon": 39.016666666667
-  }
- },
- {
-  "id": "Q1062946",
-  "en": "Characene",
-  "ar": "مملكة ميسان",
-  "fr": "Characène",
-  "desc": "state within the Parthian Empire (141 BC-222 AD)",
-  "sitelinks": 20,
-  "wiki_en": "Characene",
-  "kind": [
-   "Q3024240",
-   "Q417175",
-   "Q1371288"
-  ],
-  "coord": {
-   "lat": 30.894692,
-   "lon": 47.578031
   }
  },
  {
@@ -1455,24 +1136,6 @@
   ]
  },
  {
-  "id": "Q799040",
-  "en": "Bahdinan",
-  "ar": "بهدينانيون",
-  "fr": "Bahdinan",
-  "desc": "former country",
-  "sitelinks": 15,
-  "wiki_en": "Bahdinan",
-  "kind": [
-   "Q3024240",
-   "Q189898",
-   "Q782614"
-  ],
-  "coord": {
-   "lat": 37.05,
-   "lon": 43.15
-  }
- },
- {
   "id": "Q1327145",
   "en": "Battle of Basra",
   "ar": "معركة البصرة",
@@ -1596,17 +1259,6 @@
    "lat": 32.930461,
    "lon": 39.744417
   }
- },
- {
-  "id": "Q1977088",
-  "en": "Sealand",
-  "fr": "Pays de la Mer",
-  "desc": "historic region of Mesopotamia",
-  "sitelinks": 14,
-  "wiki_en": "Sealand (Mesopotamia)",
-  "kind": [
-   "Q3024240"
-  ]
  },
  {
   "id": "Q2570407",
@@ -2756,17 +2408,6 @@
   ]
  },
  {
-  "id": "Q4116181",
-  "en": "Jabrids",
-  "ar": "الدولة الجبرية",
-  "desc": "Arab dynasty in eastern Arabia (1417–1526)",
-  "sitelinks": 9,
-  "wiki_en": "Jabrids",
-  "kind": [
-   "Q3024240"
-  ]
- },
- {
   "id": "Q4147498",
   "en": "Caliphal Civil War",
   "ar": "الحرب الأهلية العباسية (865–866)",
@@ -3110,22 +2751,6 @@
   }
  },
  {
-  "id": "Q56376885",
-  "en": "Bani Khalid Emirate",
-  "ar": "الإمارة الخالدية الأولى",
-  "fr": "Émirat Bani Khalid",
-  "desc": "state that arose in the eastern region of the Saudi Arabia Peninsula",
-  "sitelinks": 8,
-  "wiki_en": "Bani Khalid Emirate",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 25.404932,
-   "lon": 49.548316
-  }
- },
- {
   "id": "Q65086339",
   "en": "Battle of Harura",
   "ar": "معركتي المذار وحروراء",
@@ -3341,21 +2966,6 @@
   "kind": [
    "Q198"
   ]
- },
- {
-  "id": "Q12229205",
-  "en": "Uyunid Emirate",
-  "ar": "الدولة العيونية",
-  "fr": "émirat uyunide",
-  "sitelinks": 7,
-  "wiki_en": "Uyunid Emirate",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 26.570873,
-   "lon": 50.001306
-  }
  },
  {
   "id": "Q18385556",
@@ -4055,17 +3665,6 @@
   ]
  },
  {
-  "id": "Q5740166",
-  "en": "Abbasid Caliphate of Cairo",
-  "ar": "الخلافة العباسية في مصر",
-  "sitelinks": 5,
-  "kind": [
-   "Q3024240",
-   "caliphate",
-   "Q48349"
-  ]
- },
- {
   "id": "Q5959281",
   "en": "Siege of Baghdad",
   "ar": "حصار بغداد",
@@ -4650,16 +4249,6 @@
    "lat": 33.09361111,
    "lon": 44.58055556
   }
- },
- {
-  "id": "Q16208641",
-  "en": "Operation Desert Shield",
-  "ar": "عملية درع الصحراء العراقية",
-  "sitelinks": 4,
-  "wiki_en": "Operation Desert Shield (2006)",
-  "kind": [
-   "Q645883"
-  ]
  },
  {
   "id": "Q16820945",
@@ -5662,15 +5251,6 @@
   ]
  },
  {
-  "id": "Q132690253",
-  "en": "Second Iraqi Republic",
-  "ar": "الجمهورية العراقية",
-  "sitelinks": 3,
-  "kind": [
-   "Q3024240"
-  ]
- },
- {
   "id": "Q134126719",
   "en": "Defense of Jujar",
   "ar": "دفاع جوجار",
@@ -6338,20 +5918,6 @@
   ]
  },
  {
-  "id": "Q111822288",
-  "en": "Second Bani Khalid Emirate",
-  "ar": "الإمارة الخالدية الثانية",
-  "desc": "former state in the east of the Saudi Arabia Peninsula, founded by Majid bin Urayer and lasted between (1819 - 1830)",
-  "sitelinks": 2,
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 25.363498,
-   "lon": 49.588345
-  }
- },
- {
   "id": "Q115267258",
   "ar": "انفجار السليمانية",
   "sitelinks": 2,
@@ -7017,14 +6583,6 @@
   "sitelinks": 1,
   "kind": [
    "Q178561"
-  ]
- },
- {
-  "id": "Q11946366",
-  "sitelinks": 1,
-  "kind": [
-   "Q82794",
-   "Q3024240"
   ]
  },
  {
