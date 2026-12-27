@@ -4,11 +4,15 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 ## The manifests
 
-- 57 files, 57292 lines, 29232 different paths
+- 60 files, 57671 lines, 29600 different paths
 - 1731 paths are withdrawn; 0 of them have a live line that lost
 - the files were not looked at (--quick): how many wait is not known
-- 27501 paths are left to import
-- 0 lines cannot be read
+- 27869 paths are left to import
+- 1 lines cannot be read
+
+## Lines that cannot be read, by the reason
+
+- local_path leaves the raw folder: 1, such as `/Volumes/LaCie/country-museums/osm/extracts/iraq.osm.pbf (harvest_manifest-osm.jsonl, line 1)`
 
 ## Not copied, by the class of the ground work
 

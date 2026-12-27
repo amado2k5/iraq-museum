@@ -11,8 +11,16 @@
    "no_second_source": 5
   },
   "event": {
-   "records": 1,
+   "records": 2,
    "no_date": 0,
+   "no_place": 0,
+   "no_picture": 2,
+   "no_licence": 0,
+   "no_second_source": 0
+  },
+  "group": {
+   "records": 1,
+   "no_date": 1,
    "no_place": 0,
    "no_picture": 1,
    "no_licence": 0,
@@ -67,20 +75,20 @@
    "no_second_source": 7
   },
   "place": {
-   "records": 2,
-   "no_date": 2,
+   "records": 6,
+   "no_date": 6,
    "no_place": 0,
-   "no_picture": 1,
+   "no_picture": 5,
    "no_licence": 0,
-   "no_second_source": 2
+   "no_second_source": 5
   },
   "source": {
-   "records": 20,
-   "no_date": 20,
-   "no_place": 20,
-   "no_picture": 20,
+   "records": 44,
+   "no_date": 44,
+   "no_place": 44,
+   "no_picture": 44,
    "no_licence": 0,
-   "no_second_source": 20
+   "no_second_source": 44
   },
   "state": {
    "records": 1,
@@ -89,6 +97,14 @@
    "no_picture": 1,
    "no_licence": 0,
    "no_second_source": 1
+  },
+  "topic": {
+   "records": 2,
+   "no_date": 2,
+   "no_place": 0,
+   "no_picture": 2,
+   "no_licence": 0,
+   "no_second_source": 0
   }
  }
 }
