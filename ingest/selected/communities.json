@@ -1,0 +1,139 @@
+{
+ "v": 1,
+ "about": "The Yazidis, and the place that the page leads to",
+ "by": "Claude (Anthropic), for the example pages",
+ "model": "Claude Opus 5.6",
+ "records": [
+  {
+   "id": "place/sinjar",
+   "kind": "town",
+   "label": "Sinjar",
+   "imp": 2,
+   "names": [
+    {
+     "t": "سنجار",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "شنگال",
+     "lang": "ckb",
+     "s": 0
+    },
+    {
+     "t": "Şingal",
+     "lang": "ku",
+     "s": 0
+    },
+    {
+     "t": "ܫܝܓܳܪ",
+     "lang": "arc",
+     "s": 0
+    }
+   ],
+   "desc": "A town in the Nineveh Governorate of Iraq",
+   "geo": [
+    36.320833,
+    41.876389
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q955690",
+     "line": "index/wikidata/compact.jsonl.gz"
+    }
+   },
+   "x": {
+    "unit": "nineveh",
+    "s": {
+     "desc": 0,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q955690",
+     "url": "https://www.wikidata.org/wiki/Q955690"
+    }
+   ]
+  },
+  {
+   "id": "group/yazidis",
+   "kind": "religious-community",
+   "label": "Yazidis",
+   "imp": 2,
+   "names": [
+    {
+     "t": "اليزيدية",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "ئێزیدییەکان",
+     "lang": "ckb",
+     "s": 0
+    },
+    {
+     "t": "êzdî",
+     "lang": "ku",
+     "s": 0
+    }
+   ],
+   "desc": "A religious community whose heartland is in the north of Iraq",
+   "tie": "Yazidis live in Sinjar and Sheikhan.",
+   "flags": [
+    "contested",
+    "below-floor"
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/sinjar",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q200885",
+     "line": "index/wikidata/compact.jsonl.gz"
+    }
+   },
+   "x": {
+    "frame": "yazidis",
+    "s": {
+     "desc": 1,
+     "tie": 1,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q200885",
+     "url": "https://www.wikidata.org/wiki/Q200885"
+    },
+    {
+     "id": "source/allison-yazidis",
+     "loc": "the whole article"
+    },
+    {
+     "id": "source/yezidi-texts-april-1909",
+     "loc": "pages 244 to 247"
+    },
+    {
+     "id": "source/yezidi-texts-january-1909",
+     "loc": "page 113"
+    },
+    {
+     "id": "source/kokaisl-2022",
+     "loc": "the whole article"
+    }
+   ]
+  }
+ ]
+}

@@ -6,7 +6,11 @@
   "Official position of Iraq",
   "As Jewish tradition tells it",
   "As Sunni tradition tells it",
-  "As Mandaean tradition tells it"
+  "As Mandaean tradition tells it",
+  "Official position of the Kurdistan Region",
+  "The Kurdish community's own account",
+  "The Yazidi community's own account",
+  "The Turkmen community's own account"
  ],
  "frames": {
   "event/the-finds-of-samarra": {
@@ -40,6 +44,50 @@
     "proved"
    ],
    "way_out": "place/shuruppak"
+  },
+  "event/the-attack-on-halabja": {
+   "frame": "attack-on-halabja",
+   "kind": "A",
+   "order": "modern",
+   "labels": [
+    "Academic debate",
+    "Official position of Iraq",
+    "Official position of the Kurdistan Region",
+    "The Kurdish community's own account"
+   ],
+   "left_to_others": [
+    "genocide"
+   ],
+   "way_out": "place/halabja"
+  },
+  "group/yazidis": {
+   "frame": "yazidis",
+   "kind": "D",
+   "labels": [
+    "The Yazidi community's own account",
+    "Academic debate"
+   ],
+   "left_to_others": [
+    "devil worshippers",
+    "Sabians"
+   ],
+   "way_out": "place/sinjar"
+  },
+  "topic/kirkuk-and-the-disputed-territories": {
+   "frame": "kirkuk-and-the-disputed-territories",
+   "kind": "B",
+   "labels": [
+    "Academic debate",
+    "Official position of Iraq",
+    "Official position of the Kurdistan Region",
+    "The Kurdish community's own account",
+    "The Turkmen community's own account"
+   ],
+   "left_to_others": [
+    "Iraqi Kurdistan",
+    "Turkmen areas"
+   ],
+   "way_out": "place/kirkuk"
   }
  }
 }

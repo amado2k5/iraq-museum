@@ -1,5 +1,5 @@
 {
- "about": "One address of every page family of The Catchline, and the parts of its pages that a script fills (docs/engineering/03-information-architecture.md, section 2). No page of the build is quiet yet: the frame of the finds of Samarra is of kind G, which has the usual look. The first page under a frame of kind A or C brings the family `quiet` and its address.",
+ "about": "One address of every page family of The Catchline, and the parts of its pages that a script fills (docs/engineering/03-information-architecture.md, section 2). The family `quiet` is the page of a frame of kind A or C: the first is the attack on Halabja. The frame of the finds of Samarra is of kind G, which has the usual look.",
  "families": {
   "home": "/",
   "series-list": "/series/",
@@ -15,6 +15,7 @@
   "scripts": "/script/",
   "peoples": "/group/",
   "record": "/monument/great-mosque-of-samarra/",
+  "quiet": "/event/the-attack-on-halabja/",
   "holder": "/holder/metropolitan-museum-of-art/",
   "source": "/source/glass-walls-of-samarra-2018/",
   "index": "/index/",

@@ -23,14 +23,19 @@
    "id": "area/north-and-jazira",
    "order": 3,
    "label": "The north and the Jazira",
-   "units": [],
+   "units": [
+    "nineveh",
+    "kirkuk"
+   ],
    "note": "The upper Tigris and the steppe between the two rivers"
   },
   {
    "id": "area/mountains",
    "order": 4,
    "label": "The mountains",
-   "units": [],
+   "units": [
+    "halabja"
+   ],
    "note": "The ranges and valleys of the north-east"
   },
   {

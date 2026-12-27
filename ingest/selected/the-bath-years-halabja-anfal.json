@@ -1,0 +1,141 @@
+{
+ "v": 1,
+ "about": "The attack on Halabja of 16 March 1988, and the town",
+ "by": "Claude (Anthropic), for the example pages",
+ "model": "Claude Opus 5.6",
+ "records": [
+  {
+   "id": "place/halabja",
+   "kind": "town",
+   "label": "Halabja",
+   "imp": 2,
+   "names": [
+    {
+     "t": "حلبجة",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "ھەڵەبجە",
+     "lang": "ckb",
+     "s": 0
+    },
+    {
+     "t": "Helebce",
+     "lang": "ku",
+     "s": 0
+    }
+   ],
+   "desc": "A town in the Halabja Governorate of Iraq",
+   "geo": [
+    35.183333,
+    45.983333
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q605544",
+     "line": "index/wikidata/compact.jsonl.gz"
+    }
+   },
+   "x": {
+    "unit": "halabja",
+    "s": {
+     "desc": 0,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q605544",
+     "url": "https://www.wikidata.org/wiki/Q605544"
+    }
+   ]
+  },
+  {
+   "id": "event/the-attack-on-halabja",
+   "kind": "event",
+   "label": "The attack on Halabja, 16 March 1988",
+   "imp": 2,
+   "names": [
+    {
+     "t": "الهجوم الكيميائي على حلبجة",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "کیمیابارانی ھەڵەبجە",
+     "lang": "ckb",
+     "s": 0
+    }
+   ],
+   "desc": "The attack on the town of Halabja with chemical weapons on 16 March 1988",
+   "start": {
+    "y": 1988,
+    "m": 3,
+    "d": 16,
+    "s": 1
+   },
+   "flags": [
+    "contested",
+    "below-floor"
+   ],
+   "rel": [
+    [
+     "occurred_at",
+     "place/halabja",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q579179",
+     "line": "index/wikidata/compact.jsonl.gz"
+    }
+   },
+   "x": {
+    "frame": "attack-on-halabja",
+    "s": {
+     "desc": 1,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q579179",
+     "url": "https://www.wikidata.org/wiki/Q579179"
+    },
+    {
+     "id": "source/mlodoch-2014",
+     "loc": "pages 97 to 99, 102, 357, 358, 364, 382 and 466"
+    },
+    {
+     "id": "source/moradi-2019",
+     "loc": "the whole article"
+    },
+    {
+     "id": "source/constitution-of-iraq-2005",
+     "loc": "Preamble"
+    },
+    {
+     "id": "source/iraq-foreign-ministry-2026",
+     "loc": "3 August 2026"
+    },
+    {
+     "id": "source/kurdistan-region-president-2022",
+     "loc": "16 March 2022"
+    },
+    {
+     "id": "source/hiltermann-halabja-account-1993",
+     "loc": "the whole account"
+    }
+   ]
+  }
+ ]
+}

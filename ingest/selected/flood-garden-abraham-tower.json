@@ -16,7 +16,7 @@
      "s": 0
     }
    ],
-   "desc": "An ancient city in the south of Iraq. Its mounds are called Fara today.",
+   "desc": "An ancient city on the Euphrates. Its mounds are called Fara.",
    "geo": [
     31.777364,
     45.509761
@@ -30,7 +30,7 @@
    "x": {
     "unit": "al-qadisiyyah",
     "s": {
-     "desc": 0,
+     "desc": 1,
      "geo": 0,
      "ext": 0
     }
@@ -41,6 +41,10 @@
      "line": "index/wikidata/compact.jsonl.gz",
      "loc": "Q392725",
      "url": "https://www.wikidata.org/wiki/Q392725"
+    },
+    {
+     "id": "source/babylonian-story-of-the-deluge-1920",
+     "loc": "page 31"
     }
    ]
   },
