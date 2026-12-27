@@ -6,7 +6,7 @@
 | Needs | I-03; E-03 |
 | May run beside | I-08; both write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet |
-| Size | Measured on 26 December 2026 in `index/must-not-miss/`: 93 states and dynasties, 1,479 persons, 653 events, 84 works, 784 buildings and sites. `contracts/wikidata.md` expects for Iraq 12,054 records: 8,441 persons, 1,132 events, 793 groups, 608 topics, 594 monuments, 215 works, 131 states, 103 objects, 37 holders |
+| Size | Measured on 27 December 2026 in `index/must-not-miss/`: 96 states and dynasties, 1,802 ruler rows, 1,480 persons, 624 events, 84 works, 784 buildings and sites. `contracts/wikidata.md` expects for Iraq 12,054 records: 8,441 persons, 1,132 events, 793 groups, 608 topics, 594 monuments, 215 works, 131 states, 103 objects, 37 holders |
 | Second reader | yes: the whole join report, the dropped names, and a sample of 200 persons against their items |
 
 ## Goal
@@ -21,7 +21,7 @@ The museum knows who ruled from each seat, who lived here, what happened and wha
 
 ## Inputs
 
-- Manifest source `wikidata`: 83 files `entities`, 7 `entities-extra`, 2 `labels` (all `cc0`); the compact file of 44,490 items and the check lists in `index/must-not-miss/`.
+- Manifest source `wikidata`: 83 files `entities`, 7 `entities-extra`, 2 `labels` (all `cc0`); the compact file of 44,490 items and the check lists in `index/must-not-miss/`. A ruler row with `linked_by` was found only in the words of a page: it is a lead, checked against a source before a page calls the person a ruler (queens are often wives, some “rulers” were governors); a key `region:<id>` stands for a name that a state shares with a region.
 - Schema files to write: `schema/states.json`, `schema/rulers.json`, `schema/values.json`, `schema/names-guard.json`, `schema/own-voice.json`, `schema/living.json` (its `born_from` 1916 stays), `schema/first-rank.json`, `schema/picture-links.json`.
 - Record classes made: `state`, `person`, `event`, `work`, `group`, `topic`, `monument`, `holder`. Examples in `data/person/selected-samarra-00.jsonl`, `data/state/selected-samarra-00.jsonl`, `data/monument/selected-samarra-00.jsonl`, `data/event/selected-samarra-00.jsonl`. The slice has no `group`, `work` or `topic`: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`, `fixture/data/work/test-00.jsonl`, `fixture/data/topic/test-00.jsonl`.
 - **Other files that this order writes:** `ingest/selected/shared.json`, `ingest/wikidata.json`, two steps of `ingest/order.json`, `site/promises.json`, `docs/work-orders/proof/I-04-must-not-miss.md`, `docs/work-orders/proof/I-04-reader.md`.
@@ -124,7 +124,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `python3 -I docs/work-orders/proof.py shared I-04` | 34 subjects, 0 faults: each has its record, with the right `own` |
-| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/I-04-must-not-miss.md 177` | a row for each of the 93 states and 84 works, and for each person and event that has a record; 0 open |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/I-04-must-not-miss.md 180` | a row for each of the 96 states and 84 works, and for each person and event that has a record; 0 open |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/I-04-reader.md 200` | 200 rows, 0 open; every fault is repaired in the settings |
 | `python3 -I docs/work-orders/proof.py contested` | 0 records of the two lists without the flag |
 | `node .engine/tools/check/own-voice.ts` | no label waits |
