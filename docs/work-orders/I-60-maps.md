@@ -44,7 +44,21 @@ The page `/map/` shows the land as a clay tablet on which the two rivers carry t
 6. **The page.** The template of `/map/` calls `mapPart(ctx, { still, lists, groups, cut })`: `still` the five small maps, `lists` “The places as a list” by the five parts, **whole**: every place and monument of the part that has a page, also one with a rough or doubtful position or with none. `mapped()` of the slice leaves these out and stays as it is for the small maps; write a second function beside it in `site/pages/map.ts`, `listed(store, a)`, the same without the two conditions `r.geo` and `doubtful-position`, and call it for `lists`; `groups` `[{"id":"place","label":"Cities and other places"},{"id":"monument","label":"Monuments"}]`. No `address`: the only address of a view is `#<zoom>/<lat>/<lon>`, and no link of the site puts a `?` behind `/map/`. `styles` go into `head()`, `scripts` to the end of the body. The notes and the whole credit line of the layers that were drawn are always in sight.
 7. **The words** in `site/strings/en.json`, from section 2.22: `map.count` “<n> places in view”, with the sign for the number that the string of the engine has; `map.none` “The museum has no place in this view. Move the map or make it smaller.”; `map.off` “The map did not load. The list below holds the same places.” The other strings of the map stay as the engine has them. **The look:** `--map-text`, `--map-face`, `--map-size` (12 px or more) and `--map-room` for `.map-part` in `site/styles/site.css`, from the values of `docs/engineering/04-design-system.md`.
 8. **`site/check-pages.json`:** the family `map` is there with `/map/`; add to `scripted` the entry with `"fills": "map"` and `"page": "/map/"`, in the form of the engine's `fixture/site/check-pages.json`.
-9. No border is drawn, and no line round the disputed territories, ever: decided (E30). Overlays are empty until a line with source and date is there; no overlay is ever cut from a shape of OpenStreetMap.
+9. No border is drawn, and no line round the disputed territories, ever: decided (E30). Overlays are empty until a line with source and date is there; no overlay is ever cut from a shape of OpenStreetMap. Should an overlay ever be allowed here: `frame` has one exact form, and the tools stop at any other: `05-editorial-frames.md, section 2`, and behind it, when one row is meant, a comma and the first cell of that row, letter for letter.
+
+9a. **The notes on printed maps,** `schema/map-notes.json` (contract, section 7b). A scan of a printed map that shows land with a disputed border, or whose date is doubtful, waits in the import until this file has a note for it. The note then stands before the credit of the map on every page. An engine without `schema/disputed-borders.json` does not know the file: stop and tell. The file is `{ "notes": [ … ] }`, and its rows are:
+
+   - **a disputed land,** `{ "land": "<id>", "note": "…" }`: one or two sentences in the words of its row in section 2 of `docs/engineering/05-editorial-frames.md`, without a verdict and without a word that the row does not carry:
+
+     | `land` | The row of the frames | Scans that show it |
+     |---|---|---|
+     | `kurdish-lands` | “Kirkuk and the disputed lands” | 5 |
+     | `shatt-al-arab` | “The war with Iran, 1980 to 1988” | 2 |
+
+   - **a doubtful date,** `{ "map": "<local_path of its line>", "note": "…" }`, for each such map that a page or a list of the museum uses: the date that is printed on the map itself, or the one in the record of its holder, and the note says which of the two. Open the map or the record; nobody guesses a year. When both are silent, the note says that. A row for a map takes the place of the notes on lands: when the map also shows a land of the table, the note says both.
+
+   Counted on 27 December 2026: 145 scans pass the rule of the maker; 7 of them wait for a land and 29 for their date (`iraq-jog-250k` 27, `country` 1, `city` 1). A map without its note stays out, and the hand-back says how many. The import reads the file by itself.
+
 10. **`site/promises.json`:** `"atlas": false` becomes `"atlas": { "page": "/map/", "index": "/map/index.json" }`, and in `about` the sentence “The museum has no large map with tiles …, so it has no atlas.” becomes “The page of the map has a large map with tiles; without scripts it shows the small maps that the build draws.” `search` stays: it names no `/search/map.json`. The check `map` fails when only one of `derived/tiles/tiles.json` and `atlas` is there.
 11. **The archives.** Run `node .engine/tools/maps/release-tiles.mjs --from /Volumes/country-build/work/maps/iraq/tiles`. It compares the files with the list and prints the commands for the founder; it uploads nothing, and neither do you. Its output goes into the hand-back.
 12. **The second reader looks** at zooms 6, 9 and 12 in both themes at the Shatt al-Arab, the mountains at Rawanduz, Baghdad, and Kirkuk: no line of a border, no name in the picture, no seam. Then `/map/` at 390, 768 and 1440 pixels in both themes, with and without scripts. Then six ways through the page: by keyboard alone; with a screen reader; with two fingers; without scripts; with `/tiles/` away (the still map stays, “The map did not load. …”); and in a view without a place. One row for each look (24, 12 and 6) in `docs/work-orders/proof/I-60-looks.md`.
@@ -68,6 +82,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `cmp site/map-styles.json /Volumes/country-build/work/design/map-styles/iraq.json` | prints nothing |
 | `python3 -I docs/work-orders/proof.py lies I-60` | five pairs, all right |
+| `node -e 'import("./.engine/tools/ingest/lib/map-notes.ts").then((m) => console.log(m.mapRules().notes.length))'` | 2 or more: the notes on printed maps are read, and no row has a fault |
 | `python3 -I -c "import json;d=json.load(open('derived/tiles/tiles.json'));print(bool(d))"` | True |
 | `npm run check:built` | passes; its check `map` reads the whole credit line and the points in the page |
 | `node .engine/bin/museum.ts check map-styles` | passes |
