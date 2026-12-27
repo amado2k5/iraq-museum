@@ -10,9 +10,12 @@
 /group/
 /index/
 /index/event/
+/index/event/a/
 /index/event/f/
 /index/event/kind/excavation/
 /index/group/
+/index/group/kind/religious-community/
+/index/group/y/
 /index/holder/
 /index/holder/kind/museum/
 /index/holder/m/
@@ -69,6 +72,8 @@
 /index/state/a/
 /index/state/kind/caliphate/
 /index/topic/
+/index/topic/f/
+/index/topic/kind/subject/
 /index/work/
 /map/
 /object/

@@ -15,7 +15,7 @@ written: 2026-12-26
 
 **What the constitution says.** Article 140 of the constitution of 2005 asks for “normalization and census”, and then for “a referendum in Kirkuk and other disputed territories to determine the will of their citizens”, by the end of 2007 {cite:constitution-of-iraq-2005 Article 140}. Normalization means that displaced people return, that they get their property back, and that changed borders are changed back {cite:oguz-2016 page 175}. The vote was not held {cite:turkmen-parties-2022}.
 
-**2014 to 2017.** When an armed group threatened the city in 2014, Kurdish forces took it {cite:oguz-2016 page 168}. They kept it, against the will of the government in Baghdad {cite:oguz-2016 page 183}. Until the Kurdistan Region held its referendum on independence in September 2017, the Region and the federal government shared authority in Kirkuk {cite:turkmen-parties-2022}. The work on Article 140 had stopped in 2014. In 2019 the Federal Supreme Court ruled that the article is still in force, and in 2022 the minister of justice said that it was active again {cite:turkmen-parties-2022}.
+**2014 to 2017.** When an armed group threatened the city in 2014, Kurdish forces took it {cite:oguz-2016 page 168}. Baghdad strongly opposed this, Oğuz writes, and the Kurdish leaders said that they would stay until the question of the disputed territories was solved. Then, he writes, they made an agreement with Baghdad, and kept control of the city {cite:oguz-2016 page 183}. Shafaq News reports that the Region and the federal government shared authority in Kirkuk until the Region held its referendum on independence in September 2017 {cite:turkmen-parties-2022}. The work on Article 140 had stopped in 2014. In 2019 the Federal Supreme Court ruled that the article is still in force, and in 2022 the minister of justice said that it was active again. This angered Arabs and Turkmen in the disputed areas, Shafaq News reports {cite:turkmen-parties-2022}.
 
 :: view Academic debate
 
@@ -27,7 +27,7 @@ Michael Degerald wrote in 2018 on the policy of the state from 1968 to 1991, and
 
 The constitution of 2005 is the state's own text on the question. Its preamble recalls the suffering of Kurds and of the Turkmen in Bashir {cite:constitution-of-iraq-2005 Preamble}. Article 140 gives the task to the executive authority: to go on with the steps of Article 58 of the transitional law of 2004 {cite:constitution-of-iraq-2005 Article 140}. The steps are named in their order: first normalization, then a census, then a referendum in Kirkuk and the other territories. The people who live there are to say what they want {cite:constitution-of-iraq-2005 Article 140}. The article does not say what “normalization” is, and does not name the other territories.
 
-The Federal Supreme Court ruled in 2019, by the report of Shafaq News, that the article stays in force until its steps are done and its aim is reached {cite:turkmen-parties-2022}. The museum has not read the ruling itself, nor a later statement of the government on Kirkuk.
+The Federal Supreme Court ruled in 2019, by the report of Shafaq News, that the article stays in force until its steps are done and its aim is reached {cite:turkmen-parties-2022}. The museum has not read the ruling itself, nor the text of a later statement of the government on Kirkuk.
 
 :: view Official position of the Kurdistan Region
 

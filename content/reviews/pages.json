@@ -36,6 +36,78 @@
     "reader": "Claude Opus 5.6, reader B",
     "date": "2026-12-27"
    }
+  },
+  {
+   "id": "group/yazidis",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "aa160442c259aff79a5a8cd7df460958ab896941f14273a12729d0380de67786",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "only-as-a-named-finding",
+    "hard_block": "described-not-named",
+    "pictures": "no-picture"
+   },
+   "note": "Opened in Chrome: UN letter S/2021/460 pp. 1 to 7, IOM 2024, both texts of Nadia's Initiative, Kokaisl 2022, Yezidi Texts April 1909 (machine-read text). Allison was opened in the first round.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "event/the-attack-on-halabja",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "865598f1857f154d640b4c4df979c9402b1129ec2e4bcdecd8093554302a6128",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Opened in Chrome: Moradi 2019, Hiltermann 1993, the Region's statement of 2022, The New Region on the province law, the presidential statement of 9 December 2026. Mlodoch: pp. 97 to 99 in the PDF, the other pages as machine-read text.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "topic/the-flood",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "675f9ebaa43f980aedd047546c4d085a8035c251e2986b33776dc765b3965b0c",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "New in this round: Al-Kafi 8:421 opened in Arabic and English at thaqalayn.com; al-Tabari pp. 184 to 199 and Saadia on 7:24 read in the harvested texts. The other sources were opened in the first round.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "tension/the-flood-one-story",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "cf8b1cd680641a2b965387012e0f33dab1f634cc164d20be5af079a15166963d",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Al-Kafi 8:421 opened at thaqalayn.com, al-Tabari read in the harvested text; Day, Holtz, the Talmud and the Ginza were opened in the first round. Genesis is only pointed to, not cited as read.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
   }
  ]
 }
