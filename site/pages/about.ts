@@ -40,7 +40,7 @@ function listOf(store: Store, k: string): Raw | '' {
   // Each typeface with its copyright lines and its licence; one whose name is reserved is served under a name of the museum's own.
   // The build does not copy the texts of the licences, so the links lead to the repository.
   if (k === 'licences') {
-    const faces = typefaceCredits().map((c) => h`<li><div>${c.family === c.cutFrom ? c.family : t('c.about.licences.faceAs', c.cutFrom, c.family)}. <span class="meta">${c.copyright}</span>${c.licence ? h` <a href="${repositoryUrl()}/blob/main/site/fonts/text/${c.licence.split('/').at(-1)!}" rel="external">${t('c.about.licences.faceLicence', c.cutFrom)}</a>` : ''}</div></li>`);
+    const faces = typefaceCredits().map((c) => h`<li><div>${c.family === c.cutFrom ? c.family : t('c.about.licences.faceAs', c.cutFrom, c.family)}. <span class="meta">${c.copyright}</span>${c.licence ? h` <a href="${c.licence}">${t('c.about.licences.faceLicence', c.cutFrom)}</a>` : ''}</div></li>`);
     return block('faces', t('c.about.licences.faces'), h`<p>${t('c.about.licences.facesText')}</p><ul class="ruled">${faces}</ul>`);
   }
   if (k === 'data') {
