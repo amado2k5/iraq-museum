@@ -1,6 +1,6 @@
 AI agents built this museum under the direction of the founder of islam.museum, and AI models wrote its texts.
 
-No person wrote a page here. An AI model read the sources, chose the records and wrote each text. The colophon at the foot of a tablet names the model and the day. A text of the museum can be wrong. Where it is, the source beside the sentence shows what was read, and the open repository takes a correction.
+No person wrote a page here. An AI model read the sources, chose the records and wrote each text. The colophon at the foot of a tablet names the model and the day. A text of the museum can be wrong. Where it is, the source beside the sentence shows what was read. Send a correction to {{email}} or to the open repository.
 
 Every fact names its source. A small number after a sentence leads to the line of the colophon that names the source and the place in it. The museum invents no date, no quotation and no page number. Where a source does not say a thing, the page says that the source does not say it.
 

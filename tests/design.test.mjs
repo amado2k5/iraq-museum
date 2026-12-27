@@ -30,6 +30,19 @@ test('no template and no script types the words or the times of the design', () 
   }
 });
 
+test('the address, the shop and the ways to give are those of the family, and every page links to them', () => {
+  const giving = JSON.parse(read('site/giving.json'));
+  assert.equal(giving.email, 'iraq@islam.museum');
+  assert.equal(giving.shop, 'https://shop.islam.museum/');
+  assert.deepEqual(giving.ways.map((w) => new URL(w.url).hostname), ['www.paypal.com', 'www.gofundme.com', 'www.launchgood.com', 'buymeacoffee.com', 'www.patreon.com', 'github.com', 'build-islam-museum.raiselysite.com']);
+  const shell = read('site/pages/shell.ts');
+  for (const part of ['header', 'footer']) assert.match(shell.slice(shell.indexOf(`<${part} class="site-`), shell.indexOf(`</${part}>`)), /HAND\.map/, `the ${part} has no links to Volunteer, Shop and Donate`);
+});
+
+test('the browser tab shows the emblem', () => {
+  assert.equal(read('site/static/favicon.svg'), read('site/static/emblem.svg'), 'run: node tools/card.mjs');
+});
+
 test('the museum has a neutral word for each kind of event that judges', () => {
   const strings = JSON.parse(read('site/strings/en.json'));
   for (const kind of ['conquest', 'massacre', 'occupation', 'revolution']) {

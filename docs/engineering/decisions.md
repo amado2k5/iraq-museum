@@ -132,3 +132,25 @@ touch what two museums shared are in `09-eight-designs-compared.md` in the engin
 
 **To reverse.** Each point is reversed like the decision it belongs to. A change that parted two museums needs the
 comparison to pass again.
+
+## D12 · The emblem, and the links to Volunteer, Shop and Donate
+
+**Decided** on 27 December 2026. The founder asked for an emblem in every place where one belongs, the address
+iraq@islam.museum on About, a page for volunteers and a page for gifts of this museum's own, and links to both and to
+shop.islam.museum on every page. How this museum does it:
+
+- The emblem is a drawing from ChatGPT, `site/static/emblem.svg`: two tablets, one after the other, from the first round. The page "Who built it" says so. It holds a little lapis.
+  It is a sign and no link of its own, so the rule stays: the catchline is the one blue place that leads on.
+- The three links are a list of their own in the header and the footer, "Lend a hand". The seven words of the design stay
+  as they are, so `site/design.json` and its copy in the engine do not change.
+- Volunteer and Donate are the last two tablets of the series "Colophon of the museum", so the catchlines lead to them.
+- The page for volunteers reads what is missing from the records and types no figure.
+- "It sells nothing" on "Who built it" became "No page is sold", because the family has a shop.
+- `tools/card.mjs` draws the preview card with the browser of the engine and needs no further package.
+
+**Why.** The founder's words of 27 December 2026. A visitor who looks for the collection must not take a link to a shop for
+a door to it, so the three stand apart.
+
+**To reverse.** Take `HAND` out of the header and the footer in `site/pages/shell.ts`, and the two names out of `ABOUT`. If
+the pages go, `schema/former.json` and `site/addresses.lock` need a line for each. For another emblem, change `emblem.svg`
+and run `node tools/card.mjs`.

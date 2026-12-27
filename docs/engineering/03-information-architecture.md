@@ -72,9 +72,12 @@ The slug is the same at both addresses. All other classes, and every `topic` of 
 /about/accessibility/               Reading for everyone
 /about/privacy/                     What is stored
 /about/data/                        Take the records
+/about/volunteer/                   Volunteer
+/about/donate/                      Donate
 
 /404.html                           an address that leads to no page
 /sitemap.xml  /robots.txt  /llms.txt    written by the engine
+/emblem.svg  /favicon.svg  /apple-touch-icon.png    the emblem of the museum
 ```
 
 - Class `media` has no page. A picture stands on the pages of the records that it belongs to.
@@ -659,19 +662,21 @@ layout instead of its own. The page carries `data-tone="quiet"`.
 
 ### 2.24 A page about the museum
 
-These eight pages are a series, "Colophon of the museum". Its order is the order below, and *Next in this series*
+These ten pages are a series, "Colophon of the museum". Its order is the order below, and *Next in this series*
 leads through it. The last one says "This is the last tablet of the series."
 
 | Page | Address | What it says |
 |---|---|---|
-| Who built it | `/about/` | who, for whom, what the museum is and is not |
+| Who built it | `/about/` | who, for whom, what the museum is and is not; the address iraq@islam.museum; the emblem; what the museum holds |
 | How it is written | `/about/method/` | how this museum was made: AI agents built it under the direction of the founder of islam.museum; AI writers; second readers, which are AI models; frames, labels, the seats |
 | Written from | `/about/sources/` | the collections of data and the books |
 | Under which licences | `/about/licences/` | texts, data, pictures |
 | Cite a line | `/about/cite/` | how to cite a page, a paragraph, a state of the data |
 | Reading for everyone | `/about/accessibility/` | what works, what does not yet, how to report it |
-| What is stored | `/about/privacy/` | no cookies; the theme on the device; the host's script |
+| What is stored | `/about/privacy/` | no cookies; the theme on the device; the host's script; a letter; the shop and the services for gifts |
 | Take the records | `/about/data/` | the files, their form, their licence |
+| Volunteer | `/about/volunteer/` | the work that a visitor can choose; how to begin; "The lines that are still blank", read from the records: cities, parts of the country, things of one holder, writing |
+| Donate | `/about/donate/` | where the gift goes; who handles the payment; the seven ways to give of islam.museum |
 
 - **Blocks:** (1) the name and one opening line; (2) the text, with numbered paragraphs; (3) a list, where the
   page has one; (4) the foot.
@@ -680,6 +685,9 @@ leads through it. The last one says "This is the last tablet of the series."
 - `/about/privacy/` names `/.webmcp/bridge.js`, the script that the host adds to each page. The address keeps
   the word `privacy`, because a check looks for it. `/about/method/` keeps its address, because the engine links
   to it from every account.
+- The large emblem stands at the right of the name on `/about/`, `/about/volunteer/` and `/about/donate/`.
+- The address for letters, the shop and the ways to give stand in `site/giving.json`. The cities that the page for
+  volunteers may name stand in `site/choices.json` (`wanted`); one that has a record is left out by the build.
 - `/about/` also says: "This museum gives no travel advice."
 - **Title:** `<page>` · The Catchline. **Description:** its opening line. **Card:** the museum's own.
 
@@ -729,17 +737,24 @@ leads through it. The last one says "This is the last tablet of the series."
 | 6 | Things | `/object/` |
 | 7 | Writing | `/script/` |
 | 8 | Where am I? | `/index/` |
-| 9 | the field "Find a name", button "Find" | a form to `/search/` |
+| 9 | Volunteer | `/about/volunteer/` |
+| 10 | Shop | `https://shop.islam.museum/` |
+| 11 | Donate | `/about/donate/` |
+| 12 | the field "Find a name", button "Find" | a form to `/search/` |
+
+- The emblem stands before the name, inside the same link. It is decoration there: the name is the words of the link.
+- Volunteer, Shop and Donate are a list of links of their own, "Lend a hand", so that nobody takes them for doors to the
+  collection. From 640 px up they stand at the right of the seven words, in the same ruled row. On an upright phone they
+  have a ruled row below the words.
 
 - The header is the same on every page. The word of the current page has `aria-current="page"`, and a heavier
   line under it.
 - **On an upright phone** there is no menu button. The first row holds the name and the link "Find" to
   `/search/`. The second part holds the seven words, which wrap on ruled lines. The field itself is not
   in the header there.
-- **On a phone on its side** all is one row where it fits: the name, the seven words, "Find". Where it does not fit,
-  the words wrap to a second row.
+- **On a phone on its side** the name and "Find" are the first row, and the words with the three links are the second.
 - The header scrolls away with the page. It is not fixed.
-- No part of the header is blue.
+- No word, line or control of the header is blue. The emblem keeps its own colours.
 
 ### 3.2 The footer
 
@@ -747,7 +762,9 @@ The footer is the colophon of the museum. It is the same on every page and stand
 
 - One line: "This museum was built by AI models. Every fact names its source." Then the licence of the texts and
   of the data.
-- "Colophon of the museum": the eight pages of 2.24, in their order.
+- The emblem and the name of the museum stand above that line.
+- "Colophon of the museum": the pages of 2.24 in their order, without the last two.
+- "Lend a hand": Volunteer, Shop, Donate, and the address iraq@islam.museum.
 - "The code and the records": the open repository, an outside link (`repositoryUrl`).
 - "Sister museums": islam.museum, then each live sister. A museum that is not live is not named. The list comes
   from `family()`.
@@ -937,7 +954,7 @@ From section 11 of the concept:
 
 - The field in the header is "Find a name" and not "Search", because the two older sisters use that word there.
 - The class `area` is called "part of the country".
-- The footer words and the names of the eight pages about the museum. The concept gives only their subject.
+- The footer words and the names of the ten pages about the museum. The concept gives only their subject.
 - The theme switch says "Clay" and "Baked clay", after the two firings of the concept.
 - "A page about painful history" stands before every link that leads to a quiet page.
 - The headings of the blocks in section 2, where the concept gives none.

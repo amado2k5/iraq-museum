@@ -12,15 +12,18 @@ import { h, type Raw } from '#engine/site/lib/html.ts';
 import { dayWords } from '#engine/site/lib/dates.ts';
 import { capital, kindLabel } from '#engine/site/lib/labels.ts';
 import type { R, Store } from '#engine/site/lib/store.ts';
+import type { Written } from '#engine/site/lib/prose.ts';
 import type { Story } from '#engine/site/lib/story.ts';
 import { t } from '#engine/site/lib/strings.ts';
-import { type Catch, firstSentence } from './shell.ts';
+import { type Catch, firstSentence, revisedLines } from './shell.ts';
 
 /** The choices that a person made by hand: a page set beside another, the grey line of a quiet page, the card of readings of a page. */
 type Choices = {
   beside: { from: string; to: string; clause: string }[]; grey: Record<string, string>; cards: Record<string, string>;
   /** Who wrote the museum's own pages (the landing pages, the pages about the museum), and when. */
-  own: { by: string; written: string };
+  own: { by: string; written: string; pages?: Record<string, { by: string; written: string }>; revised?: Record<string, NonNullable<Written['revised']>> };
+  /** Cities of this land that the museum should tell and may not have yet: the slug and the name. The page for volunteers names those without a record. */
+  wanted: [string, string][];
   /** The examples of the page "From one to another": two records each. */
   paths: [string, string][];
 };
@@ -212,7 +215,10 @@ export function textFileOf(id: string): string | undefined {
 }
 
 /** The writer and the day of the museum's own pages, for their colophon. */
-export const ownWritten = (): { by: string; on: string } => ({ by: CHOICES.own.by, on: dayWords(CHOICES.own.written) });
+export const ownWritten = (page = ''): { by: string; on: string } => { const own = CHOICES.own.pages?.[page] ?? CHOICES.own; return { by: own.by, on: dayWords(own.written) }; };
+/** One line for each model that changed one of these pages later. */
+export const ownRevised = (page: string): string[] => revisedLines({ revised: CHOICES.own.revised?.[page] ?? [] });
+export const WANTED_CITIES = CHOICES.wanted;
 
 export type Step = { a: R; b: R; pred: string };
 /** The shortest way between two records along the edges of the museum, for the examples of "From one to another". The edge to a holder and to a story is not walked. */

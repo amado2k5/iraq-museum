@@ -8,6 +8,10 @@ The page "From one to another" is different. It sends the two records that were 
 
 The host of the museum adds one script to every page, at the address /.webmcp/bridge.js. It lets an AI assistant in the browser read the page in an ordered form. The museum did not write it.
 
+A letter is different too. If you write to {{email}}, the museum receives your address and what you write. Send only what you want to share.
+
+The shop and the services for gifts are other sites, each with its own rules on privacy. The service that you choose handles the payment, and this museum never sees your card.
+
 The pages of the museum hold no script that follows a visitor from page to page, and none that counts visits.
 
 The typefaces and the pictures come from the museum's own address. No page loads anything from another company.

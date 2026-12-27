@@ -1,5 +1,5 @@
 {
- "about": "The choices that are made by hand for the pages of The Catchline (docs/engineering/03-information-architecture.md, section 2.0 and 2.17). `beside`: a page that the museum sets beside another, with one clause. `grey`: what is at the page that the grey line of a quiet page leads to. `cards`: the card of readings of a page. `own`: who wrote the museum's own pages and when. `paths`: the examples of the page From one to another.",
+ "about": "The choices that are made by hand for the pages of The Catchline (docs/engineering/03-information-architecture.md, section 2.0 and 2.17). `beside`: a page that the museum sets beside another, with one clause. `grey`: what is at the page that the grey line of a quiet page leads to. `cards`: the card of readings of a page. `own`: who wrote the museum's own pages and when; `pages` names the pages with another writer, and `revised` who changed a page later. `wanted`: cities that the page for volunteers names as long as the museum has no record of them. `paths`: the examples of the page From one to another.",
  "beside": [
   { "from": "object/millefiori-glass-tile-fragments", "to": "object/shaped-glass-inlay-pieces", "clause": "glass of another shape, also excavated at Samarra" },
   { "from": "object/shaped-glass-inlay-pieces", "to": "object/polychrome-luster-tile-fragment", "clause": "a wall tile of clay, also excavated at Samarra" },
@@ -15,7 +15,20 @@
   "event/the-finds-of-samarra": "the-finds-of-samarra-abroad",
   "topic/the-flood": "the-flood-one-story"
  },
- "own": { "by": "Claude Fable 5.2", "written": "2026-12-26" },
+ "own": {
+  "by": "Claude Fable 5.2", "written": "2026-12-26",
+  "pages": {
+   "volunteer": { "by": "Claude Opus 5.6", "written": "2026-12-27" },
+   "donate": { "by": "Claude Opus 5.6", "written": "2026-12-27" }
+  },
+  "revised": {
+   "who": [{ "by": "Claude Opus 5.6", "on": "2026-12-27" }],
+   "method": [{ "by": "Claude Opus 5.6", "on": "2026-12-27" }],
+   "accessibility": [{ "by": "Claude Opus 5.6", "on": "2026-12-27" }],
+   "privacy": [{ "by": "Claude Opus 5.6", "on": "2026-12-27" }]
+  }
+ },
+ "wanted": [["uruk", "Uruk"], ["ur", "Ur"], ["babylon", "Babylon"], ["assur", "Assur"], ["nineveh", "Nineveh"], ["hatra", "Hatra"], ["kufa", "Kufa"], ["basra", "Basra"], ["mosul", "Mosul"], ["erbil", "Erbil"]],
  "paths": [
   ["object/millefiori-glass-tile-fragments", "person/al-mutawakkil"],
   ["monument/great-mosque-of-samarra", "place/baghdad"]
