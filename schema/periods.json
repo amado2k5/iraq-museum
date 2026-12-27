@@ -1,10 +1,449 @@
 {
- "about": "The seats of the museum: time is a list of seats, each a city that held rule (docs/engineering/01-concept.md). The first slice holds one seat. The years of a seat come from a source; the cut into seats is the museum's own.",
- "first_sure_year": 750,
- "first_dated_year": 622,
+ "about": "The seats of the museum: time is a list of seats, each a city that held rule (docs/engineering/01-concept.md). The years of a seat come from a source; the cut into seats is the museum's own. first_sure_year: from 141 BC, the year in which Seleucia changed hands, each limit is known to the year by its source; the limits before it print with “c.”. first_dated_year: the Assyrian lists of years are tied to our years by the eclipse of 15 June 763 BC (the article “Assyrian eclipse” of the English Wikipedia, revision 1373241066); a bare year of an event before it prints with “c.”. first_days: the day on which a seat began, from the notes of the rows; for 1534 the source gives the month alone, and its first day stands for it. Seats overlap where two cities ruled at one time (Assur beside Isin, Larsa, Babylon and Dur-Kurigalzu; Nineveh beside Babylon). A record with a bare year goes to the shortest seat that holds the year (chapterForYear), so that a king of Assyria before 878 BC needs his seat by hand (I-04, step 8). The years 2154 to 2112 BC, 331 to 305 BC and 749 to 762 CE belong to no seat of this list: the code gives such a year to the seat that begins next.",
+ "first_sure_year": -141,
+ "first_dated_year": -763,
+ "first_days": {
+  "1258": [
+   2,
+   10
+  ],
+  "1534": [
+   12,
+   1
+  ],
+  "1917": [
+   3,
+   11
+  ]
+ },
+ "words": [
+  [
+   "palaeolithic|paleolithic|neolithic|chalcolithic|hassuna|halaf|ubaid",
+   "period/before-any-seat"
+  ],
+  [
+   "uruk period|late uruk|jemdet nasr",
+   "period/uruk"
+  ],
+  [
+   "early dynastic",
+   "period/the-city-states"
+  ],
+  [
+   "old akkadian|akkadian (period|empire|dynasty)",
+   "period/akkad"
+  ],
+  [
+   "ur iii|third dynasty of ur|neo-sumerian",
+   "period/ur"
+  ],
+  [
+   "isin[ –-]*larsa",
+   "period/isin-and-larsa"
+  ],
+  [
+   "kassite|middle babylonian",
+   "period/dur-kurigalzu"
+  ],
+  [
+   "old assyrian|middle assyrian",
+   "period/assur"
+  ],
+  [
+   "neo-assyrian",
+   "period/kalhu-dur-sharrukin-and-nineveh"
+  ],
+  [
+   "neo-babylonian",
+   "period/babylon-again"
+  ],
+  [
+   "achaemenid",
+   "period/babylon-persian-kings"
+  ],
+  [
+   "seleucid",
+   "period/seleucia"
+  ],
+  [
+   "parthian|sasanian|sassanian",
+   "period/ctesiphon"
+  ],
+  [
+   "umayyad",
+   "period/kufa-and-basra",
+   "period/wasit"
+  ],
+  [
+   "old babylonian",
+   "period/isin-and-larsa",
+   "period/babylon"
+  ],
+  [
+   "(?<!neo-)(?<!old )(?<!middle )assyrian",
+   "period/assur",
+   "period/kalhu-dur-sharrukin-and-nineveh"
+  ],
+  [
+   "abbasid",
+   "period/baghdad",
+   "period/samarra",
+   "period/baghdad-again"
+  ],
+  [
+   "ilkhanid|jalayirid",
+   "period/baghdad-jalayirids"
+  ],
+  [
+   "ottoman",
+   "period/baghdad-ottoman-sultans"
+  ]
+ ],
  "chapters": [
   {
    "n": 1,
+   "id": "period/before-any-seat",
+   "label": "Before any seat: caves, first villages and the first towns",
+   "long": "In this time no city ruled the land; people lived in caves, then in villages, and then in the first towns.",
+   "start": -150000,
+   "end": -4000,
+   "deep": true,
+   "shown_start": "the first people",
+   "src": {
+    "start": {
+     "wikidata": "Q4860065",
+     "label": "Barda Balka",
+     "note": "The article “Barda Balka” of the English Wikipedia (revision 1391580755) says that people hunted there some 100,000 to 150,000 years ago; Shanidar Cave held Neanderthals about 65,000 to 35,000 years ago (the article “Shanidar Cave”, revision 1391549374)."
+    },
+    "end": {
+     "wikidata": "Q731494",
+     "label": "Uruk period",
+     "note": "The article “Uruk period” of the English Wikipedia (revision 1391590978) gives “4000/3900 to 3300/3100 BC” for it."
+    }
+   }
+  },
+  {
+   "n": 2,
+   "id": "period/uruk",
+   "label": "Uruk and the first cities",
+   "long": "In this time Uruk grew into a large city, and people there began to write on clay.",
+   "start": -4000,
+   "end": -2900,
+   "src": {
+    "start": {
+     "wikidata": "Q731494",
+     "label": "Uruk period",
+     "note": "The article “Uruk period” of the English Wikipedia (revision 1391590978) gives “4000/3900 to 3300/3100 BC” for it."
+    },
+    "end": {
+     "wikidata": "Q716742",
+     "label": "Early Dynastic period",
+     "note": "The article “Early Dynastic Period (Mesopotamia)” of the English Wikipedia (revision 1390677366) gives about 2900 to about 2350 BC."
+    }
+   }
+  },
+  {
+   "n": 3,
+   "id": "period/the-city-states",
+   "label": "Kish, Ur, Lagash and Umma: the city states",
+   "long": "In this time many cities each had a ruler of their own, and none held the whole land for long.",
+   "start": -2900,
+   "end": -2350,
+   "src": {
+    "start": {
+     "wikidata": "Q716742",
+     "label": "Early Dynastic period",
+     "note": "The article “Early Dynastic Period (Mesopotamia)” of the English Wikipedia (revision 1390677366) gives about 2900 to about 2350 BC."
+    },
+    "end": {
+     "wikidata": "Q716742",
+     "label": "Early Dynastic period",
+     "note": "The article “Early Dynastic Period (Mesopotamia)” of the English Wikipedia (revision 1390677366) gives about 2900 to about 2350 BC."
+    }
+   }
+  },
+  {
+   "n": 4,
+   "id": "period/akkad",
+   "label": "Akkad",
+   "long": "In this time the kings of Akkad ruled from a city whose place nobody has found yet.",
+   "start": -2334,
+   "end": -2154,
+   "src": {
+    "start": {
+     "wikidata": "Q4461035",
+     "label": "Akkadian Empire",
+     "note": "The article “Akkadian Empire” of the English Wikipedia (revision 1392671497) gives about 2334 to 2154 BC, and says that the place of the city of Akkad is still unknown."
+    },
+    "end": {
+     "wikidata": "Q4461035",
+     "label": "Akkadian Empire",
+     "note": "The article “Akkadian Empire” of the English Wikipedia (revision 1392671497) gives about 2334 to 2154 BC, and says that the place of the city of Akkad is still unknown."
+    }
+   }
+  },
+  {
+   "n": 5,
+   "id": "period/ur",
+   "label": "Ur, the Third Dynasty",
+   "long": "In this time five kings of one family ruled from Ur, and their scribes counted grain, wool and people on many thousands of tablets.",
+   "start": -2112,
+   "end": -2004,
+   "src": {
+    "start": {
+     "wikidata": "Q723587",
+     "label": "Third Dynasty of Ur",
+     "note": "The article “Third Dynasty of Ur” of the English Wikipedia (revision 1392638932) gives about 2112 to 2004 BC by the middle chronology."
+    },
+    "end": {
+     "wikidata": "Q723587",
+     "label": "Third Dynasty of Ur",
+     "note": "The article “Third Dynasty of Ur” of the English Wikipedia (revision 1392638932) gives about 2112 to 2004 BC by the middle chronology."
+    }
+   }
+  },
+  {
+   "n": 6,
+   "id": "period/isin-and-larsa",
+   "label": "Isin and Larsa",
+   "long": "In this time two cities of the south, Isin and then Larsa, claimed the place of Ur.",
+   "start": -2004,
+   "end": -1763,
+   "src": {
+    "start": {
+     "wikidata": "Q723587",
+     "label": "Third Dynasty of Ur",
+     "note": "The article “Third Dynasty of Ur” of the English Wikipedia (revision 1392638932) gives about 2112 to 2004 BC by the middle chronology."
+    },
+    "end": {
+     "wikidata": "Q13577667",
+     "label": "Isin-Larsa period",
+     "note": "The article “Isin-Larsa period” of the English Wikipedia (revision 1385651722) gives 2025 to 1763 BC by the middle chronology. The museum lets the seat begin when Ur fell."
+    }
+   }
+  },
+  {
+   "n": 7,
+   "id": "period/babylon",
+   "label": "Babylon, the first dynasty",
+   "long": "In this time Babylon became the seat of a kingdom, and Hammurabi had his judgments cut into stone.",
+   "start": -1894,
+   "end": -1595,
+   "src": {
+    "start": {
+     "wikidata": "Q733897",
+     "label": "Old Babylonian Empire",
+     "note": "The article “First dynasty of Babylon” of the English Wikipedia (revision 1393140104) gives about 1894 to about 1595 BC by the middle chronology."
+    },
+    "end": {
+     "wikidata": "Q733897",
+     "label": "Old Babylonian Empire",
+     "note": "The article “First dynasty of Babylon” of the English Wikipedia (revision 1393140104) gives about 1894 to about 1595 BC by the middle chronology."
+    }
+   }
+  },
+  {
+   "n": 8,
+   "id": "period/dur-kurigalzu",
+   "label": "Dur-Kurigalzu and Babylon under the Kassites",
+   "long": "In this time Kassite kings ruled Babylonia, from Babylon and from a new royal city, Dur-Kurigalzu.",
+   "start": -1595,
+   "end": -1155,
+   "src": {
+    "start": {
+     "wikidata": "Q16630263",
+     "label": "Kassite dynasty",
+     "note": "The article “Kassite dynasty” of the English Wikipedia (revision 1391483303) gives about 1595 to about 1155 BC. Dur-Kurigalzu itself was founded in the early 14th century BC (the article “Dur-Kurigalzu”, revision 1391550274)."
+    },
+    "end": {
+     "wikidata": "Q16630263",
+     "label": "Kassite dynasty",
+     "note": "The article “Kassite dynasty” of the English Wikipedia (revision 1391483303) gives about 1595 to about 1155 BC. Dur-Kurigalzu itself was founded in the early 14th century BC (the article “Dur-Kurigalzu”, revision 1391550274)."
+    }
+   }
+  },
+  {
+   "n": 9,
+   "id": "period/assur",
+   "label": "Assur",
+   "long": "In this time Assur on the Tigris was first a city of merchants and then the seat of the kings of Assyria.",
+   "start": -2025,
+   "end": -878,
+   "src": {
+    "start": {
+     "wikidata": "Q200200",
+     "label": "Assur",
+     "note": "The article “Assur” of the English Wikipedia (revision 1393307026) says that the city became independent again in the last decades of the 21st century BC, and that it grew into a kingdom in the first half of the 14th century BC."
+    },
+    "end": {
+     "wikidata": "Q237614",
+     "label": "Nimrud",
+     "note": "The article “Nimrud” of the English Wikipedia (revision 1392690331) says that Ashurnasirpal II made the city his capital and lived there after the fifth year of his reign (878 BC)."
+    }
+   }
+  },
+  {
+   "n": 10,
+   "id": "period/kalhu-dur-sharrukin-and-nineveh",
+   "label": "Kalhu, Dur-Sharrukin and Nineveh",
+   "long": "In this time the kings of Assyria ruled from three cities one after another: Kalhu, Dur-Sharrukin and Nineveh.",
+   "start": -878,
+   "end": -612,
+   "src": {
+    "start": {
+     "wikidata": "Q237614",
+     "label": "Nimrud",
+     "note": "The article “Nimrud” of the English Wikipedia (revision 1392690331) says that Ashurnasirpal II made the city his capital and lived there after the fifth year of his reign (878 BC)."
+    },
+    "end": {
+     "wikidata": "Q612286",
+     "label": "Battle of Nineveh",
+     "note": "The article “Fall of Nineveh” of the English Wikipedia (revision 1379442153) gives 612 BC."
+    }
+   }
+  },
+  {
+   "n": 11,
+   "id": "period/babylon-again",
+   "label": "Babylon again",
+   "long": "In this time Babylon was once more the seat of a large kingdom, and Nebuchadnezzar II rebuilt its walls and gates.",
+   "start": -626,
+   "end": -539,
+   "src": {
+    "start": {
+     "wikidata": "Q624887",
+     "label": "Neo-Babylonian Empire",
+     "note": "The article “Neo-Babylonian Empire” of the English Wikipedia (revision 1393376826) gives 626 to 539 BC."
+    },
+    "end": {
+     "wikidata": "Q624887",
+     "label": "Neo-Babylonian Empire",
+     "note": "The article “Neo-Babylonian Empire” of the English Wikipedia (revision 1393376826) gives 626 to 539 BC."
+    }
+   }
+  },
+  {
+   "n": 12,
+   "id": "period/babylon-persian-kings",
+   "label": "Babylon under the Persian kings",
+   "long": "In this time Babylon belonged to the Persian kings, whose own seats lay outside this land.",
+   "start": -539,
+   "end": -331,
+   "src": {
+    "start": {
+     "wikidata": "Q28169617",
+     "label": "Fall of Babylon",
+     "note": "Wikidata gives 539 BC for the fall of Babylon to the Persian king."
+    },
+    "end": {
+     "wikidata": "Q179670",
+     "label": "Battle of Gaugamela",
+     "note": "The article “Battle of Gaugamela” of the English Wikipedia (revision 1393395043) gives 1 October 331 BC."
+    }
+   }
+  },
+  {
+   "n": 13,
+   "id": "period/seleucia",
+   "label": "Seleucia on the Tigris",
+   "long": "In this time Greek and Macedonian kings had a new royal city on the Tigris, and scribes in Babylon and Uruk still wrote on clay.",
+   "start": -305,
+   "end": -141,
+   "src": {
+    "start": {
+     "wikidata": "Q1136681",
+     "label": "Seleucia",
+     "note": "The article “Seleucia” of the English Wikipedia (revision 1391913630) says that the city was founded around 305 BC, and that Mithridates I took it in 141 BC."
+    },
+    "end": {
+     "wikidata": "Q1136681",
+     "label": "Seleucia",
+     "note": "The article “Seleucia” of the English Wikipedia (revision 1391913630) says that the city was founded around 305 BC, and that Mithridates I took it in 141 BC."
+    }
+   }
+  },
+  {
+   "n": 14,
+   "id": "period/ctesiphon",
+   "label": "Ctesiphon; beside it Hatra and al-Hira",
+   "long": "In this time Parthian and then Sasanian kings sat at Ctesiphon, and Arab kings held Hatra and later al-Hira.",
+   "start": -141,
+   "end": 637,
+   "src": {
+    "start": {
+     "wikidata": "Q1136681",
+     "label": "Seleucia",
+     "note": "The article “Seleucia” of the English Wikipedia (revision 1391913630) says that the city was founded around 305 BC, and that Mithridates I took it in 141 BC."
+    },
+    "end": {
+     "wikidata": "Q4118093",
+     "label": "Siege of Ctesiphon",
+     "note": "The article “Ctesiphon” of the English Wikipedia (revision 1391895722) says that the city fell in 637; Wikidata puts the siege into January to March 637."
+    }
+   }
+  },
+  {
+   "n": 15,
+   "id": "period/kufa-and-basra",
+   "label": "Kufa and Basra",
+   "long": "In this time two camps of the Muslim armies grew into cities, and the caliph Ali ruled from Kufa.",
+   "start": 636,
+   "end": 702,
+   "src": {
+    "start": {
+     "wikidata": "Q48195",
+     "label": "Basra",
+     "note": "The article “Basra” of the English Wikipedia (revision 1390910100) gives 636 for the camp that became the city. The article “Kufa” of the English Wikipedia (revision 1391253031) gives 637 to 638 (AH 17) for Kufa."
+    },
+    "end": {
+     "wikidata": "Q1462261",
+     "label": "Wasit",
+     "note": "The article “Wasit” of the English Wikipedia (revision 1391555640) gives 702."
+    }
+   }
+  },
+  {
+   "n": 16,
+   "id": "period/wasit",
+   "label": "Wasit, under the caliphs of Damascus",
+   "long": "In this time the governors of the caliphs of Damascus ruled the land from Wasit, between Kufa and Basra.",
+   "start": 702,
+   "end": 749,
+   "src": {
+    "start": {
+     "wikidata": "Q1462261",
+     "label": "Wasit",
+     "note": "The article “Wasit” of the English Wikipedia (revision 1391555640) gives 702."
+    },
+    "end": {
+     "wikidata": "Q16931475",
+     "label": "Siege of Wasit",
+     "note": "Wikidata gives 749. The article “Kufa” of the English Wikipedia (revision 1391253031) says that the Abbasids made Kufa their capital in 749."
+    }
+   }
+  },
+  {
+   "n": 17,
+   "id": "period/baghdad",
+   "label": "Baghdad",
+   "long": "In this time the Abbasid caliphs ruled from Baghdad, the round city that al-Mansur founded.",
+   "start": 762,
+   "end": 836,
+   "src": {
+    "start": {
+     "wikidata": "Q1191316",
+     "label": "Round city of Baghdad",
+     "note": "The article “Baghdad” of the English Wikipedia (revision 1393250829) gives 30 July 762 for the founding."
+    },
+    "end": {
+     "wikidata": "Q12536",
+     "label": "Abbasid Caliphate",
+     "note": "Its entry names Samarra as the capital from 836 to 892, and Baghdad before and after."
+    }
+   }
+  },
+  {
+   "n": 18,
    "id": "period/samarra",
    "label": "Samarra, 836 to 892",
    "long": "For fifty-six years the Abbasid caliphs ruled from Samarra, north of Baghdad.",
@@ -22,7 +461,81 @@
      "note": "Its entry names Samarra as the capital from 836 to 892."
     }
    }
+  },
+  {
+   "n": 19,
+   "id": "period/baghdad-again",
+   "label": "Baghdad again",
+   "long": "In this time the caliphs were back in Baghdad, while others often held the power, until the city fell in 1258.",
+   "start": 892,
+   "end": 1258,
+   "src": {
+    "start": {
+     "wikidata": "Q12536",
+     "label": "Abbasid Caliphate",
+     "note": "Its entry names Samarra as the capital from 836 to 892, and Baghdad before and after."
+    },
+    "end": {
+     "wikidata": "Q369560",
+     "label": "Siege of Baghdad",
+     "note": "Wikidata gives 29 January to 10 February 1258."
+    }
+   }
+  },
+  {
+   "n": 20,
+   "id": "period/baghdad-jalayirids",
+   "label": "Baghdad under rulers who sat elsewhere, and the Jalayirids",
+   "long": "In this time Baghdad was ruled from cities outside this land, and for some decades by the Jalayirids from the city itself.",
+   "start": 1258,
+   "end": 1534,
+   "src": {
+    "start": {
+     "wikidata": "Q369560",
+     "label": "Siege of Baghdad",
+     "note": "Wikidata gives 29 January to 10 February 1258."
+    },
+    "end": {
+     "wikidata": "Q5036982",
+     "label": "Capture of Baghdad",
+     "note": "Wikidata gives December 1534."
+    }
+   }
+  },
+  {
+   "n": 21,
+   "id": "period/baghdad-ottoman-sultans",
+   "label": "Baghdad, Mosul and Basra under the Ottoman sultans",
+   "long": "In this time the sultans in Istanbul ruled the land through governors in Baghdad, Mosul and Basra.",
+   "start": 1534,
+   "end": 1917,
+   "src": {
+    "start": {
+     "wikidata": "Q5036982",
+     "label": "Capture of Baghdad",
+     "note": "Wikidata gives December 1534."
+    },
+    "end": {
+     "wikidata": "Q2665637",
+     "label": "Fall of Baghdad",
+     "note": "Wikidata gives 8 to 11 March 1917."
+    }
+   }
+  },
+  {
+   "n": 22,
+   "id": "period/baghdad-mandate-kingdom-republic",
+   "label": "Baghdad: the Mandate, the Kingdom, the Republic; Erbil for the Kurdistan Region",
+   "long": "In this time Baghdad became the capital of the state of Iraq, and Erbil the seat of the Kurdistan Region.",
+   "start": 1917,
+   "end": null,
+   "src": {
+    "start": {
+     "wikidata": "Q2665637",
+     "label": "Fall of Baghdad",
+     "note": "Wikidata gives 8 to 11 March 1917."
+    }
+   }
   }
- ],
- "words": []
+ ]
 }
