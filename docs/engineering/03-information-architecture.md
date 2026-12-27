@@ -72,6 +72,7 @@ The slug is the same at both addresses. All other classes, and every `topic` of 
 /about/accessibility/               Reading for everyone
 /about/privacy/                     What is stored
 /about/data/                        Take the records
+/about/api/                         Open API, and MCP for AI
 /about/volunteer/                   Volunteer
 /about/donate/                      Donate
 
@@ -662,7 +663,7 @@ layout instead of its own. The page carries `data-tone="quiet"`.
 
 ### 2.24 A page about the museum
 
-These ten pages are a series, "Colophon of the museum". Its order is the order below, and *Next in this series*
+These eleven pages are a series, "Colophon of the museum". Its order is the order below, and *Next in this series*
 leads through it. The last one says "This is the last tablet of the series."
 
 | Page | Address | What it says |
@@ -675,6 +676,7 @@ leads through it. The last one says "This is the last tablet of the series."
 | Reading for everyone | `/about/accessibility/` | what works, what does not yet, how to report it |
 | What is stored | `/about/privacy/` | no cookies; the theme on the device; the host's script; a letter; the shop and the services for gifts |
 | Take the records | `/about/data/` | the files, their form, their licence |
+| Open API | `/about/api/` | the records as JSON, the MCP server for AI, the questions to the graph, the terms. The engine writes the words (`site/kit/api-page.ts`); each heading keeps the id of the engine, because the footer leads to `#mcp` |
 | Volunteer | `/about/volunteer/` | the work that a visitor can choose; how to begin; "The lines that are still blank", read from the records: cities, parts of the country, things of one holder, writing |
 | Donate | `/about/donate/` | where the gift goes; who handles the payment; the seven ways to give of islam.museum |
 
@@ -763,7 +765,7 @@ The footer is the colophon of the museum. It is the same on every page and stand
 - One line: "This museum was built by AI models. Every fact names its source." Then the licence of the texts and
   of the data.
 - The emblem and the name of the museum stand above that line.
-- "Colophon of the museum": the pages of 2.24 in their order, without the last two.
+- "Colophon of the museum": the pages of 2.24 in their order, without the last two. The engine puts in "Open API" and "MCP for AI" after "Take the records".
 - "Lend a hand": Volunteer, Shop, Donate, and the address iraq@islam.museum.
 - "The code and the records": the open repository, an outside link (`repositoryUrl`).
 - "Sister museums": islam.museum, then each live sister. A museum that is not live is not named. The list comes
@@ -954,7 +956,7 @@ From section 11 of the concept:
 
 - The field in the header is "Find a name" and not "Search", because the two older sisters use that word there.
 - The class `area` is called "part of the country".
-- The footer words and the names of the ten pages about the museum. The concept gives only their subject.
+- The footer words and the names of the eleven pages about the museum. The concept gives only their subject.
 - The theme switch says "Clay" and "Baked clay", after the two firings of the concept.
 - "A page about painful history" stands before every link that leads to a quiet page.
 - The headings of the blocks in section 2, where the concept gives none.
