@@ -165,7 +165,7 @@ margin shows which line was meant. The name of the page is one move up, and "Whe
 **Arrives at:** the first tablet, or the page of the city from a search engine.
 
 1. `/`. The traveller types the city in "Find a city".
-2. `/search/?in=place&q=<words>`. The answer shows cities and places only. They choose one.
+2. `/search/#q=<words>&in=place`. The answer shows cities and places only. They choose one.
 3. `/place/samarra/`. The page says what stands, what is under the ground, and what is kept elsewhere.
 4. `/monument/<a monument>/`. The page says what it is, who built it and when. A small map shows where it
    stands.
@@ -190,7 +190,7 @@ margin shows which line was meant. The name of the page is one move up, and "Whe
 
 **Arrives at:** the page of the city, from a search in the spelling that the family uses.
 
-1. `/search/?q=<the family's spelling>`. The answer shows names that sound alike under "Similar spellings".
+1. `/search/#q=<the family's spelling>`. The answer shows names that sound alike under "Similar spellings".
 2. `/place/<a city>/`. The name line shows the city's name in its scripts. "Its names" lists the older names and
    who used them.
 3. `/place/<a city>/`, "People and communities here". The reader chooses their community.
@@ -245,8 +245,8 @@ it.
 **Arrives at:** the first tablet, `/`.
 
 1. `/`. They type the name in "Find a city". The field takes towns and villages too.
-2. `/search/?in=place&q=<a village>`. Several places can have one name. Each answer names the district that
-   holds the place.
+2. `/search/#q=<a village>&in=place`. Several places can have one name. Each answer names the district that holds the
+   place.
 3. `/place/<a village>/`. The page opens with its names, its tells where a source gives them, and the seats it
    lived under.
 4. The same page, "Where am I?". The block names the governorate, the district and the part of the country.
@@ -259,7 +259,7 @@ known.
 
 **What could stop them, and what prevents it:**
 
-- Nothing found. The page says "Nothing found for “<a village>”." and leads to the lists A to Z.
+- Nothing found. The page says "No city or place found for “<a village>”" and leads to the lists A to Z.
 - A page with only a name and a point. It still has its district, its part of the country, what is near, and a
   catchline.
 - A wrong point. When sources disagree about a position, the page says so.
@@ -273,9 +273,9 @@ The journey is the one of 2.8: find a place, read it, follow its catchline.
 - **Stays:** every page, every catchline, "Where am I?" (it is a `<details>` block), the numbered paragraphs,
   the pictures with their credits, the small maps, the header, the lists A to Z. **Turn over** stays, because it
   is form controls and CSS.
-- **Changes:** the search field opens `/search/`, which says that the word was not looked up and shows the lists
-  A to Z. `/map/` shows a small map and a list of places for each part of the country. `/path/` shows what the
-  page is for and leads to the lists.
+- **Changes:** the search field opens `/search/`, which says that the word was not looked up and shows the lists A to
+  Z. `/map/` shows a small map and a list of places for each part of the country. `/path/` says that a new question
+  needs a script, and shows its examples.
 - **Absent:** the theme switch (the page follows the device), search answers, the moving map, and the cross-fade
   of "Read on".
 - If a browser does not apply the CSS of Turn over, both faces stand one under the other.
@@ -294,7 +294,8 @@ The journey is the one of 2.8: find a place, read it, follow its catchline.
 - **Stays:** the header is one row and scrolls away with the page. The name of the page begins in the upper half
   of the screen.
 - **Stays:** the name, the years and the opening line stand in the first screen.
-- **Changes:** a lead picture is never higher than the screen. The numbers of the paragraphs stay in the margin.
+- **Changes:** a lead picture is never higher than the screen. The number of a paragraph stands in the margin from 768
+  px of width, and above the paragraph below that.
 - **Absent:** nothing. No part is hidden because the screen is low, and nothing is fixed to the top or the foot.
 
 ### 3.4 On a classroom projector (1280 × 720, weak contrast)
@@ -338,8 +339,8 @@ The journey is the one of 2.8: find a place, read it, follow its catchline.
 ### 3.8 With reduced motion
 
 - **Stays:** every page and every control.
-- **Absent:** the cross-fade of "Read on". The next page opens at once. Turning over is a plain
-  change of face for everyone.
+- **Absent:** the cross-fades of "Read on" and of "Turn over". The next page opens at once, and the face changes at
+  once.
 - **Absent:** the map does not glide. It changes to the new view at once.
 
 ## 4. A journey through painful history
@@ -376,12 +377,13 @@ picture. Turn over stays where an account has a text in two scripts.
 **How they leave it.** The grey line leads to a calmer page and says where it leads: "From here to the city of
 Halabja: its names and its place in the list of seats." The header stays too. A visitor can leave at any point.
 
-**The years 2014 to 2017.** The same order holds. The page about Mosul says "an armed group", always. It gives
-dates, places, acts and counts. It says once: "This museum does not name armed groups of the modern period. It
-tells what was done, where, when and to whom." The findings of UN bodies come first, then academic consensus,
-then the official positions, then the accounts of the communities in the order of the frame. The page about the
-genocide of the Yazidis says "the genocide of the Yazidis, as UN bodies found it". There the finding comes first,
-then academic consensus, then the Yazidi account, as its frame says.
+**The years 2014 to 2017.** The same order holds. The page about Mosul says "an armed group", always. It gives dates,
+places, acts and counts. It says once: "This museum names an armed group of the modern period only if it became a
+government, an army or a legal party, or signed a published agreement with a state, and no official list of terrorist
+organisations holds it. For every other group it tells what was done, where, when and to whom." The findings of UN
+bodies come first, then academic consensus, then the official positions, then the accounts of the communities in the
+order of the frame. The page about the genocide of the Yazidis says "the genocide of the Yazidis, as UN bodies found
+it". There the finding comes first, then academic consensus, then the Yazidi account, as its frame says.
 
 **The page about damage.** For Mosul, Nimrud, Hatra and Nineveh the page says destroyed, blew up, bulldozed,
 looted. Then it says what is being rebuilt, and by whom. It does not repeat the armed group's stated reasons.

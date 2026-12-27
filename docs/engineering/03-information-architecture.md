@@ -217,8 +217,8 @@ words. The place for the answer is kept free, so that nothing moves when it come
   place holds. They are more than three, because the concept puts every opening series here.
 - **Data:** `store.stories` for the series; `figure` is not used. **Fields:** `title`, the opening line and
   `parts` of each story.
-- **Without scripts:** the field is a form that opens `/search/?in=place&q=<words>`, and the link to the list
-  stands under it.
+- **Without scripts:** the field is a form that opens `/search/` and sends no word, and the link to the list stands
+  under it.
 - **States:** none on this page. The answers stand at `/search/`.
 - **Title:** The Catchline. **Description:** the tagline of `museum.json`. **Card:** the museum's own.
 
@@ -437,7 +437,7 @@ of every kind but `script`.
   it on a wide screen and after it on a phone. The name is the one the community uses for itself.
 - **Scripture and tradition:** each account stands under its label, "As `<tradition>` tells it". None corrects
   another.
-- **The succession, Karbala, the shrine cities, the schools:** Sunni sources first, then academic consensus,
+- **The succession, Karbala, the shrine cities, the schools:** Sunni sources first, then academic consensus or debate,
   then the Shi'i account, then each other view.
 - **A record of islam.museum or of a sister:** see section 3.7.
 - **Title:** `fullTitle` · The Catchline. **Description:** `description`. **Card:** as 2.0.
@@ -447,10 +447,10 @@ of every kind but `script`.
 - **Address:** `/holder/<slug>/`. The word on the page is "Museum or library". **For:** who keeps things from
   this land, and what.
 - **Blocks:** (1) the top, with its city and country; (2) the text; (3) "**What it holds from this land**": the
-  number, then the things by the city they came from, each with a small picture; the full list is the page of
-  the group; (4) "How these things came here": what the holder states, labelled "As the holder states it", then
-  "Official position of Iraq" and "Academic consensus" where a source gives them; (5) its site and its terms for
-  pictures; (6) the foot.
+  number, then the things by the city they came from, each with a small picture; the full list is the page of the
+  group; (4) "How these things came here": what the holder states, attributed and dated, in the agreed core; then the
+  academic view, "Official position of Iraq" and the accounts of communities, where a source gives them; (5) its site
+  and its terms for pictures; (6) the foot.
 - **Data:** `recordView`; the `held_by` group of `connections`; `rowOf`, `thumb`, `credit`. **Fields:** the
   edges `held_by`, and `found_at` of each thing.
 - **Catchline:** *The museum sets beside it*: the best-known thing it holds from here, "kept in this museum".
@@ -558,8 +558,8 @@ layout instead of its own. The page carries `data-tone="quiet"`.
 
 ### 2.21 Find a name
 
-- **Address:** `/search/`, with `?q=<words>` and, for cities only, `&in=place`. **For:** to find a record by its
-  name, or a text by its words.
+- **Address:** `/search/`, with `#q=<words>` and, for cities only, `&in=place`. **For:** to find a record by its name,
+  or a text by its words.
 - **Blocks:** (1) the name "Find a name" and one opening line; (2) the field; (3) the line that announces the
   state; (4) the place for the answers; (5) "Find by name, from A to Z": all lists; (6) the foot.
 - **Data:** the names index and the text index of the engine, `search-keys.js` and `search-text.js`. Each
@@ -570,6 +570,7 @@ layout instead of its own. The page carries `data-tone="quiet"`.
 |---|---|
 | An answer | "`<n>` results for “`<words>`”"; then "Similar spellings"; then "In the texts of the museum" |
 | Only cities asked | the same line, then "Only cities and places are shown." |
+| Only cities asked, and an empty answer | "No city or place found for “`<words>`”", then the help of the next row |
 | An empty answer | "Nothing found for “`<words>`”. Try another spelling or fewer letters." |
 | The service away | "The search did not load. The lists from A to Z below hold every record." |
 | Too short | "Type two letters or more." |
@@ -595,9 +596,9 @@ layout instead of its own. The page carries `data-tone="quiet"`.
 ### 2.22 The map
 
 - **Address:** `/map/`. **For:** to see where the cities, tells and monuments lie.
-- **Blocks:** (1) the name "The map" and one opening line; (2) the map; (3) the place for the answer: the names
-  of what is in view; (4) "The same places as a list", by the five parts, each with its small map; (5) what the
-  map does not show, and why; (6) the foot.
+- **Blocks:** (1) the name "The map" and one opening line; (2) the map; (3) the place for the answer: the names of
+  what is in view; (4) "The places as a list", by the five parts, each with its small map; (5) what the map does not
+  show, and why; (6) the foot.
 - **Data:** the engine's map tools and tiles; points of `place` and `monument` with a sure position;
   `store.areas` for the list.
 - **States:**
@@ -643,8 +644,8 @@ layout instead of its own. The page carries `data-tone="quiet"`.
 
 ### 2.24 A page about the museum
 
-These eight pages are a series, "The colophon of the museum". Its order is the order below, and *Next in this
-series* leads through it. The last one says "This is the last tablet of the series."
+These eight pages are a series, "Colophon of the museum". Its order is the order below, and *Next in this series*
+leads through it. The last one says "This is the last tablet of the series."
 
 | Page | Address | What it says |
 |---|---|---|
@@ -748,9 +749,9 @@ The footer is the colophon of the museum. It is the same on every page and stand
 | *Read on* | on every catchline, after its line | follows it: the next page opens |
 | *Turn over* | beside a text | shows its other face |
 
-*Read on* has the museum's one movement. The catchline stays where it is and becomes the opening line of the next
-page. The text under it is replaced in a cross-fade of 320 ms. Nothing slides. With reduced motion, and without
-scripts, the next page opens at once.
+*Read on* has one of the museum's two movements; *Turn over* has the other, a cross-fade of 140 ms. The catchline
+stays where it is and becomes the opening line of the next page. The text under it is replaced in a cross-fade of 320
+ms. Nothing slides. With reduced motion, and without scripts, the next page opens at once.
 
 The whole catchline is one link: its kind, its line and the words "Read on". The clause of the third kind stands
 after it as plain text. On the next page the focus is at the top.
@@ -825,9 +826,10 @@ are told apart by `fullTitle`: the district for a place, the holder and number f
 - `slugify` makes a slug from the English label: small letters a to z, numbers and hyphens. š gives s, ḫ gives
   h, ʿ gives nothing.
 - A name that is taken gets a number. A slug never changes.
-- **A seat** has the slug of its city: `/seat/samarra/`. A city that is on the list more than once has its plain
-  name at its first entry. A later entry adds the word of its label that tells it apart, for example
-  `<city>-<rule>`. The slugs are set by hand in `schema/periods.json`.
+- **A seat** has the slug of its city: `/seat/samarra/`. The first entry, "Before any seat", has no city, and its slug
+  is set by hand. A city that is on the list more than once has its plain name at its first entry. A later entry adds
+  the word of its label that tells it apart, for example `<city>-<rule>`. The slugs are set by hand in
+  `schema/periods.json`.
 - **A series** has the slug of its title: `a-wall-in-pieces`.
 
 ## 5. Each screen
@@ -897,12 +899,8 @@ From section 11 of the concept:
 
 **What this document needs from the engine, and the clone read for it does not have:**
 
-- Permanent redirects from the class address for `period`, `story` and `topic` of kind `script`. `addressOf`
-  builds every link, group address and search answer from the class word, and the redirect table holds former
-  ids only.
 - The seat of a record where two seats overlap. `chapterForYear` gives a dated record to the shortest seat,
   whatever its city. The import must name the seat (`in_period`) for such records.
-- `tensionView`, which the method document names and `site/kit/` does not have.
 - A field for a text with its script, its reading and its English, which Turn over shows.
 - Two claims of section 6.
 
@@ -949,5 +947,5 @@ From section 11 of the concept:
 - On a quiet page the accounts stand in the order of the frame, as the method document says.
 - A record with the flag `contested` gets no preview card with a picture. The engine would still give one.
 - The line "Written by an AI model" moves from the end of the account to the colophon.
-- A record older than the first seat is shown on its city page and in the lists. The concept gives it no seat.
+- A record older than Uruk belongs to the first entry of the list, "Before any seat" (decision D9).
 - On an upright phone the header has no menu button. The words wrap.

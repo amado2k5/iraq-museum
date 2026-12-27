@@ -162,7 +162,7 @@ Running text (step 0) grows with the width of the screen, and every other size g
 - Space is counted in steps of 4 px: 4, 8, 12, 16, 24, 32, 48, 64, 96.
 - Texture: ruled lines 1 px between entries; a 2 px inner line along the edge of the tablet. Textures are drawn in
   CSS or SVG by the build. No texture is a photograph, and none lies behind text.
-- Layout: tablet. Text column 46 rem at most. Margin: paragraph numbers in the margin from 768 px up; before the
+- Layout: tablet. Text column 46 rem at most. Margin: paragraph numbers in the margin from 768 px up; above the
   paragraph on phones.
 
 ### 3.1 Addresses and words that are this museum's own
@@ -191,7 +191,7 @@ Running text (step 0) grows with the width of the screen, and every other size g
 
 | Screen | What changes |
 |---|---|
-| Phone, upright (320 to 430 wide) | The tablet fills the width, with a 12 px margin of `ground2`. Paragraph numbers stand before the paragraph, not in the margin. The seven header words wrap on two lines of 44 px at 320 px width; there is no menu button. |
+| Phone, upright (320 to 430 wide) | The tablet fills the width, with a 12 px margin of `ground2`. Paragraph numbers stand above the paragraph, not in the margin. The seven header words wrap on two lines of 44 px at 320 px width; there is no menu button. |
 | Phone, on its side (740 × 360, 844 × 390) | The name and the seven header words stand on one line where they fit, and wrap to a second line where they do not. The catchlines stand side by side. |
 | Tablet (768 to 1024) | Paragraph numbers move to the margin. Text column 46 rem at most. |
 | Laptop (1280 to 1440) | The tablet is centred, 52 rem wide. The two faces of a text may stand side by side when "Turn over" is not used. |
