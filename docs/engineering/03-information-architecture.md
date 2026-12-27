@@ -249,12 +249,12 @@ words. The place for the answer is kept free, so that nothing moves when it come
 
 - **Address:** `/series/<slug>/<n>/`. Tablet `<n>` is part `<n>` of the story file. **For:** to tell one step of
   the series.
-- **Blocks:** (1) the kind line: the series as a link, then "Tablet `<n>` of `<n>`"; (2) the name of the part;
-  (3) one picture, where the part has one; (4) the text, at most 120 words, with numbered paragraphs; (5) a text
-  with Turn over, where there is one; (6) the labelled accounts, where the part has them, in equal blocks with
-  their labels, and the line "The museum shows these accounts side by side, each with its own sources. It gives
-  no verdict."; (7) "In this tablet": its city, its seat and the records to open; (8) the block "Where am I?";
-  (9) the foot.
+- **Blocks:** (1) the kind line: the series as a link, then "Tablet `<n>` of `<n>`"; (2) the name of the part; (3) one
+  picture, where the part has one; (4) the text, at most 120 words, with numbered paragraphs; (5) a text with Turn
+  over, where there is one; (6) the labelled accounts, where the part has them, one below the other at every width, in
+  equal width and equal type, each with its label, and the line "The museum shows each of these accounts with its own
+  sources. It gives no verdict."; (7) "In this tablet": its city, its seat and the records to open; (8) the block
+  "Where am I?"; (9) the foot.
 - **Its opening line** is the first sentence of its text. So "Where am I?" stands after the text here: a tablet
   is read at once.
 - **Data:** a `Part` (`title`, `text`, `after`, `picture`, `place`, `period`, `see`, `views`), `figure`,
@@ -325,10 +325,10 @@ use it.
 ### 2.8 Seats
 
 - **Address:** `/seat/`. **For:** to show time as a list of the cities where rule sat.
-- **Blocks:** (1) the name "Seats" and one opening line; (2) the list, in order, ruled between entries. Each
-  entry has the city, the years, one line on why it is on the list, and where true "At the same time: `<seat>`"
-  and "Rule sat outside today's Iraq, at `<city>`"; (3) "How the years were set", with the sources; (4) the
-  foot.
+- **Blocks:** (1) the name "Seats" and one opening line; (2) the list, in order, ruled between entries. Each entry has
+  the city, the years, one line on why it is on the list, which is the first sentence of its record, and where true
+  "At the same time: `<seat>`". Where rule sat outside today's Iraq, that first sentence says so and names the city;
+  (3) "How the years were set", with the sources; (4) the foot.
 - **Data:** `store.chapters`, `chapterYears`, and the record of each seat. `timelineView` is not used: this page
   lists seats, not events. **Fields:** `label`, `start`, `end`, `src` of `schema/periods.json`, the reason.
 - **Two seats at one time** are two entries. They are never drawn as one line.
@@ -340,12 +340,13 @@ use it.
 
 - **Address:** `/seat/<slug>/`. `/period/<slug>/` redirects here. **For:** which city held rule, who ruled, for
   how long, who else held rule, and what was written then.
-- **Blocks:** (1) the top. The kind line says "Seat `<n>` of `<n>`" and names the city as a link; the name of
-  the city stands in the Arabic Kufic face too; (2) "Why it is on the list", with the source of its years; (3)
-  the text; (4) "Who ruled here": the rulers in order, with their years; (5) "At the same time": the seats whose
-  years overlap; (6) "Where rule sat outside today's Iraq", when it did; (7) "What was written then": works and
-  texts; (8) what the museum holds from this seat by class, twelve of each, then "All `<n>`" to
-  `/seat/<slug>/<class>/`; (9) "The parts of the country then", with a number for each; (10) the foot.
+- **Blocks:** (1) the top. The kind line says "Seat `<n>` of `<n>`" and names the city as a link; the name of the city
+  stands in the Arabic Kufic face too; (2) "Why it is on the list", with the source of its years; (3) the text; (4)
+  "Who ruled here": the rulers in order, with their years; (5) "At the same time": the seats whose years overlap; (6)
+  no block of its own for rule that sat outside today's Iraq: the opening sentence and the text say it, and the page
+  of the state lists its capitals with their years; (7) "What was written then": works and texts; (8) what the museum
+  holds from this seat by class, twelve of each, then "All `<n>`" to `/seat/<slug>/<class>/`; (9) "The parts of the
+  country then", with a number for each; (10) the foot.
 - **Data:** `chapterView` (`record`, `years`, `groups`, `areas`, `earlier`, `later`). The rulers come from the
   edges `ruler_of` and `held_office` and from `schema/rulers.json`.
 - **Catchlines:** *Next in this series*: the next seat. *Next here*: the next seat at the same city, or the next
@@ -473,17 +474,19 @@ of every kind but `script`.
 A quiet page is a record, or a tablet of a series, on a painful subject. It keeps its address and takes this
 layout instead of its own. The page carries `data-tone="quiet"`.
 
-- **Which pages:** those on the Ba'th years, Halabja and the Anfal, the wars since 1980, the years since 2003,
-  the years 2014 to 2017, the genocide of the Yazidis, and the damage to Mosul, Nimrud, Hatra and Nineveh. Pages
-  under the frame of 1933, 1941 and 1950 to 1951 are quiet too. The list of these records is data in the
-  museum's repository. The template does not guess.
+- **Which pages:** those on the Ba'th years, Halabja and the Anfal, the wars since 1980, the years since 2003, the
+  years 2014 to 2017, the genocide of the Yazidis, and the damage to Mosul, Nimrud, Hatra and Nineveh. Pages under the
+  frame of 1933, 1941 and 1950 to 1951 are quiet too. The template reads the kind of the frame in
+  `schema/perspectives.json`: the kinds A and C are quiet. It does not guess.
+- **A page under a frame of another kind** (B, D, E, F or G) is not quiet. It has blocks 1 to 8 below in the usual
+  look of a record (type 14), and it ends with its catchlines and not with the grey line.
 - **Blocks:**
   1. The kind line, the name, the years, and the opening line in the frame's own words.
   2. "Where am I?".
   3. "What is agreed": dated facts and counts, each count with who counted it and its range.
   4. "The order of these accounts is fixed and says nothing about their weight."
-  5. The labelled accounts, in equal blocks, in the order that the frame states. Each has its label as its
-     heading and its own sources.
+  5. The labelled accounts, one below the other in equal width and equal type, in the order that the frame states.
+     Each has its label as its heading and its own sources.
   6. The card of readings, where the frames name one.
   7. "How it is remembered", for a painful event.
   8. The colophon, with the sources, the writer, the second reader and the date of the check. Its line "A second
@@ -601,6 +604,18 @@ layout instead of its own. The page carries `data-tone="quiet"`.
   show, and why; (6) the foot.
 - **Data:** the engine's map tools and tiles; points of `place` and `monument` with a sure position;
   `store.areas` for the list.
+- **The moving map** is the engine's part of order E-15: `site/kit/atlas.ts` prints its element, and
+  `site/scripts/atlas.js` fills it, with the colours of `site/map-styles.json` (`04-design-system.md`, section 12).
+  The still map and the lists stand first, and the page is complete with them. The script lays the moving map over the
+  still one only when the tiles, the index and the points are there. Nothing is asked of another host.
+- **Its files.** The index is `/map/index.json`: `{ "frame", "tiles": { "light", "dark" }, "first", "files": [{
+  "file", "box", "group" }], "groups", "notes", "credits" }`. A point is `[lat, lon, id, name, group, step 1 to 3,
+  rank 0 to 99, name in its own script or null, its language or null]`. The order of the map says how the points are
+  cut into files. No file is above 100 KB. The files hold only records with a sure position, and none that `no_points`
+  of `ingest/maps.json` names.
+- **Its address** is `#<zoom>/<lat>/<lon>`.
+- **Lines and credit.** The picture of the land holds no border. Overlays are off at first, each with its source and
+  date. The museum's sentence on borders and the full credit stand under the map and are always visible.
 - **States:**
 
 | State | The visitor reads |
@@ -852,8 +867,8 @@ The rules behind the table:
 - No part is hidden on a small screen, except the field in the header, which becomes the link "Find".
 - On an upright phone a paragraph's number stands above its paragraph, at the left. From tablet width it stands
   in the margin.
-- The equal accounts of a quiet page stand under each other on phones and tablets. On wider screens they are in
-  two columns of equal width, read row by row. The reading order never changes.
+- The labelled accounts of every page stand one below the other at every width, in equal width and equal type. The
+  reading order never changes.
 - On a low screen (under 480 high) the `<h1>` begins in the upper half.
 - On a TV everything works with arrow keys and one button.
 - On a weak projector, ruled lines and the grey line keep the contrast of text.

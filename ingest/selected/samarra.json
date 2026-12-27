@@ -1212,34 +1212,34 @@
    "src": [
     {
      "id": "source/engelhardt-wigand-2026",
-     "line": "samarra-finds/wigand.pdf",
+     "line": "wigand.pdf",
      "loc": "pages 2 to 13"
     },
     {
      "id": "source/lippolis-iraq-museum",
-     "line": "samarra-finds/lippolis.pdf",
+     "line": "lippolis.pdf",
      "loc": "pages 169 and 170"
     },
     {
      "id": "source/ottoman-antiquities-law-1906",
-     "line": "samarra-finds/ottoman-law.txt",
+     "line": "ottoman-law.txt",
      "loc": "Articles IV, XVI and XXVII"
     },
     {
      "id": "source/vam-collections",
-     "line": "samarra-finds/vam-117844.txt",
+     "line": "vam-117844.txt",
      "loc": "record O117844",
      "url": "https://collections.vam.ac.uk/item/O117844/"
     },
     {
      "id": "source/vam-collections",
-     "line": "samarra-finds/vam-5705.txt",
+     "line": "vam-5705.txt",
      "loc": "record O5705",
      "url": "https://collections.vam.ac.uk/item/O5705/"
     },
     {
      "id": "source/hansard-1919-04-08",
-     "line": "samarra-finds/hansard-1919.txt",
+     "line": "hansard-1919.txt",
      "loc": "column 1843"
     },
     {
@@ -1249,17 +1249,17 @@
     },
     {
      "id": "source/samarra-finds-project",
-     "line": "samarra-finds/blog2013.txt",
+     "line": "blog2013.txt",
      "loc": "December 2013"
     },
     {
      "id": "source/samarra-finds-project",
-     "line": "samarra-finds/blog-louvre.txt",
+     "line": "blog-louvre.txt",
      "loc": "20 May 2014"
     },
     {
      "id": "source/samarra-finds-project",
-     "line": "samarra-finds/blog-boston.txt",
+     "line": "blog-boston.txt",
      "loc": "2 September 2014"
     },
     {
@@ -1269,32 +1269,32 @@
     },
     {
      "id": "source/al-gailani-talk-2024",
-     "line": "samarra-finds/iraqicp.txt",
+     "line": "iraqicp.txt",
      "loc": "report of 9 October 2024"
     },
     {
      "id": "source/smb-samarra-exhibition",
-     "line": "samarra-finds/smb-exhib.txt",
+     "line": "smb-exhib.txt",
      "loc": "page of the exhibition"
     },
     {
      "id": "source/smb-samarra-story",
-     "line": "samarra-finds/smb-story.txt",
+     "line": "smb-story.txt",
      "loc": "the whole page"
     },
     {
      "id": "source/smb-legal-illegal",
-     "line": "samarra-finds/smb-legal.txt",
+     "line": "smb-legal.txt",
      "loc": "page of the project"
     },
     {
      "id": "source/al-khazraji-2022",
-     "line": "samarra-finds/lark-pdf.pdf",
+     "line": "lark-pdf.pdf",
      "loc": "pages 416, 417 and 421"
     },
     {
      "id": "source/iraq-antiquities-law-2002",
-     "line": "samarra-finds/law55-heritage.pdf",
+     "line": "law55-heritage.pdf",
      "loc": "Articles 35 and 37"
     },
     {
@@ -1304,7 +1304,7 @@
     },
     {
      "id": "source/iraq-foreign-ministry-2025",
-     "line": "samarra-finds/mofa.txt",
+     "line": "mofa.txt",
      "loc": "11 February 2025"
     }
    ]

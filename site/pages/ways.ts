@@ -7,6 +7,7 @@ import { config } from '#engine/tools/lib/config.mjs';
 import { ROOT } from '#engine/tools/lib/paths.ts';
 import { chapterYears, type RecordView } from '#engine/site/kit/views.ts';
 import { hasPage } from '#engine/site/lib/floor.ts';
+import { frameOf } from '#engine/site/lib/frames.ts';
 import { h, type Raw } from '#engine/site/lib/html.ts';
 import { dayWords } from '#engine/site/lib/dates.ts';
 import { capital, kindLabel } from '#engine/site/lib/labels.ts';
@@ -25,6 +26,12 @@ type Choices = {
 };
 const CHOICES = JSON.parse(readFileSync(path(ROOT, 'site', 'choices.json'), 'utf8')) as Choices;
 export const greyLineOf = (id: string): string => CHOICES.grey[id] ?? '';
+/**
+ * The kinds of frame whose pages are quiet (docs/engineering/03-information-architecture.md, section 2.17): painful events, A, and
+ * the acts of armed groups, C. A record under a frame of another kind keeps the usual look of the museum around its labelled accounts.
+ */
+const QUIET_KINDS: ReadonlySet<string> = new Set(['A', 'C']);
+export const isQuiet = (r: R): boolean => Boolean(r.x?.frame) && QUIET_KINDS.has(frameOf(r.id)?.kind ?? 'A');
 /**
  * The preview card of a record, when the pack index of the museum (derived/media) holds it: a page names no picture
  * that the museum does not publish. Without it the page takes the card of the museum.
@@ -115,7 +122,7 @@ export function openingOf(store: Store, r: R): string {
 
 /** A catchline that leads to the page of a record. */
 export function catchTo(store: Store, kind: Catch['kind'], r: R, clause?: string): Catch {
-  return { kind, href: r.url, what: whatOf(store, r), name: r.label, line: openingOf(store, r), ...(clause ? { clause } : {}), ...(r.x?.frame ? { quiet: true } : {}) };
+  return { kind, href: r.url, what: whatOf(store, r), name: r.label, line: openingOf(store, r), ...(clause ? { clause } : {}), ...(isQuiet(r) ? { quiet: true } : {}) };
 }
 
 /** The first tablet of the museum, as the way on that every page has at the least. */
@@ -133,7 +140,7 @@ export function nextHere(store: Store, r: R): { to: R; sources: string } | undef
   if (!city || r.ty === undefined) return undefined;
   const list = datedAt(city.id);
   // What came next: a record of a later date. Two records of one date have no order in time.
-  const to = list.find((x) => x.ty! > r.ty! && !x.x?.frame);
+  const to = list.find((x) => x.ty! > r.ty! && !isQuiet(x));
   if (!to) return undefined;
   return { to, sources: [...new Set([dateSource(store, r), dateSource(store, to)].filter(Boolean))].join('; ') };
 }
@@ -146,7 +153,7 @@ export function beside(store: Store, r: R, view?: Pick<RecordView, 'way'>): Catc
   const city = cityOf(store, r);
   if (city && hasPage(store, city)) return catchTo(store, 'beside', city, t('c.clause.city'));
   const next = view?.way?.next;
-  if (next && hasPage(store, next) && !next.x?.frame) return catchTo(store, 'beside', next, t('c.clause.list', store.schema.classes[r.cls]?.plural ?? r.cls));
+  if (next && hasPage(store, next) && !isQuiet(next)) return catchTo(store, 'beside', next, t('c.clause.list', store.schema.classes[r.cls]?.plural ?? r.cls));
   return homeCatch();
 }
 
@@ -163,7 +170,7 @@ export function catchesOf(store: Store, r: R, view?: Pick<RecordView, 'way'>): {
 /** A link to the page of a record, or its name alone when it has no page. A page about painful history says so before its name. */
 export function link(store: Store, r: R, words: Raw | string = r.label): Raw {
   if (!hasPage(store, r)) return h`${words}`;
-  return r.x?.frame ? h`<span class="quiet-mark">${t('c.quiet.mark')}:</span> <a href="${r.url}">${words}</a>` : h`<a href="${r.url}">${words}</a>`;
+  return isQuiet(r) ? h`<span class="quiet-mark">${t('c.quiet.mark')}:</span> <a href="${r.url}">${words}</a>` : h`<a href="${r.url}">${words}</a>`;
 }
 
 /** The lines of the block "Where am I?" for the page of a record. */
@@ -221,7 +228,7 @@ function wayBetween(store: Store, from: R, to: R): Step[] | undefined {
         ...r.inb.filter((e) => !SKIP.has(e[0])).map((e): [R | undefined, Step | undefined] => { const a = store.byId.get(e[1]); return [a, a ? { a, b: r, pred: e[0] } : undefined]; }),
       ];
       for (const [other, step] of steps) {
-        if (!other || !step || came.has(other.id) || other.cls === 'media' || other.cls === 'source' || other.x?.frame || !hasPage(store, other)) continue;
+        if (!other || !step || came.has(other.id) || other.cls === 'media' || other.cls === 'source' || isQuiet(other) || !hasPage(store, other)) continue;
         came.set(other.id, { prev: r.id, step });
         next.push(other);
       }

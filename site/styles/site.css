@@ -198,14 +198,13 @@ ol.ruled > li::before { content: counter(entry); min-width: 1.5rem; color: var(-
 .sources li:target { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; }
 .cite-as { overflow-wrap: anywhere; }
 
-/* A quiet page: no blue, no movement, no ornament. Its accounts are equal blocks. */
+/* A framed page: its accounts are equal blocks, one below the other at every width. A quiet page has no blue, no movement, no ornament. */
 .order, .verdict { color: var(--ink2); }
 .verdict { max-width: var(--measure); }
 .accounts { display: grid; grid-template-columns: 1fr; gap: 1.5rem; margin-top: 0.75rem; }
 .account { border-top: 1px solid var(--rule); padding-top: 0.75rem; }
 .account h2, .account h3, .account h4 { margin-top: 0; font-size: 1rem; }
 .account p { margin-top: 0.5rem; }
-@media (min-width: 64rem) { .accounts { grid-template-columns: 1fr 1fr; column-gap: 2rem; } }
 .card-q { font-weight: var(--heading-weight); }
 .verdict { margin-top: 1rem; }
 .quiet-mark { color: var(--ink2); font-size: var(--interface); }

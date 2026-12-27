@@ -62,7 +62,7 @@ by work order; no page states a date from this table.
 | Babylon, the first dynasty | about 1894 to 1595 BCE |
 | Dur-Kurigalzu and Babylon under the Kassites | about 1595 to 1155 BCE |
 | Assur | from about 2000 BCE; a kingdom from the 1300s BCE |
-| Kalhu, Dur-Sharrukin and Nineveh | 879 to 612 BCE |
+| Kalhu, Dur-Sharrukin and Nineveh | 878 to 612 BCE |
 | Babylon again | 626 to 539 BCE |
 | Babylon under the Persian kings | 539 to 331 BCE |
 | Seleucia on the Tigris | about 305 to 141 BCE |

@@ -10,14 +10,14 @@ import { t } from '#engine/site/lib/strings.ts';
 import { AZ, CLASS_INDEX } from './addresses.ts';
 import { pager, rows } from './records.ts';
 import { type Catch, frame, tablet } from './shell.ts';
-import { catchTo, homeCatch } from './ways.ts';
+import { catchTo, homeCatch, isQuiet } from './ways.ts';
 
 export const plural = (store: Store, cls: string): string => capital(store.schema.classes[cls]?.plural ?? cls);
 /** A figure of the museum about itself, marked so that the check can count it again. */
 export const claim = (name: string, n: number): Raw => h`<span data-claim="${name}">${num(n)}</span>`;
 
 const firstOf = (store: Store, list: readonly R[]): Catch => {
-  const r = list.find((x) => hasPage(store, x) && !x.x?.frame);
+  const r = list.find((x) => hasPage(store, x) && !isQuiet(x));
   return r ? catchTo(store, 'beside', r, t('c.clause.first')) : homeCatch();
 };
 
