@@ -52,7 +52,8 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `npm run check:built` | passes; every `data-claim` equals its count |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/I-63-blocks.md 10` | one row for each landing page: address, the blocks of its section, the blocks of the built page, and last “the same” or what is left out by which rule; 0 open |
 | `grep -o 'href="/seat/[a-z-]*/"' dist/seat/index.html` piped to `sort -u` and `wc -l` | 22 |
-| `for c in Susa Persepolis Antioch Medina Damascus Tabriz Sultaniyya Istanbul London; do if ! grep -q $c dist/seat/index.html; then echo $c; fi; done` | prints nothing: the first sentences of the seven seats name the cities, or what their sources say instead |
+| `python3 -I -c "import json;w=dict(zip('babylon-persian-kings seleucia kufa-and-basra wasit baghdad-jalayirids baghdad-ottoman-sultans baghdad-mandate-kingdom-republic'.split(),'Susa+Persepolis Antioch Medina+Damascus Damascus Tabriz+Sultaniyya Istanbul London'.split()));L={c['id'][7:]:c['long'].split('. ')[0] for c in json.load(open('schema/periods.json'))['chapters']};print([k for k in w if not all(x in L.get(k,'') for x in ['outside today',*w[k].split('+')])])"` | `[]`: the first sentence of each of the seven seats says “outside today's Iraq” and names its own cities. A seat that is printed goes back to its order, unless its source names another city and its hand-back says so |
+| `grep -o "outside today" dist/seat/index.html` piped to `wc -l` | 7 or more |
 | `grep -rl "Rule sat outside today" dist site` piped to `wc -l` | 0: no fixed line |
 | `python3 -I -c "import json;print(len(json.load(open('site/strings/en.json'))['c.home.text'].split()))"` | 80 to 140 |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/I-63-home.md 4` | a row for each sentence, 0 open |

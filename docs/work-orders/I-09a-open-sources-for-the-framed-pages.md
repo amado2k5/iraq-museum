@@ -6,7 +6,7 @@
 | Needs | I-01 |
 | May run beside | every other order of group A: it reads the harvest and the web, and changes no record. It shares `ingest/own-manifest.jsonl` (“Files that several orders write”) |
 | Model | Opus |
-| Size | 28 pages with 46 needed accounts that are not in hand, at most 20 minutes a page; then a second study for 22 pages, at most 10 minutes a page; then 70 needed accounts on 33 pages that count as in hand, checked again, at most 10 minutes an account: 25 hours at the most. Counted from the tables of the orders by `proof.py sources` |
+| Size | 28 pages with 47 needed accounts that are not in hand, at most 20 minutes a page; then a second study for 22 pages, at most 10 minutes a page; then 69 needed accounts on 32 pages that count as in hand, checked again, at most 10 minutes an account: 24 hours at the most. Counted from the tables of the orders by `proof.py sources` |
 | Second reader | yes: a fresh Sonnet opens every fifth row |
 
 ## Goal
@@ -71,7 +71,7 @@ Every page under a frame gets its accounts from texts that anyone can open. Whoe
    | `1915` | I-53 | `Academic consensus`, `Official position of Turkey` | open works by scholars other than Gaunt, Atto and Barthoma on 1915; for Turkey, a dated statement or speech of its head of state or its ministry on `mfa.gov.tr`, or a debate of its parliament. A page without a date does not count |
    | `Armenians in Iraq` | I-53 | `The Armenian community's own account`, `Academic consensus` | the diocese at Baghdad; `azad-hye.com`; Armenian newspapers and school histories; for scholars, open journals of Armenian studies and theses on Baghdad, Basra and Zakho |
    | `The shrine cities` | I-54b | `As Sunni tradition tells it`, `As Shi'i tradition tells it` | the scan of Ibn Jubayr, `travelsofibnjuba05ibnjuoft`, at Kufa and its neighbourhood, and the two scans of `aco`, read with Apple Vision; Ibn Battuta on Najaf in an edition out of copyright (the volume of the harvest is the second and does not have it) |
-   | `Dug and taken` | I-55 | `Official position of Iraq` | a dated text of the State Board of Antiquities, the ministry of culture or that of foreign affairs which names finds that were taken before 1939, or asks for them |
+   | `Dug and taken` | I-55 | `Academic debate`, `Official position of Iraq` | a dated text of the State Board of Antiquities, the ministry of culture or that of foreign affairs which names finds that were taken before 1939, or asks for them. For scholars, open articles and theses on the digs at Nineveh, Nimrud, Babylon or Ur and how their finds were divided: Samarra alone is too narrow |
    | `2003` | I-55 | `Official position of Iraq` | a dated text of an office of Iraq that names the looting of April 2003: `mofa.gov.iq`, the ministry of culture, the State Board of Antiquities |
    | `The dead of Ur` | I-55 | `Official position of Iraq` | a dated text of an office of Iraq on the human remains from Ur abroad |
    | `1968 to 2003` | I-50a | `The Fayli Kurdish community's own account` | Fayli Kurds on 1971 and 1980, in their own words: Shafaq News and its foundation; the societies at Baghdad, in Sweden and in Britain; memoirs |
@@ -106,7 +106,7 @@ Every page under a frame gets its accounts from texts that anyone can open. Whoe
    These are places that the writer of this order knows or was told of by a search, no list of texts: one that is closed or not there is written down as such.
    **Begin with the leads:** `/Volumes/country-build/work/design/leads/iraq-chatgpt.md`. ChatGPT and Gemini named them on 27 December 2026; nobody has opened them. A lead is no source: titles, authors and addresses can be wrong, and a row marked `closed` is a link at most. Each one passes the same test as every other text.
 
-4. **Then the second study.** On these pages the academic account rests on one study, and its label is `Academic debate`: `Yazidis` (I-30a); `Mandaeans` (I-30a); `Kurds` (I-30a); `Halabja` (I-50a); `The Anfal` (I-50a); `1968 to 2003` (I-50a); `The war with Iran` (I-50b); `Kuwait` (I-50b); `The sanctions` (I-50b); `1933` (I-50c); `1941` (I-50c); `March 2003` (I-52); `The Yazidis` (I-52); `The Flood` (I-54a); `The Garden` (I-54a); `Abraham and Ur` (I-54a); `The Tower` (I-54a); `The succession` (I-54b); `The shrine cities` (I-54b); `The schools` (I-54b); `Dug and taken` (I-55); `2003` (I-55). Look for a second scholar who does not lean on the first, 10 minutes a page. Found: a row in the first table under `Academic debate`, with the words “second study” in the cell on whose account it is; the order of the page then decides on `Academic consensus`. Not found: nothing is written, because the account itself is there.
+4. **Then the second study.** On these pages the academic account rests on one study, and its label is `Academic debate`: `Yazidis` (I-30a); `Mandaeans` (I-30a); `Kurds` (I-30a); `Halabja` (I-50a); `The Anfal` (I-50a); `1968 to 2003` (I-50a); `The war with Iran` (I-50b); `Kuwait` (I-50b); `The sanctions` (I-50b); `The marshes` (I-50b); `1933` (I-50c); `1941` (I-50c); `March 2003` (I-52); `The Yazidis` (I-52); `The Flood` (I-54a); `The Garden` (I-54a); `Abraham and Ur` (I-54a); `The Tower` (I-54a); `The succession` (I-54b); `The shrine cities` (I-54b); `The schools` (I-54b); `2003` (I-55). Look for a second scholar who does not lean on the first, 10 minutes a page. Found: a row in the first table under `Academic debate`, with the words “second study” in the cell on whose account it is; the order of the page then decides on `Academic consensus`. Not found: nothing is written, because the account itself is there.
 5. **Then every account that counts as in hand, once more.** The writer of the orders opened these documents on 26 December 2026, and the fifth column of the order's table says what each says and where. A first count had taken silent ones for sources, so nothing is taken on trust. For each label of this table open the documents, in the harvest and on the web alike, stand at the place, compare it with the fifth column, and write its row. You need not read the whole work: **whoever writes the page reads the cited part to its end.** A document that does not carry its account is no source: search for another, 10 minutes, and when none is found the account gets its row in the second table and counts as missing.
    | Page | Order | Needed, and in hand by the table |
    |---|---|---|
@@ -122,7 +122,7 @@ Every page under a frame gets its accounts from texts that anyone can open. Whoe
    | `Kuwait` | I-50b | `Academic debate` |
    | `The sanctions` | I-50b | `Academic debate` |
    | `March 1991` | I-50b | `Academic consensus`, `Official position of Iraq`, `The Shi'i Arab community's own account` |
-   | `The marshes` | I-50b | `Academic consensus`, `Official position of Iraq` |
+   | `The marshes` | I-50b | `Academic debate`, `Official position of Iraq` |
    | `1933` | I-50c | `Academic debate`, `The Assyrian, Chaldean and Syriac Christian community's own account` |
    | `1941` | I-50c | `Academic debate`, `The Jewish community's own account` |
    | `1950 to 1951` | I-50c | `Official position of Iraq` |
@@ -140,7 +140,6 @@ Every page under a frame gets its accounts from texts that anyone can open. Whoe
    | `Karbala` | I-54b | `As Sunni tradition tells it`, `As Shi'i tradition tells it` |
    | `The shrine cities` | I-54b | `Academic debate` |
    | `The schools` | I-54b | `As Sunni tradition tells it`, `Academic debate` |
-   | `Dug and taken` | I-55 | `Academic debate` |
    | `2003` | I-55 | `Academic debate` |
    | `The dead of Ur` | I-55 | `Academic debate` |
 6. **A text counts as found** when all four are true. Otherwise go on searching, and name it in the second table with what it lacks, unless the last of the four stops it: then nothing is written down.
@@ -175,7 +174,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `python3 -I docs/work-orders/proof.py sources` | “no fault”: every needed account that is not in hand by the tables of the orders (46 on 28 pages today), and every one that counts as in hand (70 today), has a row in one of the two tables; every row has all its cells, a known page, a label of its order, and a day; no address of the first table is on a closed host. It prints pages, in hand and waiting, before and after |
+| `python3 -I docs/work-orders/proof.py sources` | “no fault”: every needed account that is not in hand by the tables of the orders (47 on 28 pages today), and every one that counts as in hand (69 today), has a row in one of the two tables; every row has all its cells, a known page, a label of its order, and a day; no address of the first table is on a closed host. It prints pages, in hand and waiting, before and after |
 | `python3 -I docs/work-orders/proof.py sources fifth` | “no fault”: the reader's table has a row for each fifth row, and each ends with its answer |
 | `node .engine/bin/museum.ts private:check --on <today>` | passes; the new mark `ingest/reports/private-lists.json` is committed. Run it before `npm run check`, and again after `main` is merged in |
 | `npm run check` | passes |
