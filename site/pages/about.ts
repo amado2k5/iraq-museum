@@ -1,9 +1,11 @@
-// The ten pages about the museum. They are a series, "Colophon of the museum": each leads to the next. Their
-// texts stand in content/en/pages/; a figure is never typed there: the build reads it and marks it.
+// The eleven pages about the museum. They are a series, "Colophon of the museum": each leads to the next. Their
+// texts stand in content/en/pages/; a figure is never typed there: the build reads it and marks it. The text about the
+// open API is the engine's: it has no file there, and its headings keep their ids, because the footer leads to #mcp.
 import { readFileSync } from 'node:fs';
 import { join as path } from 'node:path';
 import { family } from '#engine/tools/lib/config.mjs';
 import { ROOT } from '#engine/tools/lib/paths.ts';
+import { apiPage } from '#engine/site/kit/api-page.ts';
 import type { Ctx } from '#engine/site/kit/museum.ts';
 import { repositoryUrl } from '#engine/site/kit/views.ts';
 import { typefaceCredits } from '#engine/site/lib/assets.ts';
@@ -81,22 +83,23 @@ function listOf(store: Store, k: string): Raw | '' {
 export function aboutPages(ctx: Ctx): void {
   const { store } = ctx;
   const put = values(store);
+  const api = apiPage(store);
+  const openingOf = (k: string): string => (k === 'api' ? api.line : firstSentence(textOf(k).split('\n\n')[0]!));
   ABOUT.forEach((k, i) => {
     const url = aboutUrl(k);
     const title = t(`c.about.${keyOf(k)}.title`);
-    const text = textOf(k);
-    const opening = firstSentence(text.split('\n\n')[0]!);
-    const html = prose(text, new Notes()).s.replace(/\{\{([a-z-]+)\}\}/g, (all: string, name: string) => put[name] ?? all);
+    const opening = openingOf(k);
+    const html = (k === 'api' ? h`<p>${api.line}</p>${api.body}` : prose(textOf(k), new Notes())).s.replace(/\{\{([a-z-]+)\}\}/g, (all: string, name: string) => put[name] ?? all);
     if (/\{\{/.test(html)) throw new Error(`content/en/pages/${keyOf(k)}.md asks for a value that the build does not have: ${/\{\{[^}]*\}\}/.exec(html)![0]}`);
     const next = ABOUT[i + 1];
     const catches: Catch[] = next !== undefined
-      ? [{ kind: 'series', href: aboutUrl(next), what: t('c.tablet.n', i + 2, ABOUT.length), name: t(`c.about.${keyOf(next)}.title`), line: firstSentence(textOf(next).split('\n\n')[0]!) }]
+      ? [{ kind: 'series', href: aboutUrl(next), what: t('c.tablet.n', i + 2, ABOUT.length), name: t(`c.about.${keyOf(next)}.title`), line: openingOf(next) }]
       : [{ kind: 'beside', href: '/', what: t('c.kind.home'), name: DESIGN.name, line: t('c.home.opening'), clause: t('c.clause.home') }];
     ctx.page(url, frame(store, { url, title, desc: opening }, tablet({
       top: { ...(LARGE.includes(k) ? { emblem: true as const } : {}), kind: [DESIGN.words.footer[0], t('c.tablet.n', i + 1, ABOUT.length)], title, where: [h`${t('c.where.series')} ${DESIGN.words.footer[0]}: ${t('c.where.tablet', i + 1, ABOUT.length)}`] },
       body: h`<div class="text">${raw(numbered(html).html)}</div>${listOf(store, k)}`,
       catches, ...(next === undefined ? { catchNote: t('c.catch.last') } : {}),
-      colophon: { place: t('c.colophon.place', i + 1, ABOUT.length, DESIGN.words.footer[0]), written: ownWritten(keyOf(k)), credits: ownRevised(keyOf(k)), cite: url },
+      colophon: { place: t('c.colophon.place', i + 1, ABOUT.length, DESIGN.words.footer[0]), ...(k === 'api' ? {} : { written: ownWritten(keyOf(k)) }), credits: ownRevised(keyOf(k)), cite: url },
     })), { family: k === 'method' ? 'method' : 'about' });
   });
 }

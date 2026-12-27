@@ -25,8 +25,8 @@ export const DESIGN = JSON.parse(readFileSync(path(ROOT, 'site', 'design.json'),
 /** The seven words of the header, in the order of the design, with their addresses. */
 export const DOORS = ['/series/', '/place/', '/seat/', '/group/', '/object/', '/script/', '/index/'].map((url, i) => [url, DESIGN.header[i]!] as const);
 export const [READ_ON, TURN_OVER] = DESIGN.moves;
-/** The ten pages about the museum, in the order of their series. */
-export const ABOUT = ['', 'method', 'sources', 'licences', 'cite', 'accessibility', 'privacy', 'data', 'volunteer', 'donate'] as const;
+/** The eleven pages about the museum, in the order of their series. */
+export const ABOUT = ['', 'method', 'sources', 'licences', 'cite', 'accessibility', 'privacy', 'data', 'api', 'volunteer', 'donate'] as const;
 export const aboutUrl = (key: string): string => (key ? `/about/${key}/` : '/about/');
 
 type Giving = { email: string; shop: string; costs: string; family_volunteers: string; ways: { name: string; url: string; rhythm?: 'month' | 'both' }[] };
@@ -184,7 +184,7 @@ ${head(LOOK, { early: ['/assets/theme.js', ...early], ...headOpts })}
 ${body}
 </main>
 <footer class="site-foot"><p class="foot-name">${emblem(48)}${title}</p><p class="foot-line">${t('c.foot.line')} ${t('c.foot.licences', textLicence(), dataTermsLine(store))}</p>
-<nav aria-label="${DESIGN.words.footer[0]}"><h2>${DESIGN.words.footer[0]}</h2><ul>${ABOUT.filter((k) => k !== 'volunteer' && k !== 'donate').map((k) => h`<li><a href="${aboutUrl(k)}">${t(`c.about.${k || 'who'}.title`)}</a></li>`)}</ul></nav>
+<nav aria-label="${DESIGN.words.footer[0]}"><h2>${DESIGN.words.footer[0]}</h2><ul>${ABOUT.filter((k) => k !== 'volunteer' && k !== 'donate' && k !== 'api').map((k) => h`<li><a href="${aboutUrl(k)}">${t(`c.about.${k || 'who'}.title`)}</a></li>`)}</ul></nav>
 <nav aria-label="${t('c.hand')}"><h2>${t('c.hand')}</h2><ul>${HAND.map(([href, key]) => h`<li><a href="${href}"${outside(href)}>${t(`c.hand.${key}`)}</a></li>`)}<li><a href="mailto:${GIVING.email}">${GIVING.email}</a></li></ul></nav>
 <nav aria-label="${DESIGN.words.footer[1]}"><h2>${DESIGN.words.footer[1]}</h2><ul><li><a href="${repositoryUrl()}" rel="external">${t('c.foot.repository')}</a></li></ul></nav>
 <nav aria-label="${DESIGN.words.footer[2]}"><h2>${DESIGN.words.footer[2]}</h2><ul><li><a href="${parent.url}" rel="external">${parent.name}</a></li>${sisters.map((s) => h`<li><a href="${s.url}" rel="external">${s.name}</a></li>`)}</ul></nav>
