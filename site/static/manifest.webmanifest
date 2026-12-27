@@ -1,0 +1,22 @@
+{
+ "name": "The Catchline",
+ "short_name": "The Catchline",
+ "description": "The museum of Iraq, read tablet by tablet: every page ends with the first line of the next.",
+ "lang": "en",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#D9C7A6",
+ "theme_color": "#E6D6BA",
+ "icons": [
+  {
+   "src": "/favicon.svg",
+   "type": "image/svg+xml",
+   "sizes": "any"
+  },
+  {
+   "src": "/apple-touch-icon.png",
+   "type": "image/png",
+   "sizes": "180x180"
+  }
+ ]
+}

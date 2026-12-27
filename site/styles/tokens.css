@@ -1,0 +1,64 @@
+/* Written by tools/design.mjs from site/design.json. Change that file and run the tool; do not change this one. */
+:root {
+  --ground: #E6D6BA;
+  --ground2: #D9C7A6;
+  --ink: #2A211A;
+  --ink2: #55473A;
+  --rule: #7C6B55;
+  --link: #2A211A;
+  --visited: #55473A;
+  --accent: #1C3C8C;
+  --on-accent: #FFFFFF;
+  --focus: #1C3C8C;
+  --focus-on-accent: #E6D6BA;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #221A12;
+    --ground2: #29221C;
+    --ink: #E9DDC8;
+    --ink2: #B9AB92;
+    --rule: #85765F;
+    --link: #E9DDC8;
+    --visited: #B9AB92;
+    --accent: #93B2FF;
+    --on-accent: #1C1713;
+    --focus: #93B2FF;
+    --focus-on-accent: #221A12;
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #221A12;
+  --ground2: #29221C;
+  --ink: #E9DDC8;
+  --ink2: #B9AB92;
+  --rule: #85765F;
+  --link: #E9DDC8;
+  --visited: #B9AB92;
+  --accent: #93B2FF;
+  --on-accent: #1C1713;
+  --focus: #93B2FF;
+  --focus-on-accent: #221A12;
+}
+html {
+  --scale: 1.25;
+  --leading: 1.5;
+  --measure: 62ch;
+  --interface: 0.8421052631578947rem;
+  --heading-weight: 700;
+  --radius-control: 0.15789473684210525rem;
+  --radius-panel: 0.7368421052631579rem;
+  --radius-figure: 0.10526315789473684rem;
+  --column: 46rem;
+  --read-on-ms: 320ms;
+  --read-on-ease: cubic-bezier(.3,0,.1,1);
+  --turn-over-ms: 140ms;
+  --turn-over-ease: linear;
+  font-size: 118.75%;
+}
+@media (min-width: 1600px) { html { font-size: 125%; } }
+@media (min-width: 1920px) { html { font-size: 134.375%; } }
+@media (min-width: 2560px) { html { font-size: 187.5%; } }
+@media (min-width: 3840px) { html { font-size: 268.75%; } }
+/* A projector that shows 1280 by 720 gets the size of the first step. */
+@media (width: 1280px) and (height: 720px) { html { font-size: 125%; } }

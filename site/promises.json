@@ -1,0 +1,21 @@
+{
+ "v": 1,
+ "about": "What The Catchline promises its visitors, for the smoke test after a deploy. The museum has no large map with tiles (the page of the map shows small maps that the build draws), so it has no atlas. Its pictures come from the media packs, and the page From one to another asks the graph service.",
+ "families": {
+  "place": "/place/",
+  "object": "/object/",
+  "seat": "/seat/",
+  "series": "/series/",
+  "person": "/person/",
+  "monument": "/monument/",
+  "state": "/state/",
+  "holder": "/holder/",
+  "source": "/source/",
+  "area": "/area/"
+ },
+ "search": ["/search/index.json", "/search/guides.json"],
+ "atlas": false,
+ "media": ["picture"],
+ "texts": { "index": "/search/text/index.json", "word": "glass" },
+ "graph": { "record": "place/samarra" }
+}

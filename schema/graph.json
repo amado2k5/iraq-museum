@@ -1,0 +1,80 @@
+{
+ "about": "The order in which the records are loaded into the graph (engine: docs/engineering/05-graph.md, section 3).",
+ "steps": [
+  {
+   "name": "first rank",
+   "where": {
+    "imp": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "name": "people, states, events, monuments",
+   "where": {
+    "cls": [
+     "person",
+     "state",
+     "event",
+     "monument",
+     "work",
+     "group",
+     "topic"
+    ]
+   }
+  },
+  {
+   "name": "things with a findspot",
+   "where": {
+    "cls": [
+     "object"
+    ],
+    "has": [
+     "found_at"
+    ]
+   }
+  },
+  {
+   "name": "cities and towns",
+   "where": {
+    "cls": [
+     "place"
+    ],
+    "kind": [
+     "city",
+     "town",
+     "ancient-city"
+    ]
+   }
+  },
+  {
+   "name": "other things",
+   "where": {
+    "cls": [
+     "object"
+    ]
+   }
+  },
+  {
+   "name": "other places",
+   "where": {
+    "cls": [
+     "place"
+    ]
+   }
+  },
+  {
+   "name": "roads",
+   "where": {
+    "cls": [
+     "route"
+    ]
+   }
+  }
+ ],
+ "never": [
+  "media",
+  "source"
+ ]
+}

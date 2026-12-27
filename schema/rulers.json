@@ -1,0 +1,23 @@
+{
+ "about": "The rulers of the states of Iraq and the words of their rule. The first slice holds the Abbasid caliphs at Samarra.",
+ "offices": [],
+ "office_facts": [],
+ "generic_offices": [],
+ "ruler_of": [
+  "state/abbasid-caliphate"
+ ],
+ "words": [
+  "caliph"
+ ],
+ "consort": [],
+ "houses": [
+  "state/abbasid-caliphate"
+ ],
+ "doubt": [],
+ "exclude": [],
+ "jurisdictions": [],
+ "about_dates": {
+  "qualifier": "",
+  "values": []
+ }
+}

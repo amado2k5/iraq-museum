@@ -1,0 +1,72 @@
+{
+ "about": "The spellings that the names of Iraq share: the letters that Arabic, Kurdish and Persian write differently, the hamza, then the ways to write Arabic names in Latin letters.",
+ "folds": [
+  [
+   "ک",
+   "ك"
+  ],
+  [
+   "ی",
+   "ي",
+   "ى"
+  ],
+  [
+   "ه",
+   "ە",
+   "ہ",
+   "ھ",
+   "ة"
+  ],
+  [
+   "أ",
+   "إ",
+   "آ",
+   "ا"
+  ],
+  [
+   "ء",
+   ""
+  ],
+  [
+   "kh",
+   "x"
+  ],
+  [
+   "gh"
+  ],
+  [
+   "dh",
+   "d"
+  ],
+  [
+   "th",
+   "t"
+  ],
+  [
+   "q",
+   "k"
+  ],
+  [
+   "a",
+   "e",
+   "i",
+   "o",
+   "u",
+   "y",
+   "w",
+   ""
+  ],
+  [
+   "h$",
+   ""
+  ]
+ ],
+ "article": {
+  "word": "ال",
+  "after": "وبك"
+ },
+ "words": [
+  "en",
+  "ar"
+ ]
+}

@@ -41,7 +41,7 @@ The closed list for `schema/perspectives.json`:
 | Each community of the land | D | each community's own published sources | The community's own account first; Academic consensus beside it | the name the community uses for itself | names given by others ("devil worshippers", "Sabians" as an insult) |
 | The Flood, the Garden, Abraham at Ur, the Tower | E | what the tablets, the scriptures and the sites each hold | Academic consensus on the texts and the sites; As each tradition tells it | "is told", "the tablet says", "the site shows" | "myth", "really", "proved" |
 | The succession to the Prophet; Karbala; the shrine cities; the schools of Kufa and Basra | F | dated events from the early sources | Sunni sources first; Academic consensus; Shi'i account; each other view | killed, buried, mourned, visited | words of praise or blame for either side |
-| What was dug and taken, 1840s to 1930s; the looting of 2003; human remains from the royal tombs | G | each holder's own statement; the antiquities laws of the time; UNESCO and police records of returns | Holder's statement, in the agreed core; Academic consensus; Official position of Iraq | excavated, divided under the law of <year>, exported, looted, returned | "gift"; "rescued"; "saved" |
+| What was dug and taken, 1840s to 1930s; the looting of 2003; human remains from the royal tombs | G | each holder's own statement; the antiquities laws of the time; UNESCO and police records of returns | Holder's statement, in the agreed core; Academic consensus or debate; Official position of Iraq | excavated, divided under the law of <year>, exported, looted, returned | "gift"; "rescued"; "saved" |
 
 ## 3. The hard block in this museum
 
@@ -86,7 +86,7 @@ places and counts.
 | Where was Akkad | each proposed site, with its evidence |
 | The Flood: one story on many tablets and in three scriptures | the tablets; as each tradition tells it |
 | Who succeeded the Prophet | Sunni sources; Academic consensus; Shi'i account |
-| The division of finds: law or loss | the antiquities laws of the time; Official position of Iraq; holders' statements |
+| The finds of Samarra abroad: on what ground they are kept outside Iraq | the antiquities laws of the time; Official position of Iraq; holders' statements |
 
 ## 6. What the check says, and what the writer does
 
@@ -113,4 +113,4 @@ One finished page for each kind, each read by a second reader before it is merge
 | D | The Yazidis |
 | E | The Flood |
 | F | Karbala |
-| G | The division of finds at Samarra, which the thin slice needs |
+| G | The finds of Samarra, which the thin slice needs |

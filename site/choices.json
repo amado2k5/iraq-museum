@@ -1,0 +1,24 @@
+{
+ "about": "The choices that are made by hand for the pages of The Catchline (docs/engineering/03-information-architecture.md, section 2.0 and 2.17). `beside`: a page that the museum sets beside another, with one clause. `grey`: what is at the page that the grey line of a quiet page leads to. `cards`: the card of readings of a page. `own`: who wrote the museum's own pages and when. `paths`: the examples of the page From one to another.",
+ "beside": [
+  { "from": "object/millefiori-glass-tile-fragments", "to": "object/shaped-glass-inlay-pieces", "clause": "glass of another shape, also excavated at Samarra" },
+  { "from": "object/shaped-glass-inlay-pieces", "to": "object/polychrome-luster-tile-fragment", "clause": "a wall tile of clay, also excavated at Samarra" },
+  { "from": "object/polychrome-luster-tile-fragment", "to": "holder/metropolitan-museum-of-art", "clause": "the museum that keeps it today" },
+  { "from": "monument/great-mosque-of-samarra", "to": "person/al-mutawakkil", "clause": "the caliph who had it built" },
+  { "from": "person/al-mutawakkil", "to": "state/abbasid-caliphate", "clause": "the state he ruled" },
+  { "from": "state/abbasid-caliphate", "to": "place/baghdad", "clause": "the city the court went back to" },
+  { "from": "place/samarra", "to": "place/baghdad", "clause": "the city the court came from" },
+  { "from": "place/baghdad", "to": "place/samarra", "clause": "the city the court moved to in 836" }
+ ],
+ "grey": {
+  "event/the-finds-of-samarra": "its names and its place in the list of seats"
+ },
+ "cards": {
+  "event/the-finds-of-samarra": "the-finds-of-samarra-abroad"
+ },
+ "own": { "by": "Claude Fable 5.2", "written": "2026-12-26" },
+ "paths": [
+  ["object/millefiori-glass-tile-fragments", "person/al-mutawakkil"],
+  ["monument/great-mosque-of-samarra", "place/baghdad"]
+ ]
+}

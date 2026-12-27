@@ -1,0 +1,42 @@
+{
+ "about": "How the sources of Iraq write its names: the Arabic article in the forms that it takes before a sun letter, and common words of place names in their spellings.",
+ "particles": [
+  "al",
+  "el",
+  "ad",
+  "ar",
+  "as",
+  "ash",
+  "at",
+  "az",
+  "an"
+ ],
+ "same": [
+  [
+   "tell",
+   "tall",
+   "tel"
+  ],
+  [
+   "abu",
+   "abou"
+  ],
+  [
+   "sheikh",
+   "shaykh",
+   "shaikh"
+  ],
+  [
+   "wadi",
+   "wady"
+  ],
+  [
+   "qasr",
+   "kasr"
+  ],
+  [
+   "jabal",
+   "jebel"
+  ]
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "about": "The closed list of labels of the museum (docs/engineering/05-editorial-frames.md, section 1) and its frames. The first slice holds one frame, of kind G.",
+ "labels": [
+  "Academic consensus",
+  "Academic debate",
+  "Official position of Iraq"
+ ],
+ "frames": {
+  "event/the-finds-of-samarra": {
+   "frame": "finds-of-samarra",
+   "kind": "G",
+   "order": "modern",
+   "labels": [
+    "Academic debate",
+    "Official position of Iraq"
+   ],
+   "left_to_others": [
+    "gift",
+    "rescued",
+    "saved"
+   ],
+   "way_out": "place/samarra"
+  }
+ }
+}
