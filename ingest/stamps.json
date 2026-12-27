@@ -4,33 +4,33 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "35484564467fac230ac6601966c1ac81957550ab413d6cb4b53a18399fc17234",
+   "inputs": "7037aa527c00a41c69a6a6be80ac4fabd716e0ddde720e55e5637b02acc01451",
    "after": ""
   },
   {
    "name": "samarra",
-   "inputs": "65ad7b830c13d62685c0781ae4902ed412d853f57d0fbee951f6d023be74a05e",
-   "after": "0e978f2b49a5a40b95b8358c3aa7bf6f9e6c884f38edbe52ccb1392c65b5b563"
+   "inputs": "3825ed660ed4cb034b8f8ecc8ce85afc773531a694040e6ca72fe61ac99a54dc",
+   "after": "4d66ec00f2e94c3e30b496336bfcbf4ea0dc62bb24f9f886063c57517c09a4e7"
   },
   {
    "name": "flood-garden-abraham-tower",
-   "inputs": "80b0ae53b6b96dcb32944db9b7f1fd1029d08c60d55de18bf2d7c7eb04a1b79e",
-   "after": "cdf9e6b60e1ccb1da36f04a997120c32dfebe5c88d7349b75fc83a4679659c2b"
+   "inputs": "0de095ad8344e03c28ab9cfada78bcb14315be705be3ee94588dee1ee44d8ad3",
+   "after": "26a2861c881bee2fc1ac4c14c78aaff8d2216deb454d24bc4577dc4d3e3aed77"
   },
   {
    "name": "the-bath-years-halabja-anfal",
-   "inputs": "95ed458e9c18cf2729ecce571525c60608eb5e05aa0d41ef51b3dd099e0bfc6a",
-   "after": "503c08a4d2747f6751476d5e33b7d2312c2fe0ae3237301d726b6b35352b37fd"
+   "inputs": "762e00439b583794199c88ffa46dcad82ad3323039e7795b71607f30df7e77be",
+   "after": "17af6f17deb3f49f092c62e10bf38ed34f3af10f3e64c05f30e91e9f0561c7c8"
   },
   {
    "name": "communities",
-   "inputs": "25eee7c47c859f7aef3e0ac45f5fde17066e59b4763484f03fc2a9fdb5418828",
-   "after": "e46dba96a738485bf28879c555cfd253ab4bf06db11c66f80f7acc9c1ada456a"
+   "inputs": "1c029a9d1612fbca1dfd7202461d2273bf07483f0b3a8f0aff47407eecfd9952",
+   "after": "72eed674791923fd196caba3aa32715a8fcf904ebfbeb919734b51da58aa23ec"
   },
   {
    "name": "kirkuk-and-the-disputed-territories",
-   "inputs": "487f90e374c84aad5dc3f43564cc505d8a2b50c7ca4cb3f2fb2304c8a5548f6f",
-   "after": "5a419d74d0ba16454e66a9a5d6e4ba6aa9e40d1cd0dc90a5452c4336cd2cd713"
+   "inputs": "e0a7ef11519b6aaec4bf36870fb7416dd0e9c437ba3aa13d2f03365111390fd7",
+   "after": "fe3ae61ae2b44e560a4ef0240fb13d3854fb292ccd9af42da9549fb492d0fa08"
   }
  ]
 }
