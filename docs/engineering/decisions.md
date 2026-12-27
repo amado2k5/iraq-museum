@@ -154,3 +154,17 @@ a door to it, so the three stand apart.
 **To reverse.** Take `HAND` out of the header and the footer in `site/pages/shell.ts`, and the two names out of `ABOUT`. If
 the pages go, `schema/former.json` and `site/addresses.lock` need a line for each. For another emblem, change `emblem.svg`
 and run `node tools/card.mjs`.
+
+## D13 · The base lists (order I-01)
+
+**Decided** on 27 December 2026 with the order `docs/work-orders/I-01-base-lists.md`, whose rows stand letter by letter in
+`schema/`. What had changed since the order was written, or what it left open:
+
+- `schema/sources.json` held 50 rows when the order began, not the slice's 20: the framed pages had added theirs. The 29
+  new rows of the order are added and none is taken out, so there are 79, not 49.
+- `source/esa-worldcover` has the order's words “CC BY 4.0, with the credit of the same section”. They point to a section
+  that a visitor cannot see. The manifest lines of the harvest give the credit itself.
+
+**Why.** The order.
+
+**To reverse.** Take the rows out of the schema files and run `museum ingest base --on <day>`.

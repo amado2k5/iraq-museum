@@ -5,7 +5,7 @@ The last column holds the numbers of “Hand back” in one line.
 
 | ID | State | Pull request | Numbers |
 |---|---|---|---|
-| I-01 | open | | |
+| I-01 | taken (a Sonnet helper, 2026-12-27; handed over, the import has not run) | | schema rows written; `data/` not yet made |
 | I-02 | open | | |
 | I-03 | open | | |
 | I-04 | open | | |
