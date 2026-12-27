@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Catchline, the museum of Iraq (`amado2k5/iraq-museum`) |
-| Needs | I-09; I-30a |
+| Needs | I-09; I-09a; I-30a |
 | May run beside | every other order of group B but I-30a, I-30b and I-53: these three run one after the other, because all write `ingest/selected/communities.json`; with the others it shares `schema/perspectives.json`, `content/reviews/pages.json`, `ingest/frames.json`, `site/choices.json`, `ingest/order.json`, `ingest/own-manifest.jsonl`, `ingest/reports/private-lists.json` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; both readers Opus and Sonnet |
 | Size | 6 pages; each page 400 to 700 words, each account 100 to 200 words as an aim. Counted from sections 2, 5 and 7 of the frames |
@@ -56,7 +56,7 @@ Sunni Arabs, Turkmen, Shabak, Kaka'i, Fayli Kurds and Marsh Arabs have their rec
 ## Steps
 
 1. Branch `wo/I-30b-communities-whose-text-is-sought` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read.
-2. **First the search, before a word is written.** Look for each needed account that the table “Each account and its document” still marks “wanted” or “none known”. Look here, each host after its `robots.txt` in a call of its own, and then wherever these lead:
+2. **First the search, before a word is written.** Look for each needed account that the table “Each account and its document” still marks “wanted” or “none known”. **`docs/work-orders/accounts-found.md` of I-09a comes first:** it has looked once, in two tables. The documents of a page come from this order's own table, then from that one; when both have one for the same account, the open one that speaks most directly on the subject comes first, and both may be cited. Then look where I-09a did not. Look here, each host after its `robots.txt` in a call of its own, and then wherever these lead:
    - **Sunni Arabs:** the Sunni endowment office; the journals of the universities of Mosul, Tikrit and Anbar; newspapers of Mosul; memoirs by people of Mosul, Ramadi, Tikrit and Hawija;
    - **The academic view:** the open theses of Leeds and Sheffield (`etheses.whiterose.ac.uk`), Utrecht, Emory and McGill; `core.ac.uk`; OAPEN; the Iraqi Academic Scientific Journals; the open articles of Cambridge, PLOS and Europe PMC; Middle East Report;
    - **Turkmen:** the Kirkuk Foundation at Istanbul and its journal Kardaşlık; the Turkmen press of Kirkuk and Tal Afar; Shafaq News;
@@ -64,7 +64,7 @@ Sunni Arabs, Turkmen, Shabak, Kaka'i, Fayli Kurds and Marsh Arabs have their rec
    - **Kaka'i:** the societies for Kaka'i and Yarsan culture at Halabja, Erbil and in Europe; the foundation Masarat; the statements that Shafaq News prints;
    - **Fayli Kurds:** Shafaq News and its foundation, which come from this community; societies of Fayli Kurds at Baghdad, in Sweden and in Britain; memoirs of the deportations of 1980.
 
-   These are places that the writer of this order knows or was told of by a search, no list of texts: one that is closed or not there is written down as such. A host that bars our program is not entered by another road. Nobody writes to anybody. Every title is screened against the check `safety` before it is noted. The hand-back says for each needed account where it was looked for, on which day, and what was found. **Only after that does a page wait.** Then open the documents marked “found and opened”: the writer of this order looked into them and did not read them whole. A document that does not carry its account is no source: count again.
+   These are places that the writer of this order knows or was told of by a search, no list of texts: one that is closed or not there is written down as such. A host that bars our program is not entered by another road. Nobody writes to anybody. Every title is screened against the check `safety` before it is noted. The hand-back says for each needed account where it was looked for, on which day, and what was found. **Only after that does a page wait.** Then open the documents marked “found and opened”: the writer of this order looked into them and did not read them whole, and I-09a noted the place that speaks. **Whoever writes the page reads the cited part to its end.** A document that does not carry its account is no source: count again.
 3. **The records.** Write `docs/work-orders/proof/I-30b-pages.txt`, one record id a line, in the order of the table. An id of an item of the harvest is copied from the record that I-04 made (`grep -l '"id":"Q…"' data/*/*.jsonl`), and keeps the flag `contested`; a record that is not there is written by “Records by hand” into `ingest/selected/communities.json`, and its step `{ "name": "communities", "run": "selected", "stage": "library", "list": "communities" }` at the end of `ingest/order.json`. Each record keeps `below-floor` until both readers have said yes to its page. **A page that waits leaves nothing half done:** its frame (the row in `ingest/frames.json` for an imported record, `x.frame` for one by hand, and its row in `frames` of `schema/perspectives.json`), its text and its card are committed together with the readers' lines, or not at all.
 4. **Write these pages,** each as “A framed page” says:
    | Record | Kind, `order` | Labels, in this order | Way out | What binds it to this land |

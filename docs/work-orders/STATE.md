@@ -14,6 +14,7 @@ The last column holds the numbers of “Hand back” in one line.
 | I-07 | open | | |
 | I-08 | open | | |
 | I-09 | open | | |
+| I-09a | open | | |
 | I-10 | open | | |
 | I-11 | open | | |
 | I-12 | open | | |

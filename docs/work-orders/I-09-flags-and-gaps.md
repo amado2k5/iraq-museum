@@ -4,7 +4,7 @@
 |---|---|
 | Museum | The Catchline, the museum of Iraq (`amado2k5/iraq-museum`) |
 | Needs | I-03; I-04; I-05; I-06; I-07; I-08 |
-| May run beside | nothing: it reads every record |
+| May run beside | I-09a, which changes no record; nothing else, because it reads every record |
 | Model | Sonnet; the second reader Opus |
 | Size | every record of `data/`, counted with `wc -l data/*/*.jsonl`; estimated 45,000 to 60,000, most of them things in lists. The slice has 48 records |
 | Second reader | yes: every record that is flagged never shown, human remains, modern dead or contested, and a sample of 200 that were not flagged |
