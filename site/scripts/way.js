@@ -24,6 +24,15 @@ const classes = Object.fromEntries(Object.entries(S.own).map(([cls, word]) => [w
 const idOf = (url) => { const [, word, slug] = /^\/([a-z-]+)\/([^/]+)\/$/.exec(url) ?? []; return word ? `${classes[word] ?? word}/${slug}` : ''; };
 const urlOf = (id) => { const [cls, slug] = id.split('/'); return `/${S.own[cls] ?? cls}/${slug}/`; };
 const idShaped = (text) => /^[a-z]+\/[a-z0-9-]+$/.test(text);
+/** The words of an id, where no file gives the name of its record. */
+const wordsOf = (id) => id.slice(id.indexOf('/') + 1).replaceAll('-', ' ');
+
+/** The name of a record, from the names index of the build. */
+async function nameOf(id) {
+  names ??= await file('/search/index.json');
+  const found = names ? await answer(wordsOf(id), names, file, null).catch(() => undefined) : undefined;
+  return found?.hits.find((x) => idOf(x.url ?? '') === id)?.label ?? wordsOf(id);
+}
 
 /** The record that a visitor means: an id as it is, else the first record of that name. */
 async function recordOf(text) {
@@ -39,7 +48,7 @@ function say(words) { box.replaceChildren(make('p', null, words)); }
 function show(body) {
   const way = body.paths?.[0];
   if (!body.found || !way) { say(S.none); return true; }
-  const name = (node) => (node.label ?? node.id);
+  const name = (node) => (node.label ?? wordsOf(node.id));
   const steps = way.steps.map((s, i) => {
     const a = way.nodes.find((n) => n.id === s.a) ?? way.nodes[i];
     const b = way.nodes.find((n) => n.id === s.b) ?? way.nodes[i + 1];
@@ -71,18 +80,28 @@ async function ask(a, b) {
   root.setAttribute('data-answered', '');
 }
 
+/** What a field asks: the id behind a name that `write` put there, as long as nobody changed it, else its words. */
+const meant = (input) => (input.dataset.name === input.value ? input.dataset.id : input.value);
 form.hidden = false;
 form.addEventListener('submit', (event) => {
   event.preventDefault();
-  if (from.value.trim() && to.value.trim()) ask(from.value, to.value);
+  if (from.value.trim() && to.value.trim()) ask(meant(from), meant(to));
 });
+/** Writes what the address asks into a field: an id as the name of its record, other words as they are. */
+async function write(input, text, mine) {
+  if (!idShaped(text)) { input.value = text; return; }
+  const name = await nameOf(text);
+  if (mine !== turn) return;
+  Object.assign(input.dataset, { name, id: text });
+  input.value = name;
+}
 function fromAddress() {
   const params = new URLSearchParams(location.hash.replace(/^#/, ''));
   const [a, b] = [params.get('from'), params.get('to')];
   if (!a || !b) return;
-  from.value = a;
-  to.value = b;
   ask(a, b);
+  write(from, a, turn);
+  write(to, b, turn);
 }
 // The examples of the page: a button asks the service for the same way and writes it into the address.
 for (const b of document.querySelectorAll('button[data-ask]')) {

@@ -15,7 +15,7 @@ import { deriveWays } from './pages/ways.ts';
 const RECORD_CLASSES = ['place', 'area', 'period', 'object', 'state', 'event', 'route', 'monument', 'person', 'group', 'work', 'topic', 'holder', 'source'];
 
 const museum: Museum = {
-  styles: { sheet: ['tokens.css', 'faces.css', 'site.css'] },
+  styles: { sheet: ['tokens.css', 'fonts.css', 'site.css'] },
   ...LOOK,
   engineScripts: ['theme.js', 'search-keys.js', 'search-text.js'],
   classIndex: CLASS_INDEX,

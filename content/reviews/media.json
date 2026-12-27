@@ -1,4 +1,45 @@
 {
  "v": 1,
- "reviewed": []
+ "reviewed": [
+  {
+   "id": "media/bell-11600",
+   "reader": "Claude Opus 5.6, picture reader",
+   "date": "2026-12-27",
+   "answer": "people-alive-and-free",
+   "reason": "An album page with views of a ruined brick wall in open ground; in the lower left view a small dark figure, it seems with an animal, is at the foot of an arch, far away and in no distress.",
+   "saw": "61acbe1a4d234dba66cf23a18776ae994b65e94da91283709d44094ccd335012"
+  },
+  {
+   "id": "media/bell-11602",
+   "reader": "Claude Opus 5.6, picture reader",
+   "date": "2026-12-27",
+   "answer": "no-people",
+   "reason": "An album page with wide views over open land, a walled enclosure and a distant town; the dark shape at the lower right of the upper view is a shadow on the ground, and no person can be seen.",
+   "saw": "d0bf13b553bc97fa9c5ea5fb5da80d07e220cb21cf8711597e80cc3e20d25eb2"
+  },
+  {
+   "id": "media/met-447635",
+   "reader": "Claude Opus 5.6, picture reader",
+   "date": "2026-12-27",
+   "answer": "no-people",
+   "reason": "Four pieces of clear glass with brown stains on a pale ground; no person is in the photograph.",
+   "saw": "a22b4a2aa2e16250c0a11b60107b640b474b000be33c9310625deac56e8b6ae5"
+  },
+  {
+   "id": "media/met-447647",
+   "reader": "Claude Opus 5.6, picture reader",
+   "date": "2026-12-27",
+   "answer": "no-people",
+   "reason": "Two small pieces of glass with patterns of dots, rings and squares; no person is in the photograph.",
+   "saw": "12894eee9c735690fa82d162c3a9cd0c1d1ab16c9662f0da7c9890681eb49966"
+  },
+  {
+   "id": "media/met-447657",
+   "reader": "Claude Opus 5.6, picture reader",
+   "date": "2026-12-27",
+   "answer": "no-people",
+   "reason": "A broken tile with dark red, brown and yellow shapes on a white glaze; no person is in the photograph.",
+   "saw": "bfab3dceb5bd8e7a2b2423bdc76d7f6a349a428748958b2b2135d7de05a3dbf2"
+  }
+ ]
 }
