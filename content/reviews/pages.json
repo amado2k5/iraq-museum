@@ -2,6 +2,24 @@
  "v": 1,
  "reviewed": [
   {
+   "id": "event/the-attack-on-halabja",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "8095fce8caa762f7be9b75abbddf4296f6951beedd8b32dfac544ecca57442fe",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Opened in Chrome: Moradi 2019, Hiltermann 1993, the Region's statement of 2022, The New Region on the province law, the presidential statement of 9 December 2026. Mlodoch: pp. 97 to 99 in the PDF, the other pages as machine-read text.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
    "id": "event/the-finds-of-samarra",
    "reader": "Claude Sonnet 5.6, reader A",
    "date": "2026-12-27",
@@ -14,6 +32,24 @@
     "pictures": "no-picture"
    },
    "note": "Before: opened the cited sources at the cited passages, the V&A by its open API. This time: compared the two changed sentences with e0faa5e and with pages 10 and 13 of Engelhardt and Wigand.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "group/yazidis",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "838c6de037c0cac2fc154f738e7944a3e015101394f1388815baf975754fa97c",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "only-as-a-named-finding",
+    "hard_block": "described-not-named",
+    "pictures": "no-picture"
+   },
+   "note": "Opened in Chrome: UN letter S/2021/460 pp. 1 to 7, IOM 2024, both texts of Nadia's Initiative, Kokaisl 2022, Yezidi Texts April 1909 (machine-read text). Allison was opened in the first round.",
    "second": {
     "reader": "Claude Opus 5.6, reader B",
     "date": "2026-12-27"
@@ -38,60 +74,6 @@
    }
   },
   {
-   "id": "group/yazidis",
-   "reader": "Claude Opus 5.6, reader A",
-   "date": "2026-12-27",
-   "saw": "aa160442c259aff79a5a8cd7df460958ab896941f14273a12729d0380de67786",
-   "answers": {
-    "left_out": "gap-stated",
-    "labels": "right-and-in-order",
-    "own_voice": "only-as-a-named-finding",
-    "hard_block": "described-not-named",
-    "pictures": "no-picture"
-   },
-   "note": "Opened in Chrome: UN letter S/2021/460 pp. 1 to 7, IOM 2024, both texts of Nadia's Initiative, Kokaisl 2022, Yezidi Texts April 1909 (machine-read text). Allison was opened in the first round.",
-   "second": {
-    "reader": "Claude Opus 5.6, reader B",
-    "date": "2026-12-27"
-   }
-  },
-  {
-   "id": "event/the-attack-on-halabja",
-   "reader": "Claude Opus 5.6, reader A",
-   "date": "2026-12-27",
-   "saw": "865598f1857f154d640b4c4df979c9402b1129ec2e4bcdecd8093554302a6128",
-   "answers": {
-    "left_out": "gap-stated",
-    "labels": "right-and-in-order",
-    "own_voice": "none",
-    "hard_block": "no-organisation",
-    "pictures": "no-picture"
-   },
-   "note": "Opened in Chrome: Moradi 2019, Hiltermann 1993, the Region's statement of 2022, The New Region on the province law, the presidential statement of 9 December 2026. Mlodoch: pp. 97 to 99 in the PDF, the other pages as machine-read text.",
-   "second": {
-    "reader": "Claude Opus 5.6, reader B",
-    "date": "2026-12-27"
-   }
-  },
-  {
-   "id": "topic/the-flood",
-   "reader": "Claude Opus 5.6, reader A",
-   "date": "2026-12-27",
-   "saw": "675f9ebaa43f980aedd047546c4d085a8035c251e2986b33776dc765b3965b0c",
-   "answers": {
-    "left_out": "gap-stated",
-    "labels": "right-and-in-order",
-    "own_voice": "none",
-    "hard_block": "no-organisation",
-    "pictures": "no-picture"
-   },
-   "note": "New in this round: Al-Kafi 8:421 opened in Arabic and English at thaqalayn.com; al-Tabari pp. 184 to 199 and Saadia on 7:24 read in the harvested texts. The other sources were opened in the first round.",
-   "second": {
-    "reader": "Claude Opus 5.6, reader B",
-    "date": "2026-12-27"
-   }
-  },
-  {
    "id": "tension/the-flood-one-story",
    "reader": "Claude Opus 5.6, reader A",
    "date": "2026-12-27",
@@ -104,6 +86,42 @@
     "pictures": "no-picture"
    },
    "note": "Al-Kafi 8:421 opened at thaqalayn.com, al-Tabari read in the harvested text; Day, Holtz, the Talmud and the Ginza were opened in the first round. Genesis is only pointed to, not cited as read.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "topic/kirkuk-and-the-disputed-territories",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "f87b28be0359f8238948c725349423510b01a6d59087af6f13ab4547348cabe2",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "described-not-named",
+    "pictures": "no-picture"
+   },
+   "note": "Opened in Chrome: Talabany 2007 and Shafaq News 2022. Oguz and Degerald read as machine-read text of the cited pages. The constitution and the Region's page of 2021 were opened in the first round. Changed sentences of 702d4ac checked against Oguz p. 183 and Shafaq News.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "topic/the-flood",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "40530a39907dc34006c9ca602d15b5b378525e85eaa9996a2573d5cf924f89e3",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "New in this round: Al-Kafi 8:421 opened in Arabic and English at thaqalayn.com; al-Tabari pp. 184 to 199 and Saadia on 7:24 read in the harvested texts. The other sources were opened in the first round.",
    "second": {
     "reader": "Claude Opus 5.6, reader B",
     "date": "2026-12-27"
