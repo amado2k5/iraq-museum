@@ -1,7 +1,7 @@
 // Writes the pictures that stand for the museum itself, from site/design.json: the icon (site/static/favicon.svg,
 // apple-touch-icon.png), the preview card (share.jpg, 1200 × 630) and the web manifest. No colour and no word is
 // typed here: the colours are tokens of the design, and the words are the name and the tagline of museum.json.
-// The letters are drawn as outlines of the museum's own typeface (site/fonts/), so the card needs no installed face.
+// The letters are drawn as outlines of the museum's own typeface (site/fonts/src/), so the card needs no installed face.
 //
 //   node tools/card.mjs --fontkit <folder with node_modules/fontkit>
 //
@@ -21,7 +21,7 @@ const sharp = createRequire(join(ROOT, '.engine', 'x.js'))('sharp');
 const design = JSON.parse(readFileSync(join(ROOT, 'site', 'design.json'), 'utf8'));
 const museum = JSON.parse(readFileSync(join(ROOT, 'museum.json'), 'utf8'));
 const { light, dark } = { light: design.themes.light.tokens, dark: design.themes.dark.tokens };
-const face = (weight) => fontkit.openSync(join(ROOT, 'site', 'fonts', `libertinus-serif-latin-${weight}-normal.woff2`));
+const face = (weight) => fontkit.openSync(join(ROOT, 'site', 'fonts', 'src', `libertinus-serif-latin-${weight}-normal.woff2`));
 const FACES = { 400: face(400), 700: face(700) };
 
 /** One line of words as an outline: the path, and its width. */

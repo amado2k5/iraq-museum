@@ -16,7 +16,7 @@ test('the token sheet is the one that tools/design.mjs writes from site/design.j
 });
 
 test('no style sheet types a colour: every colour is a token', () => {
-  for (const file of ['site/styles/site.css', 'site/styles/faces.css']) {
+  for (const file of ['site/styles/site.css', 'site/styles/fonts.css']) {
     assert.deepEqual(read(file).match(/#[0-9a-f]{3,8}\b|\brgba?\(|\bhsla?\(|\boklch\(/gi) ?? [], [], file);
   }
 });

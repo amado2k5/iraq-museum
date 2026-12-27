@@ -5,6 +5,7 @@ import { join as path } from 'node:path';
 import { ROOT } from '#engine/tools/lib/paths.ts';
 import type { Ctx } from '#engine/site/kit/museum.ts';
 import { repositoryUrl } from '#engine/site/kit/views.ts';
+import { typefaceCredits } from '#engine/site/lib/assets.ts';
 import { esc, h, raw, type Raw } from '#engine/site/lib/html.ts';
 import { dataFiles, dataTermsLine, licenceName, textLicence } from '#engine/site/lib/licence.ts';
 import { Notes, prose } from '#engine/site/lib/prose.ts';
@@ -35,6 +36,12 @@ function listOf(store: Store, k: string): Raw | '' {
   if (k === 'sources') {
     const all = (store.byClass.get('source') ?? []).slice().sort((a, b) => (a.sort < b.sort ? -1 : 1));
     return block('all', t('c.about.sources.list'), rows(store, all, { extra: (s) => licenceName(store, s) }));
+  }
+  // Each typeface with its copyright lines and its licence; one whose name is reserved is served under a name of the museum's own.
+  // The build does not copy the texts of the licences, so the links lead to the repository.
+  if (k === 'licences') {
+    const faces = typefaceCredits().map((c) => h`<li><div>${c.family === c.cutFrom ? c.family : t('c.about.licences.faceAs', c.cutFrom, c.family)}. <span class="meta">${c.copyright}</span>${c.licence ? h` <a href="${repositoryUrl()}/blob/main/site/fonts/text/${c.licence.split('/').at(-1)!}" rel="external">${t('c.about.licences.faceLicence', c.cutFrom)}</a>` : ''}</div></li>`);
+    return block('faces', t('c.about.licences.faces'), h`<p>${t('c.about.licences.facesText')}</p><ul class="ruled">${faces}</ul>`);
   }
   if (k === 'data') {
     const files = dataFiles(store);

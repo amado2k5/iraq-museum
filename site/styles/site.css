@@ -8,7 +8,7 @@ html { color-scheme: light dark; -webkit-text-size-adjust: 100%; text-size-adjus
 :root[data-theme="dark"] { color-scheme: dark; }
 body {
   margin: 0; background: var(--ground2); color: var(--ink);
-  font-family: "Libertinus Serif", "Catchline Fallback", "Scheherazade New", serif;
+  font-family: "Libertinus Serif", "Libertinus Serif Fallback", "Catchline Arabic", serif;
   font-size: 1rem; line-height: var(--leading); font-variant-numeric: oldstyle-nums;
   overflow-wrap: break-word;
 }
@@ -28,8 +28,8 @@ a:hover { text-decoration-thickness: 2px; }
 main:focus { outline: none; }
 button, input { font: inherit; color: inherit; }
 [hidden] { display: none !important; }
-:lang(ar), :lang(ckb), :lang(fa) { font-family: "Scheherazade New", "Libertinus Serif", "Catchline Fallback", serif; font-size: 1.16em; line-height: 1.3; }
-.kufic :lang(ar), .kufic:lang(ar) { font-family: "Noto Kufi Arabic", "Scheherazade New", "Libertinus Serif", "Catchline Fallback", serif; font-size: 1em; line-height: 1.5; }
+:lang(ar), :lang(ckb), :lang(fa) { font-family: "Catchline Arabic", "Libertinus Serif", "Libertinus Serif Fallback", serif; font-size: 1.16em; line-height: 1.3; }
+.kufic :lang(ar), .kufic:lang(ar) { font-family: "Noto Kufi Arabic", "Catchline Arabic", "Libertinus Serif", "Libertinus Serif Fallback", serif; font-size: 1em; line-height: 1.5; }
 .meta, .years, .count, .seats, .facts, .pager { font-variant-numeric: tabular-nums lining-nums; }
 .meta { color: var(--ink2); font-size: var(--interface); }
 .sep { color: var(--ink2); }
@@ -102,7 +102,7 @@ main { display: block; padding: 0.75rem 0.5rem 2rem; }
 .m-cite { font-size: 0.7em; line-height: 0; font-variant-numeric: lining-nums; }
 .m-cite a { padding: 0 0.15em; text-decoration: none; }
 .m-cite a:hover { text-decoration: underline; }
-.m-hon { font-family: "Scheherazade New", "Libertinus Serif", serif; }
+.m-hon { font-family: "Catchline Arabic", "Libertinus Serif", serif; }
 .m-table { border-collapse: collapse; }
 .m-table th, .m-table td { border-bottom: 1px solid var(--rule); padding: 0.25rem 0.75rem 0.25rem 0; text-align: left; }
 
@@ -153,10 +153,10 @@ ol.ruled > li::before { content: counter(entry); min-width: 1.5rem; color: var(-
 .smallmap { display: block; width: 100%; max-width: 22rem; height: auto; margin-bottom: 0.75rem; }
 .map-frame { fill: none; stroke: var(--rule); stroke-width: 1; }
 .map-grid { stroke: var(--rule); stroke-width: 0.5; }
-.map-deg { fill: var(--ink2); font-size: 15px; font-family: "Libertinus Serif", "Catchline Fallback", serif; }
+.map-deg { fill: var(--ink2); font-size: 15px; font-family: "Libertinus Serif", "Libertinus Serif Fallback", serif; }
 .map-point { fill: var(--ink); }
 .map-main { fill: var(--ink); stroke: var(--ground); stroke-width: 1.5; }
-.map-name { fill: var(--ink); font-size: 15px; font-family: "Libertinus Serif", "Catchline Fallback", serif; }
+.map-name { fill: var(--ink); font-size: 15px; font-family: "Libertinus Serif", "Libertinus Serif Fallback", serif; }
 
 /* Turn over: two faces of one text. Both are in the page; one is shown. In print both stand. */
 .turn { border: 0; padding: 0; margin-left: auto; margin-right: auto; min-width: 0; display: grid; grid-template-columns: auto auto 1fr; align-items: center; column-gap: 0.5rem; }

@@ -4,11 +4,15 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 ## The manifests
 
-- 60 files, 58482 lines, 30411 different paths
+- 61 files, 58590 lines, 30519 different paths
 - 1731 paths are withdrawn; 0 of them have a live line that lost
-- the files were not looked at (--quick): how many wait is not known
-- 28680 paths are left to import
+- 2 paths wait: their file is not finished
+- 28786 paths are left to import
 - 1 lines cannot be read
+
+## Waiting
+
+- the file has another size: 2, such as `books-public-domain/archive-org/CherefNameh2-1/kourde2_1.PDF`, `books-public-domain/archive-org/CherefNameh2-2/kourde_2_2.PDF`
 
 ## Lines that cannot be read, by the reason
 
@@ -32,15 +36,16 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 - a licence of the metadata: 1996, such as `articles/pmc/PMC10087735/PMC10087735.1.json`, `articles/pmc/PMC10087735/PMC10087735.1.pdf`, `articles/pmc/PMC10087735/PMC10087735.1.xml`, `articles/pmc/PMC10246801/PMC10246801.1.json`, `articles/pmc/PMC10246801/PMC10246801.1.pdf`, `articles/pmc/PMC10246801/PMC10246801.1.xml`, `articles/pmc/PMC10533835/PMC10533835.1.json`, `articles/pmc/PMC10533835/PMC10533835.1.pdf`, `articles/pmc/PMC10533835/PMC10533835.1.xml`, `articles/pmc/PMC10793895/PMC10793895.1.json`
 - the statement closes the work: 310, such as `land/copernicus-dem-glo30/Copernicus_DSM_COG_10_N28_00_E037_00_DEM.tif`, `land/copernicus-dem-glo30/Copernicus_DSM_COG_10_N28_00_E038_00_DEM.tif`, `land/copernicus-dem-glo30/Copernicus_DSM_COG_10_N28_00_E039_00_DEM.tif`, `land/copernicus-dem-glo30/Copernicus_DSM_COG_10_N28_00_E040_00_DEM.tif`, `land/copernicus-dem-glo30/Copernicus_DSM_COG_10_N28_00_E041_00_DEM.tif`, `land/copernicus-dem-glo30/Copernicus_DSM_COG_10_N28_00_E042_00_DEM.tif`, `land/copernicus-dem-glo30/Copernicus_DSM_COG_10_N28_00_E043_00_DEM.tif`, `land/copernicus-dem-glo30/Copernicus_DSM_COG_10_N28_00_E044_00_DEM.tif`, `land/copernicus-dem-glo30/Copernicus_DSM_COG_10_N28_00_E045_00_DEM.tif`, `land/copernicus-dem-glo30/Copernicus_DSM_COG_10_N28_00_E046_00_DEM.tif`
 - the class and the statement disagree: 161, such as `books-public-domain/archive-org/arab-tribes-of-the-baghdad-wilayat/Arab Tribes Of The Baghdad Wilayat.pdf`, `books-public-domain/archive-org/arab-tribes-of-the-baghdad-wilayat/Arab Tribes Of The Baghdad Wilayat_djvu.txt`, `books-public-domain/archive-org/arab-tribes-of-the-baghdad-wilayat/Arab Tribes Of The Baghdad Wilayat_page_numbers.json`, `books-public-domain/archive-org/arab-tribes-of-the-baghdad-wilayat/Arab Tribes Of The Baghdad Wilayat_scandata.xml`, `books-public-domain/archive-org/arab-tribes-of-the-baghdad-wilayat/_meta.json`, `books-public-domain/archive-org/campaigninmesopo02mobe/_meta.json`, `books-public-domain/archive-org/campaigninmesopo02mobe/campaigninmesopo02mobe.pdf`, `books-public-domain/archive-org/campaigninmesopo02mobe/campaigninmesopo02mobe_djvu.txt`, `books-public-domain/archive-org/campaigninmesopo02mobe/campaigninmesopo02mobe_page_numbers.json`, `books-public-domain/archive-org/campaigninmesopo02mobe/campaigninmesopo02mobe_scandata.xml`
-- a detail is missing: 114, such as `books-public-domain/archive-org/iraq-1927-law-58-idara-aliwat/Iraq 1927 Law 58 Idara Aliwat.pdf`, `books-public-domain/archive-org/iraq-1927-law-58-idara-aliwat/Iraq 1927 Law 58 Idara Aliwat_djvu.txt`, `books-public-domain/archive-org/iraq-1927-law-58-idara-aliwat/Iraq 1927 Law 58 Idara Aliwat_page_numbers.json`, `books-public-domain/archive-org/iraq-1927-law-58-idara-aliwat/Iraq 1927 Law 58 Idara Aliwat_scandata.xml`, `books-public-domain/archive-org/iraq-1927-law-58-idara-aliwat/_meta.json`, `modern/law/constitutions/1925-basic-law-ar-constitutionnet.pdf`, `modern/law/constitutions/1925-basic-law-first-amendment-ar-constitutionnet.pdf`, `modern/law/constitutions/1925-basic-law-second-amendment-ar-constitutionnet.pdf`, `modern/law/constitutions/1958-interim-constitution-ar-constitutionnet.pdf`, `modern/law/constitutions/1968-interim-constitution-ar-constitutionnet.pdf`
+- a detail is missing: 87, such as `books-public-domain/archive-org/iraq-1927-law-58-idara-aliwat/Iraq 1927 Law 58 Idara Aliwat.pdf`, `books-public-domain/archive-org/iraq-1927-law-58-idara-aliwat/Iraq 1927 Law 58 Idara Aliwat_djvu.txt`, `books-public-domain/archive-org/iraq-1927-law-58-idara-aliwat/Iraq 1927 Law 58 Idara Aliwat_page_numbers.json`, `books-public-domain/archive-org/iraq-1927-law-58-idara-aliwat/Iraq 1927 Law 58 Idara Aliwat_scandata.xml`, `books-public-domain/archive-org/iraq-1927-law-58-idara-aliwat/_meta.json`, `modern/law/constitutions/1925-basic-law-ar-constitutionnet.pdf`, `modern/law/constitutions/1925-basic-law-first-amendment-ar-constitutionnet.pdf`, `modern/law/constitutions/1925-basic-law-second-amendment-ar-constitutionnet.pdf`, `modern/law/constitutions/1958-interim-constitution-ar-constitutionnet.pdf`, `modern/law/constitutions/1968-interim-constitution-ar-constitutionnet.pdf`
 - a class that the engine does not know: 34, such as `modern/uk-gov/govuk/anfal-anniversary.json`, `modern/uk-gov/govuk/iraq-heritage-fund.json`, `modern/uk-gov/govuk/iraq-inquiry.json`, `modern/uk-gov/iraq-inquiry/The_Report_of_the_Iraq_Inquiry_-_Executive_Summary.pdf`, `modern/uk-gov/iraq-inquiry/The_Report_of_the_Iraq_Inquiry_-_Volume_I.pdf`, `modern/uk-gov/iraq-inquiry/The_Report_of_the_Iraq_Inquiry_-_Volume_II.pdf`, `modern/uk-gov/iraq-inquiry/The_Report_of_the_Iraq_Inquiry_-_Volume_III.pdf`, `modern/uk-gov/iraq-inquiry/The_Report_of_the_Iraq_Inquiry_-_Volume_IV.pdf`, `modern/uk-gov/iraq-inquiry/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf`, `modern/uk-gov/iraq-inquiry/The_Report_of_the_Iraq_Inquiry_-_Volume_V.pdf`
+- IGO licence without a version: 27, such as `modern/population/idmc-idp-irq/_dataset.json`, `modern/population/idmc-idp-irq/internal-displacements-new-displacements-associated-with-disasters_irq.csv`, `modern/population/idmc-idp-irq/internal-displacements-new-displacements-idps_irq.csv`, `modern/population/idmc-idu-irq/_dataset.json`, `modern/population/idmc-idu-irq/irq_idmc_idu_events.csv`, `modern/population/ocha-pin-2020/_dataset.json`, `modern/population/ocha-pin-2020/pin-idps-refugees-returnees-2020-figures.xlsx`, `modern/population/unhcr-irq/_dataset.json`, `modern/population/unhcr-irq/asylum_applications_originating_irq.csv`, `modern/population/unhcr-irq/asylum_applications_residing_irq.csv`
 - public domain without a reason: 5, such as `images/awm/P00562.068-record.html`, `texts/sefaria/Ben Ish Hai/Hebrew/Ben Ish Hai -- Wikisource.json`, `texts/sefaria/Gittin/English/Eighteen Treatises from the Mishna.json`, `texts/sefaria/Shabbat/English/Rodkinson Talmud.json`, `texts/sefaria/Yoma/English/En Jacob.json`
 
 ## The manifests (own-manifest.jsonl)
 
 - 1 files, 16 lines, 16 different paths
 - 0 paths are withdrawn; 0 of them have a live line that lost
-- the files were not looked at (--quick): how many wait is not known
+- 0 paths wait: their file is not finished
 - 16 paths are left to import
 - 0 lines cannot be read
 
