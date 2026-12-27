@@ -24,6 +24,10 @@ The closed list for `schema/perspectives.json`:
   Christian, Yazidi, Mandaean, Shabak, Kaka'i, Jewish, Fayli Kurdish, Marsh Arab
 - `As <tradition> tells it`: Sunni, Shi'i, Christian, Jewish, Yazidi, Mandaean tradition
 
+One account of a page may say openly that the museum found no published text of it. It then stands under its label with
+that one sentence, which begins "The museum has found no published text of". With two such gaps, or without the own
+account on the page of a community itself (kind D), the page waits.
+
 ## 2. The frames
 Where a row has two kinds, the first letter is the kind that the record carries, and the accounts follow its order
 (decision E28 of the engine); the second letter says only which further accounts are collected.
