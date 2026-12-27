@@ -340,8 +340,8 @@ def same(label):
 
 
 def framed_pages():
-    """page -> its order, its accounts, the needed ones, those in hand and those only opened, from the tables "Each account and its document"."""
-    head, pages = ['Page', 'Label', 'Needed or wished', 'Document', 'State on 26 December 2026'], {}
+    """page -> its order, its accounts, the needed ones, those in hand and those that I-09a checks again, from the tables "Each account and its document"."""
+    head, pages = ['Page', 'Label', 'Needed or wished', 'Document', 'What it says on the subject, and where', 'State on 26 December 2026'], {}
     for path in sorted(glob.glob('docs/work-orders/I-*.md')):
         inside, order = False, '-'.join(os.path.basename(path).split('-')[:2])
         with open(path, encoding='utf-8') as f:
@@ -351,16 +351,16 @@ def framed_pages():
                     inside = True
                 elif not line.strip().startswith('|'):
                     inside = False
-                elif inside and len(c) == 5:
+                elif inside and len(c) == 6:
                     page = c[0].removesuffix(' (kind D)')
                     p = pages.setdefault(page, {'order': order, 'kind D': page != c[0], 'names': {}, 'need': set(), 'hand': set(), 'opened': set()})
                     for name in re.findall(r'`([^`]+)`', c[1]):
                         p['names'][same(name)] = name
                         if c[2] == 'needed':
                             p['need'].add(same(name))
-                        if c[2] != 'a finding' and c[4].startswith(('in the harvest', 'found and opened')):
+                        if c[2] != 'a finding' and c[5].startswith(('in the harvest', 'found and opened')):
                             p['hand'].add(same(name))
-                        if c[2] == 'needed' and c[4].startswith('found and opened'):
+                        if c[2] == 'needed' and c[5].startswith(('in the harvest', 'found and opened')):
                             p['opened'].add(same(name))
     return pages
 
@@ -449,7 +449,7 @@ def c_sources(args):
     print(*bad, sep='\n') if bad else None
     for when, c in count.items():
         print(f'{when}: {len(pages)} pages; {c["full"]} have every needed account in hand; {c["one gap"]} have one gap; {c["waits"]} would wait')
-    print(f'{todo} accounts to look for, {opened} only opened; {len(found)} rows found, {len(lost)} not found; {len(bad) or "no"} fault{"" if len(bad) == 1 or not bad else "s"}')
+    print(f'{todo} accounts to look for, {opened} in hand to check again; {len(found)} rows found, {len(lost)} not found; {len(bad) or "no"} fault{"" if len(bad) == 1 or not bad else "s"}')
     return bad
 
 

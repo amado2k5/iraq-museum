@@ -25,7 +25,7 @@ The museum has its twenty-two seats with their years, its five parts with their 
 
 - Record classes made by the step `base`: `period`, `area`, `holder`, `source`.
 - Example of a seat: the slice's row of `period/samarra` in `schema/periods.json`; of a holder, the row of the Metropolitan Museum in `schema/holders.json`; of a source, `source/wikidata` in `schema/sources.json`, with the keys `id`, `kind`, `label`, `desc`, `lic`, `url`, `publisher`, `terms`.
-- **Files that this order writes:** the five lists above; `schema/states.json`, `schema/caution.json`; `site/choices.json`, `site/pages/landings.ts`, `site/pages/records.ts` and `site/strings/en.json` for one line; `site/addresses.lock`.
+- **Files that this order writes:** the five lists above; `schema/states.json`, `schema/caution.json`; `site/addresses.lock`.
 - Not to be touched: `data/` by hand (the step `base` writes it), the harvest, `docs/engineering/`.
 
 ## Steps
@@ -136,15 +136,15 @@ The museum has its twenty-two seats with their years, its five parts with their 
 8. **The two lists that the importers read, in the shape of the code.**
    - `schema/states.json`: `about` and five empty lists, `line`, `dynasties`, `eras`, `others`, `out`; the slice's row of the Abbasid Caliphate stays in `line`. I-04 fills them.
    - `schema/caution.json`: this file leaves people **out**; it flags nobody, and the slice's `about` says the opposite. Write `{"about":"This museum leaves no person and no event out by the words of a description. “(?!)” matches nothing. Who is left out by name stands in leave_out of ingest/wikidata.json.","keep":[],"person_desc":"(?!)","person_occupation":"(?!)","event_desc":"(?!)"}`.
-9. **One line for the seats whose rulers sat elsewhere.** `docs/engineering/03-information-architecture.md`, sections 2.8 and 2.9, asks for “Rule sat outside today's Iraq, at `<city>`”, and the slice does not print it. Add the key `outside` to `site/choices.json`, `{}` at first and one line about it in `about`; the strings `"c.seats.outside": "Rule sat outside today's Iraq, at"` and `"c.seat.outside": "Where rule sat outside today's Iraq"`; and print them in the entry of `/seat/` (`site/pages/landings.ts`) and as block 6 of a seat (`site/pages/records.ts`) when the seat has a row `"period/<slug>": {"cities":"<names>","s":"source/<id>","at":"<place in it>"}`. The orders of the seats write the rows.
-10. Send one message to `ground-work` as “Ask the ground work” says: the list “What the orders need and the harvest lacks” of the README, whole.
-11. Run the step `base`: `node .engine/bin/museum.ts ingest --plan`, then `node .engine/bin/museum.ts ingest --on <today>`. Then `private:check --on <today>`, `npm run build`, `node .engine/bin/museum.ts addresses:lock`.
+9. Send one message to `ground-work` as “Ask the ground work” says: the list “What the orders need and the harvest lacks” of the README, whole.
+10. Run the step `base`: `node .engine/bin/museum.ts ingest --plan`, then `node .engine/bin/museum.ts ingest --on <today>`. Then `private:check --on <today>`, `npm run build`, `node .engine/bin/museum.ts addresses:lock`.
 
 ## Rules of this order
 
 The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
 
 - No year is written without its source in `src`.
+- **Rule that sat outside today's Iraq** has no line, no block and no key of its own (`docs/engineering/03-information-architecture.md`, sections 2.8 and 2.9): the first sentence of `long` says it. The seven orders of seats that it concerns, I-19b, I-19c, I-19e, I-19f, I-19j, I-19k and I-19l, name the city there with its source.
 - The text of each seat, its accounts and its records belong to I-10 to I-19l. Until then a seat page says “The museum has no record from this seat yet.”
 - Halabja is a governorate of its own since 2014 in Wikidata, and the shapes of the harvest (2022) still have it inside Sulaymaniyah: the row stands here, the shape is the matter of I-02.
 
@@ -162,7 +162,6 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `git diff --stat main -- content schema/former.json` | nothing: no text and no former address changes in this order |
 | `node .engine/bin/museum.ts check second-reader` | passes |
 | `node .engine/bin/museum.ts check addresses` | passes |
-| `grep -c 'c.seats.outside' site/strings/en.json site/pages/landings.ts` | 1 or more in each |
 | `node .engine/bin/museum.ts private:check --on <today>` | passes; the new mark `ingest/reports/private-lists.json` is committed. Run it before `npm run check`, and again after `main` is merged in |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
 | `grep -o 'href="/seat/[a-z-]*/"' dist/seat/index.html` piped to `sort -u` and `wc -l` | 22 |
