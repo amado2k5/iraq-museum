@@ -156,7 +156,7 @@ margin shows which line was meant. The name of the page is one move up, and "Whe
 - A missing sign or letter. Every script is text in a face that holds it, and a check fails when a character has
   none.
 - A claim without a source. A number stands beside each statement and leads to its source.
-- A disputed reading. The page shows the readings side by side, each with its label. It marks none as right.
+- A disputed reading. The page shows the readings one below the other, each with its label. It marks none as right.
 
 ### 2.5 A traveller who is going there or is there now
 

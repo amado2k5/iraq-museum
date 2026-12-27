@@ -7,7 +7,7 @@
    "rank": 5
   },
   {
-   "kind": "province",
+   "kind": "governorate",
    "rank": 4,
    "words": [
     "Governorate"
@@ -17,12 +17,12 @@
  "units": [
   {
    "unit": "baghdad",
-   "kind": "province",
+   "kind": "governorate",
    "name": "Baghdad Governorate"
   },
   {
    "unit": "salah-al-din",
-   "kind": "province",
+   "kind": "governorate",
    "name": "Saladin Governorate"
   }
  ]

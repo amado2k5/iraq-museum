@@ -24,6 +24,16 @@ The closed list for `schema/perspectives.json`:
   Christian, Yazidi, Mandaean, Shabak, Kaka'i, Jewish, Fayli Kurdish, Marsh Arab
 - `As <tradition> tells it`: Sunni, Shi'i, Christian, Jewish, Yazidi, Mandaean tradition
 
+Three accounts are **needed** on a framed page: the academic view; the official position of the state whose act or
+claim the page tells; and the own account of each people that the page names as a victim. A finding of a court, a
+commission or a UN body is needed when it is the only source of the core. Every other account of the row is
+**wished**: when the museum has no text of it, its label is left off that page, and the closing part says in one
+sentence whose account the museum has not read. At least two accounts always have a source.
+
+One needed account of a page may say openly that the museum found no published text of it. It then stands under its
+label with that one sentence, which begins "The museum has found no published text of". With two such gaps, or without
+the own account on the page of a community itself (kind D), the page waits.
+
 ## 2. The frames
 Where a row has two kinds, the first letter is the kind that the record carries, and the accounts follow its order
 (decision E28 of the engine); the second letter says only which further accounts are collected.
@@ -84,17 +94,17 @@ places and counts.
 
 | Card | Readings |
 |---|---|
-| What to call 2003 | Official positions of Iraq, the United Kingdom and the United States; Academic consensus; the accounts of the communities |
+| What to call 2003 | Academic consensus; Official positions of Iraq, the United Kingdom and the United States; the accounts of the communities |
 | How many died after 2003 | each count with who counted and how |
 | Who built Babylon's walls for whom: the king's inscription and the workers' rations | the royal inscriptions; the ration tablets; Academic consensus |
 | Where was Akkad | each proposed site, with its evidence |
 | The Flood: one story on many tablets and in three scriptures | the tablets; as each tradition tells it |
 | Who succeeded the Prophet | Sunni sources; Academic consensus or debate; Shi'i account |
-| The finds of Samarra abroad: on what ground they are kept outside Iraq | the antiquities laws of the time; Official position of Iraq; holders' statements |
+| The finds of Samarra abroad: on what ground they are kept outside Iraq | the antiquities laws of the time and the holders' statements, in the agreed core; Academic debate; Official position of Iraq |
 
 ## 6. What the check says, and what the writer does
 
-`check hard-block` prints the file and the line, and never the name it matched.
+`check safety` prints the file and the line, and never the name it matched.
 
 | The writer meets | The writer does |
 |---|---|

@@ -1,5 +1,5 @@
 // The pages of records: a city or place, a thing, a holder, a source, a part of the country, a seat, the eight
-// classes that share one layout, and the quiet page that a framed record takes in the place of its own.
+// classes that share one layout, and the page of a framed record, which is quiet for the kinds of frame that the design names.
 import { readFileSync } from 'node:fs';
 import { join as path } from 'node:path';
 import { country } from '#engine/tools/lib/config.mjs';
@@ -20,7 +20,7 @@ import { t } from '#engine/site/lib/strings.ts';
 import { CLASS_INDEX } from './addresses.ts';
 import { areaMap, pointMap } from './map.ts';
 import { block, firstSentence, frame, KEPT_AT, keptWords, numbered, revisedLines, tablet, TURN_OVER, type Catch, type Colophon } from './shell.ts';
-import { cardOfPage, catchesOf, catchTo, cityOf, cityOfSeat, datedAt, greyLineOf, homeCatch, kindLine, link, openingOf, packedCard, textFileOf, whatOf, whereOf, writtenFrom } from './ways.ts';
+import { cardOfPage, catchesOf, catchTo, cityOf, cityOfSeat, datedAt, greyLineOf, homeCatch, isQuiet, kindLine, link, openingOf, packedCard, textFileOf, whatOf, whereOf, writtenFrom } from './ways.ts';
 
 /** How many records a group shows on its page; the rest stand in a full list. */
 const CAP = 12;
@@ -69,7 +69,7 @@ export function rows(store: Store, list: readonly R[], o: RowsOpts = {}): Raw | 
     const row = rowOf(store, r, o.from ? { from: o.from } : {});
     const meta = [row.kind ? capital(row.kind) : '', row.when, row.where, row.doubt].filter(Boolean).join(' · ');
     const extra = o.extra?.(r) ?? '';
-    return h`<li>${o.thumbs && !r.x?.frame ? thumb(store, r) : ''}<div class="row"><span class="row-name">${link(store, r)}</span>${row.names.slice(0, 2).map((n) => h` ${name(n.text, n.lang)}`)}${
+    return h`<li>${o.thumbs && !isQuiet(r) ? thumb(store, r) : ''}<div class="row"><span class="row-name">${link(store, r)}</span>${row.names.slice(0, 2).map((n) => h` ${name(n.text, n.lang)}`)}${
       meta ? h` <span class="meta">${meta}</span>` : ''}${o.lines && row.desc ? h`<span class="row-line">${row.desc}</span>` : ''}${extra ? h`<span class="row-line">${extra}</span>` : ''}</div></li>`;
   })}</ul>`;
 }
@@ -158,6 +158,9 @@ function colophonOf(store: Store, view: RecordView, nextHere?: string): Colophon
 /** The opening line of a record page, and its description for the head. */
 const openingLine = (view: RecordView): string => (view.desc ? firstSentence(view.desc) : '');
 
+/** Whether the page may have the preview card of its picture: the picture is published, and no caution flag forbids it. */
+const usualCard = (view: RecordView): boolean => Boolean(packedCard(view.card)) && !view.r.flags?.some((f) => ['human-remains', 'prophet-depiction', 'no-depiction', 'image-withheld', 'contested'].includes(f));
+
 type PageParts = { top?: Partial<Parameters<typeof tablet>[0]['top']>; body: Raw; catches?: { list: Catch[]; nextHere?: string }; family: string };
 
 /** Writes the page of a record around its blocks. */
@@ -166,7 +169,7 @@ function write(ctx: Ctx, view: RecordView, p: PageParts): void {
   const r = view.r;
   const catches = p.catches ?? catchesOf(store, r, view);
   const { image: _image, ...plainLd } = view.jsonLd as { image?: unknown };
-  const withCard = packedCard(view.card) && !r.flags?.some((f) => ['human-remains', 'prophet-depiction', 'no-depiction', 'image-withheld', 'contested'].includes(f));
+  const withCard = usualCard(view);
   ctx.page(r.url, frame(store, { url: r.url, title: view.fullTitle, desc: view.description, ...(withCard ? { card: view.card!, jsonLd: view.jsonLd } : { jsonLd: plainLd }) }, tablet({
     top: { kind: kindLine(store, r, view), title: view.title, names: nameLine(view), years: view.when, opening: openingLine(view), where: whereOf(store, r, view), ...p.top },
     body: p.body, catches: catches.list, colophon: colophonOf(store, view, catches.nextHere),
@@ -344,7 +347,7 @@ ${block('parts', t('c.block.parts'), v.areas.some((x) => x.count) ? h`<ul class=
   const list: Catch[] = [];
   const next = v.later ? store.byId.get(v.later.id) : undefined;
   if (next) list.push(catchTo(store, 'series', next));
-  const at = city ? datedAt(city.id).find((x) => x.ty! >= c.start && !x.x?.frame) : undefined;
+  const at = city ? datedAt(city.id).find((x) => x.ty! >= c.start && !isQuiet(x)) : undefined;
   if (at) list.push(catchTo(store, 'here', at));
   if (!list.length) list.push(city && hasPage(store, city) ? catchTo(store, 'beside', city, t('c.clause.seatCity')) : homeCatch());
   const { image: _image, ...plainLd } = view.jsonLd as { image?: unknown };
@@ -393,13 +396,15 @@ ${block('ids', t('rec.ids'), identifiers(view))}`;
   write(ctx, view, { family: 'record', body, top: { after: h`${tieLine(view)}${homeLine(view)}` } });
 }
 
-// ---- A quiet page ------------------------------------------------------------------------------------------------
+// ---- A framed page ------------------------------------------------------------------------------------------------
 
-function quietPage(ctx: Ctx, r: R): void {
+/** The page of a framed record: the agreed core, then the labelled accounts. A painful one is quiet; another keeps its catchlines. */
+function framedPage(ctx: Ctx, r: R): void {
   const { store } = ctx;
   const view = recordView(store, r, VIEW);
   const f = view.frame!;
-  const quiet = view.quiet!;
+  const notice = view.quiet!;
+  const quiet = isQuiet(r);
   const core = numbered(f.core.text.s);
   const text = textFileOf(r.id)!;
   const front = splitFront(text, `content/en/${r.id}.md`).front;
@@ -411,31 +416,33 @@ function quietPage(ctx: Ctx, r: R): void {
   const cardBlock = card ? h`<p class="card-q">${card.question}</p><dl class="facts"><div><dt>${card.agreed.title}</dt><dd>${card.agreed.text}</dd></div><div><dt>${card.open.title}</dt><dd>${card.open.text}</dd></div></dl>
 <h3>${card.readings.title}</h3><div class="accounts">${card.readings.list.map((x) => h`<section class="account"><h4>${x.label}</h4><p>${x.says} <span class="meta">${x.notes.map((n) => cardSources[n - 1]?.label ?? '').filter(Boolean).join('; ')}</span></p></section>`)}</div><p class="verdict">${card.verdict}</p>` : '';
   const review = readPageReviews().entries.find((e) => e.id === r.id);
-  const to = [...store.byId.values()].find((x) => x.url === quiet.wayOut.href);
+  const to = [...store.byId.values()].find((x) => x.url === notice.wayOut.href);
+  const catches = quiet ? undefined : catchesOf(store, r, view);
+  const withCard = !quiet && usualCard(view);
   const body = h`${block('agreed', t('c.quiet.agreed'), raw(core.html))}
-<p class="order">${quiet.order}</p>
-<section class="block" aria-labelledby="h-accounts"><h2 id="h-accounts">${f.accounts.title}</h2><div class="accounts">${f.accounts.list.map((a) => h`<section class="account"><h3>${a.label}</h3>${a.text}</section>`)}</div><p class="verdict">${quiet.verdict}</p></section>
+<p class="order">${notice.order}</p>
+<section class="block" aria-labelledby="h-accounts"><h2 id="h-accounts">${f.accounts.title}</h2><div class="accounts">${f.accounts.list.map((a) => h`<section class="account"><h3>${a.label}</h3>${a.text}</section>`)}</div><p class="verdict">${notice.verdict}</p></section>
 ${block('card', t('c.block.card'), cardBlock)}
 ${block('remembered', t('c.quiet.remembered'), f.after ?? '')}
-${block('tied', t('c.quiet.tied'), groupsOf(ctx, view, { plain: true }))}`;
+${block('tied', t('c.quiet.tied'), groupsOf(ctx, view, { plain: quiet }))}`;
   const { image: _image, ...plainLd } = view.jsonLd as { image?: unknown };
   const read = r.src.map((s) => s.at).filter((d): d is string => Boolean(d)).sort().at(-1);
-  ctx.page(r.url, frame(store, { url: r.url, title: view.fullTitle, desc: openingLine(view) || view.description, jsonLd: plainLd }, tablet({
+  ctx.page(r.url, frame(store, { url: r.url, title: view.fullTitle, desc: openingLine(view) || view.description, ...(withCard ? { card: view.card!, jsonLd: view.jsonLd } : { jsonLd: plainLd }) }, tablet({
     top: { kind: kindLine(store, r, view), title: view.title, names: nameLine(view), years: view.when, opening: openingLine(view), where: whereOf(store, r, view) },
-    body,
+    body, ...(catches ? { catches: catches.list } : {}),
     colophon: {
-      sources: view.sources, written: { by: front.by, on: date(front.written) }, ...(review ? { second: { by: review.second.reader, on: dayWords(review.second.date) }, checked: dayWords(review.date) } : read ? { checked: dayWords(read) } : {}),
+      ...(catches?.nextHere ? { nextHere: catches.nextHere } : {}), sources: view.sources, written: { by: front.by, on: date(front.written) }, ...(review ? { second: { by: review.second.reader, on: dayWords(review.second.date) }, checked: dayWords(review.date) } : read ? { checked: dayWords(read) } : {}),
       cite: r.url, credits: [...revisedLines(front), ...view.credits.map((c) => c.text)],
     },
-    quiet: { href: quiet.wayOut.href, label: to ? t('c.grey.to', whatOf(store, to).toLowerCase(), quiet.wayOut.label) : quiet.wayOut.label, after: greyLineOf(r.id) },
-  })), { family: 'quiet' });
+    ...(quiet ? { quiet: { href: notice.wayOut.href, label: to ? t('c.grey.to', whatOf(store, to).toLowerCase(), notice.wayOut.label) : notice.wayOut.label, after: greyLineOf(r.id) } } : {}),
+  })), { family: quiet ? 'quiet' : 'record' });
 }
 
 // ---- Every record ------------------------------------------------------------------------------------------------
 
-/** Writes the page of one record, by its class. A framed record takes the quiet page. */
+/** Writes the page of one record, by its class. A framed record has a layout of its own. */
 export function recordPage(ctx: Ctx, r: R): void {
-  if (r.x?.frame && r.cls !== 'story') return quietPage(ctx, r);
+  if (r.x?.frame && r.cls !== 'story') return framedPage(ctx, r);
   switch (r.cls) {
     case 'place': return placePage(ctx, r);
     case 'object': return objectPage(ctx, r);

@@ -10,9 +10,7 @@
   { "from": "place/samarra", "to": "place/baghdad", "clause": "the city the court came from" },
   { "from": "place/baghdad", "to": "place/samarra", "clause": "the city the court moved to in 836" }
  ],
- "grey": {
-  "event/the-finds-of-samarra": "its names and its place in the list of seats"
- },
+ "grey": {},
  "cards": {
   "event/the-finds-of-samarra": "the-finds-of-samarra-abroad"
  },

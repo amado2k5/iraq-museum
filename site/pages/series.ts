@@ -14,12 +14,12 @@ import type { Story } from '#engine/site/lib/story.ts';
 import { t } from '#engine/site/lib/strings.ts';
 import { fig, rows } from './records.ts';
 import { block, type Catch, firstSentence, frame, numbered, revisedLines, tablet } from './shell.ts';
-import { beside, catchTo, homeCatch, link, nextHere, packedCard, seriesUrl, tabletUrl, whatOf } from './ways.ts';
+import { beside, catchTo, homeCatch, link, nextHere, packedCard, seriesUrl, tabletUrl, whatOf, isQuiet } from './ways.ts';
 
 /** The stories that the build shows, in the order of the page "Read": by title; a series on a painful subject stands last. */
 export function seriesList(store: Store): { r: R; story: Story }[] {
   return (store.byClass.get('story') ?? []).filter((r) => hasPage(store, r) && store.stories.has(r.slug)).map((r) => ({ r, story: store.stories.get(r.slug)! }))
-    .sort((a, b) => Number(Boolean(a.r.x?.frame)) - Number(Boolean(b.r.x?.frame)) || (a.r.sort < b.r.sort ? -1 : 1));
+    .sort((a, b) => Number(isQuiet(a.r)) - Number(isQuiet(b.r)) || (a.r.sort < b.r.sort ? -1 : 1));
 }
 
 const leavesFor = (story: Story) => { const file = path(ROOT, story.file.replace(/\.md$/, '.cites.json')); return leavesOf(existsSync(file) ? readFileSync(file, 'utf8') : null); };
@@ -54,7 +54,7 @@ ${block('in', t('c.block.inTablet'), inThis)}`;
   const catches: Catch[] = [];
   if (n < total) catches.push(tabletCatch(story, n + 1));
   // Up to two others: what came next at the city of this tablet, and what the museum sets beside it.
-  const main = see.find((x) => hasPage(store, x) && !x.x?.frame);
+  const main = see.find((x) => hasPage(store, x) && !isQuiet(x));
   const here = main ? nextHere(store, main) : undefined;
   if (here && !see.includes(here.to)) catches.push(catchTo(store, 'here', here.to));
   if (n === total) catches.push(main ? catchTo(store, 'beside', main, t('c.clause.told')) : place ? beside(store, place) : homeCatch());
@@ -93,8 +93,8 @@ export function seriesPages(ctx: Ctx): void {
   const { store } = ctx;
   const list = seriesList(store);
   const entry = ({ r, story }: { r: R; story: Story }): Raw => h`<li><div class="row"><span class="row-name"><a href="${r.url}">${story.title}</a></span> <span class="meta">${t('c.series.tablets', story.parts.length)}</span><span class="row-line">${story.line}</span></div></li>`;
-  const calm = list.filter((x) => !x.r.x?.frame);
-  const painful = list.filter((x) => x.r.x?.frame);
+  const calm = list.filter((x) => !isQuiet(x.r));
+  const painful = list.filter((x) => isQuiet(x.r));
   const body = list.length ? h`${calm.length ? h`<ul class="ruled">${calm.map(entry)}</ul>` : ''}${painful.length ? block('painful', t('c.quiet.heading'), h`<ul class="ruled">${painful.map(entry)}</ul>`) : ''}` : h`<p class="empty">${t('c.read.empty')}</p>`;
   ctx.page('/series/', frame(store, { url: '/series/', title: t('c.read.title'), desc: t('c.read.opening') }, tablet({
     top: { kind: [t('c.kind.list')], title: t('c.read.title'), opening: t('c.read.opening'), where: [] },
