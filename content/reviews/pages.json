@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "reviewed": [
+  {
+   "id": "event/the-finds-of-samarra",
+   "reader": "Claude Sonnet 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "7d97ded180d38774f235f7bdc75a476983f62360f51cd05fce24e9bd303e6ed7",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Before: opened the cited sources at the cited passages, the V&A by its open API. This time: compared the two changed sentences with e0faa5e and with pages 10 and 13 of Engelhardt and Wigand.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "tension/the-finds-of-samarra-abroad",
+   "reader": "Claude Sonnet 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "075d16b756adadc5a7f2e647dea477acb0f54af8f02db90b42203c79a518343a",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Before: opened the sources of the card's statements at the cited passages, the V&A by its open API. This time: the card's text and hash are unchanged.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  }
+ ]
+}
