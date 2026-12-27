@@ -25,13 +25,13 @@ The museum has its twenty-two seats with their years, its five parts with their 
 
 - Record classes made by the step `base`: `period`, `area`, `holder`, `source`.
 - Example of a seat: the slice's row of `period/samarra` in `schema/periods.json`; of a holder, the row of the Metropolitan Museum in `schema/holders.json`; of a source, `source/wikidata` in `schema/sources.json`, with the keys `id`, `kind`, `label`, `desc`, `lic`, `url`, `publisher`, `terms`.
-- **Files that this order writes:** the five lists above; `schema/states.json`, `schema/caution.json`, `schema/former.json`; `ingest/own-manifest.jsonl`; `ingest/selected/samarra.json`, three texts with their `.cites.json`, and `content/reviews/pages.json`, for one renamed source; `site/choices.json`, `site/pages/landings.ts`, `site/pages/records.ts` and `site/strings/en.json` for one line; `site/addresses.lock`.
+- **Files that this order writes:** the five lists above; `schema/states.json`, `schema/caution.json`; `site/choices.json`, `site/pages/landings.ts`, `site/pages/records.ts` and `site/strings/en.json` for one line; `site/addresses.lock`.
 - Not to be touched: `data/` by hand (the step `base` writes it), the harvest, `docs/engineering/`.
 
 ## Steps
 
 1. Branch `wo/I-01-base-lists` from `main`. `npm run engine`, as “The engine” of the README says.
-2. **The files of the slice.** `ingest/own-manifest.jsonl` has 16 lines, and each `local_path` begins with `samarra-finds/`; the files lie flat in `/Volumes/country-build/work/iraq/own/`. On 26 December 2026 all 16 were there by their base name with the right `sha256`, and none at the path of the manifest. Take `samarra-finds/` out of the 16 paths; move no file and fetch nothing. Then check each hash. A file that is missing or differs is a question.
+2. **The files of the slice.** The 16 lines of `ingest/own-manifest.jsonl` name the files that lie flat in `/Volumes/country-build/work/iraq/own/`. Check each hash. A file that is missing or differs is a question.
 3. **Write the twenty-two rows of `chapters`** in `schema/periods.json`, `n` 1 to 22, letter by letter as they stand here. Every year, line and note is final; nothing is added from memory. Each was read on 26 December 2026 in the source that its `note` names. The label is that of the concept, letter by letter. The last seat has `"end":null`.
 
    ```json
@@ -71,7 +71,7 @@ The museum has its twenty-two seats with their years, its five parts with their 
    ```
 
    A row with more than one seat is a word that does not say which: the date of the thing chooses.
-5. **The parts and the governorates.** `units` of the five rows of `schema/areas.json`, and 19 rows in `units` of `schema/admin.json`. The kind of all 19 is `governorate`: the slice's two rows have `province`, and the second level becomes `{"kind":"governorate","rank":4,"words":["Governorate"]}`; each row has the keys `unit`, `kind`, `name` and `item`, for example `{"unit":"basra","kind":"governorate","name":"Basra Governorate","item":"Q193551"}`: the importer of places finds the land of a place through `item`. Add `{"kind":"district","rank":3}` and `{"kind":"subdistrict","rank":2}`. The names are the English labels of the items. In `about` of `schema/areas.json` “section 6” becomes “section 5”. The assignment is final:
+5. **The parts and the governorates.** `units` of the five rows of `schema/areas.json`, and 19 rows in `units` of `schema/admin.json`. The kind of all 19 is `governorate`, as in the slice's two rows, which lack `item` alone. Each row has the keys `unit`, `kind`, `name` and `item`, for example `{"unit":"basra","kind":"governorate","name":"Basra Governorate","item":"Q193551"}`: the importer of places finds the land of a place through `item`. Add `{"kind":"district","rank":3}` and `{"kind":"subdistrict","rank":2}`. The names are the English labels of the items. The assignment is final:
    | Part | `unit`, name, item |
    |---|---|
    | `area/south-and-marshes` | `basra` Basra Governorate Q193551; `maysan` Maysan Governorate Q213170; `dhi-qar` Dhi Qar Governorate Q215649; `al-muthanna` Al Muthanna Governorate Q212761 |
@@ -82,7 +82,7 @@ The museum has its twenty-two seats with their years, its five parts with their 
 6. `schema/holders.json`: these 16 rows, and no other. The ids are those of the engine's `contracts/objects.md`, section 5: the importer of I-05 stops when one is missing or differs. `kind` is `museum` in each, and `wikidata` the item where the table has one.
    | `id` | `label` | `short` | `city`, `country` | `url` | `wikidata` | `source` |
    |---|---|---|---|---|---|---|
-   | `holder/metropolitan-museum-of-art` | The Metropolitan Museum of Art | The Met | New York, United States | https://www.metmuseum.org/ | Q160236 | `source/met` |
+   | `holder/metropolitan-museum-of-art` | The Metropolitan Museum of Art | The Met | New York, United States | https://www.metmuseum.org/ | Q160236 | `source/met-open-access` |
    | `holder/cleveland-museum-of-art` | The Cleveland Museum of Art | Cleveland | Cleveland, United States | https://www.clevelandart.org/ | Q657415 | `source/cleveland` |
    | `holder/rijksmuseum` | Rijksmuseum | Rijksmuseum | Amsterdam, Netherlands | https://www.rijksmuseum.nl/ | Q190804 | `source/rijksmuseum` |
    | `holder/muenzkabinett-berlin` | Münzkabinett, Staatliche Museen zu Berlin | Münzkabinett Berlin | Berlin, Germany | https://ikmk.smb.museum/ | none: the key is left out | `source/berlin-muenzkabinett` |
@@ -100,10 +100,10 @@ The museum has its twenty-two seats with their years, its five parts with their 
    | `holder/national-museum-of-iraq` | National Museum of Iraq | Iraq Museum | Baghdad, Iraq | https://www.theiraqmuseum.com | Q521251 | `source/wikidata` |
 
    `holder/national-museum-of-natural-history` has no row: its unit `nmnhanthro` stays off (I-05). The museums of Mosul, Basra, Erbil and Sulaymaniyah come from Wikidata with I-04.
-7. `schema/sources.json`: 49 rows. Nineteen of the slice's twenty stay as they are; `source/met-open-access` becomes `source/met`, the id of the contract. These rows are complete; for `iraq-admin-divisions` copy publisher and address from its lines in `manifests/`. Books, articles and laws get their records from I-08.
+7. `schema/sources.json`: 49 rows. The slice's twenty stay as they are; the Metropolitan Museum keeps `source/met-open-access`, because the judged page on Samarra cites it. The engine takes the source of a holder from the key `source` of its row in `schema/holders.json`, so no id is renamed. These rows are complete; for `iraq-admin-divisions` copy publisher and address from its lines in `manifests/`. Books, articles and laws get their records from I-08.
    | `id` | `kind` | `label` | `desc` | `lic` | `publisher` | `url` | `terms` |
    |---|---|---|---|---|---|---|---|
-   | `source/met` | `museum-collection` | The Met Collection, Open Access | the slice's words | `cc0` | the slice's row | the slice's row | the slice's row; only the id changes |
+   | `source/met-open-access` | `museum-collection` | The Met Collection, Open Access | the slice's words | `cc0` | the slice's row | the slice's row | the slice's row, unchanged |
    | `source/cleveland` | `museum-collection` | The Cleveland Museum of Art: Open Access | The open collection data of the Cleveland Museum of Art | `cc0` | The Cleveland Museum of Art | https://www.clevelandart.org/open-access | CC0 1.0 |
    | `source/rijksmuseum` | `museum-collection` | Rijksmuseum: collection data | The open records of the Rijksmuseum; its pictures are not copied here | `cc0` | Rijksmuseum | https://data.rijksmuseum.nl/ | metadata CC0 1.0 |
    | `source/berlin-muenzkabinett` | `museum-collection` | Münzkabinett Berlin: interactive catalogue | The catalogue of the coins of the Staatliche Museen zu Berlin | `cc-by-sa` | Münzkabinett, Staatliche Museen zu Berlin | https://ikmk.smb.museum/ | records CC BY-SA 4.0; pictures Public Domain Mark |
@@ -133,15 +133,12 @@ The museum has its twenty-two seats with their years, its five parts with their 
    | `source/syriac-corpus` | `dataset` | Digital Syriac Corpus | Syriac texts from many centuries, as text | `cc-by` | Digital Syriac Corpus | https://syriaccorpus.org/ | CC BY 4.0 |
    | `source/zenodo` | `archive` | Zenodo | An archive of research data; each set has a licence and a record of its own | `link-only` | CERN | https://zenodo.org/ | link only: each set has a licence of its own |
    | `source/islam-museum` | `reference` | islam.museum | The records of islam.museum that belong to this land | `cc-by-sa` | islam.museum | https://islam.museum/ | CC BY-SA 4.0 |
-
-   **Rename the id and nothing else.** `source/met-open-access` stands in `schema/sources.json` (1), `schema/holders.json` (1) and `ingest/selected/samarra.json` (7); `{cite:met-open-access …}` stands in `content/en/place/samarra.md` (1), `content/en/event/the-finds-of-samarra.md` (1) and `content/en/story/a-wall-in-pieces.md` (3), counted with `grep -c` on 26 December 2026. The bare word `met-open-access/` is also the name of a folder of the harvest: it stays in `ingest/selected/samarra.json` and `ingest/ledger/met.jsonl`. Touch no ledger and no file of `data/`.
 8. **The two lists that the importers read, in the shape of the code.**
    - `schema/states.json`: `about` and five empty lists, `line`, `dynasties`, `eras`, `others`, `out`; the slice's row of the Abbasid Caliphate stays in `line`. I-04 fills them.
    - `schema/caution.json`: this file leaves people **out**; it flags nobody, and the slice's `about` says the opposite. Write `{"about":"This museum leaves no person and no event out by the words of a description. “(?!)” matches nothing. Who is left out by name stands in leave_out of ingest/wikidata.json.","keep":[],"person_desc":"(?!)","person_occupation":"(?!)","event_desc":"(?!)"}`.
 9. **One line for the seats whose rulers sat elsewhere.** `docs/engineering/03-information-architecture.md`, sections 2.8 and 2.9, asks for “Rule sat outside today's Iraq, at `<city>`”, and the slice does not print it. Add the key `outside` to `site/choices.json`, `{}` at first and one line about it in `about`; the strings `"c.seats.outside": "Rule sat outside today's Iraq, at"` and `"c.seat.outside": "Where rule sat outside today's Iraq"`; and print them in the entry of `/seat/` (`site/pages/landings.ts`) and as block 6 of a seat (`site/pages/records.ts`) when the seat has a row `"period/<slug>": {"cities":"<names>","s":"source/<id>","at":"<place in it>"}`. The orders of the seats write the rows.
 10. Send one message to `ground-work` as “Ask the ground work” says: the list “What the orders need and the harvest lacks” of the README, whole.
-11. Run the step `base`: `node .engine/bin/museum.ts ingest --plan`, then `node .engine/bin/museum.ts ingest --on <today>`. **After the import** set `"source/met-open-access":"source/met"` in `former` of `schema/former.json`: the import writes the key by itself, with the word `source` alone, and the check `addresses` asks where the old address leads. Then `uv run python .engine/tools/cite/verify.py` on the three texts, `private:check --on <today>`, `npm run build`, `node .engine/bin/museum.ts addresses:lock`.
-12. **The framed page of the slice.** The hash of `event/the-finds-of-samarra` changes with the id of the source (tried on 27 December 2026: `7d97ded1…` becomes `e629e42e…`; the card keeps its own). Two readers with no part in the text compare it with `main`, look that nothing but the id differs, and renew its line in `content/reviews/pages.json`, as “A framed page” says. Until then the build makes no page of it.
+11. Run the step `base`: `node .engine/bin/museum.ts ingest --plan`, then `node .engine/bin/museum.ts ingest --on <today>`. Then `private:check --on <today>`, `npm run build`, `node .engine/bin/museum.ts addresses:lock`.
 
 ## Rules of this order
 
@@ -162,7 +159,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `python3 -I docs/work-orders/proof.py base` | 22 seats in order, the last without an end; 16 holders and 49 sources, and the `source` of each holder has its row; 19 units, each in one part; five lists in `schema/states.json`; three patterns that match nothing; 16 of 16 own files |
 | `wc -l data/period/schema-00.jsonl data/area/schema-00.jsonl data/holder/schema-00.jsonl data/source/schema-00.jsonl` | 22, 5, 16 and 49 lines |
-| `grep -rl -e source/met-open-access -e cite:met-open-access schema content data ingest/selected` | `schema/former.json` and nothing else |
+| `git diff --stat main -- content schema/former.json` | nothing: no text and no former address changes in this order |
 | `node .engine/bin/museum.ts check second-reader` | passes |
 | `node .engine/bin/museum.ts check addresses` | passes |
 | `grep -c 'c.seats.outside' site/strings/en.json site/pages/landings.ts` | 1 or more in each |

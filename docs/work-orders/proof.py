@@ -22,7 +22,8 @@ Run it from the root of the museum:  python3 -I docs/work-orders/proof.py <comma
   lies <order>                  the pairs "Q… north of Q…" and "Q… east of Q…" of that order, against the records
   table <file> [n]              the rows of the first table of a file; a row whose last cell is empty is open; n is the least number
                                 with texts after n: n rows for each text that goes in (a page that waits is not counted)
-  base                          the lists of I-01: seats, holders, sources, units, states.json, caution.json, former.json, the 16 own files
+  waits                         from the tables of the orders: framed pages, needed accounts in hand, pages that would wait today, and for want of what
+  base                          the lists of I-01: seats, holders, sources, units, states.json, caution.json, the 16 own files
   contested                     the rows "contested" of ingest/places.json and ingest/wikidata.json against the flags in data/
   pictures                      pictures that wait (waiting.mjs and the Commons queue); a row of QUESTIONS.md excuses one; the rows of ingest/alt.json
   lines                         ingest/unit-lines.json: 19 units by 22 seats, each a line with its source, or "none"
@@ -324,6 +325,37 @@ def load(path):
         return json.load(f)
 
 
+def c_waits(_):
+    """Counts from the tables "Each account and its document" of the orders: pages, accounts in hand, pages that would wait."""
+    head, pages, order = ['Page', 'Label', 'Needed or wished', 'Document', 'State on 26 December 2026'], {}, ''
+    for path in sorted(glob.glob('docs/work-orders/I-*.md')):
+        inside, order = False, os.path.basename(path).split('-')[0] + '-' + os.path.basename(path).split('-')[1]
+        with open(path, encoding='utf-8') as f:
+            for line in f:
+                c = [x.strip() for x in line.strip().strip('|').split(' | ')]
+                if c == head:
+                    inside = True
+                elif not line.strip().startswith('|'):
+                    inside = False
+                elif inside and len(c) == 5:
+                    n = len(re.findall(r'`[^`]+`', c[1]))
+                    pages.setdefault((order, c[0]), []).append((c[1], c[2], c[4].startswith(('in the harvest', 'found and opened')), n))
+    total = hand = needed = wait = gap = 0
+    for (order, page), rows in pages.items():
+        rows = [r for r in rows if r[1] != 'a finding']
+        need = [r for r in rows if r[1] == 'needed']
+        lack = sum(n for _, _, ok, n in need if not ok)
+        have = sum(n for _, _, ok, n in rows if ok)
+        own = page.endswith('(kind D)') and any('own account' in r[0] and not r[2] for r in need)
+        waits = lack >= 2 or have < 2 or own
+        total, needed, hand = total + 1, needed + sum(n for *_, n in need), hand + sum(n for _, _, ok, n in need if ok)
+        wait, gap = wait + waits, gap + (not waits and lack == 1)
+        if lack or waits:
+            print('WAITS' if waits else 'one gap', order, page, '; '.join(r[0] for r in need if not r[2]) or 'fewer than two accounts', sep='\t')
+    print(f'{total} pages; {hand} of {needed} needed accounts in hand; {wait} would wait; {gap} have one gap')
+    return not pages
+
+
 def c_base(_):
     bad, chapters = [], seats()
     if [c['n'] for c in chapters] != list(range(1, 23)):
@@ -340,8 +372,6 @@ def c_base(_):
     if len(holders) < 16 or len(known) < 49:
         bad.append(f'{len(holders)} holders and {len(known)} sources; at least 16 and 49 are asked')
     bad += [f'{h["id"]}: no source {h["source"]}' for h in holders if h['source'] not in known]
-    if load('schema/former.json')['former'].get('source/met-open-access') != 'source/met':
-        bad.append('former.json does not lead source/met-open-access to source/met')
     units = load('schema/admin.json')['units']
     held = [u for a in load('schema/areas.json')['areas'] for u in a['units']]
     if len(units) != 19:

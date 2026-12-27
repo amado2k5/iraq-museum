@@ -29,7 +29,7 @@ Pages have pictures with their maker, licence and a description for people who c
 ## Steps
 
 1. Read the state. If Commons has no line yet, do the pictures of the holders and of the Bell archive; the sets come with I-80.
-2. Write `ingest/commons.json`: `{"v":1,"sources":["wikimedia-commons","nasa"],"leave_out_sets":[],"group_a_sets":[],"not_the_country":["babylon, new york","cairo, illinois"],"depicts":[],"labels":[]}`. `dvids` (35 lines, pictures of armed forces) stays off: question 4 of the README.
+2. Write `ingest/commons.json`: `{"v":1,"sources":["wikimedia-commons","nasa"],"leave_out_sets":[],"group_a_sets":[],"not_the_country":["babylon, new york","cairo, illinois"],"depicts":[],"labels":[]}`. `dvids` (35 lines, pictures of armed forces) stays off: it is decided that none is shown (“no war imagery as decoration”).
 3. Add the steps `media` after the objects, plan, import.
 4. Look at every picture that waits, as “The look at a picture” says. `node docs/work-orders/waiting.mjs met` prints those of one holder with the reason; `node .engine/tools/media/derive.ts --all met` makes the copies to look at. For Commons `ingest/reports/commons-queue.jsonl` lists them, and `node .engine/tools/media/look.ts` makes the copies. The photographs of Gertrude Bell (223) are from 1909 to 1925: each with people in it gets its look.
 5. Whatever the rule lets pass, a reader also looks at every manuscript page with figures, every picture of a shrine with people, and every picture of human remains. A figure of a prophet, of 'Ali, al-Hasan, al-Husayn or another Companion is refused in the art of any tradition.
