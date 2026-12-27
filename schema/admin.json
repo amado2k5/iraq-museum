@@ -24,6 +24,11 @@
    "unit": "salah-al-din",
    "kind": "governorate",
    "name": "Saladin Governorate"
+  },
+  {
+   "unit": "al-qadisiyyah",
+   "kind": "governorate",
+   "name": "Al-Qādisiyyah Governorate"
   }
  ]
 }

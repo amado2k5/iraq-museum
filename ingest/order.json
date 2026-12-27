@@ -11,6 +11,12 @@
    "run": "selected",
    "stage": "objects",
    "list": "samarra"
+  },
+  {
+   "name": "flood-garden-abraham-tower",
+   "run": "selected",
+   "stage": "library",
+   "list": "flood-garden-abraham-tower"
   }
  ]
 }

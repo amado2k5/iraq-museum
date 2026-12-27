@@ -12,7 +12,8 @@
  ],
  "grey": {},
  "cards": {
-  "event/the-finds-of-samarra": "the-finds-of-samarra-abroad"
+  "event/the-finds-of-samarra": "the-finds-of-samarra-abroad",
+  "topic/the-flood": "the-flood-one-story"
  },
  "own": { "by": "Claude Fable 5.2", "written": "2026-12-26" },
  "paths": [

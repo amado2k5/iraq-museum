@@ -1,0 +1,13 @@
+{
+ "by": "Claude Opus 5.6",
+ "written": "2026-12-26",
+ "question": "The Flood: one story on many tablets and in three scriptures: how are they tied?",
+ "agreed": "Tablet XI of the Epic of Gilgamesh, from Nineveh, tells of a man of Shuruppak who builds a ship, sends out birds and lands on a mountain. A tablet from Sippar of about 1635 BCE and a tablet in Sumerian tell of the Flood too. The man is called Ziusudra, Uta-Napishtim or Xisuthrus on the tablets and in Berossus, and Noah in the later books. Layers of mud were found at Ur, Kish and Shuruppak; they are not of one age.",
+ "open": "The museum has read two studies on the tie between the tablets and Genesis, and no text for a Christian account. No layer of mud is tied to the story by a written find.",
+ "readings": [
+  {"label": "Academic debate", "says": "John Day writes that most scholars hold the story in Genesis to depend on a Mesopotamian one; he sets it closest to the poem of Atrahasis. Shalom Holtz sees the same origin, and shows that Genesis gives another reason for the Flood.", "sources": ["source/day-flood-story-2020", "source/holtz-flood-story-2014"]},
+  {"label": "As Jewish tradition tells it", "says": "The Talmud asks what the people of the Flood had done, and answers with their pride and with robbery. It does not speak of tablets.", "sources": ["source/talmud-sanhedrin"]},
+  {"label": "As Sunni tradition tells it", "says": "Al-Tabari gives the reports of several tellers on Noah, the ship, and al-Judi in the land of Mosul. For the height of the water he also points to what the people of the Torah say.", "sources": ["source/al-tabari-annales-1"]},
+  {"label": "As Mandaean tradition tells it", "says": "The Ginza tells of Noah, his ark, the raven and the dove, and of Sum and Nhuraita, from whom the world was woken again.", "sources": ["source/ginza-lidzbarski-1925"]}
+ ]
+}

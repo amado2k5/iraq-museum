@@ -3,7 +3,10 @@
  "labels": [
   "Academic consensus",
   "Academic debate",
-  "Official position of Iraq"
+  "Official position of Iraq",
+  "As Jewish tradition tells it",
+  "As Sunni tradition tells it",
+  "As Mandaean tradition tells it"
  ],
  "frames": {
   "event/the-finds-of-samarra": {
@@ -20,6 +23,23 @@
     "saved"
    ],
    "way_out": "place/samarra"
+  },
+  "topic/the-flood": {
+   "frame": "the-flood",
+   "kind": "E",
+   "order": "ancient",
+   "labels": [
+    "Academic debate",
+    "As Jewish tradition tells it",
+    "As Sunni tradition tells it",
+    "As Mandaean tradition tells it"
+   ],
+   "left_to_others": [
+    "myth",
+    "really",
+    "proved"
+   ],
+   "way_out": "place/shuruppak"
   }
  }
 }
