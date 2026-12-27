@@ -1218,7 +1218,7 @@
     {
      "id": "source/lippolis-iraq-museum",
      "line": "samarra-finds/lippolis.pdf",
-     "loc": "pages 4 and 5"
+     "loc": "pages 169 and 170"
     },
     {
      "id": "source/ottoman-antiquities-law-1906",
@@ -1228,13 +1228,13 @@
     {
      "id": "source/vam-collections",
      "line": "samarra-finds/vam-117844.txt",
-     "loc": "O117844",
+     "loc": "record O117844",
      "url": "https://collections.vam.ac.uk/item/O117844/"
     },
     {
      "id": "source/vam-collections",
      "line": "samarra-finds/vam-5705.txt",
-     "loc": "O5705",
+     "loc": "record O5705",
      "url": "https://collections.vam.ac.uk/item/O5705/"
     },
     {
@@ -1283,9 +1283,14 @@
      "loc": "the whole page"
     },
     {
+     "id": "source/smb-legal-illegal",
+     "line": "samarra-finds/smb-legal.txt",
+     "loc": "page of the project"
+    },
+    {
      "id": "source/al-khazraji-2022",
      "line": "samarra-finds/lark-pdf.pdf",
-     "loc": "pages 416 and 417"
+     "loc": "pages 416, 417 and 421"
     },
     {
      "id": "source/iraq-antiquities-law-2002",

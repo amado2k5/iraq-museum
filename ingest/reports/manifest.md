@@ -34,12 +34,12 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 ## The manifests (own-manifest.jsonl)
 
-- 1 files, 15 lines, 15 different paths
+- 1 files, 16 lines, 16 different paths
 - 0 paths are withdrawn; 0 of them have a live line that lost
 - the files were not looked at (--quick): how many wait is not known
-- 15 paths are left to import
+- 16 paths are left to import
 - 0 lines cannot be read
 
 ## Not copied, by the class of the ground work (own-manifest.jsonl)
 
-- read-only: 13, such as `samarra-finds/blog-boston.txt`, `samarra-finds/blog-louvre.txt`, `samarra-finds/blog2013.txt`, `samarra-finds/hansard-1919.txt`, `samarra-finds/iraqicp.txt`, `samarra-finds/law55-heritage.pdf`, `samarra-finds/lippolis.pdf`, `samarra-finds/mofa.txt`, `samarra-finds/ottoman-law.txt`, `samarra-finds/smb-exhib.txt`
+- read-only: 14, such as `samarra-finds/blog-boston.txt`, `samarra-finds/blog-louvre.txt`, `samarra-finds/blog2013.txt`, `samarra-finds/hansard-1919.txt`, `samarra-finds/iraqicp.txt`, `samarra-finds/law55-heritage.pdf`, `samarra-finds/lippolis.pdf`, `samarra-finds/mofa.txt`, `samarra-finds/ottoman-law.txt`, `samarra-finds/smb-exhib.txt`

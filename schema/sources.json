@@ -113,14 +113,24 @@
    "terms": "Read and cited, not copied."
   },
   {
+   "id": "source/smb-legal-illegal",
+   "kind": "web-page",
+   "label": "Zentralarchiv, Staatliche Museen zu Berlin, “Legal – Illegal?”",
+   "desc": "The page of the project that studies how finds from Samʼal, Didyma and Samarra were excavated and exported",
+   "lic": "read-only",
+   "url": "https://www.smb.museum/en/museums-institutions/zentralarchiv/research/provenance-research/legal-illegal-the-circumstances-of-the-excavation-and-export-of-archaeological-objects-from-samal-didyma-and-samarra/",
+   "publisher": "Staatliche Museen zu Berlin",
+   "terms": "Read and cited, not copied."
+  },
+  {
    "id": "source/vam-collections",
    "kind": "museum-collection",
    "label": "V&A, Explore the Collections",
-   "desc": "The records of the Victoria and Albert Museum, London: what the holder states about each thing it keeps",
+   "desc": "The records of the Victoria and Albert Museum, London: what the holder states about each thing it keeps. This museum read them through the open interface of the V&A, api.vam.ac.uk; the links lead to the page for visitors.",
    "lic": "read-only",
    "url": "https://collections.vam.ac.uk/",
    "publisher": "Victoria and Albert Museum",
-   "terms": "Free for non-commercial use. Read and cited, not copied."
+   "terms": "Free for non-commercial use. Read through the open interface api.vam.ac.uk, not on the site for visitors. Cited, not copied."
   },
   {
    "id": "source/samarra-finds-project",
