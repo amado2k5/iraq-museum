@@ -10046,12 +10046,16 @@
     "born": 1942
    },
    {
+    "id": "Q5703447",
+    "en": "Hassan Danaeifar",
+    "desc": "Iranian politician and diplomat",
+    "sitelinks": 3,
+    "wiki_en": "Hassan Danaeifar",
     "position": "ambassador of Iran to Iraq",
     "position_id": "Q115764180",
     "start": "+2010-07-31T00:00:00Z",
     "end": "+2017-04-18T00:00:00Z",
-    "en": "ambassador of Iran to Iraq",
-    "note": "by office only (E25)"
+    "born": 1962
    },
    {
     "id": "Q382314",
@@ -10725,12 +10729,18 @@
     "born": 1964
    },
    {
+    "id": "Q31067266",
+    "en": "Iraj Masjedi",
+    "ar": "إيرج مسجدي",
+    "fr": "Iraj Masjedi",
+    "desc": "Iranian military personnel",
+    "sitelinks": 7,
+    "wiki_en": "Iraj Masjedi",
     "position": "ambassador of Iran to Iraq",
     "position_id": "Q115764180",
     "start": "+2017-04-18T00:00:00Z",
     "end": "+2022-04-11T00:00:00Z",
-    "en": "ambassador of Iran to Iraq",
-    "note": "by office only (E25)"
+    "born": 1956
    },
    {
     "id": "Q47008930",
@@ -13804,6 +13814,109 @@
     "died": 49
    },
    {
+    "id": "Q253888",
+    "en": "Vonones I of Parthia",
+    "ar": "فونونيس الأول",
+    "fr": "Vononès Ier",
+    "desc": "1st century King of the Parthian Empire and then Armenia",
+    "sitelinks": 38,
+    "wiki_en": "Vonones I",
+    "born": -100,
+    "died": 19,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q310978",
+    "en": "Phraates III of Parthia",
+    "ar": "فراتس الثالث",
+    "fr": "Phraatès III",
+    "desc": "Parthian emperor (70 BC - 57 BC)",
+    "sitelinks": 39,
+    "wiki_en": "Phraates III",
+    "born": -100,
+    "died": -57,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q314793",
+    "en": "Phraates V of Parthia",
+    "fr": "Phraatès V",
+    "desc": "King of Kings of the Parthian Empire from 2 BC to 4 AD",
+    "sitelinks": 38,
+    "wiki_en": "Phraates V",
+    "born": -100,
+    "died": 4,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q467918",
+    "en": "Rhodogune of Parthia",
+    "fr": "Rhodogune de Parthie",
+    "desc": "Parthian queen",
+    "sitelinks": 16,
+    "wiki_en": "Rhodogune of Parthia",
+    "born": -101,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q317699",
+    "en": "Sanatruces of Parthia",
+    "ar": "سيناتروسيس ملك فرثيا",
+    "fr": "Sanatrocès Ier de Parthie",
+    "desc": "parthian king",
+    "sitelinks": 38,
+    "wiki_en": "Sinatruces of Parthia",
+    "born": -157,
+    "died": -70,
+    "linked_by": "father or son of a listed ruler"
+   },
+   {
+    "id": "Q312442",
+    "en": "Mithridates I of Parthia",
+    "ar": "مهرداد الأول",
+    "fr": "Mithridate Ier de Parthie",
+    "desc": "king of Parthian Empire from 165 to 132 BC",
+    "sitelinks": 49,
+    "wiki_en": "Mithridates I of Parthia",
+    "born": -195,
+    "died": -132,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q345053",
+    "en": "Artabanus I",
+    "fr": "Artaban Ier",
+    "desc": "ruler of the Parthian Empire 128–124 BC",
+    "sitelinks": 37,
+    "wiki_en": "Artabanus I of Parthia",
+    "born": -200,
+    "died": -124,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q317020",
+    "en": "Phraates II of Parthia",
+    "ar": "فراتس الثاني",
+    "fr": "Phraatès II",
+    "desc": "Parthian emperor (132-128 BC)",
+    "sitelinks": 39,
+    "wiki_en": "Phraates II",
+    "born": -200,
+    "died": -127,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q18026153",
+    "en": "Mithridates III of Parthia",
+    "fr": "Mithridate III de Parthie",
+    "desc": "king of Parthian Empire",
+    "sitelinks": 13,
+    "wiki_en": "Mithridates III of Parthia",
+    "born": -200,
+    "died": -80,
+    "linked_by": "description"
+   },
+   {
     "id": "Q320090",
     "en": "Phriapatius of Parthia",
     "fr": "Phriapatios",
@@ -13814,6 +13927,18 @@
     "position_id": "Q12097",
     "born": -300,
     "died": -176
+   },
+   {
+    "id": "Q240231",
+    "en": "Arsaces II of Parthia",
+    "ar": "أرشك الثاني ملك فرثية",
+    "fr": "Artaban Ier",
+    "desc": "the second Parthian king (217–191 BC)",
+    "sitelinks": 38,
+    "wiki_en": "Arsaces II of Parthia",
+    "born": -300,
+    "died": -191,
+    "linked_by": "description"
    },
    {
     "id": "Q192867",
@@ -13898,6 +14023,82 @@
     "died": 100
    },
    {
+    "id": "Q285839",
+    "en": "Artabanus III of Parthia",
+    "fr": "Artaban III",
+    "desc": "ruler of the Parthian Empire ?–80/81",
+    "sitelinks": 32,
+    "wiki_en": "Artabanus III of Parthia",
+    "born": 100,
+    "died": 90,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1403639",
+    "en": "Orabazes II of Characene",
+    "desc": "2nd century king of the Parthian state of Characene",
+    "sitelinks": 5,
+    "wiki_en": "Orabazes II of Characene",
+    "born": 100,
+    "died": 200,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1269411",
+    "en": "Parthamaspates of Parthia",
+    "fr": "Parthamaspatès",
+    "desc": "2nd century Roman client king in Mesopotamia and of Osroene",
+    "sitelinks": 24,
+    "wiki_en": "Parthamaspates of Parthia",
+    "born": 120,
+    "died": 123,
+    "linked_by": "father or son of a listed ruler"
+   },
+   {
+    "id": "Q321336",
+    "en": "Abinergaios II of Characene",
+    "desc": "2nd century king of the Parthian state of Characene",
+    "sitelinks": 4,
+    "wiki_en": "Abinergaios II of Characene",
+    "born": 150,
+    "died": 101,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q316067",
+    "en": "Artabanus IV of Parthia",
+    "ar": "أرتابانوس الرابع",
+    "fr": "Artaban V",
+    "desc": "ruler of Parthian Empire from c. 213 to 224",
+    "sitelinks": 41,
+    "wiki_en": "Artabanus IV of Parthia",
+    "born": 200,
+    "died": 224,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q163721",
+    "en": "Pacorus II",
+    "fr": "Pacorus II",
+    "desc": "Parthian king",
+    "sitelinks": 38,
+    "wiki_en": "Pacorus II",
+    "born": 50,
+    "died": 105,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q318162",
+    "en": "Osroes I of Parthia",
+    "fr": "Khosrô Ier de Parthie",
+    "desc": "Parthian king",
+    "sitelinks": 37,
+    "wiki_en": "Osroes I",
+    "born": 50,
+    "died": 129,
+    "linked_by": "description"
+   },
+   {
     "id": "Q311283",
     "en": "Bahram Chobin",
     "ar": "بهرام جوبين",
@@ -13909,6 +14110,49 @@
     "position_id": "Q938153",
     "born": 600,
     "died": 592
+   },
+   {
+    "id": "Q297763",
+    "en": "Mithridates II of Parthia",
+    "ar": "ميثريداتس الثاني",
+    "fr": "Mithridate II de Parthie",
+    "desc": "The ninth king and the greatest Parthian emperor (124–91 BC)",
+    "sitelinks": 45,
+    "wiki_en": "Mithridates II of Parthia",
+    "died": -88,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q317695",
+    "en": "Mithridates IV of Parthia",
+    "fr": "Mithridate IV de Parthie",
+    "desc": "Parthian king from to 57 to 54 BC",
+    "sitelinks": 36,
+    "wiki_en": "Mithridates IV of Parthia",
+    "died": -54,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q320029",
+    "en": "Phraates I of Parthia",
+    "ar": "فراتس الأول",
+    "fr": "Phraatès Ier",
+    "desc": "2nd century BC Parthian king",
+    "sitelinks": 43,
+    "wiki_en": "Phraates I",
+    "died": -171,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q315913",
+    "en": "Arsaces I of Parthia",
+    "ar": "أرشك الأول ملك فرثية",
+    "fr": "Arsace Ier de Parthie",
+    "desc": "first Parthian king (247–217 BC)",
+    "sitelinks": 49,
+    "wiki_en": "Arsaces I of Parthia",
+    "died": -217,
+    "linked_by": "description"
    }
   ]
  },
@@ -14415,6 +14659,18 @@
     "died": -522
    },
    {
+    "id": "Q316067",
+    "en": "Artabanus IV of Parthia",
+    "ar": "أرتابانوس الرابع",
+    "fr": "Artaban V",
+    "desc": "ruler of Parthian Empire from c. 213 to 224",
+    "sitelinks": 41,
+    "wiki_en": "Artabanus IV of Parthia",
+    "born": 200,
+    "died": 224,
+    "linked_by": "father or son of a listed ruler"
+   },
+   {
     "id": "Q557619",
     "en": "Kartir",
     "fr": "Kartir",
@@ -14438,6 +14694,40 @@
     "position_id": "Q16910858",
     "born": 400,
     "died": 500
+   },
+   {
+    "id": "Q145432",
+    "en": "Jamasp",
+    "ar": "جاماسب",
+    "fr": "Zamasp",
+    "desc": "The 21th Sassanid Emperor (496–499)",
+    "sitelinks": 37,
+    "wiki_en": "Jamasp",
+    "born": 450,
+    "died": 499,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q56360676",
+    "en": "Sepinud",
+    "ar": "سبينود",
+    "fr": "Sapinud",
+    "desc": "Sassanid queen",
+    "sitelinks": 2,
+    "born": 500,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q271300",
+    "en": "Boran",
+    "ar": "بوران دخت",
+    "fr": "Bûrândûkht",
+    "desc": "25th Sasanian Emperor (629–632)",
+    "sitelinks": 44,
+    "wiki_en": "Boran",
+    "born": 590,
+    "died": 632,
+    "linked_by": "description"
    },
    {
     "id": "Q311283",
@@ -14500,6 +14790,55 @@
     "sitelinks": 1,
     "position": "Padishah",
     "position_id": "Q1907676"
+   },
+   {
+    "id": "Q16228413",
+    "en": "Shushandukht",
+    "ar": "شوشاندخت",
+    "fr": "Sochandoukht",
+    "desc": "Jewish Sassanid Queen",
+    "sitelinks": 7,
+    "wiki_en": "Shushandukht",
+    "linked_by": "description"
+   },
+   {
+    "id": "Q56348921",
+    "en": "Khwarranzem",
+    "ar": "خوارنزم",
+    "desc": "3rd-century Sasanian queen",
+    "sitelinks": 5,
+    "wiki_en": "Khwarranzem",
+    "linked_by": "description"
+   },
+   {
+    "id": "Q107028817",
+    "en": "Murrod",
+    "desc": "Sasanian queen and wife of king Ardashir I",
+    "sitelinks": 5,
+    "wiki_en": "Murrod",
+    "linked_by": "description"
+   },
+   {
+    "id": "Q2967762",
+    "en": "Shapur-i Shahrvaraz",
+    "ar": "سابور الخامس",
+    "fr": "Chapour V",
+    "desc": "The temporary ruler of the Sassanid Empire (630)",
+    "sitelinks": 18,
+    "wiki_en": "Shapur-i Shahrvaraz",
+    "died": 630,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q11176633",
+    "en": "Javanshir",
+    "ar": "جوانشير",
+    "fr": "Javanshir",
+    "desc": "Sasanian ruler",
+    "sitelinks": 10,
+    "wiki_en": "Juvansher",
+    "died": 630,
+    "linked_by": "description"
    }
   ]
  },
@@ -16922,6 +17261,17 @@
     "died": -700
    },
    {
+    "id": "Q60197915",
+    "en": "Libbāli-šarrat",
+    "ar": "ليبالي شرات",
+    "fr": "Libbāli-šarrat",
+    "desc": "ancient Assyrian queen",
+    "sitelinks": 10,
+    "wiki_en": "Libbāli-šarrat",
+    "born": -700,
+    "linked_by": "description"
+   },
+   {
     "id": "Q2174785",
     "en": "Naqi'a",
     "ar": "نقيعة",
@@ -18017,244 +18367,24 @@
     "wiki_en": "Sharezer",
     "position": "King of Assyria",
     "position_id": "Q28124026"
-   }
-  ]
- },
- "Q12490507": {
-  "state": "Rashidun Caliphate",
-  "rulers": [
-   {
-    "id": "Q1050575",
-    "en": "Mughira ibn Shu'ba",
-    "ar": "المغيرة بن شعبة",
-    "fr": "Al-Mughira ibn Shu'ba",
-    "desc": "Companion of the Islamic prophet Muhammad",
-    "sitelinks": 20,
-    "wiki_en": "Al-Mughira",
-    "position": "Governor of Basra",
-    "position_id": "Q20390992",
-    "start": "+0636-00-00T00:00:00Z",
-    "end": "+0639-00-00T00:00:00Z",
-    "born": 600,
-    "died": 671
    },
    {
-    "id": "Q1145321",
-    "en": "Utba ibn Ghazwan",
-    "ar": "عتبة بن غزوان",
-    "fr": "Utbah ibn Ghazwan",
-    "desc": "Muslim general and Sahabah",
-    "sitelinks": 21,
-    "wiki_en": "Utba ibn Ghazwan",
-    "position": "Governor of Basra",
-    "position_id": "Q20390992",
-    "start": "+0636-00-00T00:00:00Z",
-    "end": "+0636-00-00T00:00:00Z",
-    "born": 581,
-    "died": 639
+    "id": "Q110275966",
+    "en": "Hama",
+    "ar": "حماة (ملكة)",
+    "desc": "ancient Assyrian queen",
+    "sitelinks": 6,
+    "wiki_en": "Hama (queen)",
+    "linked_by": "description"
    },
    {
-    "id": "Q335170",
-    "en": "Abu Musa al-Ash'ari",
-    "ar": "أبو موسى الأشعري",
-    "fr": "Abu Musa al-Achari",
-    "desc": "Companion (Sahabi) of Muhammad",
-    "sitelinks": 35,
-    "wiki_en": "Abu Musa al-Ash'ari",
-    "position": "Governor of Basra",
-    "position_id": "Q20390992",
-    "start": "+0639-00-00T00:00:00Z",
-    "end": "+0650-00-00T00:00:00Z",
-    "born": 602,
-    "died": 665
-   },
-   {
-    "id": "Q335170",
-    "en": "Abu Musa al-Ash'ari",
-    "ar": "أبو موسى الأشعري",
-    "fr": "Abu Musa al-Achari",
-    "desc": "Companion (Sahabi) of Muhammad",
-    "sitelinks": 35,
-    "wiki_en": "Abu Musa al-Ash'ari",
-    "position": "Governor of Kufa",
-    "position_id": "Q99482844",
-    "start": "+0655-00-00T00:00:00Z",
-    "end": "+0657-00-00T00:00:00Z",
-    "born": 602,
-    "died": 665
-   },
-   {
-    "id": "Q1050575",
-    "en": "Mughira ibn Shu'ba",
-    "ar": "المغيرة بن شعبة",
-    "fr": "Al-Mughira ibn Shu'ba",
-    "desc": "Companion of the Islamic prophet Muhammad",
-    "sitelinks": 20,
-    "wiki_en": "Al-Mughira",
-    "position": "Governor of Kufa",
-    "position_id": "Q99482844",
-    "start": "+0661-00-00T00:00:00Z",
-    "end": "+0671-00-00T00:00:00Z",
-    "born": 600,
-    "died": 671
-   },
-   {
-    "id": "Q207016",
-    "en": "Ziyad ibn Abihi",
-    "ar": "زياد بن أبيه",
-    "fr": "Ziyad ibn Abi Sufyan",
-    "desc": "arab Administrator, Governor and Statesman",
-    "sitelinks": 19,
-    "wiki_en": "Ziyad ibn Abihi",
-    "position": "Governor of Basra",
-    "position_id": "Q20390992",
-    "start": "+0664-00-00T00:00:00Z",
-    "end": "+0673-00-00T00:00:00Z",
-    "born": 623,
-    "died": 673
-   },
-   {
-    "id": "Q207016",
-    "en": "Ziyad ibn Abihi",
-    "ar": "زياد بن أبيه",
-    "fr": "Ziyad ibn Abi Sufyan",
-    "desc": "arab Administrator, Governor and Statesman",
-    "sitelinks": 19,
-    "wiki_en": "Ziyad ibn Abihi",
-    "position": "Governor of Kufa",
-    "position_id": "Q99482844",
-    "start": "+0670-00-00T00:00:00Z",
-    "end": "+0673-00-00T00:00:00Z",
-    "born": 623,
-    "died": 673
-   },
-   {
-    "id": "Q2617539",
-    "en": "Ubayd Allah ibn Ziyad",
-    "ar": "عبيد الله بن زياد",
-    "fr": "Ubayd Allah ben Ziyad",
-    "desc": "Umayyad general and governor (died 686)",
-    "sitelinks": 23,
-    "wiki_en": "Ubayd Allah ibn Ziyad",
-    "position": "Governor of Basra",
-    "position_id": "Q20390992",
-    "start": "+0675-00-00T00:00:00Z",
-    "end": "+0684-00-00T00:00:00Z",
-    "born": 648,
-    "died": 686
-   },
-   {
-    "id": "Q12201493",
-    "en": "Al-Dahhak ibn Qays al-Fihri",
-    "ar": "الضحاك بن قيس الفهري",
-    "desc": "Umayyad general and governor of Damascus (died 684)",
-    "sitelinks": 14,
-    "wiki_en": "Al-Dahhak ibn Qays al-Fihri",
-    "position": "Governor of Kufa",
-    "position_id": "Q99482844",
-    "start": "+0675-00-00T00:00:00Z",
-    "end": "+0678-00-00T00:00:00Z",
-    "born": 625,
-    "died": 684
-   },
-   {
-    "id": "Q12194428",
-    "en": "Nu'man ibn Bashir al-Ansari",
-    "ar": "النعمان بن بشير",
-    "fr": "Naaman bin Bashir",
-    "desc": "Companion (Sahabi) of Muhammad (c. 622–684)",
-    "sitelinks": 19,
-    "wiki_en": "Nu'man ibn Bashir",
-    "position": "Governor of Kufa",
-    "position_id": "Q99482844",
-    "start": "+0679-00-00T00:00:00Z",
-    "end": "+0680-00-00T00:00:00Z",
-    "born": 622,
-    "died": 684
-   },
-   {
-    "id": "Q2617539",
-    "en": "Ubayd Allah ibn Ziyad",
-    "ar": "عبيد الله بن زياد",
-    "fr": "Ubayd Allah ben Ziyad",
-    "desc": "Umayyad general and governor (died 686)",
-    "sitelinks": 23,
-    "wiki_en": "Ubayd Allah ibn Ziyad",
-    "position": "Governor of Kufa",
-    "position_id": "Q99482844",
-    "start": "+0680-00-00T00:00:00Z",
-    "end": "+0684-00-00T00:00:00Z",
-    "born": 648,
-    "died": 686
-   },
-   {
-    "id": "Q141317",
-    "en": "Al-Mukhtar",
-    "ar": "المختار الثقفي",
-    "fr": "Mukhtar al-Thaqafi",
-    "desc": "Pro-Alid Arab revolutionary (c.622–687)",
-    "sitelinks": 35,
-    "wiki_en": "Mukhtar al-Thaqafi",
-    "position": "Governor of Kufa",
-    "position_id": "Q99482844",
-    "start": "+0685-00-00T00:00:00Z",
-    "end": "+0687-00-00T00:00:00Z",
-    "born": 622,
-    "died": 687
-   },
-   {
-    "id": "Q1953994",
-    "en": "Mus'ab ibn al-Zubayr",
-    "ar": "مصعب بن الزبير",
-    "desc": "Zubayrid governor from 686 to 691",
-    "sitelinks": 19,
-    "wiki_en": "Mus'ab ibn al-Zubayr",
-    "position": "Governor of Basra",
-    "position_id": "Q20390992",
-    "start": "+0685-00-00T00:00:00Z",
-    "end": "+0689-00-00T00:00:00Z",
-    "born": 650,
-    "died": 691
-   },
-   {
-    "id": "Q1953994",
-    "en": "Mus'ab ibn al-Zubayr",
-    "ar": "مصعب بن الزبير",
-    "desc": "Zubayrid governor from 686 to 691",
-    "sitelinks": 19,
-    "wiki_en": "Mus'ab ibn al-Zubayr",
-    "position": "Governor of Kufa",
-    "position_id": "Q99482844",
-    "start": "+0686-00-00T00:00:00Z",
-    "end": "+0690-00-00T00:00:00Z",
-    "born": 650,
-    "died": 691
-   },
-   {
-    "id": "Q1145757",
-    "en": "Sa'id ibn Zayd",
-    "ar": "سعيد بن زيد",
-    "fr": "Saïd ibn Zayd",
-    "desc": "companion of Muhammad",
-    "sitelinks": 40,
-    "wiki_en": "Sa'id ibn Zayd",
-    "position": "Governor of Kufa",
-    "position_id": "Q99482844",
-    "born": 593,
-    "died": 671
-   },
-   {
-    "id": "Q380184",
-    "en": "Sa'd ibn Abi Waqqas",
-    "ar": "سعد بن أبي وقاص",
-    "fr": "Saʿd ibn Abi Waqqas",
-    "desc": "Muslim general (c. 595 – 674)",
-    "sitelinks": 52,
-    "wiki_en": "Sa'd ibn Abi Waqqas",
-    "position": "Governor of Kufa",
-    "position_id": "Q99482844",
-    "born": 595,
-    "died": 675
+    "id": "Q110639878",
+    "en": "Ana-Tašmētum-taklāk",
+    "ar": "أن تشميتم تكلاك",
+    "desc": "ancient Assyrian queen",
+    "sitelinks": 4,
+    "wiki_en": "Ana-Tašmētum-taklāk",
+    "linked_by": "description"
    }
   ]
  },
@@ -18542,6 +18672,256 @@
     "end": "+0716-00-00T00:00:00Z",
     "born": 685,
     "died": 716
+   },
+   {
+    "id": "Q1145757",
+    "en": "Sa'id ibn Zayd",
+    "ar": "سعيد بن زيد",
+    "fr": "Saïd ibn Zayd",
+    "desc": "companion of Muhammad",
+    "sitelinks": 40,
+    "wiki_en": "Sa'id ibn Zayd",
+    "position": "Governor of Kufa",
+    "position_id": "Q99482844",
+    "born": 593,
+    "died": 671
+   },
+   {
+    "id": "Q380184",
+    "en": "Sa'd ibn Abi Waqqas",
+    "ar": "سعد بن أبي وقاص",
+    "fr": "Saʿd ibn Abi Waqqas",
+    "desc": "Muslim general (c. 595 – 674)",
+    "sitelinks": 52,
+    "wiki_en": "Sa'd ibn Abi Waqqas",
+    "position": "Governor of Kufa",
+    "position_id": "Q99482844",
+    "born": 595,
+    "died": 675
+   },
+   {
+    "id": "Q181154",
+    "en": "Mu'awiya I",
+    "ar": "معاوية بن أبي سفيان",
+    "fr": "Muʿāwiya Ier",
+    "desc": "founder and first caliph of the Umayyad Caliphate (r. 661–680)",
+    "sitelinks": 91,
+    "wiki_en": "Mu'awiya I",
+    "born": 603,
+    "died": 680,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q12490507": {
+  "state": "Rashidun Caliphate",
+  "rulers": [
+   {
+    "id": "Q1050575",
+    "en": "Mughira ibn Shu'ba",
+    "ar": "المغيرة بن شعبة",
+    "fr": "Al-Mughira ibn Shu'ba",
+    "desc": "Companion of the Islamic prophet Muhammad",
+    "sitelinks": 20,
+    "wiki_en": "Al-Mughira",
+    "position": "Governor of Basra",
+    "position_id": "Q20390992",
+    "start": "+0636-00-00T00:00:00Z",
+    "end": "+0639-00-00T00:00:00Z",
+    "born": 600,
+    "died": 671
+   },
+   {
+    "id": "Q1145321",
+    "en": "Utba ibn Ghazwan",
+    "ar": "عتبة بن غزوان",
+    "fr": "Utbah ibn Ghazwan",
+    "desc": "Muslim general and Sahabah",
+    "sitelinks": 21,
+    "wiki_en": "Utba ibn Ghazwan",
+    "position": "Governor of Basra",
+    "position_id": "Q20390992",
+    "start": "+0636-00-00T00:00:00Z",
+    "end": "+0636-00-00T00:00:00Z",
+    "born": 581,
+    "died": 639
+   },
+   {
+    "id": "Q335170",
+    "en": "Abu Musa al-Ash'ari",
+    "ar": "أبو موسى الأشعري",
+    "fr": "Abu Musa al-Achari",
+    "desc": "Companion (Sahabi) of Muhammad",
+    "sitelinks": 35,
+    "wiki_en": "Abu Musa al-Ash'ari",
+    "position": "Governor of Basra",
+    "position_id": "Q20390992",
+    "start": "+0639-00-00T00:00:00Z",
+    "end": "+0650-00-00T00:00:00Z",
+    "born": 602,
+    "died": 665
+   },
+   {
+    "id": "Q335170",
+    "en": "Abu Musa al-Ash'ari",
+    "ar": "أبو موسى الأشعري",
+    "fr": "Abu Musa al-Achari",
+    "desc": "Companion (Sahabi) of Muhammad",
+    "sitelinks": 35,
+    "wiki_en": "Abu Musa al-Ash'ari",
+    "position": "Governor of Kufa",
+    "position_id": "Q99482844",
+    "start": "+0655-00-00T00:00:00Z",
+    "end": "+0657-00-00T00:00:00Z",
+    "born": 602,
+    "died": 665
+   },
+   {
+    "id": "Q1050575",
+    "en": "Mughira ibn Shu'ba",
+    "ar": "المغيرة بن شعبة",
+    "fr": "Al-Mughira ibn Shu'ba",
+    "desc": "Companion of the Islamic prophet Muhammad",
+    "sitelinks": 20,
+    "wiki_en": "Al-Mughira",
+    "position": "Governor of Kufa",
+    "position_id": "Q99482844",
+    "start": "+0661-00-00T00:00:00Z",
+    "end": "+0671-00-00T00:00:00Z",
+    "born": 600,
+    "died": 671
+   },
+   {
+    "id": "Q207016",
+    "en": "Ziyad ibn Abihi",
+    "ar": "زياد بن أبيه",
+    "fr": "Ziyad ibn Abi Sufyan",
+    "desc": "arab Administrator, Governor and Statesman",
+    "sitelinks": 19,
+    "wiki_en": "Ziyad ibn Abihi",
+    "position": "Governor of Basra",
+    "position_id": "Q20390992",
+    "start": "+0664-00-00T00:00:00Z",
+    "end": "+0673-00-00T00:00:00Z",
+    "born": 623,
+    "died": 673
+   },
+   {
+    "id": "Q207016",
+    "en": "Ziyad ibn Abihi",
+    "ar": "زياد بن أبيه",
+    "fr": "Ziyad ibn Abi Sufyan",
+    "desc": "arab Administrator, Governor and Statesman",
+    "sitelinks": 19,
+    "wiki_en": "Ziyad ibn Abihi",
+    "position": "Governor of Kufa",
+    "position_id": "Q99482844",
+    "start": "+0670-00-00T00:00:00Z",
+    "end": "+0673-00-00T00:00:00Z",
+    "born": 623,
+    "died": 673
+   },
+   {
+    "id": "Q2617539",
+    "en": "Ubayd Allah ibn Ziyad",
+    "ar": "عبيد الله بن زياد",
+    "fr": "Ubayd Allah ben Ziyad",
+    "desc": "Umayyad general and governor (died 686)",
+    "sitelinks": 23,
+    "wiki_en": "Ubayd Allah ibn Ziyad",
+    "position": "Governor of Basra",
+    "position_id": "Q20390992",
+    "start": "+0675-00-00T00:00:00Z",
+    "end": "+0684-00-00T00:00:00Z",
+    "born": 648,
+    "died": 686
+   },
+   {
+    "id": "Q12201493",
+    "en": "Al-Dahhak ibn Qays al-Fihri",
+    "ar": "الضحاك بن قيس الفهري",
+    "desc": "Umayyad general and governor of Damascus (died 684)",
+    "sitelinks": 14,
+    "wiki_en": "Al-Dahhak ibn Qays al-Fihri",
+    "position": "Governor of Kufa",
+    "position_id": "Q99482844",
+    "start": "+0675-00-00T00:00:00Z",
+    "end": "+0678-00-00T00:00:00Z",
+    "born": 625,
+    "died": 684
+   },
+   {
+    "id": "Q12194428",
+    "en": "Nu'man ibn Bashir al-Ansari",
+    "ar": "النعمان بن بشير",
+    "fr": "Naaman bin Bashir",
+    "desc": "Companion (Sahabi) of Muhammad (c. 622–684)",
+    "sitelinks": 19,
+    "wiki_en": "Nu'man ibn Bashir",
+    "position": "Governor of Kufa",
+    "position_id": "Q99482844",
+    "start": "+0679-00-00T00:00:00Z",
+    "end": "+0680-00-00T00:00:00Z",
+    "born": 622,
+    "died": 684
+   },
+   {
+    "id": "Q2617539",
+    "en": "Ubayd Allah ibn Ziyad",
+    "ar": "عبيد الله بن زياد",
+    "fr": "Ubayd Allah ben Ziyad",
+    "desc": "Umayyad general and governor (died 686)",
+    "sitelinks": 23,
+    "wiki_en": "Ubayd Allah ibn Ziyad",
+    "position": "Governor of Kufa",
+    "position_id": "Q99482844",
+    "start": "+0680-00-00T00:00:00Z",
+    "end": "+0684-00-00T00:00:00Z",
+    "born": 648,
+    "died": 686
+   },
+   {
+    "id": "Q141317",
+    "en": "Al-Mukhtar",
+    "ar": "المختار الثقفي",
+    "fr": "Mukhtar al-Thaqafi",
+    "desc": "Pro-Alid Arab revolutionary (c.622–687)",
+    "sitelinks": 35,
+    "wiki_en": "Mukhtar al-Thaqafi",
+    "position": "Governor of Kufa",
+    "position_id": "Q99482844",
+    "start": "+0685-00-00T00:00:00Z",
+    "end": "+0687-00-00T00:00:00Z",
+    "born": 622,
+    "died": 687
+   },
+   {
+    "id": "Q1953994",
+    "en": "Mus'ab ibn al-Zubayr",
+    "ar": "مصعب بن الزبير",
+    "desc": "Zubayrid governor from 686 to 691",
+    "sitelinks": 19,
+    "wiki_en": "Mus'ab ibn al-Zubayr",
+    "position": "Governor of Basra",
+    "position_id": "Q20390992",
+    "start": "+0685-00-00T00:00:00Z",
+    "end": "+0689-00-00T00:00:00Z",
+    "born": 650,
+    "died": 691
+   },
+   {
+    "id": "Q1953994",
+    "en": "Mus'ab ibn al-Zubayr",
+    "ar": "مصعب بن الزبير",
+    "desc": "Zubayrid governor from 686 to 691",
+    "sitelinks": 19,
+    "wiki_en": "Mus'ab ibn al-Zubayr",
+    "position": "Governor of Kufa",
+    "position_id": "Q99482844",
+    "start": "+0686-00-00T00:00:00Z",
+    "end": "+0690-00-00T00:00:00Z",
+    "born": 650,
+    "died": 691
    },
    {
     "id": "Q1145757",
@@ -20742,6 +21122,30 @@
   "state": "Lagash",
   "rulers": [
    {
+    "id": "Q708896",
+    "en": "Ur-baba",
+    "ar": "أوربابا",
+    "fr": "Ur-Bau",
+    "desc": "ruler of Lagash",
+    "sitelinks": 14,
+    "wiki_en": "Ur-Baba",
+    "born": -2200,
+    "died": -2200,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q379896",
+    "en": "Entemena",
+    "ar": "إينتيمينا",
+    "fr": "En-metena",
+    "desc": "king of Lagash",
+    "sitelinks": 26,
+    "wiki_en": "Entemena",
+    "born": -2430,
+    "died": -2389,
+    "linked_by": "description"
+   },
+   {
     "id": "Q315698",
     "en": "Urukagina",
     "ar": "أوروكاجينا",
@@ -20752,6 +21156,52 @@
     "position": "king",
     "position_id": "Q12097",
     "born": -2500
+   },
+   {
+    "id": "Q887355",
+    "en": "En-anna-tum I",
+    "ar": "إين أنا توم الأول",
+    "fr": "Enanatum Ier",
+    "desc": "King of Lagash",
+    "sitelinks": 22,
+    "wiki_en": "Enannatum I",
+    "born": -2500,
+    "died": -2500,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1064913",
+    "en": "Ur-Nanshe",
+    "ar": "أور نانشي",
+    "fr": "Ur-Nanshe",
+    "desc": "king of Lagash",
+    "sitelinks": 31,
+    "wiki_en": "Ur-Nanshe",
+    "born": -2500,
+    "died": -2500,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q423840",
+    "en": "Akurgal",
+    "ar": "أكورجال",
+    "fr": "Akurgal",
+    "desc": "early king of Lagash",
+    "sitelinks": 18,
+    "wiki_en": "Akurgal",
+    "born": -2600,
+    "died": -2500,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q3819698",
+    "en": "Ur-Ningirsu II",
+    "ar": "أور ننور سو",
+    "fr": "Ur-Ningirsu",
+    "desc": "King of Lagash",
+    "sitelinks": 13,
+    "wiki_en": "Ur-Ningirsu",
+    "linked_by": "description"
    }
   ]
  },
@@ -20935,7 +21385,7 @@
   ]
  },
  "Q178084": {
-  "state": "Q178084",
+  "state": "Ilkhanate",
   "rulers": [
    {
     "id": "Q729591",
@@ -21006,6 +21456,37 @@
     "end": "+0602-00-00T00:00:00Z",
     "born": 552,
     "died": 602
+   },
+   {
+    "id": "Q1260335",
+    "en": "Al-Mundhir IV ibn al-Mundhir",
+    "ar": "المنذر بن المنذر",
+    "desc": "King of the Lakhmid Arabs",
+    "sitelinks": 14,
+    "wiki_en": "Al-Mundhir IV ibn al-Mundhir",
+    "born": 550,
+    "died": 580,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1283038",
+    "en": "'Amr III ibn al-Mundhir",
+    "ar": "عمرو بن المنذر",
+    "fr": "'Amr III ibn al-Mundhir",
+    "desc": "Lakhmid Arab king from 554 to 569",
+    "sitelinks": 12,
+    "wiki_en": "Amr ibn Hind",
+    "died": 569,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q12193841",
+    "en": "al-Múndhir ibn an-Numan ibn al-Múndhir",
+    "ar": "المنذر بن النعمان بن المنذر",
+    "desc": "last king of the Lakhmids",
+    "sitelinks": 4,
+    "wiki_en": "Al-Mundhir VI ibn al-Nu'man",
+    "linked_by": "description"
    }
   ]
  },
@@ -21038,6 +21519,156 @@
     "desc": "Shia cleric",
     "sitelinks": 3,
     "born": 1954
+   }
+  ]
+ },
+ "Q3708094": {
+  "state": "Seljuk Empire",
+  "rulers": [
+   {
+    "id": "Q200193",
+    "en": "Alp Arslan",
+    "ar": "ألب أرسلان",
+    "fr": "Alp Arslan",
+    "desc": "second sultan of the Seljuk Empire (1063–1072)",
+    "sitelinks": 68,
+    "wiki_en": "Alp Arslan",
+    "born": 1029,
+    "died": 1072,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q311482",
+    "en": "Malik-Shah I",
+    "ar": "جلال الدولة ملك شاه",
+    "fr": "Malik Chah Ier",
+    "desc": "During his rule as the Sultan of the Seljuk Empire from 1072 to 1092, Sultan Malik-Shah I played a crucial role in the history of medieval Islam.",
+    "sitelinks": 57,
+    "wiki_en": "Malik-Shah I",
+    "born": 1055,
+    "died": 1092,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q387011",
+    "en": "Barkiyaruq",
+    "ar": "بركياروق بن ملكشاه",
+    "fr": "Barkyaruq",
+    "desc": "The fourth sultan of the Seljuk Empire (1094–1105)",
+    "sitelinks": 37,
+    "wiki_en": "Berkyaruq",
+    "born": 1079,
+    "died": 1104,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1296751",
+    "en": "Muhammad I Tapar",
+    "ar": "محمد بن ملكشاه",
+    "fr": "Muhammad Ier",
+    "desc": "The fifth Sultan of the Seljuk Empire (1105–1118)",
+    "sitelinks": 30,
+    "wiki_en": "Muhammad I Tapar",
+    "born": 1082,
+    "died": 1118,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q337506",
+    "en": "Ahmad Sanjar",
+    "ar": "أحمد سنجر",
+    "fr": "Ahmad Sanjar",
+    "desc": "Seljuk sultan (1097–1157)",
+    "sitelinks": 47,
+    "wiki_en": "Ahmad Sanjar",
+    "born": 1084,
+    "died": 1157,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1252100",
+    "en": "Mahmud I of Great Seljuk",
+    "ar": "محمود بن ملكشاه",
+    "fr": "Mahmud Ier",
+    "desc": "nominal seljuk Sultan (1092–1094)",
+    "sitelinks": 29,
+    "wiki_en": "Mahmud I (Seljuk sultan)",
+    "born": 1088,
+    "died": 1094,
+    "linked_by": "father or son of a listed ruler"
+   },
+   {
+    "id": "Q1378402",
+    "en": "Malik-Shah II",
+    "ar": "ملكشاه الثاني بن بركياروق",
+    "fr": "Malik Shah II",
+    "desc": "The temporary ruler of the Seljuk Empire (1105)",
+    "sitelinks": 23,
+    "wiki_en": "Malik-Shah II",
+    "born": 1099,
+    "died": 1105,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q2859106",
+    "en": "Aq Sunqur al-Bursuqi",
+    "ar": "آق سنقر البرسقي",
+    "fr": "Aq Sonqor Bursuqî",
+    "desc": "Turkish military personnel",
+    "sitelinks": 14,
+    "wiki_en": "Aqsunqur al-Bursuqi",
+    "position": "shihna",
+    "position_id": "Q3817148",
+    "born": 1100,
+    "died": 1126
+   },
+   {
+    "id": "Q1658770",
+    "en": "Mahmud II of Great Seljuq",
+    "ar": "محمود بن محمد بن ملكشاه",
+    "fr": "Mahmud II",
+    "desc": "The sixth and last Sultan of the Seljuk Empire (1118–1131)",
+    "sitelinks": 25,
+    "wiki_en": "Mahmud II (Seljuk sultan)",
+    "born": 1104,
+    "died": 1131,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q981706",
+    "en": "Ghiyath ad-Din Mas'ud",
+    "ar": "مسعود بن محمد بن ملكشاه",
+    "fr": "Ghiyath ad-Din Mas'ud",
+    "desc": "Seljuk sultan (1134–1152)",
+    "sitelinks": 15,
+    "wiki_en": "Ghiyath ad-Din Mas'ud",
+    "born": 1109,
+    "died": 1152,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q3530371",
+    "en": "Toghrul II",
+    "ar": "طغرل الثاني",
+    "fr": "Toghrul II",
+    "desc": "Seljuk sultan (1132–1134)",
+    "sitelinks": 16,
+    "wiki_en": "Tughril II",
+    "born": 1109,
+    "died": 1134,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q21932460",
+    "en": "Suleiman-Shah",
+    "ar": "سليمان شاه بن محمد",
+    "fr": "Suleiman-Shah",
+    "desc": "Seljuk sultan",
+    "sitelinks": 11,
+    "wiki_en": "Suleiman of the Seljuk Empire",
+    "born": 1117,
+    "died": 1161,
+    "linked_by": "description"
    }
   ]
  },
@@ -21317,6 +21948,765 @@
     "desc": "A Saudi businessman, pioneer in charitable work, and tribal sheikh",
     "sitelinks": 1,
     "born": 1967
+   }
+  ]
+ },
+ "Q4461035": {
+  "state": "Akkadian Empire",
+  "rulers": [
+   {
+    "id": "Q297506",
+    "en": "Naram-Sin of Akkad",
+    "ar": "نارام سين",
+    "fr": "Naram-Sin d'Akkad",
+    "desc": "ruler of the Akkadian Empire (c. 2254–2218 BC)",
+    "sitelinks": 48,
+    "wiki_en": "Naram-Sin of Akkad",
+    "born": -2254,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q199461",
+    "en": "Sargon of Akkad",
+    "ar": "سرجون الأكدي",
+    "fr": "Sargon d'Akkad",
+    "desc": "founder of the Akkadian Empire",
+    "sitelinks": 79,
+    "wiki_en": "Sargon of Akkad",
+    "born": -2350,
+    "died": -2300,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q61054",
+    "en": "Manishtushu",
+    "ar": "مانيشتوشو",
+    "fr": "Manishtusu",
+    "desc": "Akkadian king",
+    "sitelinks": 36,
+    "wiki_en": "Manishtushu",
+    "died": -2255,
+    "linked_by": "father or son of a listed ruler"
+   }
+  ]
+ },
+ "Q1774915": {
+  "state": "Hashemites",
+  "rulers": [
+   {
+    "id": "Q212486",
+    "en": "Faisal I of Iraq",
+    "ar": "فيصل الأول",
+    "fr": "Fayçal Ier d'Irak",
+    "desc": "1st king of Hashemite Iraq from 1921 to 1933",
+    "sitelinks": 72,
+    "wiki_en": "Faisal I",
+    "born": 1885,
+    "died": 1933,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q314784",
+    "en": "Ghazi of Iraq",
+    "ar": "غازي الأول",
+    "fr": "Ghazi Ier d'Irak",
+    "desc": "King of the Hashemite Kingdom of Iraq (1912-1939) (ruled 1933-1939)",
+    "sitelinks": 42,
+    "wiki_en": "Ghazi of Iraq",
+    "born": 1912,
+    "died": 1939,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q149724",
+    "en": "Faisal II of Iraq",
+    "ar": "فيصل الثاني",
+    "fr": "Fayçal II d'Irak",
+    "desc": "King of Iraq from 4 April 1939 until 1958",
+    "sitelinks": 50,
+    "wiki_en": "Faisal II",
+    "born": 1935,
+    "died": 1958,
+    "linked_by": "father or son of a listed ruler"
+   }
+  ]
+ },
+ "Q705904": {
+  "state": "Seleucid dynasty",
+  "rulers": [
+   {
+    "id": "Q299618",
+    "en": "Antiochus XI Epiphanes",
+    "ar": "أنطيوخوس الحادي عشر",
+    "fr": "Antiochos XI",
+    "desc": "Hellenistic Seleucid monarch (94–93 BCE)",
+    "sitelinks": 34,
+    "wiki_en": "Antiochus XI Epiphanes",
+    "born": -110,
+    "died": -92,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q263489",
+    "en": "Philip I Philadelphus",
+    "ar": "فيليب الأول",
+    "fr": "Philippe Ier Philadelphe",
+    "desc": "Seleucid ruler",
+    "sitelinks": 34,
+    "wiki_en": "Philip I Philadelphus",
+    "born": -125,
+    "died": -83,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q297651",
+    "en": "Diodotus Tryphon",
+    "ar": "ديودوتس",
+    "fr": "Diodote Tryphon",
+    "desc": "Seleucid king",
+    "sitelinks": 38,
+    "wiki_en": "Diodotus Tryphon",
+    "born": -150,
+    "died": -138,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q231682",
+    "en": "Cleopatra Thea",
+    "ar": "كليوباترا ثيا",
+    "fr": "Cléopâtre Théa",
+    "desc": "queen of Seleucid Empire (c. 164–121 BCE)",
+    "sitelinks": 40,
+    "wiki_en": "Cleopatra Thea",
+    "born": -164,
+    "died": -121,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q40247",
+    "en": "Cleopatra II of Egypt",
+    "ar": "كليوباترا الثانية",
+    "fr": "Cléopâtre II",
+    "desc": "queen of Ptolemaic Egypt",
+    "sitelinks": 47,
+    "wiki_en": "Cleopatra II",
+    "born": -187,
+    "died": -116,
+    "linked_by": "father or son of a listed ruler"
+   },
+   {
+    "id": "Q310805",
+    "en": "Seleucus V",
+    "ar": "سلوقس الخامس",
+    "fr": "Séleucos V",
+    "desc": "Seleucid king",
+    "sitelinks": 32,
+    "wiki_en": "Seleucus V Philometor",
+    "born": -200,
+    "died": -125,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q237136",
+    "en": "Berenice",
+    "ar": "برنيكي سيرا",
+    "fr": "Bérénice Syra",
+    "desc": "3rd-century BC Seleucid queen",
+    "sitelinks": 27,
+    "wiki_en": "Berenice Syra",
+    "born": -300,
+    "died": -246,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q315776",
+    "en": "Philip II Philoromaeus",
+    "ar": "فيليب الثاني",
+    "fr": "Philippe II Philoromaios",
+    "desc": "last Seleucid ruler",
+    "sitelinks": 33,
+    "wiki_en": "Philip II Philoromaeus",
+    "born": -50,
+    "died": -50,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q313733",
+    "en": "Antiochus XIII Asiaticus",
+    "ar": "أنطيوخوس الثالث عشر",
+    "fr": "Antiochos XIII",
+    "desc": "last Seleucid king of Syria",
+    "sitelinks": 35,
+    "wiki_en": "Antiochus XIII Asiaticus",
+    "born": -85,
+    "died": -64,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q47690": {
+  "state": "Babylonia",
+  "rulers": [
+   {
+    "id": "Q2619561",
+    "en": "Enlil-nadin-apli",
+    "ar": "إنليل نادين أبلي",
+    "fr": "Enlil-nadin-apli",
+    "desc": "Babylonian king",
+    "sitelinks": 21,
+    "wiki_en": "Enlil-nadin-apli",
+    "born": -1200,
+    "died": -1100,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q4199260",
+    "en": "Ilum-ma-ili",
+    "ar": "إيلوما إيلو",
+    "desc": "King of Babylonia",
+    "sitelinks": 11,
+    "born": -1732,
+    "died": -1724,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q325917",
+    "en": "Samsu-iluna",
+    "ar": "سمسو إيلونا",
+    "fr": "Samsu-iluna",
+    "desc": "King of Babylonia",
+    "sitelinks": 38,
+    "wiki_en": "Samsu-iluna",
+    "born": -1792,
+    "died": -1712,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q36359",
+    "en": "Hammurabi",
+    "ar": "حمورابي",
+    "fr": "Hammurabi",
+    "zgh": "ⵃⴰⵎⵎⵓⵔⴰⴱⵉ",
+    "desc": "sixth king of Babylon (r. 1792–1750 BCE)",
+    "sitelinks": 127,
+    "wiki_en": "Hammurabi",
+    "born": -1810,
+    "died": -1750,
+    "linked_by": "father or son of a listed ruler"
+   },
+   {
+    "id": "Q518914",
+    "en": "Sumu-la-El",
+    "ar": "سومولائيل",
+    "fr": "Sumu-la-El",
+    "desc": "Babylonian king",
+    "sitelinks": 32,
+    "wiki_en": "Sumu-la-El",
+    "born": -1850,
+    "died": -1845,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q374546",
+    "en": "Sin-Muballit",
+    "ar": "سن موبالات",
+    "fr": "Sin-muballit",
+    "desc": "King of Babylon",
+    "sitelinks": 33,
+    "wiki_en": "Sin-Muballit",
+    "born": -1850,
+    "died": -1793,
+    "linked_by": "father or son of a listed ruler"
+   },
+   {
+    "id": "Q518330",
+    "en": "Sabium",
+    "ar": "سابيوم",
+    "fr": "Sabium",
+    "desc": "Babylonian king",
+    "sitelinks": 28,
+    "wiki_en": "Sabium",
+    "born": -1900,
+    "died": -1831,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q906677",
+    "en": "Labashi-Marduk",
+    "ar": "لبشي مردوخ",
+    "fr": "Labashi-Marduk",
+    "desc": "Babylonian king",
+    "sitelinks": 30,
+    "wiki_en": "Labashi-Marduk",
+    "born": -550,
+    "died": -556,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q379716",
+    "en": "Neriglissar",
+    "ar": "نرغال شراصر",
+    "fr": "Nériglissar",
+    "desc": "Babylonian king",
+    "sitelinks": 33,
+    "wiki_en": "Neriglissar",
+    "born": -600,
+    "died": -556,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q12591",
+    "en": "Nebuchadnezzar II",
+    "ar": "نبوخذ نصر الثاني الكلداني",
+    "fr": "Nabuchodonosor II",
+    "desc": "King of Babylon",
+    "sitelinks": 97,
+    "wiki_en": "Nebuchadnezzar II",
+    "born": -642,
+    "died": -561,
+    "linked_by": "father or son of a listed ruler"
+   },
+   {
+    "id": "Q391038",
+    "en": "Shamash-shum-ukin",
+    "ar": "شمش شوم أوكين",
+    "fr": "Shamash-shum-ukin",
+    "desc": "Babylonian king",
+    "sitelinks": 29,
+    "wiki_en": "Šamaš-šuma-ukin",
+    "born": -670,
+    "died": -648,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q207140",
+    "en": "Sennacherib",
+    "ar": "سنحاريب",
+    "fr": "Sennacherib",
+    "desc": "king of Assyria",
+    "sitelinks": 65,
+    "wiki_en": "Sennacherib",
+    "born": -745,
+    "died": -681,
+    "linked_by": "father or son of a listed ruler"
+   },
+   {
+    "id": "Q356505",
+    "en": "Marduk-apla-iddina II",
+    "ar": "مردوخ أبلا إيدينا الثاني",
+    "fr": "Mardouk-apla-iddina II",
+    "desc": "Babylonian king",
+    "sitelinks": 32,
+    "wiki_en": "Marduk-apla-iddina II",
+    "born": -800,
+    "died": -760,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q878782",
+    "en": "Mushezib-Marduk",
+    "ar": "موشيزيب مردوخ",
+    "fr": "Mushezib-Marduk",
+    "desc": "Babylonian king",
+    "sitelinks": 24,
+    "wiki_en": "Mushezib-Marduk",
+    "born": -800,
+    "died": -689,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q726871",
+    "en": "Ashur-nadin-shumi",
+    "ar": "آشور نادين شومي",
+    "fr": "Assur-nadin-shumi",
+    "desc": "Babylonian king",
+    "sitelinks": 26,
+    "wiki_en": "Aššur-nādin-šumi",
+    "born": -800,
+    "died": -694,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q313234",
+    "en": "Amel-Marduk",
+    "ar": "أميل مردوخ",
+    "fr": "Amel-Marduk",
+    "desc": "Babylonian king",
+    "sitelinks": 38,
+    "wiki_en": "Amel-Marduk",
+    "died": -560,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "region:Q35518": {
+  "state": "Akkadian",
+  "rulers": [
+   {
+    "id": "Q313856",
+    "en": "Rimush",
+    "ar": "ريموش",
+    "fr": "Rimush",
+    "desc": "Akkadian king, son of Sargon the Great",
+    "sitelinks": 38,
+    "wiki_en": "Rimush",
+    "linked_by": "description"
+   },
+   {
+    "id": "Q61054",
+    "en": "Manishtushu",
+    "ar": "مانيشتوشو",
+    "fr": "Manishtusu",
+    "desc": "Akkadian king",
+    "sitelinks": 36,
+    "wiki_en": "Manishtushu",
+    "died": -2255,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q349653",
+    "en": "Shar-Kali-Sharri",
+    "ar": "شار كالي شاري",
+    "fr": "Shar-kali-sharri",
+    "desc": "Akkadian king",
+    "sitelinks": 33,
+    "wiki_en": "Shar-Kali-Sharri",
+    "linked_by": "description"
+   },
+   {
+    "id": "Q11324134",
+    "en": "Nammahni",
+    "desc": "Ruler (ensi2) of Umma during the Old Akkadian Period (ca. 2340-2200 BC)",
+    "sitelinks": 1,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q35355": {
+  "state": "Sumer",
+  "rulers": [
+   {
+    "id": "Q351679",
+    "en": "Amar-Sin",
+    "ar": "أمار سين",
+    "fr": "Amar-Sîn",
+    "desc": "ancient King of Sumer and Akkade",
+    "sitelinks": 32,
+    "wiki_en": "Amar-Sin",
+    "born": -2100,
+    "died": -2100,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q2915816",
+    "en": "En-sipad-zid-ana",
+    "ar": "إين سباد زيد أنا",
+    "fr": "En-Sipad-Zid-Ana",
+    "desc": "mythological sixth antediluvian king of Sumer",
+    "sitelinks": 12,
+    "wiki_en": "En-sipad-zid-ana",
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q178665": {
+  "state": "Mitanni",
+  "rulers": [
+   {
+    "id": "Q461520",
+    "en": "Gilukhipa",
+    "ar": "جليوخيبا",
+    "fr": "Giloukhepa",
+    "desc": "ancient Egyptian queen, Princess of Mitanni",
+    "sitelinks": 21,
+    "wiki_en": "Gilukhipa",
+    "born": -1390,
+    "died": -1400,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q317205",
+    "en": "Tushratta",
+    "ar": "توشراتا",
+    "fr": "Tushratta",
+    "desc": "14th-century BCE king of Mitanni",
+    "sitelinks": 32,
+    "wiki_en": "Tushratta",
+    "born": -1500,
+    "died": -1340,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q273874": {
+  "state": "Buyid dynasty",
+  "rulers": [
+   {
+    "id": "Q753936",
+    "en": "Musharrif al-Dawla",
+    "ar": "مشرف الدولة",
+    "fr": "Mucharrif ad-Dawla Hasan",
+    "desc": "Buyid amir of Iraq",
+    "sitelinks": 11,
+    "wiki_en": "Musharrif al-Dawla",
+    "born": 1003,
+    "died": 1025,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q371378",
+    "en": "Abu Mansur Fulad Sutun",
+    "ar": "أبو منصور فولاذ ستون",
+    "fr": "Abu Mansur Fulad Sutun",
+    "desc": "Buyid Emir of Fars from 1048 to 1062",
+    "sitelinks": 10,
+    "wiki_en": "Abu Mansur Fulad Sutun",
+    "born": 1010,
+    "died": 1062,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q912259",
+    "en": "'Imad al-Dawla",
+    "ar": "عماد الدولة الديلمي",
+    "fr": "Imad ad-Dawla Ali",
+    "desc": "Founder of Buyid dynasty in Iran (c.891/2–949)",
+    "sitelinks": 20,
+    "wiki_en": "Imad al-Dawla",
+    "born": 892,
+    "died": 949,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q601951",
+    "en": "Sharaf al-Dawla",
+    "ar": "شرف الدولة",
+    "fr": "Charaf ad-Dawla Chirzil",
+    "desc": "10th century Buyid amir of Kerman and Fars",
+    "sitelinks": 14,
+    "wiki_en": "Sharaf al-Dawla",
+    "born": 962,
+    "died": 988,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q753277",
+    "en": "Jalal al-Dawla",
+    "ar": "جلال الدولة",
+    "fr": "Jalal ad-Dawla Chirzil",
+    "desc": "Buyid amir of Iraq from 1027 to 1044",
+    "sitelinks": 13,
+    "wiki_en": "Jalal al-Dawla",
+    "born": 990,
+    "died": 1044,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q75583",
+    "en": "Al-Malik al-Rahim",
+    "ar": "الملك الرحيم",
+    "fr": "Al-Malik ar-Rahim Khusraw Firuz",
+    "desc": "Buyid Emir of Iraq from 1048 to 1055",
+    "sitelinks": 13,
+    "wiki_en": "Al-Malik al-Rahim",
+    "died": 1058,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q16148531",
+    "en": "Abu Sa'd Khusrau Shah",
+    "ar": "أبو سعد خسرو شاه",
+    "desc": "Buyid amir of Fars during 1049 and from 1051 to 1054",
+    "sitelinks": 6,
+    "wiki_en": "Abu Sa'd Khusrau Shah",
+    "died": 1050,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q866716": {
+  "state": "Jalayirid Sultanate",
+  "rulers": [
+   {
+    "id": "Q1194003",
+    "en": "Hasan Buzurg",
+    "ar": "حسن بزرك",
+    "fr": "Hasan Buzurg",
+    "desc": "1st of several de facto independent Jalayirid rulers of Iraq and central Iran",
+    "sitelinks": 16,
+    "wiki_en": "Hasan Buzurg",
+    "born": 1305,
+    "died": 1356,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1144809",
+    "en": "Shaykh Uways Jalayir",
+    "ar": "معز الدين أويس",
+    "fr": "Avéis Ier",
+    "desc": "Jalayirid ruler of Iraq",
+    "sitelinks": 15,
+    "wiki_en": "Shaykh Uways Jalayir",
+    "born": 1338,
+    "died": 1374,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q4715645",
+    "en": "Shaikh Hasan Jalayir",
+    "ar": "حسن الثاني",
+    "desc": "Jalayirid ruler",
+    "sitelinks": 6,
+    "wiki_en": "Shaikh Hasan Jalayir",
+    "died": 1374,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q844591",
+    "en": "Husain",
+    "ar": "حسين الأول الجلائري",
+    "fr": "Husayn Ier",
+    "desc": "Jalayirid ruler",
+    "sitelinks": 10,
+    "wiki_en": "Shaikh Hussain Jalayir",
+    "died": 1382,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q324470": {
+  "state": "Qara Qoyunlu",
+  "rulers": [
+   {
+    "id": "Q730299",
+    "en": "Qara Yusuf",
+    "ar": "قره يوسف",
+    "fr": "Kara Youssouf",
+    "desc": "The first sultan of Qara Qoyunlu dynasty (1389–1420)",
+    "sitelinks": 27,
+    "wiki_en": "Qara Yusuf",
+    "born": 1357,
+    "died": 1420,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1763700",
+    "en": "Qara Iskander",
+    "ar": "قره إسكندر",
+    "fr": "Iskandar",
+    "desc": "The second sultan of Qara Qoyunlu dynasty (1420–1435)",
+    "sitelinks": 12,
+    "wiki_en": "Iskandar (Qara Qoyunlu)",
+    "died": 1436,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q189545": {
+  "state": "Zengid dynasty",
+  "rulers": [
+   {
+    "id": "Q3148862",
+    "en": "Imad ad-Din Zengi II",
+    "ar": "عماد الدين زنكي الثاني",
+    "fr": "Imad ad-Din Zengi",
+    "desc": "emir of Sinjar-based Zengid dynasty (died 1197)",
+    "sitelinks": 8,
+    "wiki_en": "Imad ad-Din Zengi II",
+    "born": 1150,
+    "died": 1197,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q4437641": {
+  "state": "Abbasids",
+  "rulers": [
+   {
+    "id": "Q16760620",
+    "en": "Tuzun",
+    "ar": "توزون",
+    "desc": "amir al-umara of Abbasid caliph (943–945)",
+    "sitelinks": 9,
+    "wiki_en": "Tuzun (amir al-umara)",
+    "died": 945,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q17145636": {
+  "state": "Hakim family",
+  "rulers": [
+   {
+    "id": "Q19893853",
+    "en": "Abu Bakr Ahmad ibn Ibrahim al-Madhara'i",
+    "ar": "أبو بكر أحمد بن إبراهيم الماذرائي",
+    "desc": "Founder al-Madhara'i family of Egyptian bureaucrats (died 884)",
+    "sitelinks": 4,
+    "wiki_en": "Abu Bakr Ahmad ibn Ibrahim al-Madhara'i",
+    "born": 801,
+    "died": 884,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q1760404": {
+  "state": "Uqaylid dynasty",
+  "rulers": [
+   {
+    "id": "Q124773617",
+    "en": "Muharish ibn al-Mujalli",
+    "ar": "مهارش بن المجلي",
+    "desc": "Uqaylid emir of Haditha and Anah",
+    "sitelinks": 3,
+    "wiki_en": "Muharish ibn al-Mujalli",
+    "born": 1029,
+    "died": 1105,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q20100730",
+    "en": "Al-Muqallad ibn al-Musayyab",
+    "ar": "المقلد بن المسيب العقيلي",
+    "fr": "Al-Muqallad ibn al-Musayyab",
+    "desc": "Uqaylid ruler of Mosul, al-Anbar, Al-Kufa, and the Euphrates' canals.",
+    "sitelinks": 3,
+    "wiki_en": "Al-Muqallad ibn al-Musayyab",
+    "died": 1001,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q28716771",
+    "en": "Rafi' ibn al-Hussein al-Aqta'",
+    "ar": "رافع بن الحسين الأقطع",
+    "desc": "Uqaylid ruler of Tikrit and a poet",
+    "sitelinks": 2,
+    "died": 1037,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q133693534",
+    "en": "Sulayman ibn Muharish",
+    "ar": "سليمان بن مهارش",
+    "desc": "The second Uqaylid ruler of Haditha and Anah, Emir of Banu Uqayl",
+    "sitelinks": 1,
+    "died": 1134,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q125493811",
+    "ar": "علي بن مسلم",
+    "sitelinks": 1,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q125493821",
+    "en": "Quraysh ibn Badran",
+    "ar": "قريش بن بدران",
+    "desc": "'Alam al-Deen abu al-Ma'ālī",
+    "sitelinks": 1,
+    "died": 1061,
+    "linked_by": "description"
    }
   ]
  }

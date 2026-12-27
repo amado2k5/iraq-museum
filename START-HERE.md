@@ -43,8 +43,8 @@ listed paths). The Morocco and Turkey folders, `/Volumes/LaCie/morocco-museum-ra
 - Objects and images: the Met (2,550 objects with CC0 images, still running), Penn (42,242 rows), the Smithsonian
   (5,563 records), Cleveland, Princeton, the Rijksmuseum, the Walters, Minneapolis, Wellcome, NGA, AIC, Berlin's
   coins (206) and the Gertrude Bell Archive (still running); the ANS records were withdrawn (decision 22); Wikimedia Commons queued.
-- Wikidata: 44,490 items in `index/wikidata/compact.jsonl.gz`; must-not-miss lists in `index/must-not-miss/` (93
-  states and dynasties, 1,687 ruler rows, and the top people, places, sites, events and works of the land).
+- Wikidata: 44,507 items in `index/wikidata/compact.jsonl.gz`; must-not-miss lists in `index/must-not-miss/` (96
+  states and dynasties, 1,802 ruler rows, and the top people, places, sites, events and works of the land).
 - Gazetteer: 7,950 places in `index/gazetteer/`, 3,501 with a point after the OCHA and OpenStreetMap join.
 - Catalogue: 253 web sources in `catalogue/web-sources.jsonl`, each resolved in
   `sources-raw/iraq-sources-resolution.jsonl`.
