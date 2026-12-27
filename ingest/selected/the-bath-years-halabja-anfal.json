@@ -79,8 +79,7 @@
     "s": 1
    },
    "flags": [
-    "contested",
-    "below-floor"
+    "contested"
    ],
    "rel": [
     [
@@ -124,8 +123,8 @@
      "loc": "Preamble"
     },
     {
-     "id": "source/iraq-foreign-ministry-2026",
-     "loc": "3 August 2026"
+     "id": "source/iraq-president-2026",
+     "loc": "9 December 2026"
     },
     {
      "id": "source/kurdistan-region-president-2022",
@@ -134,6 +133,10 @@
     {
      "id": "source/hiltermann-halabja-account-1993",
      "loc": "the whole account"
+    },
+    {
+     "id": "source/halabja-province-law-2025",
+     "loc": "the whole report"
     }
    ]
   }

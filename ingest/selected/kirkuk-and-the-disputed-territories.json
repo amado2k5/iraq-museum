@@ -67,8 +67,7 @@
    "desc": "The question of who governs Kirkuk and the other territories that the constitution calls disputed",
    "tie": "Article 140 of the constitution speaks of Kirkuk and other disputed territories.",
    "flags": [
-    "contested",
-    "below-floor"
+    "contested"
    ],
    "rel": [
     [
@@ -89,7 +88,7 @@
    "src": [
     {
      "id": "source/constitution-of-iraq-2005",
-     "loc": "Article 140"
+     "loc": "Preamble and Article 140"
     },
     {
      "id": "source/oguz-2016",

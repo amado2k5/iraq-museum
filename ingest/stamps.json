@@ -4,33 +4,33 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "35484564467fac230ac6601966c1ac81957550ab413d6cb4b53a18399fc17234",
+   "inputs": "8b1bb011829970fee361e631646b470f61cbdbc2b6d88b3cf30e7a35ce760504",
    "after": ""
   },
   {
    "name": "samarra",
-   "inputs": "65ad7b830c13d62685c0781ae4902ed412d853f57d0fbee951f6d023be74a05e",
-   "after": "0e978f2b49a5a40b95b8358c3aa7bf6f9e6c884f38edbe52ccb1392c65b5b563"
+   "inputs": "3464c7811350d8a59e7a8d05e59eb3af40138a16ab1e1dc9ff92c608bb3ea9f8",
+   "after": "6445031aa421a6262c2cf1e9ab0550c6cd4cbb9195d7459cbb2c94a127ff7e69"
   },
   {
    "name": "flood-garden-abraham-tower",
-   "inputs": "80b0ae53b6b96dcb32944db9b7f1fd1029d08c60d55de18bf2d7c7eb04a1b79e",
-   "after": "cdf9e6b60e1ccb1da36f04a997120c32dfebe5c88d7349b75fc83a4679659c2b"
+   "inputs": "d1658702bfefb2009ffb3379a5bbf3117fe1827a155cd7deb7a820a52b993962",
+   "after": "f69d082a251f59f74d7f67c4bbc75d3ae7910754cde5f9ed83cc654922f0e338"
   },
   {
    "name": "the-bath-years-halabja-anfal",
-   "inputs": "95ed458e9c18cf2729ecce571525c60608eb5e05aa0d41ef51b3dd099e0bfc6a",
-   "after": "503c08a4d2747f6751476d5e33b7d2312c2fe0ae3237301d726b6b35352b37fd"
+   "inputs": "1b0e25e0b0a6727bbfe4e188ed5e870ede3f41584b09a196b8b0a748361c3022",
+   "after": "0ce563c9b1bf5706395c3316228dc8c0f301fffc70870f6d96b58e35f7d71a89"
   },
   {
    "name": "communities",
-   "inputs": "25eee7c47c859f7aef3e0ac45f5fde17066e59b4763484f03fc2a9fdb5418828",
-   "after": "e46dba96a738485bf28879c555cfd253ab4bf06db11c66f80f7acc9c1ada456a"
+   "inputs": "f8299272c721bdf896b7c98df7a37cead30daf415e130fe46764f47743856d36",
+   "after": "c042603481c82b4e3e3fed136e3d255a51d4cb8b8089df8b0cc43bfbede3f5ed"
   },
   {
    "name": "kirkuk-and-the-disputed-territories",
-   "inputs": "487f90e374c84aad5dc3f43564cc505d8a2b50c7ca4cb3f2fb2304c8a5548f6f",
-   "after": "5a419d74d0ba16454e66a9a5d6e4ba6aa9e40d1cd0dc90a5452c4336cd2cd713"
+   "inputs": "be46e995616b0d8124267bd64cf939f564ff62a0c4a822d2126fc8a03edb3fdf",
+   "after": "3a70a2e7058878fbcf5fb8803f870527df9f1ccb34bf830636a2c9defa121bff"
   }
  ]
 }

@@ -317,16 +317,6 @@
    "terms": "Read and cited, not copied."
   },
   {
-   "id": "source/iraq-foreign-ministry-2026",
-   "kind": "web-page",
-   "label": "Ministry of Foreign Affairs of Iraq, address of the minister at Erbil, 3 August 2026",
-   "desc": "The ministry's report of an address by the foreign minister",
-   "lic": "read-only",
-   "url": "https://mofa.gov.iq/2026/63428/",
-   "publisher": "Ministry of Foreign Affairs of Iraq",
-   "terms": "Read and cited, not copied."
-  },
-  {
    "id": "source/kurdistan-region-president-2022",
    "kind": "web-page",
    "label": "President of the Kurdistan Region, statement of 16 March 2022",
@@ -421,6 +411,112 @@
    "lic": "read-only",
    "url": "https://shafaq.com/ar/%D8%B3%DB%8C%D8%A7%D8%B3%D8%A9/%D8%A7%D9%84-%D8%AD%D8%B2%D8%A7%D8%A8-%D9%88%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9-140-%D8%B3%D8%AA%D9%83%D9%88%D9%86-%D8%B3%D8%A8%D8%A8%D8%A7-%D9%81%D9%8A-%D8%B4%D8%B9%D8%A7%D9%84-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%87%D9%84%D9%8A%D8%A9-%D8%A8%D9%83%D8%B1%D9%83%D9%88%D9%83",
    "publisher": "Shafaq News",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/un-security-council-letter-2021",
+   "kind": "article",
+   "label": "President of the UN Security Council, letter of 12 May 2021 (S/2021/460)",
+   "desc": "The briefings to the Security Council on 10 May 2021 by the head of the UN investigative team for Iraq and by Nadia Murad",
+   "lic": "read-only",
+   "url": "https://docs.un.org/en/S/2021/460",
+   "publisher": "United Nations",
+   "facts": [
+    [
+     "year",
+     2021
+    ]
+   ],
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/iom-sinjar-2024",
+   "kind": "web-page",
+   "label": "International Organization for Migration, Sinjar ten years after 2014 (22 August 2024)",
+   "desc": "A report of the UN's migration agency on a day of remembrance, with counts of the dead, the abducted and the displaced",
+   "lic": "read-only",
+   "url": "https://iraq.iom.int/news/sinjar-challenges-and-resilience-ten-years-after-yazidi-genocide-iraq",
+   "publisher": "IOM Iraq",
+   "facts": [
+    [
+     "year",
+     2024
+    ]
+   ],
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/nadias-initiative-religion-2022",
+   "kind": "web-page",
+   "label": "Nadia's Initiative, on Yazidi religion and culture (21 May 2022)",
+   "desc": "A short text of a Yazidi organisation on what Yazidis believe",
+   "lic": "read-only",
+   "url": "https://www.nadiasinitiative.org/news/preserving-yazidi-religion-and-culture",
+   "publisher": "Nadia's Initiative",
+   "facts": [
+    [
+     "year",
+     2022
+    ]
+   ],
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/nadias-initiative-assembly-2022",
+   "kind": "web-page",
+   "label": "Nadia's Initiative, on the Autumn Assembly at Lalish (25 October 2022)",
+   "desc": "A short text of a Yazidi organisation on the greatest feast of the year",
+   "lic": "read-only",
+   "url": "https://www.nadiasinitiative.org/news/yazidis-celebrate-the-autumn-assembly-eight-years-after-the-genocide",
+   "publisher": "Nadia's Initiative",
+   "facts": [
+    [
+     "year",
+     2022
+    ]
+   ],
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/iraq-president-2026",
+   "kind": "web-page",
+   "label": "President of Iraq, statement of 9 December 2026",
+   "desc": "A statement, in Arabic, on the day of remembrance for the victims of genocide, printed by the National Iraqi News Agency",
+   "lic": "read-only",
+   "url": "https://ninanews.com/website/News/Details?Key=1330221",
+   "publisher": "National Iraqi News Agency",
+   "facts": [
+    [
+     "year",
+     2026
+    ]
+   ],
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/halabja-province-law-2025",
+   "kind": "web-page",
+   "label": "The New Region, on the law that made Halabja a province (2025)",
+   "desc": "A report on the law, its reasons and its four articles",
+   "lic": "read-only",
+   "url": "https://thenewregion.com/posts/2138/iraqi-president-ratifies-halabja-accession-law",
+   "publisher": "The New Region",
+   "facts": [
+    [
+     "year",
+     2025
+    ]
+   ],
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/al-kafi-8-421",
+   "kind": "web-page",
+   "label": "Al-Kafi, volume 8, number 421",
+   "desc": "The report of al-Mufaddal ibn 'Umar on Noah and Kufa, in Arabic with an English translation",
+   "lic": "read-only",
+   "url": "https://thaqalayn.com/chapter/8/1/421",
+   "publisher": "Thaqalayn",
    "terms": "Read and cited, not copied."
   }
  ]
