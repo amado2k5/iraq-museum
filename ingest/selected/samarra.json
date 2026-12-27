@@ -1,0 +1,1239 @@
+{
+ "v": 1,
+ "about": "The records of the first slice: Samarra under the Abbasid caliphs, wall fragments from it that are kept in New York, two album pages of 1909, and what became of the finds of the excavation.",
+ "by": "Claude (Anthropic), for the first slice of the museum",
+ "model": "claude-fable-5-2 and claude-opus-5-6",
+ "records": [
+  {
+   "id": "place/samarra",
+   "kind": "city",
+   "label": "Samarra",
+   "imp": 1,
+   "names": [
+    {
+     "t": "سامراء",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "سر من رأى",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "سامەڕا",
+     "lang": "ckb",
+     "s": 0
+    },
+    {
+     "t": "Samerra",
+     "lang": "ku",
+     "s": 0
+    }
+   ],
+   "desc": "A city north of Baghdad. The Abbasid caliphs ruled from it from 836 to 892.",
+   "geo": [
+    34.1959,
+    43.88568
+   ],
+   "rel": [
+    [
+     "capital_of",
+     "state/abbasid-caliphate",
+     {
+      "from": 836,
+      "to": 892,
+      "s": 1
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q170047",
+     "line": "index/wikidata/compact.jsonl.gz"
+    }
+   },
+   "x": {
+    "unit": "salah-al-din",
+    "s": {
+     "desc": [
+      0,
+      1
+     ],
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q170047",
+     "url": "https://www.wikidata.org/wiki/Q170047"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q12536",
+     "url": "https://www.wikidata.org/wiki/Q12536",
+     "note": "The entry of the Abbasid Caliphate gives the years in which this city was its capital."
+    }
+   ],
+   "img": [
+    "media/bell-11602"
+   ]
+  },
+  {
+   "id": "place/baghdad",
+   "kind": "city",
+   "label": "Baghdad",
+   "imp": 1,
+   "names": [
+    {
+     "t": "بغداد",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "بەغدا",
+     "lang": "ckb",
+     "s": 0
+    },
+    {
+     "t": "Bexda",
+     "lang": "ku",
+     "s": 0
+    }
+   ],
+   "desc": "The capital of Iraq. The Abbasid caliphs ruled from it from 763 until they moved to Samarra in 836, and again from 892.",
+   "geo": [
+    33.31527777777778,
+    44.36611111111111
+   ],
+   "rel": [
+    [
+     "capital_of",
+     "state/abbasid-caliphate",
+     {
+      "from": 763,
+      "to": 836,
+      "s": 1
+     }
+    ],
+    [
+     "capital_of",
+     "state/abbasid-caliphate",
+     {
+      "from": 892,
+      "to": 1258,
+      "s": 1
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q1530",
+     "line": "index/wikidata/compact.jsonl.gz"
+    }
+   },
+   "x": {
+    "unit": "baghdad",
+    "s": {
+     "desc": [
+      0,
+      1
+     ],
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q1530",
+     "url": "https://www.wikidata.org/wiki/Q1530"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q12536",
+     "url": "https://www.wikidata.org/wiki/Q12536",
+     "note": "The entry of the Abbasid Caliphate gives the years in which this city was its capital."
+    }
+   ]
+  },
+  {
+   "id": "state/abbasid-caliphate",
+   "kind": "caliphate",
+   "label": "Abbasid Caliphate",
+   "imp": 1,
+   "names": [
+    {
+     "t": "الدولة العباسية",
+     "lang": "ar"
+    }
+   ],
+   "desc": "The caliphate of the Abbasid family, which began in 750. Its caliphs sat in Baghdad, then for fifty-six years in Samarra, then in Baghdad again until 1258.",
+   "tie": "Its capitals Baghdad and Samarra lie in Iraq.",
+   "start": {
+    "y": 750
+   },
+   "end": {
+    "y": 1258,
+    "m": 2,
+    "d": 10,
+    "cal": "julian"
+   },
+   "rel": [
+    [
+     "seat_at",
+     "place/samarra",
+     {
+      "from": 836,
+      "to": 892
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q12536",
+     "line": "index/wikidata/compact.jsonl.gz"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q12536",
+     "url": "https://www.wikidata.org/wiki/Q12536"
+    }
+   ]
+  },
+  {
+   "id": "person/al-mutasim",
+   "kind": "person",
+   "label": "Al-Mu'tasim",
+   "imp": 2,
+   "names": [
+    {
+     "t": "المعتصم بالله",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "المعتصم",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "The eighth Abbasid caliph, from 833 to 842. He founded Samarra in 836.",
+   "start": {
+    "y": 796,
+    "cal": "julian",
+    "s": 0
+   },
+   "end": {
+    "y": 842,
+    "s": 0
+   },
+   "rel": [
+    [
+     "ruler_of",
+     "state/abbasid-caliphate",
+     {
+      "from": 833,
+      "to": 842,
+      "s": 0
+     }
+    ],
+    [
+     "died_in",
+     "place/samarra",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "occupation",
+     "v": "caliph",
+     "s": 0
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q284550",
+     "line": "index/wikidata/compact.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": [
+      0,
+      1
+     ],
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q284550",
+     "url": "https://www.wikidata.org/wiki/Q284550"
+    },
+    {
+     "id": "source/glass-walls-of-samarra-2018",
+     "line": "texts/articles/plos/journal.pone.0201749.xml",
+     "loc": "Introduction"
+    }
+   ]
+  },
+  {
+   "id": "person/al-wathiq",
+   "kind": "person",
+   "label": "Al-Wathiq",
+   "imp": 2,
+   "names": [
+    {
+     "t": "هارون الواثق بالله",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "الواثق بالله",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "The ninth Abbasid caliph, from 842 to 847. Samarra was the seat of the caliphs in those years.",
+   "end": {
+    "y": 847,
+    "m": 8,
+    "d": 10,
+    "cal": "julian",
+    "s": 0
+   },
+   "rel": [
+    [
+     "ruler_of",
+     "state/abbasid-caliphate",
+     {
+      "from": 842,
+      "to": 847,
+      "s": 0
+     }
+    ],
+    [
+     "died_in",
+     "place/samarra",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "occupation",
+     "v": "caliph",
+     "s": 0
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q284585",
+     "line": "index/wikidata/compact.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": [
+      0,
+      1
+     ],
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q284585",
+     "url": "https://www.wikidata.org/wiki/Q284585"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q12536",
+     "url": "https://www.wikidata.org/wiki/Q12536",
+     "note": "The entry of the Abbasid Caliphate gives the years in which Samarra was its capital."
+    }
+   ]
+  },
+  {
+   "id": "person/al-mutawakkil",
+   "kind": "person",
+   "label": "Al-Mutawakkil",
+   "imp": 1,
+   "names": [
+    {
+     "t": "جعفر المتوكل على الله",
+     "lang": "ar"
+    },
+    {
+     "t": "المتوكل",
+     "lang": "ar"
+    }
+   ],
+   "desc": "The tenth Abbasid caliph. He ruled from Samarra from 847 to 861 and died there.",
+   "start": {
+    "y": 822,
+    "m": 3,
+    "cal": "julian"
+   },
+   "end": {
+    "y": 861,
+    "m": 12,
+    "d": 11,
+    "cal": "julian"
+   },
+   "rel": [
+    [
+     "ruler_of",
+     "state/abbasid-caliphate",
+     {
+      "from": 847,
+      "to": 861
+     }
+    ],
+    [
+     "died_in",
+     "place/samarra"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "occupation",
+     "v": "caliph"
+    },
+    {
+     "k": "reign began",
+     "v": "10 August 847 (Julian calendar)"
+    },
+    {
+     "k": "reign ended",
+     "v": "10 December 861 (Julian calendar)"
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q220789",
+     "line": "index/wikidata/compact.jsonl.gz"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q220789",
+     "url": "https://www.wikidata.org/wiki/Q220789"
+    }
+   ]
+  },
+  {
+   "id": "person/al-muntasir",
+   "kind": "person",
+   "label": "Al-Muntasir",
+   "imp": 2,
+   "names": [
+    {
+     "t": "محمد المنتصر بالله",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "المنتصر بالله",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "The eleventh Abbasid caliph, from 861 to 862. Samarra was the seat of the caliphs in those years.",
+   "start": {
+    "y": 838,
+    "m": 3,
+    "d": 23,
+    "cal": "julian",
+    "s": 0
+   },
+   "end": {
+    "y": 862,
+    "m": 6,
+    "d": 7,
+    "cal": "julian",
+    "s": 0
+   },
+   "rel": [
+    [
+     "ruler_of",
+     "state/abbasid-caliphate",
+     {
+      "from": 861,
+      "to": 862,
+      "s": 0
+     }
+    ],
+    [
+     "died_in",
+     "place/samarra",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "occupation",
+     "v": "caliph",
+     "s": 0
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q284012",
+     "line": "index/wikidata/compact.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": [
+      0,
+      1
+     ],
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q284012",
+     "url": "https://www.wikidata.org/wiki/Q284012"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q12536",
+     "url": "https://www.wikidata.org/wiki/Q12536",
+     "note": "The entry of the Abbasid Caliphate gives the years in which Samarra was its capital."
+    }
+   ]
+  },
+  {
+   "id": "person/al-mustain",
+   "kind": "person",
+   "label": "Al-Musta'in",
+   "imp": 2,
+   "names": [
+    {
+     "t": "أحمد المستعين بالله",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "المستعين بالله",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "The twelfth Abbasid caliph, from 862 to 866. Samarra was the seat of the caliphs in those years.",
+   "end": {
+    "y": 866,
+    "s": 0
+   },
+   "rel": [
+    [
+     "ruler_of",
+     "state/abbasid-caliphate",
+     {
+      "from": 862,
+      "to": 866,
+      "s": 0
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "occupation",
+     "v": "caliph",
+     "s": 0
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q284157",
+     "line": "index/wikidata/compact.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": [
+      0,
+      1
+     ],
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q284157",
+     "url": "https://www.wikidata.org/wiki/Q284157",
+     "note": "The description of the entry gives 862 to 866; its dated statement of the rule ends in 865."
+    },
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q12536",
+     "url": "https://www.wikidata.org/wiki/Q12536",
+     "note": "The entry of the Abbasid Caliphate gives the years in which Samarra was its capital."
+    }
+   ]
+  },
+  {
+   "id": "person/al-mutazz",
+   "kind": "person",
+   "label": "Al-Mu'tazz",
+   "imp": 2,
+   "names": [
+    {
+     "t": "محمد المعتز بالله",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "المعتز",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "The thirteenth Abbasid caliph, from 866 to 869. Samarra was the seat of the caliphs in those years.",
+   "start": {
+    "y": 847,
+    "s": 0
+   },
+   "end": {
+    "y": 869,
+    "m": 7,
+    "d": 16,
+    "cal": "julian",
+    "s": 0
+   },
+   "rel": [
+    [
+     "ruler_of",
+     "state/abbasid-caliphate",
+     {
+      "from": 866,
+      "to": 869,
+      "s": 0
+     }
+    ],
+    [
+     "died_in",
+     "place/samarra",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "occupation",
+     "v": "caliph",
+     "s": 0
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q281989",
+     "line": "index/wikidata/compact.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": [
+      0,
+      1
+     ],
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q281989",
+     "url": "https://www.wikidata.org/wiki/Q281989"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q12536",
+     "url": "https://www.wikidata.org/wiki/Q12536",
+     "note": "The entry of the Abbasid Caliphate gives the years in which Samarra was its capital."
+    }
+   ]
+  },
+  {
+   "id": "person/al-muhtadi",
+   "kind": "person",
+   "label": "Al-Muhtadi",
+   "imp": 2,
+   "names": [
+    {
+     "t": "محمد المهتدي بالله",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "المهتدي بالله",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "The fourteenth Abbasid caliph, from 869 to 870. Samarra was the seat of the caliphs in those years.",
+   "end": {
+    "y": 870,
+    "s": 0
+   },
+   "rel": [
+    [
+     "ruler_of",
+     "state/abbasid-caliphate",
+     {
+      "from": 869,
+      "to": 870,
+      "s": 0
+     }
+    ],
+    [
+     "died_in",
+     "place/samarra",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "occupation",
+     "v": "caliph",
+     "s": 0
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q293458",
+     "line": "index/wikidata/compact.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": [
+      0,
+      1
+     ],
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q293458",
+     "url": "https://www.wikidata.org/wiki/Q293458"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q12536",
+     "url": "https://www.wikidata.org/wiki/Q12536",
+     "note": "The entry of the Abbasid Caliphate gives the years in which Samarra was its capital."
+    }
+   ]
+  },
+  {
+   "id": "person/al-mutamid",
+   "kind": "person",
+   "label": "Al-Mu'tamid",
+   "imp": 2,
+   "names": [
+    {
+     "t": "أحمد المعتمد على الله",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "المعتمد على الله العباسي",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "The fifteenth Abbasid caliph, from 870 to 892. In 892 the court went back to Baghdad.",
+   "end": {
+    "y": 892,
+    "s": 0
+   },
+   "rel": [
+    [
+     "ruler_of",
+     "state/abbasid-caliphate",
+     {
+      "from": 870,
+      "to": 892,
+      "s": 0
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "occupation",
+     "v": "caliph",
+     "s": 0
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q284721",
+     "line": "index/wikidata/compact.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": [
+      0,
+      1
+     ],
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q284721",
+     "url": "https://www.wikidata.org/wiki/Q284721"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q12536",
+     "url": "https://www.wikidata.org/wiki/Q12536",
+     "note": "The entry of the Abbasid Caliphate gives the years in which Samarra was its capital."
+    }
+   ]
+  },
+  {
+   "id": "monument/great-mosque-of-samarra",
+   "kind": "mosque",
+   "label": "Great Mosque of Samarra",
+   "imp": 1,
+   "names": [
+    {
+     "t": "المسجد الجامع في سامراء",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "جامع سامراء الكبير",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "Great Mosque of al Mutawakkil",
+     "lang": "en",
+     "by": "the album of Gertrude Bell, 1909",
+     "s": 1
+    }
+   ],
+   "desc": "The great mosque of the caliphs' city, begun in 848. Its outer walls of baked brick with their round towers were standing when Gertrude Bell photographed them in 1909.",
+   "start": {
+    "y": 848,
+    "cal": "julian",
+    "s": 0
+   },
+   "geo": [
+    34.206195,
+    43.87985
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/samarra",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q593115",
+     "line": "index/wikidata/compact.jsonl.gz"
+    }
+   },
+   "img": [
+    "media/bell-11600"
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "index/wikidata/compact.jsonl.gz",
+     "loc": "Q593115",
+     "url": "https://www.wikidata.org/wiki/Q593115"
+    },
+    {
+     "id": "source/gertrude-bell-archive",
+     "line": "images/gertrude-bell/11642/11600.json"
+    }
+   ]
+  },
+  {
+   "id": "object/millefiori-glass-tile-fragments",
+   "kind": "tile",
+   "label": "Millefiori glass tile fragments",
+   "imp": 2,
+   "desc": "Two small pieces of a wall tile made of many-coloured glass canes fused together. The Met states that they were excavated in Samarra and dates them to the ninth century.",
+   "start": {
+    "y": 900,
+    "p": "century"
+   },
+   "rel": [
+    [
+     "found_at",
+     "place/samarra"
+    ],
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "23.75.15a, b"
+    },
+    {
+     "k": "material",
+     "v": "Millefiori glass"
+    },
+    {
+     "k": "dimensions",
+     "v": "a: 2.5 × 3 × 1 cm, 17 g; b: 2.5 × 2 × 1 cm, 11.3 g"
+    },
+    {
+     "k": "date, as the holder states it",
+     "v": "9th century"
+    },
+    {
+     "k": "findspot, as the holder states it",
+     "v": "Excavated in Samarra, Iraq"
+    },
+    {
+     "k": "credit line",
+     "v": "Rogers Fund, 1923"
+    }
+   ],
+   "img": [
+    "media/met-447647"
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "line": "met-open-access/metadata/447647.json"
+    }
+   ]
+  },
+  {
+   "id": "object/polychrome-luster-tile-fragment",
+   "kind": "tile",
+   "label": "Polychrome luster tile fragment",
+   "imp": 2,
+   "desc": "A piece of a wall tile painted in luster of several colours on a white glaze. The Met states that it was excavated in Samarra and dates it to the ninth century.",
+   "start": {
+    "y": 900,
+    "p": "century"
+   },
+   "rel": [
+    [
+     "found_at",
+     "place/samarra"
+    ],
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "23.75.25"
+    },
+    {
+     "k": "material",
+     "v": "Earthenware; polychrome luster-painted on opaque white glaze"
+    },
+    {
+     "k": "dimensions",
+     "v": "12.1 × 15.9 cm"
+    },
+    {
+     "k": "date, as the holder states it",
+     "v": "9th century"
+    },
+    {
+     "k": "findspot, as the holder states it",
+     "v": "Excavated in Samarra, Iraq"
+    },
+    {
+     "k": "credit line",
+     "v": "Rogers Fund, 1923"
+    }
+   ],
+   "img": [
+    "media/met-447657"
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "line": "met-open-access/metadata/447657.json"
+    }
+   ]
+  },
+  {
+   "id": "object/shaped-glass-inlay-pieces",
+   "kind": "inlay",
+   "label": "Shaped inlay pieces",
+   "imp": 2,
+   "desc": "Four pieces of clear glass, blown in a mould and shaped to be set into a wall. The Met states that they were excavated in Samarra and dates them to the ninth century.",
+   "start": {
+    "y": 900,
+    "p": "century"
+   },
+   "rel": [
+    [
+     "found_at",
+     "place/samarra"
+    ],
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "23.75.2a–d"
+    },
+    {
+     "k": "material",
+     "v": "Glass; mold blown and tooled"
+    },
+    {
+     "k": "dimensions",
+     "v": "a: 5.7 × 3.2 cm; b: 5.4 × 3.2 cm; c: 4.8 × 3.8 cm; d: 4.4 × 3.5 cm"
+    },
+    {
+     "k": "date, as the holder states it",
+     "v": "9th century"
+    },
+    {
+     "k": "findspot, as the holder states it",
+     "v": "Excavated in Samarra, Iraq"
+    },
+    {
+     "k": "credit line",
+     "v": "Rogers Fund, 1923"
+    }
+   ],
+   "img": [
+    "media/met-447635"
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "line": "met-open-access/metadata/447635.json"
+    }
+   ]
+  },
+  {
+   "id": "media/met-447647",
+   "kind": "photograph",
+   "label": "Millefiori glass tile fragments",
+   "desc": "Two small pieces of patterned glass on a pale ground: one with rows of red and yellow eyes, one with red dots in white rings on black and a small chequered square",
+   "rel": [
+    [
+     "depicts",
+     "object/millefiori-glass-tile-fragments"
+    ]
+   ],
+   "credit": "The Metropolitan Museum of Art, New York. Rogers Fund, 1923",
+   "page": "https://www.metmuseum.org/art/collection/search/447647",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "line": "met-open-access/images/447647.jpg"
+    }
+   ]
+  },
+  {
+   "id": "media/met-447657",
+   "kind": "photograph",
+   "label": "Polychrome luster tile fragment",
+   "desc": "A broken tile seen from the front: dark red, brown and yellow leaf shapes on white glaze, with the bare clay at the right edge",
+   "rel": [
+    [
+     "depicts",
+     "object/polychrome-luster-tile-fragment"
+    ]
+   ],
+   "credit": "The Metropolitan Museum of Art, New York. Rogers Fund, 1923",
+   "page": "https://www.metmuseum.org/art/collection/search/447657",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "line": "met-open-access/images/447657.jpg"
+    }
+   ]
+  },
+  {
+   "id": "media/met-447635",
+   "kind": "photograph",
+   "label": "Shaped inlay pieces",
+   "desc": "Four pieces of clear glass with brown stains on a pale ground: two curved pieces, one lozenge and one shaped like a small flask",
+   "rel": [
+    [
+     "depicts",
+     "object/shaped-glass-inlay-pieces"
+    ]
+   ],
+   "credit": "The Metropolitan Museum of Art, New York. Rogers Fund, 1923",
+   "page": "https://www.metmuseum.org/art/collection/search/447635",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "line": "met-open-access/images/447635.jpg"
+    }
+   ]
+  },
+  {
+   "id": "media/bell-11600",
+   "kind": "photograph",
+   "label": "The south wall of the Great Mosque of Samarra, 1909",
+   "desc": "A page of a photograph album with three views of a long ruined wall of brick in open ground: the south wall from inside, from outside, and one round tower",
+   "start": {
+    "y": 1909
+   },
+   "rel": [
+    [
+     "depicts",
+     "monument/great-mosque-of-samarra"
+    ]
+   ],
+   "credit": "Photograph by Gertrude Bell, 1909. Gertrude Bell Archive, Newcastle University, GB/3/1/12/1",
+   "src": [
+    {
+     "id": "source/gertrude-bell-archive",
+     "line": "images/gertrude-bell/11642/11600.jpg"
+    }
+   ]
+  },
+  {
+   "id": "media/bell-11602",
+   "kind": "photograph",
+   "label": "The view from the Malwiya at Samarra, 1909",
+   "desc": "A page of a photograph album with two wide views over flat open land from the top of a tower, one looking south over a walled enclosure and one looking north",
+   "start": {
+    "y": 1909
+   },
+   "rel": [
+    [
+     "depicts",
+     "place/samarra"
+    ]
+   ],
+   "credit": "Photograph by Gertrude Bell, 1909. Gertrude Bell Archive, Newcastle University, GB/3/1/12/1",
+   "src": [
+    {
+     "id": "source/gertrude-bell-archive",
+     "line": "images/gertrude-bell/11642/11602.jpg"
+    }
+   ]
+  },
+  {
+   "id": "event/division-of-finds-at-samarra",
+   "kind": "excavation",
+   "label": "The division of finds at Samarra",
+   "imp": 2,
+   "desc": "After the war the finds of the German dig at Samarra were taken to London. Pieces of them are now in museums in Berlin, London and New York.",
+   "start": {
+    "y": 1911,
+    "s": 0
+   },
+   "end": {
+    "y": 1923,
+    "note": "The year in the credit line of the Met's pieces (Rogers Fund, 1923); no source here gives the last year of the sharing out.",
+    "s": 2
+   },
+   "rel": [
+    [
+     "occurred_at",
+     "place/samarra",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "frame": "division-of-finds",
+    "s": {
+     "desc": [
+      0,
+      1,
+      2
+     ]
+    }
+   },
+   "src": [
+    {
+     "id": "source/glass-walls-of-samarra-2018",
+     "line": "texts/articles/plos/journal.pone.0201749.xml",
+     "loc": "Introduction"
+    },
+    {
+     "id": "source/herzfeld-1930",
+     "line": "books-public-domain/archive-org/ppn-1881021734/PPN1881021734_djvu.txt",
+     "loc": "foreword (Vorwort)"
+    },
+    {
+     "id": "source/met-open-access",
+     "line": "met-open-access/metadata/447647.json"
+    },
+    {
+     "id": "source/constitution-of-iraq-2005",
+     "line": "texts/wikisource/en/Constitution_of_Iraq/Constitution_of_Iraq.wiki",
+     "loc": "Article 113"
+    }
+   ]
+  }
+ ]
+}

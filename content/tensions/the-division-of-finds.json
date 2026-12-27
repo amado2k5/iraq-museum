@@ -1,0 +1,30 @@
+{
+ "by": "claude-fable-5-2 and claude-opus-5-6",
+ "written": "2026-12-26",
+ "question": "The division of finds at Samarra: law or loss?",
+ "agreed": "The finds were excavated at Samarra in 1911 and in 1912 to 1913, were taken to London after the war, and are now in museums in several countries.",
+ "open": "The sources that the museum has read do not say under which law or agreement the finds were divided.",
+ "readings": [
+  {
+   "label": "Academic consensus",
+   "says": "The study of 2018 says that the finds in the catalogue of the glass are now in museums across the world. It does not say how they came there.",
+   "sources": [
+    "source/glass-walls-of-samarra-2018"
+   ]
+  },
+  {
+   "label": "Official position of Iraq",
+   "says": "The constitution of 2005 counts antiquities and archaeological sites as national treasures under the federal authorities.",
+   "sources": [
+    "source/constitution-of-iraq-2005"
+   ]
+  },
+  {
+   "label": "The Metropolitan Museum of Art's own account",
+   "says": "The holder records that its pieces were excavated in Samarra, and names a fund and the year 1923.",
+   "sources": [
+    "source/met-open-access"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "about": "One address of every page family of The Catchline, and the parts of its pages that a script fills (docs/engineering/03-information-architecture.md, section 2). The quiet page is looked at when its second reader has read it.",
+ "families": {
+  "home": "/",
+  "series-list": "/series/",
+  "series": "/series/a-wall-in-pieces/",
+  "tablet": "/series/a-wall-in-pieces/2/",
+  "cities": "/place/",
+  "place": "/place/samarra/",
+  "area": "/area/middle/",
+  "seats": "/seat/",
+  "seat": "/seat/samarra/",
+  "things": "/object/",
+  "object": "/object/millefiori-glass-tile-fragments/",
+  "scripts": "/script/",
+  "peoples": "/group/",
+  "record": "/monument/great-mosque-of-samarra/",
+  "holder": "/holder/metropolitan-museum-of-art/",
+  "source": "/source/glass-walls-of-samarra-2018/",
+  "quiet": "/event/division-of-finds-at-samarra/",
+  "index": "/index/",
+  "az": "/index/place/",
+  "letter": "/index/place/s/",
+  "kind": "/index/object/kind/tile/",
+  "search": "/search/",
+  "map": "/map/",
+  "path": "/path/",
+  "about": "/about/",
+  "method": "/about/method/"
+ },
+ "also": [
+  "/series/a-wall-in-pieces/5/",
+  "/person/al-mutawakkil/",
+  "/state/abbasid-caliphate/",
+  "/place/baghdad/",
+  "/about/privacy/"
+ ],
+ "scripted": [
+  {
+   "fills": "search",
+   "page": "/search/#q=samarra",
+   "service": "search",
+   "ready": "[data-answered]",
+   "region": "#results",
+   "empty": "/search/#q=zzzz+qqqq"
+  },
+  {
+   "fills": "search",
+   "page": "/search/#q=glass+walls",
+   "service": "texts",
+   "ready": "[data-answered]",
+   "region": "#results",
+   "empty": "/search/#q=zzzz+qqqq"
+  },
+  {
+   "fills": "doors",
+   "page": "/index/#q=samarra",
+   "service": "search",
+   "ready": "[data-answered]",
+   "region": "#door-results",
+   "empty": "/index/#q=zzzz+qqqq"
+  },
+  {
+   "fills": "way",
+   "page": "/path/#from=object/millefiori-glass-tile-fragments&to=person/al-mutawakkil",
+   "service": "graph",
+   "ready": "[data-answered]",
+   "region": "#way",
+   "reply": {
+    "answer": {
+     "from": { "id": "object/millefiori-glass-tile-fragments", "cls": "object", "label": "Millefiori glass tile fragments" },
+     "to": { "id": "person/al-mutawakkil", "cls": "person", "label": "Al-Mutawakkil" },
+     "found": true, "via": "direct", "length": 2,
+     "paths": [{
+      "length": 2,
+      "nodes": [
+       { "id": "object/millefiori-glass-tile-fragments", "cls": "object", "label": "Millefiori glass tile fragments" },
+       { "id": "place/samarra", "cls": "place", "label": "Samarra" },
+       { "id": "person/al-mutawakkil", "cls": "person", "label": "Al-Mutawakkil" }
+      ],
+      "steps": [
+       { "predicate": "found_at", "a": "object/millefiori-glass-tile-fragments", "b": "place/samarra", "forward": true },
+       { "predicate": "died_in", "a": "person/al-mutawakkil", "b": "place/samarra", "forward": false }
+      ]
+     }],
+     "limits": { "steps": 6, "paths": 3 }
+    },
+    "empty": {
+     "from": { "id": "object/millefiori-glass-tile-fragments", "cls": "object", "label": "Millefiori glass tile fragments" },
+     "to": { "id": "person/al-mutawakkil", "cls": "person", "label": "Al-Mutawakkil" },
+     "found": false, "paths": [], "limits": { "steps": 6, "paths": 3 }
+    }
+   }
+  }
+ ]
+}

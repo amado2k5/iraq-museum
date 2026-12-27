@@ -1,0 +1,63 @@
+{
+ "about": "The museum of Iraq at iraq.islam.museum. Its design is The Catchline (docs/engineering/); the engine is amado2k5/museum-engine, pinned below.",
+ "country": {
+  "slug": "iraq",
+  "name": "Iraq",
+  "wikidata": "Q796",
+  "iso": "IQ"
+ },
+ "engine": {
+  "ref": "ba327f12780a3936c7882e8b999e55378ad8af6e",
+  "sha": "ba327f12780a3936c7882e8b999e55378ad8af6e"
+ },
+ "lang": "en",
+ "title": "The Catchline",
+ "short_title": "The Catchline",
+ "tagline": "The museum of Iraq, read tablet by tablet: every page ends with the first line of the next.",
+ "themes": {
+  "dark": "Baked clay",
+  "light": "Clay"
+ },
+ "scripts": [
+  {
+   "id": "arab",
+   "lang": "ar"
+  }
+ ],
+ "map": {
+  "frame": [
+   38.7,
+   29,
+   48.7,
+   37.5
+  ],
+  "known": {
+   "north_of": [
+    "place/samarra",
+    "place/baghdad"
+   ],
+   "east_of": [
+    "place/baghdad",
+    "place/samarra"
+   ]
+  }
+ },
+ "floors": {
+  "min_pages": 30,
+  "connections": 2,
+  "same_point": 1,
+  "chapter_words": 60,
+  "chapter_citations": 1,
+  "chapter_pages": 3,
+  "cornerstone_accounts": 0.1,
+  "major_accounts": 0,
+  "stories": 1,
+  "guides": 1,
+  "start_people": 1,
+  "typed_queries": 1,
+  "min_nodes": 12
+ },
+ "budgets": {
+  "scripts": 60000
+ }
+}

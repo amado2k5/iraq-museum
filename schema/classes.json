@@ -1,0 +1,20 @@
+{
+ "about": "The words of this museum for the classes of records (docs/engineering/03-information-architecture.md). The ids and the addresses are the engine's.",
+ "classes": {
+  "story": { "label": "series", "plural": "series" },
+  "place": { "label": "city or place", "plural": "cities and places" },
+  "period": { "label": "seat", "plural": "seats" },
+  "area": { "label": "part of the country", "plural": "parts of the country" },
+  "group": { "label": "people or community", "plural": "peoples and communities" },
+  "object": { "label": "thing", "plural": "things" },
+  "person": { "label": "person", "plural": "persons" },
+  "state": { "label": "state or dynasty", "plural": "states and dynasties" },
+  "event": { "label": "event", "plural": "events" },
+  "route": { "label": "road", "plural": "roads" },
+  "monument": { "label": "monument or site", "plural": "monuments and sites" },
+  "work": { "label": "work", "plural": "works" },
+  "topic": { "label": "subject", "plural": "subjects" },
+  "holder": { "label": "museum or library", "plural": "museums and libraries" },
+  "source": { "label": "source", "plural": "sources" }
+ }
+}

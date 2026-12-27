@@ -1,0 +1,95 @@
+{
+ "about": "Written by \"museum check:launch\": how many records have a page, an account of their own and an open picture, by class, by importance and by chapter, with the length of the account of each chapter.",
+ "classes": {
+  "area": {
+   "records": 5,
+   "pages": 5,
+   "accounts": 0,
+   "pictures": 0
+  },
+  "event": {
+   "records": 0,
+   "pages": 0,
+   "accounts": 0,
+   "pictures": 0
+  },
+  "holder": {
+   "records": 1,
+   "pages": 1,
+   "accounts": 0,
+   "pictures": 0
+  },
+  "monument": {
+   "records": 1,
+   "pages": 1,
+   "accounts": 0,
+   "pictures": 1
+  },
+  "object": {
+   "records": 3,
+   "pages": 3,
+   "accounts": 0,
+   "pictures": 3
+  },
+  "period": {
+   "records": 1,
+   "pages": 1,
+   "accounts": 1,
+   "pictures": 0
+  },
+  "person": {
+   "records": 8,
+   "pages": 6,
+   "accounts": 0,
+   "pictures": 0
+  },
+  "place": {
+   "records": 2,
+   "pages": 2,
+   "accounts": 1,
+   "pictures": 1
+  },
+  "state": {
+   "records": 1,
+   "pages": 1,
+   "accounts": 0,
+   "pictures": 0
+  },
+  "story": {
+   "records": 1,
+   "pages": 1,
+   "accounts": 1,
+   "pictures": 1
+  }
+ },
+ "importance": {
+  "1": {
+   "records": 5,
+   "pages": 5,
+   "accounts": 1,
+   "pictures": 2
+  },
+  "2": {
+   "records": 10,
+   "pages": 8,
+   "accounts": 0,
+   "pictures": 3
+  },
+  "3": {
+   "records": 0,
+   "pages": 0,
+   "accounts": 0,
+   "pictures": 0
+  }
+ },
+ "chapters": {
+  "period/samarra": {
+   "records": 10,
+   "pages": 8,
+   "accounts": 0,
+   "pictures": 4,
+   "words": 113,
+   "citations": 6
+  }
+ }
+}

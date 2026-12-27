@@ -1,0 +1,28 @@
+{
+ "about": "The seats of the museum: time is a list of seats, each a city that held rule (docs/engineering/01-concept.md). The first slice holds one seat. The years of a seat come from a source; the cut into seats is the museum's own.",
+ "first_sure_year": 750,
+ "first_dated_year": 622,
+ "chapters": [
+  {
+   "n": 1,
+   "id": "period/samarra",
+   "label": "Samarra, 836 to 892",
+   "long": "For fifty-six years the Abbasid caliphs ruled from Samarra, north of Baghdad.",
+   "start": 836,
+   "end": 892,
+   "src": {
+    "start": {
+     "wikidata": "Q12536",
+     "label": "Abbasid Caliphate",
+     "note": "Its entry names Samarra as the capital from 836 to 892."
+    },
+    "end": {
+     "wikidata": "Q12536",
+     "label": "Abbasid Caliphate",
+     "note": "Its entry names Samarra as the capital from 836 to 892."
+    }
+   }
+  }
+ ],
+ "words": []
+}

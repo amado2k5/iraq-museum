@@ -1,0 +1,41 @@
+{
+ "about": "The guides of the search: words a visitor may type that are no name of a record, and where they lead.",
+ "guides": [
+  {
+   "words": [
+    "spiral minaret",
+    "wall in pieces"
+   ],
+   "title": "A wall in pieces",
+   "to": [
+    "story/a-wall-in-pieces",
+    "place/samarra"
+   ]
+  }
+ ],
+ "first": [
+  {
+   "words": [
+    "mutawakkil"
+   ],
+   "to": [
+    "person/al-mutawakkil"
+   ]
+  }
+ ],
+ "start": {
+  "people": {
+   "person/al-mutawakkil": 850
+  }
+ },
+ "typed": [
+  [
+   "Samarra",
+   "/place/samarra/"
+  ],
+  [
+   "سامراء",
+   "/place/samarra/"
+  ]
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "about": "The units of government that the museum names so far: the governorates in which it holds a place. Names and identifiers are those of Wikidata.",
+ "unit_key": "unit",
+ "levels": [
+  {
+   "kind": "country",
+   "rank": 5
+  },
+  {
+   "kind": "province",
+   "rank": 4,
+   "words": [
+    "Governorate"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "unit": "baghdad",
+   "kind": "province",
+   "name": "Baghdad Governorate"
+  },
+  {
+   "unit": "salah-al-din",
+   "kind": "province",
+   "name": "Saladin Governorate"
+  }
+ ]
+}

@@ -65,3 +65,10 @@ __pycache__/
 /index/wikidata/*
 !/index/wikidata/compact-summary.json
 !/index/gazetteer/iraq-coordinates-joined-summary.json
+
+# The engine and the museum's own files (engine: museum-template/gitignore-additions)
+# The engine is fetched by tools/engine.mjs. No slash at the end: .engine may also be a symbolic link.
+/.engine
+!/museum.json
+!/ingest/
+/reports/
