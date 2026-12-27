@@ -86,7 +86,7 @@ places and counts.
 | Where was Akkad | each proposed site, with its evidence |
 | The Flood: one story on many tablets and in three scriptures | the tablets; as each tradition tells it |
 | Who succeeded the Prophet | Sunni sources; Academic consensus; Shi'i account |
-| The division of finds: law or loss | the antiquities laws of the time; Official position of Iraq; holders' statements |
+| The finds of Samarra abroad: on what ground they are kept outside Iraq | the antiquities laws of the time; Official position of Iraq; holders' statements |
 
 ## 6. What the check says, and what the writer does
 
@@ -113,4 +113,4 @@ One finished page for each kind, each read by a second reader before it is merge
 | D | The Yazidis |
 | E | The Flood |
 | F | Karbala |
-| G | The division of finds at Samarra, which the thin slice needs |
+| G | The finds of Samarra, which the thin slice needs |

@@ -1180,11 +1180,11 @@
    ]
   },
   {
-   "id": "event/division-of-finds-at-samarra",
+   "id": "event/the-finds-of-samarra",
    "kind": "excavation",
-   "label": "The division of finds at Samarra",
+   "label": "The finds of Samarra",
    "imp": 2,
-   "desc": "How the finds of the German dig at Samarra of 1911 to 1913 came to Berlin and London, and were shared out among museums",
+   "desc": "The finds of the German dig at Samarra of 1911 to 1913: how they left Samarra, and where they went",
    "start": {
     "y": 1911,
     "s": 0
@@ -1204,7 +1204,7 @@
     ]
    ],
    "x": {
-    "frame": "division-of-finds",
+    "frame": "finds-of-samarra",
     "s": {
      "desc": 0
     }
@@ -1245,7 +1245,7 @@
     {
      "id": "source/herzfeld-1930",
      "line": "books-public-domain/archive-org/ppn-1881021734/PPN1881021734_djvu.txt",
-     "loc": "foreword"
+     "loc": "foreword and page 1"
     },
     {
      "id": "source/samarra-finds-project",

@@ -11,10 +11,10 @@
   { "from": "place/baghdad", "to": "place/samarra", "clause": "the city the court moved to in 836" }
  ],
  "grey": {
-  "event/division-of-finds-at-samarra": "its names and its place in the list of seats"
+  "event/the-finds-of-samarra": "its names and its place in the list of seats"
  },
  "cards": {
-  "event/division-of-finds-at-samarra": "the-division-of-finds"
+  "event/the-finds-of-samarra": "the-finds-of-samarra-abroad"
  },
  "own": { "by": "Claude Fable 5.2", "written": "2026-12-26" },
  "paths": [

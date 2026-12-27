@@ -6,8 +6,8 @@
   "Official position of Iraq"
  ],
  "frames": {
-  "event/division-of-finds-at-samarra": {
-   "frame": "division-of-finds",
+  "event/the-finds-of-samarra": {
+   "frame": "finds-of-samarra",
    "kind": "G",
    "order": "modern",
    "labels": [
