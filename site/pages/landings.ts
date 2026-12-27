@@ -15,7 +15,7 @@ import { mapped, smallMap } from './map.ts';
 import { rows } from './records.ts';
 import { seriesCatch, seriesList } from './series.ts';
 import { block, type Catch, DESIGN, firstSentence, frame, tablet, KEPT_AT } from './shell.ts';
-import { catchTo, cityOf, cityOfSeat, homeCatch, link, ownWritten, pathExamples } from './ways.ts';
+import { catchTo, cityOf, cityOfSeat, homeCatch, link, ownWritten, pathExamples, isQuiet } from './ways.ts';
 
 const { title: MUSEUM, tagline } = config();
 
@@ -34,7 +34,7 @@ function own(ctx: Ctx, o: Own): void {
 }
 
 const firstOf = (store: Store, list: readonly R[], clause: string): Catch => {
-  const r = list.find((x) => hasPage(store, x) && !x.x?.frame);
+  const r = list.find((x) => hasPage(store, x) && !isQuiet(x));
   return r ? catchTo(store, 'beside', r, clause) : homeCatch();
 };
 const seatCities = (store: Store): { seat: R | undefined; city: R | undefined; years: string; label: string }[] =>
@@ -51,7 +51,7 @@ const areaLink = (store: Store, a: { id: string; label: string }): Raw => { cons
 
 function home(ctx: Ctx): void {
   const { store } = ctx;
-  const list = seriesList(store).filter((x) => !x.r.x?.frame);
+  const list = seriesList(store).filter((x) => !isQuiet(x.r));
   const body = h`<div class="text"><p>${t('c.home.text')}</p></div>
 ${cityField('find-city')}`;
   ctx.page('/', frame(store, { url: '/', title: MUSEUM, desc: tagline }, tablet({

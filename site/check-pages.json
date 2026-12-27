@@ -1,5 +1,5 @@
 {
- "about": "One address of every page family of The Catchline, and the parts of its pages that a script fills (docs/engineering/03-information-architecture.md, section 2). The quiet page is looked at when its second reader has read it.",
+ "about": "One address of every page family of The Catchline, and the parts of its pages that a script fills (docs/engineering/03-information-architecture.md, section 2). No page of the build is quiet yet: the frame of the finds of Samarra is of kind G, which has the usual look. The first page under a frame of kind A or C brings the family `quiet` and its address.",
  "families": {
   "home": "/",
   "series-list": "/series/",
@@ -17,7 +17,6 @@
   "record": "/monument/great-mosque-of-samarra/",
   "holder": "/holder/metropolitan-museum-of-art/",
   "source": "/source/glass-walls-of-samarra-2018/",
-  "quiet": "/event/the-finds-of-samarra/",
   "index": "/index/",
   "az": "/index/place/",
   "letter": "/index/place/s/",
@@ -29,6 +28,7 @@
   "method": "/about/method/"
  },
  "also": [
+  "/event/the-finds-of-samarra/",
   "/series/a-wall-in-pieces/5/",
   "/person/al-mutawakkil/",
   "/state/abbasid-caliphate/",

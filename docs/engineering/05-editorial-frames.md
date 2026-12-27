@@ -84,13 +84,13 @@ places and counts.
 
 | Card | Readings |
 |---|---|
-| What to call 2003 | Official positions of Iraq, the United Kingdom and the United States; Academic consensus; the accounts of the communities |
+| What to call 2003 | Academic consensus; Official positions of Iraq, the United Kingdom and the United States; the accounts of the communities |
 | How many died after 2003 | each count with who counted and how |
 | Who built Babylon's walls for whom: the king's inscription and the workers' rations | the royal inscriptions; the ration tablets; Academic consensus |
 | Where was Akkad | each proposed site, with its evidence |
 | The Flood: one story on many tablets and in three scriptures | the tablets; as each tradition tells it |
 | Who succeeded the Prophet | Sunni sources; Academic consensus or debate; Shi'i account |
-| The finds of Samarra abroad: on what ground they are kept outside Iraq | the antiquities laws of the time; Official position of Iraq; holders' statements |
+| The finds of Samarra abroad: on what ground they are kept outside Iraq | the antiquities laws of the time and the holders' statements, in the agreed core; Academic debate; Official position of Iraq |
 
 ## 6. What the check says, and what the writer does
 

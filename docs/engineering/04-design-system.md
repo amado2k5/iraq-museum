@@ -234,7 +234,7 @@ A page about painful history carries `data-tone="quiet"`. On it:
 
 - No lapis: in place of the blue catchline, one grey line (`ink2`) leads to a calmer page and says where it leads.
 - No picture as decoration.
-- The accounts stand as ruled entries of equal type.
+- The accounts stand one below the other at every width, as ruled entries of equal width and equal type.
 
 - It never has a preview card with a picture. It uses the museum's text card.
 
@@ -257,3 +257,37 @@ frame, or with a caution flag, uses `/share.jpg`.
 - Each face of section 2 with real names, in both themes, at 320 px and at 3840 px.
 - Each movement of section 4, with and without reduced motion.
 - The contrast table against the rendered page, not only against the tokens.
+
+## 12. The land map
+
+A clay tablet: there is almost no relief, and the two rivers and their water, in lapis, carry the map.
+
+The file `site/map-styles.json` holds these colours for both themes. The engine draws the land with them
+(order E-09, `tools/maps/build-basemap.py`), and the moving map takes the colour of its places from it
+(`03-information-architecture.md`, section 2.22). The file is final, by decision E30 of the engine; no order changes it.
+
+| What it is | Name in the file | Light | Dark |
+|---|---|---|---|
+| The ground of the page | `background` | `#E6D6BA` | `#221A12` |
+| Bare land, in shadow | `land.shadow` | `#D3C09C` | `#1A130D` |
+| Bare land, flat | `land.flat` | `#E2D1B2` | `#2A2118` |
+| Bare land, in the light | `land.light` | `#EFE2C9` | `#3C3023` |
+| Farmland, in shadow | `cultivated.shadow` | `#CDB88F` | `#31271A` |
+| Farmland, flat | `cultivated.flat` | `#D3BF97` | `#392E1F` |
+| Farmland, in the light | `cultivated.light` | `#DCCAA6` | `#443726` |
+| Scrub | `scrub` | `#DBC9A4` | `#30271B` |
+| Built land | `built` | `#C2A987` | `#4A3C2B` |
+| Wetland | `wetland` | `#B4BDC0` | `#2B3546` |
+| Shallow water | `water_shallow` | `#7F92C4` | `#38508F` |
+| Deep water | `water_deep` | `#A6B1CE` | `#25345C` |
+| Rivers | `river_line` | `#5F78B8` | `#4A66B0` |
+| Canals | `canal_line` | `#7F92C4` | `#38508F` |
+| The coast | `coast_line` | `#7C6B55` | `#85765F` |
+| A place on the map | `point` | `#2A211A` | `#E9DDC8` |
+| Strength of scrub, a share of 1 | `scrub_strength` | 0.3 | 0.3 |
+| Strength of built land, a share of 1 | `built_strength` | 0.8 | 0.8 |
+| Strength of the coast, a share of 1 | `coast_strength` | 0.5 | 0.5 |
+| Strength of the relief on farmland, a share of 1 | `relief_on_cultivated` | 0.2 | 0.2 |
+
+- A place has at least 3 to 1 against every layer of the land, the shadows included.
+- The picture of the land holds no border and no name.
