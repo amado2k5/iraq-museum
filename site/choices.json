@@ -16,7 +16,7 @@
  "cards": {
   "event/division-of-finds-at-samarra": "the-division-of-finds"
  },
- "own": { "by": "claude-fable-5-2", "written": "2026-12-26" },
+ "own": { "by": "Claude Fable 5.2", "written": "2026-12-26" },
  "paths": [
   ["object/millefiori-glass-tile-fragments", "person/al-mutawakkil"],
   ["monument/great-mosque-of-samarra", "place/baghdad"]

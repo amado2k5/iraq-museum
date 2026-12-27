@@ -1,7 +1,7 @@
 ---
-by: claude-fable-5-2
+by: Claude Fable 5.2
 written: 2026-12-26
-revised: claude-opus-5-6, 2026-12-26
+revised: Claude Opus 5.6, 2026-12-26
 ---
 In 836 the caliph [al-Mu'tasim](/person/al-mutasim/) founded [Samarra](/place/samarra/) on the eastern bank of the Tigris, about 125 kilometres north of [Baghdad](/place/baghdad/) {cite:glass-walls-of-samarra-2018 Introduction}. The court of the [Abbasid caliphate](/state/abbasid-caliphate/) sat there until 892 {cite:wikidata Q12536}.
 

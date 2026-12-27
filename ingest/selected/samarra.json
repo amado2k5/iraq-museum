@@ -2,7 +2,7 @@
  "v": 1,
  "about": "The records of the first slice: Samarra under the Abbasid caliphs, wall fragments from it that are kept in New York, two album pages of 1909, and what became of the finds of the excavation.",
  "by": "Claude (Anthropic), for the first slice of the museum",
- "model": "claude-fable-5-2 and claude-opus-5-6",
+ "model": "Claude Fable 5.2 and Claude Opus 5.6",
  "records": [
   {
    "id": "place/samarra",
@@ -1184,15 +1184,15 @@
    "kind": "excavation",
    "label": "The division of finds at Samarra",
    "imp": 2,
-   "desc": "After the war the finds of the German dig at Samarra were taken to London. Pieces of them are now in museums in Berlin, London and New York.",
+   "desc": "How the finds of the German dig at Samarra of 1911 to 1913 came to Berlin and London, and were shared out among museums",
    "start": {
     "y": 1911,
     "s": 0
    },
    "end": {
-    "y": 1923,
-    "note": "The year in the credit line of the Met's pieces (Rogers Fund, 1923); no source here gives the last year of the sharing out.",
-    "s": 2
+    "y": 1936,
+    "note": "The year in which a small part of the finds returned to Iraq.",
+    "s": 1
    },
    "rel": [
     [
@@ -1206,32 +1206,101 @@
    "x": {
     "frame": "division-of-finds",
     "s": {
-     "desc": [
-      0,
-      1,
-      2
-     ]
+     "desc": 0
     }
    },
    "src": [
     {
-     "id": "source/glass-walls-of-samarra-2018",
-     "line": "texts/articles/plos/journal.pone.0201749.xml",
-     "loc": "Introduction"
+     "id": "source/engelhardt-wigand-2026",
+     "line": "samarra-finds/wigand.pdf",
+     "loc": "pages 2 to 13"
+    },
+    {
+     "id": "source/lippolis-iraq-museum",
+     "line": "samarra-finds/lippolis.pdf",
+     "loc": "pages 4 and 5"
+    },
+    {
+     "id": "source/ottoman-antiquities-law-1906",
+     "line": "samarra-finds/ottoman-law.txt",
+     "loc": "Articles IV, XVI and XXVII"
+    },
+    {
+     "id": "source/vam-collections",
+     "line": "samarra-finds/vam-117844.txt",
+     "loc": "O117844",
+     "url": "https://collections.vam.ac.uk/item/O117844/"
+    },
+    {
+     "id": "source/vam-collections",
+     "line": "samarra-finds/vam-5705.txt",
+     "loc": "O5705",
+     "url": "https://collections.vam.ac.uk/item/O5705/"
+    },
+    {
+     "id": "source/hansard-1919-04-08",
+     "line": "samarra-finds/hansard-1919.txt",
+     "loc": "column 1843"
     },
     {
      "id": "source/herzfeld-1930",
      "line": "books-public-domain/archive-org/ppn-1881021734/PPN1881021734_djvu.txt",
-     "loc": "foreword (Vorwort)"
+     "loc": "foreword"
+    },
+    {
+     "id": "source/samarra-finds-project",
+     "line": "samarra-finds/blog2013.txt",
+     "loc": "December 2013"
+    },
+    {
+     "id": "source/samarra-finds-project",
+     "line": "samarra-finds/blog-louvre.txt",
+     "loc": "20 May 2014"
+    },
+    {
+     "id": "source/samarra-finds-project",
+     "line": "samarra-finds/blog-boston.txt",
+     "loc": "2 September 2014"
     },
     {
      "id": "source/met-open-access",
-     "line": "met-open-access/metadata/447647.json"
+     "line": "met-open-access/metadata/447647.json",
+     "loc": "447647"
+    },
+    {
+     "id": "source/al-gailani-talk-2024",
+     "line": "samarra-finds/iraqicp.txt",
+     "loc": "report of 9 October 2024"
+    },
+    {
+     "id": "source/smb-samarra-exhibition",
+     "line": "samarra-finds/smb-exhib.txt",
+     "loc": "page of the exhibition"
+    },
+    {
+     "id": "source/smb-samarra-story",
+     "line": "samarra-finds/smb-story.txt",
+     "loc": "the whole page"
+    },
+    {
+     "id": "source/al-khazraji-2022",
+     "line": "samarra-finds/lark-pdf.pdf",
+     "loc": "pages 416 and 417"
+    },
+    {
+     "id": "source/iraq-antiquities-law-2002",
+     "line": "samarra-finds/law55-heritage.pdf",
+     "loc": "Articles 35 and 37"
     },
     {
      "id": "source/constitution-of-iraq-2005",
      "line": "texts/wikisource/en/Constitution_of_Iraq/Constitution_of_Iraq.wiki",
      "loc": "Article 113"
+    },
+    {
+     "id": "source/iraq-foreign-ministry-2025",
+     "line": "samarra-finds/mofa.txt",
+     "loc": "11 February 2025"
     }
    ]
   }

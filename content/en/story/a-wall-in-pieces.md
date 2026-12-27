@@ -1,7 +1,7 @@
 ---
-by: claude-fable-5-2
+by: Claude Fable 5.2
 written: 2026-12-26
-revised: claude-opus-5-6, 2026-12-26
+revised: Claude Opus 5.6, 2026-12-26
 title: A wall in pieces
 kind: exhibit
 line: How the glass walls of the palaces of Samarra became small pieces in museums far from the city.

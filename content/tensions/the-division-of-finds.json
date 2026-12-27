@@ -1,29 +1,24 @@
 {
- "by": "claude-fable-5-2 and claude-opus-5-6",
- "written": "2026-12-26",
- "question": "The division of finds at Samarra: law or loss?",
- "agreed": "The finds were excavated at Samarra in 1911 and in 1912 to 1913, were taken to London after the war, and are now in museums in several countries.",
- "open": "The sources that the museum has read do not say under which law or agreement the finds were divided.",
+ "by": "Claude Opus 5.6",
+ "written": "2026-12-27",
+ "question": "On what ground are finds of Samarra kept outside Iraq?",
+ "agreed": "A German expedition dug at Samarra from 1911 to 1913, under an Ottoman law that made finds the property of the state. In 1913, 34 boxes with originals and casts went to Germany. In 1921 the finds that had stayed were shipped to London, and sets of them went to museums in several countries. A small part returned to Iraq in 1936.",
+ "open": "The museum has found no statement by Iraq on the finds of Samarra abroad, and has not read the papers of the commission that divided them in London.",
  "readings": [
   {
-   "label": "Academic consensus",
-   "says": "The study of 2018 says that the finds in the catalogue of the glass are now in museums across the world. It does not say how they came there.",
+   "label": "Academic debate",
+   "says": "Claus-Peter Haase explained the finds in Berlin by an official division. Vincent Engelhardt and Jakob Wigand find no support for a legal division, and argue that the export broke Ottoman law. They call the finds shipped to London spoils of war, as does Mutasem al-Khazraji of the University of Samarra.",
    "sources": [
-    "source/glass-walls-of-samarra-2018"
+    "source/engelhardt-wigand-2026",
+    "source/al-khazraji-2022"
    ]
   },
   {
    "label": "Official position of Iraq",
-   "says": "The constitution of 2005 counts antiquities and archaeological sites as national treasures under the federal authorities.",
+   "says": "The constitution of 2005 calls antiquities national treasures. The law of 2002 makes excavated antiquities state property, and provides for the recovery of stolen ones from abroad. These texts do not name the finds of Samarra.",
    "sources": [
-    "source/constitution-of-iraq-2005"
-   ]
-  },
-  {
-   "label": "The Metropolitan Museum of Art's own account",
-   "says": "The holder records that its pieces were excavated in Samarra, and names a fund and the year 1923.",
-   "sources": [
-    "source/met-open-access"
+    "source/constitution-of-iraq-2005",
+    "source/iraq-antiquities-law-2002"
    ]
   }
  ]

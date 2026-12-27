@@ -3,8 +3,7 @@
  "labels": [
   "Academic consensus",
   "Academic debate",
-  "Official position of Iraq",
-  "The Metropolitan Museum of Art's own account"
+  "Official position of Iraq"
  ],
  "frames": {
   "event/division-of-finds-at-samarra": {
@@ -12,7 +11,7 @@
    "kind": "G",
    "order": "modern",
    "labels": [
-    "Academic consensus",
+    "Academic debate",
     "Official position of Iraq"
    ],
    "left_to_others": [

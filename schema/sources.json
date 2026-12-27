@@ -63,6 +63,124 @@
    "lic": "cc-by-sa",
    "url": "https://en.wikisource.org/wiki/Constitution_of_Iraq",
    "publisher": "Wikisource"
+  },
+  {
+   "id": "source/engelhardt-wigand-2026",
+   "kind": "article",
+   "label": "Vincent Engelhardt and Jakob Wigand, “The Politics of Provenance Research”, Bulletin of the History of Archaeology 36 (2026)",
+   "desc": "A study of how finds of Samarra came to Berlin, from the permits and from letters in several archives",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.5334/bha-751",
+   "publisher": "Ubiquity Press"
+  },
+  {
+   "id": "source/al-khazraji-2022",
+   "kind": "article",
+   "label": "Mutasem Malik Awad al-Khazraji, “The role of foreign missions in discovering the ruins of the city of Samarra”, Lark 48 (2022)",
+   "desc": "A study in Arabic by a researcher of the University of Samarra; it also tells what became of the boxes of finds",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.31185/lark.Vol1.Iss48.2888",
+   "publisher": "Wasit University, Iraq"
+  },
+  {
+   "id": "source/ottoman-antiquities-law-1906",
+   "kind": "document",
+   "label": "The Ottoman law on antiquities of 1906",
+   "desc": "The French text of the law, as the Revue archéologique printed it in 1908",
+   "lic": "read-only",
+   "url": "https://transllegisl.hypotheses.org/uebersicht/osmanisches-reich-10-04-1907",
+   "publisher": "Translocations. Legislation",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/smb-samarra-story",
+   "kind": "web-page",
+   "label": "Museum für Islamische Kunst, “From Samarra to Berlin” (2024)",
+   "desc": "The Berlin museum on how the wall decoration of Samarra came to it, written by Stefanie Janke",
+   "lic": "read-only",
+   "url": "https://islamic-art.smb.museum/en/story/from-samarra-to-berlin",
+   "publisher": "Staatliche Museen zu Berlin",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/smb-samarra-exhibition",
+   "kind": "web-page",
+   "label": "Museum für Islamische Kunst, “Samarra – Centre of the World” (2013)",
+   "desc": "The page of the exhibition of 2013 in Berlin",
+   "lic": "read-only",
+   "url": "https://www.smb.museum/en/exhibitions/detail/samarra-centre-of-the-world/",
+   "publisher": "Staatliche Museen zu Berlin",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/vam-collections",
+   "kind": "museum-collection",
+   "label": "V&A, Explore the Collections",
+   "desc": "The records of the Victoria and Albert Museum, London: what the holder states about each thing it keeps",
+   "lic": "read-only",
+   "url": "https://collections.vam.ac.uk/",
+   "publisher": "Victoria and Albert Museum",
+   "terms": "Free for non-commercial use. Read and cited, not copied."
+  },
+  {
+   "id": "source/samarra-finds-project",
+   "kind": "web-page",
+   "label": "Samarra Finds, the project’s pages at the V&A (2013 to 2016)",
+   "desc": "The posts of a project that traced the finds of Samarra in museums, written by Rosalind Wade Haddon, Mariam Rosser-Owen and guests",
+   "lic": "read-only",
+   "url": "http://samarrafindsproject.blogspot.com/",
+   "publisher": "Victoria and Albert Museum and the British Institute for the Study of Iraq",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/hansard-1919-04-08",
+   "kind": "document",
+   "label": "House of Commons, 8 April 1919, “Mesopotamia (Monuments and Antiquities)”",
+   "desc": "Questions and answers in the British parliament on the antiquities found at Samarra and in Baghdad",
+   "lic": "read-only",
+   "url": "https://api.parliament.uk/historic-hansard/commons/1919/apr/08/mesopotamia-monuments-and-antiquities",
+   "publisher": "UK Parliament",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/lippolis-iraq-museum",
+   "kind": "article",
+   "label": "Carlo Lippolis, “The Birth, Fall, and Renaissance of the Iraq Museum in Baghdad”",
+   "desc": "A short history of the Iraq Museum by an archaeologist of the University of Turin",
+   "lic": "read-only",
+   "url": "https://iris.unito.it/retrieve/e27ce432-0d8d-2581-e053-d805fe0acbaa/ME_FeR_Anche-le-statue-muoiono_Lippolis_compressed.pdf",
+   "publisher": "University of Turin",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/iraq-antiquities-law-2002",
+   "kind": "document",
+   "label": "Law No. 55 of 2002 for the Antiquities and Heritage of Iraq",
+   "desc": "The law of Iraq on antiquities, in the English text that UNESCO provided",
+   "lic": "read-only",
+   "url": "https://iraqheritage.org/pdf/antiquities.pdf",
+   "publisher": "Iraq Heritage",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/iraq-foreign-ministry-2025",
+   "kind": "web-page",
+   "label": "Ministry of Foreign Affairs of Iraq, statement on antiquities, 11 February 2025",
+   "desc": "The ministry’s report, in Arabic, of a hand-over of antiquities at the Iraq Museum and of the minister’s words",
+   "lic": "read-only",
+   "url": "https://mofa.gov.iq/manchester/?p=9365",
+   "publisher": "Consulate General of Iraq in Manchester",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/al-gailani-talk-2024",
+   "kind": "newspaper",
+   "label": "Ali Rafiq, report of a talk by Noorah al-Gailani in London, 27 September 2024",
+   "desc": "A report in Arabic of a talk by a curator of the British Museum on its pieces from Samarra, Mosul and Baghdad",
+   "lic": "read-only",
+   "url": "https://www.iraqicp.com/index.php/sections/literature/67418-2024-10-09-10-59-48",
+   "publisher": "Tareeq al-Shaab, Baghdad",
+   "terms": "Read and cited, not copied."
   }
  ]
 }

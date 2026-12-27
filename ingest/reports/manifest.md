@@ -31,3 +31,15 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 - a detail is missing: 112, such as `books-public-domain/archive-org/iraq-1927-law-58-idara-aliwat/Iraq 1927 Law 58 Idara Aliwat.pdf`, `books-public-domain/archive-org/iraq-1927-law-58-idara-aliwat/Iraq 1927 Law 58 Idara Aliwat_djvu.txt`, `books-public-domain/archive-org/iraq-1927-law-58-idara-aliwat/_meta.json`, `modern/law/constitutions/1925-basic-law-ar-constitutionnet.pdf`, `modern/law/constitutions/1925-basic-law-first-amendment-ar-constitutionnet.pdf`, `modern/law/constitutions/1925-basic-law-second-amendment-ar-constitutionnet.pdf`, `modern/law/constitutions/1958-interim-constitution-ar-constitutionnet.pdf`, `modern/law/constitutions/1968-interim-constitution-ar-constitutionnet.pdf`, `modern/law/constitutions/1970-interim-constitution-ar-constitutionnet.pdf`, `modern/law/constitutions/1990-draft-constitution-ar-constitutionnet.pdf`
 - a class that the engine does not know: 34, such as `modern/uk-gov/govuk/anfal-anniversary.json`, `modern/uk-gov/govuk/iraq-heritage-fund.json`, `modern/uk-gov/govuk/iraq-inquiry.json`, `modern/uk-gov/iraq-inquiry/The_Report_of_the_Iraq_Inquiry_-_Executive_Summary.pdf`, `modern/uk-gov/iraq-inquiry/The_Report_of_the_Iraq_Inquiry_-_Volume_I.pdf`, `modern/uk-gov/iraq-inquiry/The_Report_of_the_Iraq_Inquiry_-_Volume_II.pdf`, `modern/uk-gov/iraq-inquiry/The_Report_of_the_Iraq_Inquiry_-_Volume_III.pdf`, `modern/uk-gov/iraq-inquiry/The_Report_of_the_Iraq_Inquiry_-_Volume_IV.pdf`, `modern/uk-gov/iraq-inquiry/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf`, `modern/uk-gov/iraq-inquiry/The_Report_of_the_Iraq_Inquiry_-_Volume_V.pdf`
 - public domain without a reason: 5, such as `images/awm/P00562.068-record.html`, `texts/sefaria/Ben Ish Hai/Hebrew/Ben Ish Hai -- Wikisource.json`, `texts/sefaria/Gittin/English/Eighteen Treatises from the Mishna.json`, `texts/sefaria/Shabbat/English/Rodkinson Talmud.json`, `texts/sefaria/Yoma/English/En Jacob.json`
+
+## The manifests (own-manifest.jsonl)
+
+- 1 files, 15 lines, 15 different paths
+- 0 paths are withdrawn; 0 of them have a live line that lost
+- the files were not looked at (--quick): how many wait is not known
+- 15 paths are left to import
+- 0 lines cannot be read
+
+## Not copied, by the class of the ground work (own-manifest.jsonl)
+
+- read-only: 13, such as `samarra-finds/blog-boston.txt`, `samarra-finds/blog-louvre.txt`, `samarra-finds/blog2013.txt`, `samarra-finds/hansard-1919.txt`, `samarra-finds/iraqicp.txt`, `samarra-finds/law55-heritage.pdf`, `samarra-finds/lippolis.pdf`, `samarra-finds/mofa.txt`, `samarra-finds/ottoman-law.txt`, `samarra-finds/smb-exhib.txt`
