@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "iraq",
- "rev": "e982d2d5903fecc6",
+ "rev": "e9666fcb237ca886",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,21 +11,21 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 86,
- "nodes": 31,
- "relationships": 30,
+ "records": 151,
+ "nodes": 67,
+ "relationships": 51,
  "used_percent": {
-  "nodes": 0.02,
+  "nodes": 0.03,
   "relationships": 0.01
  },
  "labels": {
   "Area": 5,
   "Event": 2,
   "Group": 1,
-  "Holder": 1,
+  "Holder": 16,
   "Monument": 1,
   "Object": 3,
-  "Period": 1,
+  "Period": 22,
   "Person": 8,
   "Place": 6,
   "State": 1,
@@ -34,6 +34,7 @@
  "types": {
   "CAPITAL_OF": 3,
   "DIED_IN": 6,
+  "FOLLOWS": 21,
   "FOUND_AT": 3,
   "HELD_BY": 3,
   "LOCATED_IN": 1,
@@ -45,8 +46,8 @@
  "steps": [
   {
    "name": "first rank",
-   "records": 31,
-   "loaded": 31,
+   "records": 67,
+   "loaded": 67,
    "left_out": 0
   },
   {
@@ -89,7 +90,7 @@
  "left_out": {
   "never": {
    "media": 5,
-   "source": 50
+   "source": 79
   },
   "no_step": 0,
   "cut": 0,

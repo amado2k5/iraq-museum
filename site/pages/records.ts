@@ -70,7 +70,7 @@ export function rows(store: Store, list: readonly R[], o: RowsOpts = {}): Raw | 
     const meta = [row.kind ? capital(row.kind) : '', row.when, row.where, row.doubt].filter(Boolean).join(' · ');
     const extra = o.extra?.(r) ?? '';
     return h`<li>${o.thumbs && !isQuiet(r) ? thumb(store, r) : ''}<div class="row"><span class="row-name">${link(store, r)}</span>${row.names.slice(0, 2).map((n) => h` ${name(n.text, n.lang)}`)}${
-      meta ? h` <span class="meta">${meta}</span>` : ''}${o.lines && row.desc ? h`<span class="row-line">${row.desc}</span>` : ''}${extra ? h`<span class="row-line">${extra}</span>` : ''}</div></li>`;
+      meta ? h` · <span class="meta">${meta}</span>` : ''}${o.lines && row.desc ? h`<span class="row-line"> ${row.desc}</span>` : ''}${extra ? h`<span class="row-line">${extra}</span>` : ''}</div></li>`;
   })}</ul>`;
 }
 

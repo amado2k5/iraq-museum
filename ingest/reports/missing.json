@@ -27,12 +27,12 @@
    "no_second_source": 0
   },
   "holder": {
-   "records": 1,
-   "no_date": 1,
-   "no_place": 1,
-   "no_picture": 1,
+   "records": 16,
+   "no_date": 16,
+   "no_place": 16,
+   "no_picture": 16,
    "no_licence": 0,
-   "no_second_source": 1
+   "no_second_source": 16
   },
   "media": {
    "records": 5,
@@ -59,10 +59,10 @@
    "no_second_source": 3
   },
   "period": {
-   "records": 1,
+   "records": 22,
    "no_date": 0,
-   "no_place": 1,
-   "no_picture": 1,
+   "no_place": 22,
+   "no_picture": 22,
    "no_licence": 0,
    "no_second_source": 0
   },
@@ -83,12 +83,12 @@
    "no_second_source": 5
   },
   "source": {
-   "records": 50,
-   "no_date": 50,
-   "no_place": 50,
-   "no_picture": 50,
+   "records": 79,
+   "no_date": 79,
+   "no_place": 79,
+   "no_picture": 79,
    "no_licence": 0,
-   "no_second_source": 50
+   "no_second_source": 79
   },
   "state": {
    "records": 1,
