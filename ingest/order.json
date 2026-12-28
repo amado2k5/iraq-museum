@@ -12,6 +12,11 @@
    "stage": "places"
   },
   {
+   "name": "im",
+   "run": "im",
+   "stage": "im"
+  },
+  {
    "name": "samarra",
    "run": "selected",
    "stage": "objects",

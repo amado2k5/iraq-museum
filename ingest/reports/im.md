@@ -1,0 +1,865 @@
+# islam.museum: what was copied, and what a person must look at
+
+Written by the importer of islam.museum (contracts/im.md, section 9). A name in it is as islam.museum writes it.
+
+## The commit
+
+- islam.museum at dd36d8908e1, 1057 published records belong to the country: 1053 to copy, 4 joined to a record of the museum. 1085 were expected
+
+## What belongs to the country, by class
+
+- person: 902
+- event: 138
+- work: 7
+- building: 4
+- group: 2
+- object: 2
+- place: 2
+
+## What brought them in
+
+- person, lived_in: 573
+- person, born_in: 153
+- person, died_in: 141
+- event, occurred_at: 138
+- person, ruler_of: 20
+- person, buried_in: 10
+- work, about: 7
+- person, ruled_over: 5
+- building, the place that it lies in: 3
+- group, located_in: 2
+- object, made_in: 2
+- place, its point: 2
+- building, its Wikidata number: 1
+
+## Left out, by reason
+
+- a draft: 1773
+- no English label: 80
+- the kind lecture-series: 1
+- of the drafts, person: 1126
+- of the drafts, event: 303
+- of the drafts, place: 184
+- of the drafts, building: 156
+- of the drafts, polity: 3
+- of the drafts, work: 1
+- `person/al-zubayr-ibn-ahmad-al-basri`: no English label
+- `person/ali-ibn-rabah-al-lakhmi`: no English label
+- `person/ali-ibn-tirad-al-zaynabi`: no English label
+- `person/alqama-ibn-qays-al-nakhai`: no English label
+- `person/amr-ibn-hind-al-lakhmi`: no English label
+- `person/amr-ibn-kulthum`: no English label
+- `person/ashath-ibn-abd-al-malik-al-humrani`: no English label
+- `person/badr-ibn-hasanwayh`: no English label
+- `person/bajkam`: no English label
+- `person/bayakbak`: no English label
+- `person/buran-bint-al-hasan-ibn-sahl`: no English label
+- `person/fakhr-al-dawla-ibn-jahir`: no English label
+- `person/hammad-al-dabbas`: no English label
+- `person/harun-al-shari`: no English label
+- `person/hasan-ibn-ahmad-al-haddad-al-basri`: no English label
+- `person/hisham-al-dastuwai`: no English label
+- `person/humayd-al-tawil`: no English label
+- `person/husayn-al-qallas`: no English label
+- `person/ibn-al-akhdar`: no English label
+- `person/ibn-al-bahlul`: no English label
+- `person/ibn-al-faus`: no English label
+- `person/ibn-al-hajjaj-al-shair`: no English label
+- `person/ibn-al-hallawi`: no English label
+- `person/ibn-al-mani`: no English label
+- `person/ibn-al-raffa-qari`: no English label
+- `person/ibn-al-razzaz-said`: no English label
+- `person/ibn-al-saati`: no English label
+- `person/ibn-al-shatir`: no English label
+- `person/ibn-al-shirzaji`: no English label
+- `person/ibn-al-zaghuni`: no English label
+- `person/ibn-bukayr`: no English label
+- `person/ibn-jinni`: no English label
+- `person/ibn-kajj`: no English label
+- `person/ibn-kulayb`: no English label
+- `person/ibn-nasir-al-sulami`: no English label
+- `person/ibn-shaddad-baha-al-din`: no English label
+- `person/ibn-shanabudh`: no English label
+- `person/ibn-yaish`: no English label
+- `person/ibn-zubada`: no English label
+- `person/ishaq-al-nubakhti`: no English label
+- `person/ismail-ibn-muslim-al-makki`: no English label
+- `person/izz-al-din-aybak`: no English label
+- `person/jafar-ibn-al-furat-hinzaba`: no English label
+- `person/jafar-ibn-harb`: no English label
+- `person/jakir-al-zahid`: no English label
+- `person/jamal-al-din-ibn-fadlan`: no English label
+- `person/khumarawayh`: no English label
+- `person/mahmud-al-naal`: no English label
+- `person/mahmud-sami-al-barudi`: no English label
+- `person/majd-al-din-kulathi`: no English label
+- `person/miharish-ibn-al-majli`: no English label
+- `person/muammar-ibn-abbad`: no English label
+- `person/muhammad-ibn-abd-allah-ibn-tahir`: no English label
+- `person/muhammad-ibn-dawud-ibn-al-jarrah`: no English label
+- `person/muhammad-ibn-raiq`: no English label
+- `person/najm-al-din-ayyub`: no English label
+- `person/najm-al-din-ibn-al-habbaz`: no English label
+- `person/nasir-al-dawla`: no English label
+- `person/qahtaba-ibn-shabib`: no English label
+- `person/radi-al-din-al-irbili`: no English label
+- `person/rukn-al-dawla`: no English label
+- `person/saad-al-nili`: no English label
+- `person/saliyan-al-nahrawani`: no English label
+- `person/sari-al-saqati`: no English label
+- `person/sayf-al-din-ghazi-i`: no English label
+- `person/shaghab-umm-al-muqtadir`: no English label
+- `person/sharif-abu-jafar`: no English label
+- `person/shurahbil-ibn-al-harith`: no English label
+- `person/sibt-al-khiyat`: no English label
+- `person/sultan-sharaf-al-dawla`: no English label
+- `person/ubayd-allah-ibn-al-hasan-al-sanbari`: no English label
+- `person/umar-ibn-sad`: no English label
+- `person/wasil-ibn-ata`: no English label
+- `person/yaqub-ibn-killis`: no English label
+- `person/yaqub-ibn-sabir-al-munajjiniqi`: no English label
+- `person/yazid-ibn-abd-al-malik`: no English label
+- `person/yunus-al-mukhariqi`: no English label
+- `person/yunus-ibn-ubayd`: no English label
+- `person/zakarawayh-ibn-mihrawayh`: no English label
+- `person/zakariya-ibn-yahya-al-sajji`: no English label
+
+## Joined to a record that the museum has
+
+- `person/al-muntasir` is `person/al-muntasir`
+- `person/al-mutamid` is `person/al-mutamid`
+- `person/al-mutasim` is `person/al-mutasim`
+- `person/al-wathiq` is `person/al-wathiq`
+
+## Relations that were dropped, by reason
+
+- islam.museum has no such record: 28
+- islam.museum has no such record, had_participant: 10
+- islam.museum has no such record, authored: 7
+- islam.museum has no such record, student_of: 6
+- islam.museum has no such record, child_of: 3
+- islam.museum has no such record, commissioned: 1
+- islam.museum has no such record, occurred_at: 1
+- it belongs on a record that is not copied: 2
+- it belongs on a record that is not copied, built_by: 2
+- it stands there already: 42
+- it stands there already, born_in: 15
+- it stands there already, died_in: 10
+- it stands there already, lived_in: 7
+- it stands there already, member_of: 5
+- it stands there already, ruler_of: 4
+- it stands there already, ruled_over: 1
+- the other record is not copied and has no Wikidata number: 723
+- the other record is not copied and has no Wikidata number, about: 195
+- the other record is not copied and has no Wikidata number, participated_in: 191
+- the other record is not copied and has no Wikidata number, authored: 108
+- the other record is not copied and has no Wikidata number, had_participant: 40
+- the other record is not copied and has no Wikidata number, lived_in: 37
+- the other record is not copied and has no Wikidata number, student_of: 33
+- the other record is not copied and has no Wikidata number, member_of: 26
+- the other record is not copied and has no Wikidata number, died_in: 14
+- the other record is not copied and has no Wikidata number, born_in: 12
+- the other record is not copied and has no Wikidata number, occurred_at: 10
+- the other record is not copied and has no Wikidata number, part_of: 9
+- the other record is not copied and has no Wikidata number, traveled_to: 9
+- the other record is not copied and has no Wikidata number, ruler_of: 7
+- the other record is not copied and has no Wikidata number, patron_of: 6
+- the other record is not copied and has no Wikidata number, during_reign: 5
+- the other record is not copied and has no Wikidata number, sibling_of: 4
+- the other record is not copied and has no Wikidata number, child_of: 3
+- the other record is not copied and has no Wikidata number, ruled_over: 3
+- the other record is not copied and has no Wikidata number, built: 2
+- the other record is not copied and has no Wikidata number, buried_in: 2
+- the other record is not copied and has no Wikidata number, influenced: 2
+- the other record is not copied and has no Wikidata number, successor_of: 2
+- the other record is not copied and has no Wikidata number, capital_of: 1
+- the other record is not copied and has no Wikidata number, site_of: 1
+- the other record is not copied and has no Wikidata number, teacher_of: 1
+- the person may be living: 256
+- the person may be living, lived_in: 239
+- the person may be living, child_of: 8
+- the person may be living, sibling_of: 6
+- the person may be living, parent_of: 2
+- the person may be living, spouse_of: 1
+- the predicate is in no table: 70
+- the predicate is in no table, related_to: 27
+- the predicate is in no table, wrote_in: 7
+- the predicate is in no table, converted_under: 5
+- the predicate is in no table, exemplifies: 5
+- the predicate is in no table, allied_with: 4
+- the predicate is in no table, fought: 4
+- the predicate is in no table, mentions: 3
+- the predicate is in no table, basis_for: 2
+- the predicate is in no table, caused: 2
+- the predicate is in no table, corresponded_with: 2
+- the predicate is in no table, opposed: 2
+- the predicate is in no table, patronized_by: 2
+- the predicate is in no table, wrote_about: 2
+- the predicate is in no table, critic_of: 1
+- the predicate is in no table, debated_with: 1
+- the predicate is in no table, made: 1
+
+## Relations that wait for a later step
+
+- 912 relation(s) lead to a Wikidata number that no step before this one has a record for
+
+## Dates that no rule reads
+
+- `person/abbada-umm-jafar`, start: unverified date from the automated enrichment pass
+- `person/abbada-umm-jafar`, end: unverified date from the automated enrichment pass
+- `person/abbas-ibn-muhammad-ibn-musa-al-khallal`, end: unverified date from the automated enrichment pass
+- `person/abd-al-rahman-ibn-attab-ibn-usayd`, end: unverified date from the automated enrichment pass
+- `person/abd-al-rahman-ibn-muhammad-ibn-al-ashath`, end: unverified date from the automated enrichment pass
+- `person/abd-al-wahid-ibn-al-muwaffaq`, end: unverified date from the automated enrichment pass
+- `person/abdallah-ibn-al-ahmar`, end: unverified date from the automated enrichment pass
+- `person/abdallah-ibn-al-kawwa-al-yashkuri`, end: unverified date from the automated enrichment pass
+- `person/abdallah-ibn-ayyash-al-mantuf`, end: unverified date from the automated enrichment pass
+- `person/abdallah-ibn-musab`, start: unverified date from the automated enrichment pass
+- `person/abdallah-ibn-musab`, end: unverified date from the automated enrichment pass
+- `person/abdallah-ibn-najda`, end: unverified date from the automated enrichment pass
+- `person/abdallah-ibn-wal-al-tamimi`, end: unverified date from the automated enrichment pass
+- `person/abdallah-ibn-yazid-al-ibadi`, end: unverified date from the automated enrichment pass
+- `person/abu-abd-al-rahman-al-sulami-al-muqri`, start: unverified date from the automated enrichment pass
+- `person/abu-abd-al-rahman-al-sulami-al-muqri`, end: unverified date from the automated enrichment pass
+- `person/abu-al-anbas-al-saymari`, start: unverified date from the automated enrichment pass
+- `person/abu-al-azhar-al-muhallabi`, end: unverified date from the automated enrichment pass
+- `person/abu-al-fadl-muhammad-ibn-ibrahim-al-fasawi`, end: unverified date from the automated enrichment pass
+- `person/abu-al-fayyad-muhammad-ibn-al-husayn-ibn-al-muntasir`, end: unverified date from the automated enrichment pass
+- `person/abu-al-hasan-ibn-khayran-al-baghdadi`, end: unverified date from the automated enrichment pass
+- `person/abu-al-husayn-al-khayyat`, start: unverified date from the automated enrichment pass
+- `person/abu-al-husayn-al-khayyat`, end: unverified date from the automated enrichment pass
+- `person/abu-al-husayn-ibn-al-labban-al-basri`, start: unverified date from the automated enrichment pass
+- `person/abu-al-husayn-ibn-al-labban-al-basri`, end: unverified date from the automated enrichment pass
+- `person/abu-al-marhaf-al-namiri`, end: unverified date from the automated enrichment pass
+- `person/abu-al-tayyib-tahir-ibn-abdallah`, start: unverified date from the automated enrichment pass
+- `person/abu-al-tayyib-tahir-ibn-abdallah`, end: unverified date from the automated enrichment pass
+- `person/abu-bishr-ahmad-ibn-muhammad-al-harawi-al-alim`, end: unverified date from the automated enrichment pass
+- `person/abu-hafs-ibn-al-wakil`, end: unverified date from the automated enrichment pass
+- `person/abu-haritha-al-nahri`, end: unverified date from the automated enrichment pass
+- `person/abu-hashim-al-jafari`, start: unverified date from the automated enrichment pass
+- `person/abu-hashim-al-jafari`, end: unverified date from the automated enrichment pass
+- `person/abu-hashisha`, end: unverified date from the automated enrichment pass
+- `person/abu-isa-al-warraq`, start: unverified date from the automated enrichment pass
+- `person/abu-ishaq-al-sabii`, start: unverified date from the automated enrichment pass
+- `person/abu-ishaq-al-sabii`, end: unverified date from the automated enrichment pass
+- `person/abu-ishaq-ibrahim-al-marwazi`, start: unverified date from the automated enrichment pass
+- `person/abu-jaafar-ibn-shirzad`, end: unverified date from the automated enrichment pass
+- `person/abu-jafar-al-razi`, end: unverified date from the automated enrichment pass
+- `person/abu-karb-al-himyari`, end: unverified date from the automated enrichment pass
+- `person/abu-l-baz-al-uqab`, end: unverified date from the automated enrichment pass
+- `person/abu-l-fawaris-al-qarmati`, end: unverified date from the automated enrichment pass
+- `person/abu-labid-al-jahdami`, end: unverified date from the automated enrichment pass
+- `person/abu-mikhnaf-lut-ibn-yahya`, start: unverified date from the automated enrichment pass
+- `person/abu-mikhnaf-lut-ibn-yahya`, end: unverified date from the automated enrichment pass
+- `person/abu-muslim-al-nakhai`, end: unverified date from the automated enrichment pass
+- `person/abu-nakhayla`, end: unverified date from the automated enrichment pass
+- `person/abu-shakir-al-daysani`, start: unverified date from the automated enrichment pass
+- `person/abu-shakir-al-daysani`, end: unverified date from the automated enrichment pass
+- `person/abu-tahir-al-qarmati`, start: unverified date from the automated enrichment pass
+- `person/abu-talib-abd-al-qadir-al-yusufi`, start: unverified date from the automated enrichment pass
+- `person/abu-talib-al-zayyat`, end: unverified date from the automated enrichment pass
+- `person/abu-uthman-al-mazini`, end: unverified date from the automated enrichment pass
+- `person/abu-zaynab-ibn-awf`, start: unverified date from the automated enrichment pass
+- `person/abu-zaynab-ibn-awf`, end: unverified date from the automated enrichment pass
+- `person/adi-ibn-zayd-al-ibadi`, start: unverified date from the automated enrichment pass
+- `person/adi-ibn-zayd-al-ibadi`, end: unverified date from the automated enrichment pass
+- `person/afira-al-abida`, start: unverified date from the automated enrichment pass
+- `person/afira-al-abida`, end: unverified date from the automated enrichment pass
+- `person/ahmad-ibn-al-tayyib`, end: unverified date from the automated enrichment pass
+- `person/ahmad-ibn-kulayb`, start: unverified date from the automated enrichment pass
+- `person/ahmad-ibn-kulayb`, end: unverified date from the automated enrichment pass
+- `person/ahmad-ibn-muhammad-khwarazmshah`, end: unverified date from the automated enrichment pass
+- `person/ahmad-ibn-tahir-al-shair`, end: unverified date from the automated enrichment pass
+- `person/ahmad-ibn-yusuf-al-taghlibi`, end: unverified date from the automated enrichment pass
+- `person/ajrada-al-ammiyya`, start: unverified date from the automated enrichment pass
+- `person/ajrada-al-ammiyya`, end: unverified date from the automated enrichment pass
+- `person/al-abbas-ibn-al-mamun`, end: unverified date from the automated enrichment pass
+- `person/al-ablaq-al-azdi`, start: unverified date from the automated enrichment pass
+- `person/al-ablaq-al-azdi`, end: unverified date from the automated enrichment pass
+- `person/al-ahmar-al-nahwi`, end: unverified date from the automated enrichment pass
+- `person/al-ahwal-muhammad-ibn-al-hasan`, end: unverified date from the automated enrichment pass
+- `person/al-akhfash-al-akbar-abd-al-hamid`, end: unverified date from the automated enrichment pass
+- `person/al-aswad-ibn-sari`, end: unverified date from the automated enrichment pass
+- `person/al-dawlabi`, start: unverified date from the automated enrichment pass
+- `person/al-dawlabi`, end: unverified date from the automated enrichment pass
+- `person/al-dayzan-ibn-muawiya`, end: unverified date from the automated enrichment pass
+- `person/al-hadi-musa`, start: unverified date from the automated enrichment pass
+- `person/al-hadi-musa`, end: unverified date from the automated enrichment pass
+- `person/al-harith-al-awar`, end: unverified date from the automated enrichment pass
+- `person/al-harith-al-ukli`, end: unverified date from the automated enrichment pass
+- `person/al-hasan-ibn-al-khasib`, end: unverified date from the automated enrichment pass
+- `person/al-hasan-ibn-sahl`, end: unverified date from the automated enrichment pass
+- `person/al-husayn-ibn-numayr`, end: unverified date from the automated enrichment pass
+- `person/al-kajji`, end: unverified date from the automated enrichment pass
+- `person/al-khayzuran`, end: unverified date from the automated enrichment pass
+- `person/al-masudi`, start: unverified date from the automated enrichment pass
+- `person/al-masudi`, end: unverified date from the automated enrichment pass
+- `person/al-mawardi-al-laib`, end: unverified date from the automated enrichment pass
+- `person/al-mubarrad`, start: unverified date from the automated enrichment pass
+- `person/al-mubarrad`, end: unverified date from the automated enrichment pass
+- `person/al-mufaddal-ibn-salama`, start: unverified date from the automated enrichment pass
+- `person/al-muhallab-ibn-abi-sufra`, start: unverified date from the automated enrichment pass
+- `person/al-muqallad-ibn-al-musayyib`, end: unverified date from the automated enrichment pass
+- `person/al-musayyab-ibn-zuhayr`, end: unverified date from the automated enrichment pass
+- `person/al-muttaqi`, start: unverified date from the automated enrichment pass
+- `person/al-nadira-bint-al-dayzan`, end: unverified date from the automated enrichment pass
+- `person/al-niffari`, end: unverified date from the automated enrichment pass
+- `person/al-numan-ibn-al-mundhir`, end: unverified date from the automated enrichment pass
+- `person/al-qahl-ibn-iyash`, end: unverified date from the automated enrichment pass
+- `person/al-qanabi`, start: unverified date from the automated enrichment pass
+- `person/al-qasim-ibn-muhammad-al-anbari`, start: unverified date from the automated enrichment pass
+- `person/al-shabash-basri`, end: unverified date from the automated enrichment pass
+- `person/al-shahrzuri-al-qasim`, start: unverified date from the automated enrichment pass
+- `person/al-shahrzuri-al-qasim`, end: unverified date from the automated enrichment pass
+- `person/al-sharqi-ibn-al-qutami`, end: unverified date from the automated enrichment pass
+- `person/al-zabba-bint-amr`, end: unverified date from the automated enrichment pass
+- `person/al-zarqa-bint-adi`, end: unverified date from the automated enrichment pass
+- `person/ali-ibn-abi-talib-al-ama`, start: unverified date from the automated enrichment pass
+- `person/ali-ibn-abi-talib-al-ama`, end: unverified date from the automated enrichment pass
+- `person/ali-ibn-al-junayd-al-iskafi`, end: unverified date from the automated enrichment pass
+- `person/ali-ibn-haytham-al-mutakallim`, start: unverified date from the automated enrichment pass
+- `person/ali-ibn-haytham-al-mutakallim`, end: unverified date from the automated enrichment pass
+- `person/ali-ibn-isa-al-asturlabi`, start: unverified date from the automated enrichment pass
+- `person/ali-ibn-isa-al-asturlabi`, end: unverified date from the automated enrichment pass
+- `person/ali-ibn-isa-al-rummani`, start: unverified date from the automated enrichment pass
+- `person/ali-ibn-isa-al-rummani`, end: unverified date from the automated enrichment pass
+- `person/ali-ibn-jafar-al-madini`, end: unverified date from the automated enrichment pass
+- `person/ali-ibn-muhammad-al-nawfali`, end: unverified date from the automated enrichment pass
+- `person/ali-ibn-muhammad-ibn-bassam`, end: unverified date from the automated enrichment pass
+- `person/ali-ibn-rabia-ibn-nadla`, end: unverified date from the automated enrichment pass
+- `person/ali-ibn-ribab`, start: unverified date from the automated enrichment pass
+- `person/ali-ibn-ribab`, end: unverified date from the automated enrichment pass
+- `person/ali-ibn-yahya-al-munajjim`, end: unverified date from the automated enrichment pass
+- `person/ali-ibn-yaqtin`, start: unverified date from the automated enrichment pass
+- `person/ali-ibn-yaqtin`, end: unverified date from the automated enrichment pass
+- `person/alphonse-mingana`, start: unverified date from the automated enrichment pass
+- `person/alphonse-mingana`, end: unverified date from the automated enrichment pass
+- `person/amat-al-jalil-bint-amr-al-adawiyya`, end: unverified date from the automated enrichment pass
+- `person/ammar-al-mawsili`, end: unverified date from the automated enrichment pass
+- `person/amr-ibn-salama-al-jarmi`, end: unverified date from the automated enrichment pass
+- `person/amra-wife-of-habib-al-ajami`, end: unverified date from the automated enrichment pass
+- `person/arghun-al-kamili`, end: unverified date from the automated enrichment pass
+- `person/asha-hamdan`, end: unverified date from the automated enrichment pass
+- `person/ashinas-al-turki`, end: unverified date from the automated enrichment pass
+- `person/asim-ibn-hubayra`, start: unverified date from the automated enrichment pass
+- `person/asim-ibn-hubayra`, end: unverified date from the automated enrichment pass
+- `person/awhad-al-zaman`, end: unverified date from the automated enrichment pass
+- `person/azhar-al-samman`, start: unverified date from the automated enrichment pass
+- `person/azhar-al-samman`, end: unverified date from the automated enrichment pass
+- `person/bad-al-kurdi`, end: unverified date from the automated enrichment pass
+- `person/bahriyya-al-abida`, end: unverified date from the automated enrichment pass
+- `person/bajir-al-tai`, start: unverified date from the automated enrichment pass
+- `person/bajir-al-tai`, end: unverified date from the automated enrichment pass
+- `person/bakr-ibn-abd-allah-al-muzani`, end: unverified date from the automated enrichment pass
+- `person/bint-al-numan-ibn-bashir`, end: unverified date from the automated enrichment pass
+- `person/bint-samra-ibn-jundub`, end: unverified date from the automated enrichment pass
+- `person/bishr-ibn-ghiyath-al-marisi`, start: unverified date from the automated enrichment pass
+- `person/bishr-ibn-marwan`, start: unverified date from the automated enrichment pass
+- `person/bishr-ibn-marwan`, end: unverified date from the automated enrichment pass
+- `person/buran-bint-kisra-abrawiz`, end: unverified date from the automated enrichment pass
+- `person/burda-al-sarimiyya`, start: unverified date from the automated enrichment pass
+- `person/dhu-al-thudiyya`, end: unverified date from the automated enrichment pass
+- `person/dimam-ibn-thalaba`, start: unverified date from the automated enrichment pass
+- `person/frederick-taylor`, start: unverified date from the automated enrichment pass
+- `person/frederick-taylor`, end: unverified date from the automated enrichment pass
+- `person/furat-ibn-hayyan`, start: unverified date from the automated enrichment pass
+- `person/furat-ibn-hayyan`, end: unverified date from the automated enrichment pass
+- `person/george-amiroutzes`, start: unverified date from the automated enrichment pass
+- `person/george-amiroutzes`, end: unverified date from the automated enrichment pass
+- `person/ghalib-ibn-sasaa`, start: unverified date from the automated enrichment pass
+- `person/ghalib-ibn-sasaa`, end: unverified date from the automated enrichment pass
+- `person/ghazala-al-kharijiyya`, end: unverified date from the automated enrichment pass
+- `person/ghulam-khalil`, end: unverified date from the automated enrichment pass
+- `person/habiba-al-adawiyya`, start: unverified date from the automated enrichment pass
+- `person/habiba-al-adawiyya`, end: unverified date from the automated enrichment pass
+- `person/hamza-al-zayyat`, start: unverified date from the automated enrichment pass
+- `person/harb-ibn-abdallah-al-balkhi`, start: unverified date from the automated enrichment pass
+- `person/harb-ibn-abdallah-al-balkhi`, end: unverified date from the automated enrichment pass
+- `person/haritha-ibn-qudama-al-sadi`, end: unverified date from the automated enrichment pass
+- `person/hasan-ibn-qahtaba`, end: unverified date from the automated enrichment pass
+- `person/hassan-ibn-malik-ibn-bahdal`, end: unverified date from the automated enrichment pass
+- `person/hubaysh-ibn-al-hasan`, end: unverified date from the automated enrichment pass
+- `person/humayd-ibn-abd-al-rahman-al-himyari`, end: unverified date from the automated enrichment pass
+- `person/ibn-abi-dhib`, start: unverified date from the automated enrichment pass
+- `person/ibn-al-bazyar`, end: unverified date from the automated enrichment pass
+- `person/ibn-al-faqih-al-hamadhani`, end: unverified date from the automated enrichment pass
+- `person/ibn-al-khazin-al-katib`, start: unverified date from the automated enrichment pass
+- `person/ibn-dasa`, end: unverified date from the automated enrichment pass
+- `person/ibn-juzayy-al-kalbi-mufassir`, start: unverified date from the automated enrichment pass
+- `person/ibn-juzayy-al-kalbi-mufassir`, end: unverified date from the automated enrichment pass
+- `person/ibn-qays-al-ruqayyat`, end: unverified date from the automated enrichment pass
+- `person/ibn-rizam`, start: unverified date from the automated enrichment pass
+- `person/ibn-rizam`, end: unverified date from the automated enrichment pass
+- `person/ibn-yunus-al-hanbali`, start: unverified date from the automated enrichment pass
+- `person/ibrahim-ibn-ghiyath-al-qadi`, start: unverified date from the automated enrichment pass
+- `person/ibrahim-ibn-ghiyath-al-qadi`, end: unverified date from the automated enrichment pass
+- `person/ibrahim-ibn-khalid-al-shafii`, end: unverified date from the automated enrichment pass
+- `person/idris-ibn-abdallah`, start: unverified date from the automated enrichment pass
+- `person/isa-ibn-al-mahdi`, end: unverified date from the automated enrichment pass
+- `person/isa-ibn-zayd`, start: unverified date from the automated enrichment pass
+- `person/ishaq-ibn-al-furat`, start: unverified date from the automated enrichment pass
+- `person/ishaq-ibn-yasar`, end: unverified date from the automated enrichment pass
+- `person/jafar-al-khuldi`, start: unverified date from the automated enrichment pass
+- `person/jafar-al-khuldi`, end: unverified date from the automated enrichment pass
+- `person/jafar-ibn-muhammad-al-mawsili`, end: unverified date from the automated enrichment pass
+- `person/junayd-al-baghdadi-painter`, start: unverified date from the automated enrichment pass
+- `person/junayd-al-baghdadi-painter`, end: unverified date from the automated enrichment pass
+- `person/jundub-ibn-zuhayr-al-azdi`, end: unverified date from the automated enrichment pass
+- `person/khalid-ibn-jafar-al-kilabi`, end: unverified date from the automated enrichment pass
+- `person/kharija-ibn-hudhafa-al-adawi`, end: unverified date from the automated enrichment pass
+- `person/khulayd-al-asri`, end: unverified date from the automated enrichment pass
+- `person/kurdawiyya-bint-amr`, start: unverified date from the automated enrichment pass
+- `person/kurdawiyya-bint-amr`, end: unverified date from the automated enrichment pass
+- `person/labid-ibn-rabia`, start: unverified date from the automated enrichment pass
+- `person/labid-ibn-rabia`, end: unverified date from the automated enrichment pass
+- `person/luqman-ibn-amir-al-wasabi`, end: unverified date from the automated enrichment pass
+- `person/malik-ibn-fahm`, end: unverified date from the automated enrichment pass
+- `person/mansur-al-majjab`, start: unverified date from the automated enrichment pass
+- `person/mansur-al-majjab`, end: unverified date from the automated enrichment pass
+- `person/maryam-al-basriyya`, start: unverified date from the automated enrichment pass
+- `person/maryam-al-basriyya`, end: unverified date from the automated enrichment pass
+- `person/masarjis`, end: unverified date from the automated enrichment pass
+- `person/mashaallah`, start: unverified date from the automated enrichment pass
+- `person/mashaallah`, end: unverified date from the automated enrichment pass
+- `person/maymun-abu-bishr`, end: unverified date from the automated enrichment pass
+- `person/maymuna-al-sawda`, start: unverified date from the automated enrichment pass
+- `person/maymuna-al-sawda`, end: unverified date from the automated enrichment pass
+- `person/miskin-al-madani`, end: unverified date from the automated enrichment pass
+- `person/miskina-al-tufawiyya`, start: unverified date from the automated enrichment pass
+- `person/miskina-al-tufawiyya`, end: unverified date from the automated enrichment pass
+- `person/mualla-ibn-mansur`, start: unverified date from the automated enrichment pass
+- `person/mualla-ibn-mansur`, end: unverified date from the automated enrichment pass
+- `person/muayyid-al-mulk-ibn-nizam`, start: unverified date from the automated enrichment pass
+- `person/muayyid-al-mulk-ibn-nizam`, end: unverified date from the automated enrichment pass
+- `person/muhammad-ibn-abdallah-al-zaqqaq`, end: unverified date from the automated enrichment pass
+- `person/muhammad-ibn-ahmad-ibn-isa`, end: unverified date from the automated enrichment pass
+- `person/muhammad-ibn-al-fadl-al-jarjarai`, end: unverified date from the automated enrichment pass
+- `person/muhammad-ibn-al-fudayl`, end: unverified date from the automated enrichment pass
+- `person/muhammad-ibn-al-qasim-al-alawi`, start: unverified date from the automated enrichment pass
+- `person/muhammad-ibn-al-qasim-al-alawi`, end: unverified date from the automated enrichment pass
+- `person/muhammad-ibn-al-saib-al-kalbi`, end: unverified date from the automated enrichment pass
+- `person/muhammad-ibn-ali-al-abbasi`, start: unverified date from the automated enrichment pass
+- `person/muhammad-ibn-ali-al-abbasi`, end: unverified date from the automated enrichment pass
+- `person/muhammad-ibn-nasr-ibn-bassam`, end: unverified date from the automated enrichment pass
+- `person/muhammad-ibn-sulayman-al-katib`, end: unverified date from the automated enrichment pass
+- `person/muhammad-mala-fayaq-sharazoori`, start: unverified date from the automated enrichment pass
+- `person/muhammad-mala-fayaq-sharazoori`, end: unverified date from the automated enrichment pass
+- `person/musab-ibn-al-zubayr`, start: unverified date from the automated enrichment pass
+- `person/musab-ibn-al-zubayr`, end: unverified date from the automated enrichment pass
+- `person/musallama-ibn-aslam`, end: unverified date from the automated enrichment pass
+- `person/muslim-ibn-yasar`, end: unverified date from the automated enrichment pass
+- `person/muslim-sahib-al-mushaf`, start: unverified date from the automated enrichment pass
+- `person/muslim-sahib-al-mushaf`, end: unverified date from the automated enrichment pass
+- `person/mutarrif-ibn-abdallah`, end: unverified date from the automated enrichment pass
+- `person/mutia-al-abida`, start: unverified date from the automated enrichment pass
+- `person/mutia-al-abida`, end: unverified date from the automated enrichment pass
+- `person/nawbakht-al-munajjim`, end: unverified date from the automated enrichment pass
+- `person/peshawa-qadir-al-kurdi`, start: unverified date from the automated enrichment pass
+- `person/qays-ibn-abi-hazim`, start: unverified date from the automated enrichment pass
+- `person/qays-ibn-al-rabi`, start: unverified date from the automated enrichment pass
+- `person/qays-ibn-al-rabi`, end: unverified date from the automated enrichment pass
+- `person/qubadh-malik-al-tawaif`, start: unverified date from the automated enrichment pass
+- `person/qubadh-malik-al-tawaif`, end: unverified date from the automated enrichment pass
+- `person/qurayt-ibn-unayf`, start: unverified date from the automated enrichment pass
+- `person/qurayt-ibn-unayf`, end: unverified date from the automated enrichment pass
+- `person/rabi-ibn-khalid`, start: unverified date from the automated enrichment pass
+- `person/rabi-ibn-khalid`, end: unverified date from the automated enrichment pass
+- `person/rahiba-al-tufawiyya`, start: unverified date from the automated enrichment pass
+- `person/rahiba-al-tufawiyya`, end: unverified date from the automated enrichment pass
+- `person/said-ibn-iyas-al-jariri`, end: unverified date from the automated enrichment pass
+- `person/salman-ibn-amir-al-dabbi`, start: unverified date from the automated enrichment pass
+- `person/salmawayh-ibn-bunan`, end: unverified date from the automated enrichment pass
+- `person/sasaa-ibn-suhan`, start: unverified date from the automated enrichment pass
+- `person/sasaa-ibn-suhan`, end: unverified date from the automated enrichment pass
+- `person/shabib-ibn-rayi-al-tamimi`, start: unverified date from the automated enrichment pass
+- `person/shabib-ibn-rayi-al-tamimi`, end: unverified date from the automated enrichment pass
+- `person/shahak-al-khadim`, start: unverified date from the automated enrichment pass
+- `person/shahak-al-khadim`, end: unverified date from the automated enrichment pass
+- `person/shams-al-din-ildigiz`, end: unverified date from the automated enrichment pass
+- `person/shariya`, end: unverified date from the automated enrichment pass
+- `person/shawana`, start: unverified date from the automated enrichment pass
+- `person/shawana`, end: unverified date from the automated enrichment pass
+- `person/sulayman-ibn-al-mughira`, end: unverified date from the automated enrichment pass
+- `person/talha-ibn-musarrif`, end: unverified date from the automated enrichment pass
+- `person/taqi-al-din-ibn-abi-al-yusr`, start: unverified date from the automated enrichment pass
+- `person/ubayd-allah-ibn-maruf`, start: unverified date from the automated enrichment pass
+- `person/ubayd-allah-ibn-maruf`, end: unverified date from the automated enrichment pass
+- `person/ubayd-ibn-ayyub-al-anbari`, end: unverified date from the automated enrichment pass
+- `person/ubayda-bint-abi-kilab`, end: unverified date from the automated enrichment pass
+- `person/ubaydallah-ibn-ali`, end: unverified date from the automated enrichment pass
+- `person/umayr-ibn-dabi`, end: unverified date from the automated enrichment pass
+- `person/umm-al-aswad-bint-zayd-al-adawiyya`, end: unverified date from the automated enrichment pass
+- `person/umm-al-khayr-bint-al-huraysh`, end: unverified date from the automated enrichment pass
+- `person/umm-atiyya`, end: unverified date from the automated enrichment pass
+- `person/umm-hassan-al-kufiyya`, end: unverified date from the automated enrichment pass
+- `person/umm-hayyan-al-sulamiyya`, end: unverified date from the automated enrichment pass
+- `person/umm-ibrahim-al-abida`, end: unverified date from the automated enrichment pass
+- `person/umm-salama-bint-yaqub`, end: unverified date from the automated enrichment pass
+- `person/umm-talq`, end: unverified date from the automated enrichment pass
+- `person/utarid-ibn-hajib`, end: unverified date from the automated enrichment pass
+- `person/utba-jariyat-al-khayzuran`, end: unverified date from the automated enrichment pass
+- `person/uthman-al-tawil`, end: unverified date from the automated enrichment pass
+- `person/wail-ibn-hujr`, end: unverified date from the automated enrichment pass
+- `person/wasif-al-khadim`, end: unverified date from the automated enrichment pass
+- `person/yaeish-bin-sadaqa-al-furati`, start: unverified date from the automated enrichment pass
+- `person/yahya-ibn-ali-al-munajjim`, start: unverified date from the automated enrichment pass
+- `person/yahya-ibn-ali-al-munajjim`, end: unverified date from the automated enrichment pass
+- `person/yahya-ibn-khalid-al-barmaki`, start: unverified date from the automated enrichment pass
+- `person/yahya-ibn-khalid-al-barmaki`, end: unverified date from the automated enrichment pass
+- `person/yaqub-ibn-tariq`, end: unverified date from the automated enrichment pass
+- `person/yarjukh-al-turki`, end: unverified date from the automated enrichment pass
+- `person/yasir-rakhila`, start: unverified date from the automated enrichment pass
+- `person/yunus-ibn-habib`, start: unverified date from the automated enrichment pass
+- `person/yusuf-ibn-adi`, start: unverified date from the automated enrichment pass
+- `person/yusuf-ibn-adi`, end: unverified date from the automated enrichment pass
+- `person/yusuf-ibn-ibrahim-al-katib`, end: unverified date from the automated enrichment pass
+- `person/zafir-ibn-jabir-al-sukkari`, end: unverified date from the automated enrichment pass
+- `person/zajla-al-abida`, end: unverified date from the automated enrichment pass
+
+## Dates in the Hijri calendar alone: no year of the common era
+
+- `event/battle-of-al-buwayb`, start: about AH 14; by tradition
+- `event/battle-of-al-qadisiyya`, start: AH 14; debated
+- `event/battle-of-al-zab`, start: AH 132
+- `event/battle-of-jalula`, start: AH 16; debated
+- `event/battle-of-khazir`, start: AH 66
+- `event/battle-of-nahrawan`, start: AH 38
+- `event/battle-of-the-bridge`, start: about AH 13, 30 Ramadan; by tradition
+- `event/bayat-abu-al-abbas-al-saffah`, start: AH 132; debated
+- `event/bayat-al-mutazz`, start: AH 252
+- `event/conquest-of-al-madain`, start: AH 16
+- `event/founding-of-basra`, start: AH 14; debated
+- `event/mukhtar-revolt-kufa`, start: AH 65
+- `event/zanj-capture-of-ubulla`, start: AH 256
+- `person/al-hasan-ibn-muhammad-ibn-abi-shawarib`, end: AH 261, 18 Dhu al-Hijja; by tradition
+- `person/amr-ibn-uthman-al-makki`, end: about AH 297; by tradition
+- `person/ibrahim-ibn-muhammad-al-qatii`, end: AH 301, Jumada II; by tradition
+- `person/muhammad-ibn-ibrahim-abu-hamza-al-sufi`, end: about AH 270; by tradition
+- `person/salit-ibn-qays`, end: about AH 13, Ramadan; by tradition
+
+## Roles that are no occupation
+
+- naqib: 1
+
+## Persons who may be living
+
+- `person/abbada-umm-jafar`
+- `person/abbas-ibn-muhammad-ibn-musa-al-khallal`
+- `person/abd-al-rahim-ibn-al-ukhuwa`
+- `person/abd-al-rahman-ibn-attab-ibn-usayd`
+- `person/abd-al-rahman-ibn-muhammad-ibn-al-ashath`
+- `person/abd-al-wahid-ibn-al-muwaffaq`
+- `person/abdallah-ibn-al-ahmar`
+- `person/abdallah-ibn-al-kawwa-al-yashkuri`
+- `person/abdallah-ibn-ayyash-al-mantuf`
+- `person/abdallah-ibn-musab`
+- `person/abdallah-ibn-najda`
+- `person/abdallah-ibn-wal-al-tamimi`
+- `person/abdallah-ibn-yazid-al-ibadi`
+- `person/abdul-aziz-al-tarefe`
+- `person/abdul-latif-rashid`
+- `person/abdul-samie-al-anis`
+- `person/abdullatif-ahmad-mustafa`
+- `person/abdulwahid-muhammed-salih`
+- `person/abu-abd-al-rahman-al-sulami-al-muqri`
+- `person/abu-al-azhar-al-muhallabi`
+- `person/abu-al-fadl-muhammad-ibn-ibrahim-al-fasawi`
+- `person/abu-al-fayyad-muhammad-ibn-al-husayn-ibn-al-muntasir`
+- `person/abu-al-hasan-ibn-khayran-al-baghdadi`
+- `person/abu-al-husayn-al-khayyat`
+- `person/abu-al-husayn-ibn-al-labban-al-basri`
+- `person/abu-al-marhaf-al-namiri`
+- `person/abu-al-tayyib-tahir-ibn-abdallah`
+- `person/abu-ali-al-basir`
+- `person/abu-bishr-ahmad-ibn-muhammad-al-harawi-al-alim`
+- `person/abu-duad-al-iyadi`
+- `person/abu-hafs-ibn-al-wakil`
+- `person/abu-haritha-al-nahri`
+- `person/abu-hashim-al-jafari`
+- `person/abu-hashisha`
+- `person/abu-ishaq-al-sabii`
+- `person/abu-jaafar-ibn-shirzad`
+- `person/abu-jafar-al-razi`
+- `person/abu-juhayfa-al-suwai`
+- `person/abu-karb-al-himyari`
+- `person/abu-l-baz-al-uqab`
+- `person/abu-l-fawaris-al-qarmati`
+- `person/abu-labid-al-jahdami`
+- `person/abu-mikhnaf-lut-ibn-yahya`
+- `person/abu-muslim-al-nakhai`
+- `person/abu-nakhayla`
+- `person/abu-shakir-al-daysani`
+- `person/abu-talib-al-zayyat`
+- `person/abu-uthman-al-mazini`
+- `person/abu-zaynab-ibn-awf`
+- `person/adi-ibn-zayd-al-ibadi`
+- `person/afira-al-abida`
+- `person/ahmad-ibn-al-tayyib`
+- `person/ahmad-ibn-kulayb`
+- `person/ahmad-ibn-tahir-al-shair`
+- `person/ahmad-ibn-yusuf-al-taghlibi`
+- `person/ahmad-mustofa-bisri`
+- `person/aisha-bint-talha`
+- `person/ajrada-al-ammiyya`
+- `person/al-abbas-ibn-al-mamun`
+- `person/al-ablaq-al-azdi`
+- `person/al-ahlaj-al-dahri`
+- `person/al-ahmar-al-nahwi`
+- `person/al-ahwal-muhammad-ibn-al-hasan`
+- `person/al-akhfash-al-akbar-abd-al-hamid`
+- `person/al-aswad-ibn-sari`
+- `person/al-dawlabi`
+- `person/al-dayzan-ibn-muawiya`
+- `person/al-hadi-musa`
+- `person/al-harith-al-awar`
+- `person/al-harith-al-ukli`
+- `person/al-hasan-ibn-al-khasib`
+- `person/al-hasan-ibn-sahl`
+- `person/al-hasih`
+- `person/al-husayn-ibn-numayr`
+- `person/al-khayzuran`
+- `person/al-masudi`
+- `person/al-mawardi-al-laib`
+- `person/al-mubarrad`
+- `person/al-muqallad-ibn-al-musayyib`
+- `person/al-musayyab-ibn-zuhayr`
+- `person/al-nadira-bint-al-dayzan`
+- `person/al-niffari`
+- `person/al-numan-ibn-al-mundhir`
+- `person/al-qahl-ibn-iyash`
+- `person/al-qasim-ibn-abd-al-rahman-al-masudi`
+- `person/al-shabash-basri`
+- `person/al-shahrzuri-al-qasim`
+- `person/al-sharqi-ibn-al-qutami`
+- `person/al-zabba-bint-amr`
+- `person/al-zajjaji`
+- `person/al-zarqa-bint-adi`
+- `person/ali-ibn-abi-talib-al-ama`
+- `person/ali-ibn-al-junayd-al-iskafi`
+- `person/ali-ibn-haytham-al-mutakallim`
+- `person/ali-ibn-isa-al-asturlabi`
+- `person/ali-ibn-isa-al-rummani`
+- `person/ali-ibn-jafar-al-madini`
+- `person/ali-ibn-muhammad-al-himmani`
+- `person/ali-ibn-muhammad-al-nawfali`
+- `person/ali-ibn-muhammad-ibn-bassam`
+- `person/ali-ibn-rabia-ibn-nadla`
+- `person/ali-ibn-ribab`
+- `person/ali-ibn-yahya-al-munajjim`
+- `person/ali-ibn-yaqtin`
+- `person/ali-shah-jilani`
+- `person/alphonse-mingana`
+- `person/amat-al-jalil-bint-amr-al-adawiyya`
+- `person/ammar-al-mawsili`
+- `person/amr-ibn-salama-al-jarmi`
+- `person/amra-wife-of-habib-al-ajami`
+- `person/arghun-al-kamili`
+- `person/aseel-hameem`
+- `person/asha-hamdan`
+- `person/ashinas-al-turki`
+- `person/asim-ibn-hubayra`
+- `person/awhad-al-zaman`
+- `person/azar`
+- `person/azhar-al-samman`
+- `person/bad-al-kurdi`
+- `person/bahriyya-al-abida`
+- `person/bajir-al-tai`
+- `person/bakr-ibn-abd-allah-al-muzani`
+- `person/balam-ibn-baura`
+- `person/barham-salih`
+- `person/bint-al-numan-ibn-bashir`
+- `person/bint-samra-ibn-jundub`
+- `person/bishr-ibn-marwan`
+- `person/buran-bint-kisra-abrawiz`
+- `person/burda-al-sarimiyya`
+- `person/dhu-al-thudiyya`
+- `person/dimam-ibn-thalaba`
+- `person/frederick-taylor`
+- `person/fuad-masum`
+- `person/furat-ibn-hayyan`
+- `person/george-amiroutzes`
+- `person/ghalib-ibn-sasaa`
+- `person/ghazala-al-kharijiyya`
+- `person/ghulam-khalil`
+- `person/habiba-al-adawiyya`
+- `person/haider-al-abadi`
+- `person/hajjaj-ibn-muhammad`
+- `person/harb-ibn-abdallah-al-balkhi`
+- `person/haritha-ibn-qudama-al-sadi`
+- `person/hasan-ibn-qahtaba`
+- `person/hassan-ibn-malik-ibn-bahdal`
+- `person/hawar-mulla-mohammed`
+- `person/hubaysh-ibn-al-hasan`
+- `person/humayd-ibn-abd-al-rahman-al-himyari`
+- `person/ibn-al-bazyar`
+- `person/ibn-al-faqih-al-hamadhani`
+- `person/ibn-al-ghariq`
+- `person/ibn-al-husayn`
+- `person/ibn-dasa`
+- `person/ibn-juzayy-al-kalbi-mufassir`
+- `person/ibn-qays-al-ruqayyat`
+- `person/ibn-rizam`
+- `person/ibn-zilaq`
+- `person/ibrahim-ibn-ghiyath-al-qadi`
+- `person/ibrahim-ibn-khalid-al-shafii`
+- `person/isa-ibn-al-mahdi`
+- `person/ishaq-ibn-yasar`
+- `person/jafar-al-khuldi`
+- `person/jafar-ibn-muhammad-al-mawsili`
+- `person/jalinus`
+- `person/janji-al-jukhani`
+- `person/jir-ibn-ghalib`
+- `person/junayd-al-baghdadi-painter`
+- `person/jundub-ibn-zuhayr-al-azdi`
+- `person/khalid-ibn-jafar-al-kilabi`
+- `person/kharija-ibn-hudhafa-al-adawi`
+- `person/khulayd-al-asri`
+- `person/khusraw-al-arzmaqan`
+- `person/kurdawiyya-bint-amr`
+- `person/labid-ibn-rabia`
+- `person/luqman-ibn-amir-al-wasabi`
+- `person/lut`
+- `person/mahmud-al-daqqauqi`
+- `person/malik-ibn-fahm`
+- `person/mansur-al-majjab`
+- `person/mansur-ibn-zadhan`
+- `person/maryam-al-basriyya`
+- `person/masarjis`
+- `person/mashaallah`
+- `person/maymun-abu-bishr`
+- `person/maymuna-al-sawda`
+- `person/mishal-al-ahmad-al-jaber-al-sabah`
+- `person/miskin-al-madani`
+- `person/miskina-al-tufawiyya`
+- `person/mohammed-shia-al-sudani`
+- `person/mualla-ibn-mansur`
+- `person/muayyid-al-mulk-ibn-nizam`
+- `person/muhammad-ibn-abdallah-al-zaqqaq`
+- `person/muhammad-ibn-ahmad-ibn-isa`
+- `person/muhammad-ibn-al-fadl-al-jarjarai`
+- `person/muhammad-ibn-al-fudayl`
+- `person/muhammad-ibn-al-qasim-al-alawi`
+- `person/muhammad-ibn-al-saib-al-kalbi`
+- `person/muhammad-ibn-ali-al-abbasi`
+- `person/muhammad-ibn-nasr-ibn-bassam`
+- `person/muhammad-ibn-sulayman-al-katib`
+- `person/muhammad-mala-fayaq-sharazoori`
+- `person/munira-mawla-muhammad`
+- `person/musab-ibn-al-zubayr`
+- `person/musallama-ibn-aslam`
+- `person/muslim-al-waeli`
+- `person/muslim-ibn-yasar`
+- `person/muslim-sahib-al-mushaf`
+- `person/mustafa-al-kadhimi`
+- `person/mutarrif-ibn-abdallah`
+- `person/mutia-al-abida`
+- `person/nadhim-zahawi`
+- `person/nashat-akram`
+- `person/nawbakht-al-munajjim`
+- `person/oki-setiana-dewi`
+- `person/peshawa-qadir-al-kurdi`
+- `person/qays-ibn-abi-hazim`
+- `person/qays-ibn-al-rabi`
+- `person/qubadh-malik-al-tawaif`
+- `person/qurayt-ibn-unayf`
+- `person/raad-al-kurdi`
+- `person/rabi-ibn-khalid`
+- `person/rahiba-al-tufawiyya`
+- `person/ravi-pillai`
+- `person/said-ibn-iyas-al-jariri`
+- `person/salma-bint-attab`
+- `person/salma-bint-hafsa`
+- `person/salmawayh-ibn-bunan`
+- `person/samira-ibn-al-jad`
+- `person/sariyah-idan`
+- `person/sasaa-ibn-suhan`
+- `person/shabib-ibn-rayi-al-tamimi`
+- `person/shahak-al-khadim`
+- `person/shams-al-din-ildigiz`
+- `person/sharaf-al-din-abu-nasr-al-kashani`
+- `person/shariya`
+- `person/shawana`
+- `person/shaydhala`
+- `person/sulayman-ibn-al-mughira`
+- `person/taj-al-din-abu-al-fadl-muhammad`
+- `person/talha-ibn-musarrif`
+- `person/ubayd-allah-ibn-maruf`
+- `person/ubayd-ibn-ayyub-al-anbari`
+- `person/ubayda-bint-abi-kilab`
+- `person/ubaydallah-ibn-ali`
+- `person/umayr-ibn-dabi`
+- `person/umm-al-aswad-bint-zayd-al-adawiyya`
+- `person/umm-al-khayr-bint-al-huraysh`
+- `person/umm-al-sharif`
+- `person/umm-atiyya`
+- `person/umm-hassan-al-kufiyya`
+- `person/umm-hayyan-al-sulamiyya`
+- `person/umm-ibrahim-al-abida`
+- `person/umm-salama-bint-yaqub`
+- `person/umm-talq`
+- `person/utarid-ibn-hajib`
+- `person/utba-jariyat-al-khayzuran`
+- `person/uthman-al-tawil`
+- `person/wail-ibn-hujr`
+- `person/wasif-al-khadim`
+- `person/yaeish-bin-sadaqa-al-furati`
+- `person/yahya-ibn-ali-al-munajjim`
+- `person/yahya-ibn-khalid-al-barmaki`
+- `person/yaqub-ibn-tariq`
+- `person/yarjukh-al-turki`
+- `person/yasir-rakhila`
+- `person/yasser-al-qahtani`
+- `person/younis-mahmoud`
+- `person/yusuf-ibn-adi`
+- `person/yusuf-ibn-ibrahim-al-katib`
+- `person/zafir-ibn-jabir-al-sukkari`
+- `person/zainab-alwani`
+- `person/zajla-al-abida`
+- `person/zayd-ibn-musa-al-kazim`
+- `person/zidane-iqbal`
+
+## A first sentence that a writer must write
+
+- `event/battle-of-nahrawan`: islam.museum sets out several positions, so its first sentence is not copied. Write one, with the link https://islam.museum/en/event/battle-of-nahrawan/
+- `event/battle-of-the-camel`: islam.museum sets out several positions, so its first sentence is not copied. Write one, with the link https://islam.museum/en/event/battle-of-the-camel/
+- `person/abd-allah-ibn-abi-dawud-al-sijistani`: islam.museum sets out several positions, so its first sentence is not copied. Write one, with the link https://islam.museum/en/person/abd-allah-ibn-abi-dawud-al-sijistani/
+- `person/abu-bakr`: islam.museum sets out several positions, so its first sentence is not copied. Write one, with the link https://islam.museum/en/person/abu-bakr/
+- `person/abu-ishaq-al-sabii`: islam.museum sets out several positions, so its first sentence is not copied. Write one, with the link https://islam.museum/en/person/abu-ishaq-al-sabii/
+- `person/ahmad-ibn-al-salt-al-himmani`: islam.museum sets out several positions, so its first sentence is not copied. Write one, with the link https://islam.museum/en/person/ahmad-ibn-al-salt-al-himmani/
+- `person/al-battani`: islam.museum sets out several positions, so its first sentence is not copied. Write one, with the link https://islam.museum/en/person/al-battani/
+- `person/al-daraqutni`: islam.museum sets out several positions, so its first sentence is not copied. Write one, with the link https://islam.museum/en/person/al-daraqutni/
+- `person/al-walid-ibn-uqba`: islam.museum sets out several positions, so its first sentence is not copied. Write one, with the link https://islam.museum/en/person/al-walid-ibn-uqba/
+- `person/al-waqidi`: islam.museum sets out several positions, so its first sentence is not copied. Write one, with the link https://islam.museum/en/person/al-waqidi/
+- `person/ata-ibn-saib`: islam.museum sets out several positions, so its first sentence is not copied. Write one, with the link https://islam.museum/en/person/ata-ibn-saib/
+- `person/dimam-ibn-thalaba`: islam.museum sets out several positions, so its first sentence is not copied. Write one, with the link https://islam.museum/en/person/dimam-ibn-thalaba/
+- `person/gars-al-din-al-halabi`: islam.museum sets out several positions, so its first sentence is not copied. Write one, with the link https://islam.museum/en/person/gars-al-din-al-halabi/
+- `person/ibn-ishaq`: islam.museum sets out several positions, so its first sentence is not copied. Write one, with the link https://islam.museum/en/person/ibn-ishaq/
+- `person/labid-ibn-rabia`: islam.museum sets out several positions, so its first sentence is not copied. Write one, with the link https://islam.museum/en/person/labid-ibn-rabia/
+- `person/muhammad-ibn-al-saib-al-kalbi`: islam.museum sets out several positions, so its first sentence is not copied. Write one, with the link https://islam.museum/en/person/muhammad-ibn-al-saib-al-kalbi/
+- `person/umar-ibn-al-khattab`: islam.museum sets out several positions, so its first sentence is not copied. Write one, with the link https://islam.museum/en/person/umar-ibn-al-khattab/
+- `person/uthman-ibn-affan`: islam.museum sets out several positions, so its first sentence is not copied. Write one, with the link https://islam.museum/en/person/uthman-ibn-affan/
+
+## The sources
+
+- 463 source(s) of islam.museum are copied
+- 51 record(s) have a label of more than a few words and name islam.museum alone as their source
+
+## The records that were handed over, by class
+
+- event: 138
+- group: 2
+- monument: 4
+- object: 2
+- person: 898
+- place: 2
+- source: 463
+- work: 7
+
+## The flags that they carry
+
+- contested: 22
+- no-depiction: 44
+
+## The private lists
+
+- 0 record(s) are held back, in all steps so far and all lists together
