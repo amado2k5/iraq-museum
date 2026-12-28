@@ -1,5 +1,5 @@
 {
- "about": "The units of government that the museum names so far: the governorates in which it holds a place. Names and identifiers are those of Wikidata.",
+ "about": "The units of government of Iraq that the museum names: the nineteen governorates. Names and identifiers are those of Wikidata.",
  "unit_key": "unit",
  "levels": [
   {
@@ -12,38 +12,130 @@
    "words": [
     "Governorate"
    ]
+  },
+  {
+   "kind": "district",
+   "rank": 3
+  },
+  {
+   "kind": "subdistrict",
+   "rank": 2
   }
  ],
  "units": [
   {
+   "unit": "basra",
+   "kind": "governorate",
+   "name": "Basra Governorate",
+   "item": "Q193551"
+  },
+  {
+   "unit": "maysan",
+   "kind": "governorate",
+   "name": "Maysan Governorate",
+   "item": "Q213170"
+  },
+  {
+   "unit": "dhi-qar",
+   "kind": "governorate",
+   "name": "Dhi Qar Governorate",
+   "item": "Q215649"
+  },
+  {
+   "unit": "al-muthanna",
+   "kind": "governorate",
+   "name": "Al Muthanna Governorate",
+   "item": "Q212761"
+  },
+  {
    "unit": "baghdad",
    "kind": "governorate",
-   "name": "Baghdad Governorate"
+   "name": "Baghdad Governorate",
+   "item": "Q191075"
   },
   {
    "unit": "salah-al-din",
    "kind": "governorate",
-   "name": "Saladin Governorate"
+   "name": "Saladin Governorate",
+   "item": "Q190131"
+  },
+  {
+   "unit": "diyala",
+   "kind": "governorate",
+   "name": "Diyala Governorate",
+   "item": "Q217075"
+  },
+  {
+   "unit": "babylon",
+   "kind": "governorate",
+   "name": "Babylon Governorate",
+   "item": "Q59202"
+  },
+  {
+   "unit": "karbala",
+   "kind": "governorate",
+   "name": "Karbala Governorate",
+   "item": "Q214104"
+  },
+  {
+   "unit": "wasit",
+   "kind": "governorate",
+   "name": "Wasit Governorate",
+   "item": "Q189747"
   },
   {
    "unit": "al-qadisiyyah",
    "kind": "governorate",
-   "name": "Al-Qādisiyyah Governorate"
+   "name": "Al-Qādisiyyah Governorate",
+   "item": "Q62987"
   },
   {
-   "unit": "halabja",
+   "unit": "najaf",
    "kind": "governorate",
-   "name": "Halabja Governorate"
+   "name": "Najaf Governorate",
+   "item": "Q192882"
   },
   {
    "unit": "nineveh",
    "kind": "governorate",
-   "name": "Nineveh Governorate"
+   "name": "Nineveh Governorate",
+   "item": "Q189352"
   },
   {
    "unit": "kirkuk",
    "kind": "governorate",
-   "name": "Kirkuk Governorate"
+   "name": "Kirkuk Governorate",
+   "item": "Q193268"
+  },
+  {
+   "unit": "duhok",
+   "kind": "governorate",
+   "name": "Duhok Governorate",
+   "item": "Q189541"
+  },
+  {
+   "unit": "erbil",
+   "kind": "governorate",
+   "name": "Erbil Governorate",
+   "item": "Q213189"
+  },
+  {
+   "unit": "sulaymaniyah",
+   "kind": "governorate",
+   "name": "Sulaymaniyah Governorate",
+   "item": "Q213182"
+  },
+  {
+   "unit": "halabja",
+   "kind": "governorate",
+   "name": "Halabja Governorate",
+   "item": "Q15631321"
+  },
+  {
+   "unit": "al-anbar",
+   "kind": "governorate",
+   "name": "Al Anbar Governorate",
+   "item": "Q187334"
   }
  ]
 }

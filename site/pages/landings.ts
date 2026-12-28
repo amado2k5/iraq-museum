@@ -72,7 +72,7 @@ function cities(ctx: Ctx): void {
   const held = seatCities(store);
   const body = h`${cityField('find-city')}
 ${block('parts', t('c.cities.parts'), h`${parts}`)}
-${block('held', t('c.cities.held'), held.length ? h`<ol class="ruled seats">${held.map((x) => h`<li><div class="row"><span class="row-name">${x.city ? link(store, x.city) : x.label}</span> <span class="meta">${x.years}</span>${x.seat ? h` <span class="row-line">${link(store, x.seat, t('c.cities.seat', x.label))}</span>` : ''}</div></li>`)}</ol>` : '')}
+${block('held', t('c.cities.held'), held.length ? h`<ol class="ruled seats">${held.map((x) => h`<li><div class="row"><span class="row-name">${x.city ? link(store, x.city) : x.label}</span> <span class="meta">${x.years}</span>${x.seat ? h` · <span class="row-line">${link(store, x.seat, t('c.cities.seat', x.label))}</span>` : ''}</div></li>`)}</ol>` : '')}
 <ul class="doors-list"><li><a href="/index/place/">${t('c.cities.az.all')}</a></li><li><a href="/map/">${t('c.map.title')}</a></li></ul>`;
   own(ctx, { url: '/place/', family: 'cities', title: t('c.cities.title'), kind: t('c.kind.landing'), opening: t('c.cities.opening'), body, catches: [firstSeatCity(store)] });
 }
@@ -130,7 +130,7 @@ function peoples(ctx: Ctx): void {
   const ofSeat = store.chapters.map((c) => ({ c, seat: store.byId.get(c.id), list: persons.filter((p) => p.chapter === c.id) }));
   const ofCity = store.areas.map((a) => ({ a, list: citiesOf(store, a.id).filter((p) => p.inb.some((e) => ['born_in', 'died_in', 'lived_in', 'worked_in', 'buried_in'].includes(e[0]))) })).filter((x) => x.list.length);
   const body = h`${block('communities', t('c.peoples.communities'), groups.length ? h`<p class="note">${t('c.peoples.order')}</p>${rows(store, groups, { lines: true })}` : h`<p class="empty">${t('c.peoples.empty')}</p>`)}
-${block('seats', t('c.peoples.seats'), ofSeat.length ? h`<ol class="ruled seats">${ofSeat.map((x) => h`<li><div class="row"><span class="row-name">${x.seat ? link(store, x.seat, x.c.label) : x.c.label}</span> <span class="meta">${chapterYears(x.c)}</span> <span class="meta">${t('c.peoples.n', x.list.length)}</span>${
+${block('seats', t('c.peoples.seats'), ofSeat.length ? h`<ol class="ruled seats">${ofSeat.map((x) => h`<li><div class="row"><span class="row-name">${x.seat ? link(store, x.seat, x.c.label) : x.c.label}</span> <span class="meta">${chapterYears(x.c)}</span> · <span class="meta">${t('c.peoples.n', x.list.length)}</span>${
     x.list.length ? h`<span class="row-line">${x.list.slice(0, 12).map((p, i) => h`${i ? ', ' : ''}${link(store, p)}`)}</span>` : ''}</div></li>`)}</ol>` : '')}
 ${block('cities', t('c.peoples.cities'), ofCity.length ? h`${ofCity.map((x) => h`<h3>${capital(x.a.label)}</h3><ul class="ruled">${x.list.map((p) => h`<li><div class="row"><span class="row-name"><a href="${p.url}#h-people">${p.label}</a></span></div></li>`)}</ul>`)}` : '')}
 <ul class="doors-list"><li><a href="${CLASS_INDEX.person}">${t('c.peoples.az.person')}</a></li><li><a href="${CLASS_INDEX.group}">${t('c.peoples.az.group')}</a></li></ul>`;

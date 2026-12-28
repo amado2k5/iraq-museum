@@ -5,7 +5,7 @@ The last column holds the numbers of “Hand back” in one line.
 
 | ID | State | Pull request | Numbers |
 |---|---|---|---|
-| I-01 | open | | |
+| I-01 | in review | #30 | 22 seats, 5 areas, 16 holders, 79 sources, 19 units, 16 of 16 own files. The second import changed nothing. 40 checks, 21 built checks and 6 tests passed. |
 | I-02 | open | | |
 | I-03 | open | | |
 | I-04 | open | | |

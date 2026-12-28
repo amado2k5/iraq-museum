@@ -1,11 +1,16 @@
 {
- "about": "The five parts of the country, in words only (docs/engineering/01-concept.md, section 5). `units` are the governorates of schema/admin.json; a governorate is added to its part when the museum first holds a place in it.",
+ "about": "The five parts of the country, in words only (docs/engineering/01-concept.md, section 5). `units` are the governorates of schema/admin.json; each of the nineteen stands in one part.",
  "areas": [
   {
    "id": "area/south-and-marshes",
    "order": 1,
    "label": "The south and the marshes",
-   "units": [],
+   "units": [
+    "basra",
+    "maysan",
+    "dhi-qar",
+    "al-muthanna"
+   ],
    "note": "The lower Tigris and Euphrates, the marshes and the head of the Gulf"
   },
   {
@@ -15,7 +20,12 @@
    "units": [
     "baghdad",
     "salah-al-din",
-    "al-qadisiyyah"
+    "diyala",
+    "babylon",
+    "karbala",
+    "wasit",
+    "al-qadisiyyah",
+    "najaf"
    ],
    "note": "The land along the Tigris and the Euphrates around Baghdad and upstream to Samarra"
   },
@@ -34,6 +44,9 @@
    "order": 4,
    "label": "The mountains",
    "units": [
+    "duhok",
+    "erbil",
+    "sulaymaniyah",
     "halabja"
    ],
    "note": "The ranges and valleys of the north-east"
@@ -42,7 +55,9 @@
    "id": "area/west-and-euphrates-road",
    "order": 5,
    "label": "The west and the Euphrates road",
-   "units": [],
+   "units": [
+    "al-anbar"
+   ],
    "note": "The desert of the west and the road along the Euphrates"
   }
  ]
