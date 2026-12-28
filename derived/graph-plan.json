@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "iraq",
- "rev": "2a3b5627e1e38b5f",
+ "rev": "8fdd9923e30e89d9",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,50 +11,65 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 1963,
- "nodes": 1879,
- "relationships": 1191,
+ "records": 3479,
+ "nodes": 2932,
+ "relationships": 2676,
  "used_percent": {
-  "nodes": 0.94,
-  "relationships": 0.3
+  "nodes": 1.47,
+  "relationships": 0.67
  },
  "labels": {
   "Area": 5,
-  "Event": 2,
-  "Group": 1,
+  "Event": 140,
+  "Group": 3,
   "Holder": 16,
-  "Monument": 1,
-  "Object": 3,
+  "Monument": 5,
+  "Object": 5,
   "Period": 22,
-  "Person": 8,
-  "Place": 1818,
+  "Person": 906,
+  "Place": 1820,
   "State": 1,
-  "Topic": 2
+  "Topic": 2,
+  "Work": 7
  },
  "types": {
+  "ABOUT": 55,
+  "BORN_IN": 192,
+  "BURIED_IN": 31,
   "CAPITAL_OF": 3,
-  "DIED_IN": 6,
+  "CHILD_OF": 11,
+  "DIED_IN": 269,
   "FOLLOWS": 21,
   "FOUND_AT": 3,
+  "HAD_PARTICIPANT": 98,
   "HELD_BY": 3,
-  "LOCATED_IN": 1118,
-  "OCCURRED_AT": 2,
+  "IN_REIGN_OF": 46,
+  "LIVED_IN": 402,
+  "LOCATED_IN": 1124,
+  "MADE_IN": 2,
+  "OCCURRED_AT": 156,
+  "PARTICIPATED_IN": 77,
   "PART_OF": 23,
   "RELATED_TO": 3,
-  "RULER_OF": 8,
-  "SEAT_AT": 1
+  "RULER_OF": 38,
+  "SEAT_AT": 1,
+  "SIBLING_OF": 7,
+  "STUDENT_OF": 65,
+  "SUCCESSOR_OF": 17,
+  "TEACHER_OF": 1,
+  "TRAVELLED_TO": 28
  },
  "steps": [
   {
    "name": "first rank",
-   "records": 545,
-   "loaded": 545,
+   "records": 601,
+   "loaded": 601,
    "left_out": 0
   },
   {
    "name": "people, states, events, monuments",
-   "records": 0,
-   "loaded": 0,
+   "records": 993,
+   "loaded": 993,
    "left_out": 0
   },
   {
@@ -65,14 +80,14 @@
   },
   {
    "name": "cities and towns",
-   "records": 132,
-   "loaded": 132,
+   "records": 134,
+   "loaded": 134,
    "left_out": 0
   },
   {
    "name": "other things",
-   "records": 0,
-   "loaded": 0,
+   "records": 2,
+   "loaded": 2,
    "left_out": 0
   },
   {
@@ -91,7 +106,7 @@
  "left_out": {
   "never": {
    "media": 5,
-   "source": 79
+   "source": 542
   },
   "no_step": 0,
   "cut": 0,
