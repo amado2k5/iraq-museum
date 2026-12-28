@@ -6,7 +6,7 @@ The last column holds the numbers of “Hand back” in one line.
 | ID | State | Pull request | Numbers |
 |---|---|---|---|
 | I-01 | in review | #30 | 22 seats, 5 areas, 16 holders, 79 sources, 19 units, 16 of 16 own files. The second import changed nothing. 40 checks, 21 built checks and 6 tests passed. |
-| I-02 | open | | |
+| I-02 | taken by ChatGPT, 28 December 2026 | | 19 units and 18 shapes. The first 100 entries checked. |
 | I-03 | open | | |
 | I-04 | open | | |
 | I-05 | open | | |

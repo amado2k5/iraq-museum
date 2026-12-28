@@ -179,7 +179,7 @@ function map(ctx: Ctx): void {
   const { store } = ctx;
   const parts = store.areas.map((a) => {
     const list = mapped(store, a);
-    return h`<section class="part"><h3>${areaLink(store, a)}</h3>${list.length ? h`${smallMap(list.filter((r) => r.cls === 'place').map((r) => ({ r })), t('c.map.area.label', a.label))}${rows(store, list)}` : h`<p class="empty">${t('c.cities.part.empty')}</p>`}</section>`;
+    return h`<section class="part"><h3>${areaLink(store, a)}</h3>${list.length ? h`${smallMap(list.filter((r) => r.cls === 'place' && (r.imp === 1 || r.kind === 'governorate')).map((r) => ({ r })), t('c.map.area.label', a.label))}${rows(store, list)}` : h`<p class="empty">${t('c.cities.part.empty')}</p>`}</section>`;
   });
   const body = h`${block('list', t('c.map.list'), h`${parts}`)}
 ${block('not', t('c.map.not'), h`<p>${t('c.map.not.text')}</p><p>${t('c.map.plain')}</p>`)}`;
