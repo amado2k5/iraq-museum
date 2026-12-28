@@ -1,0 +1,24 @@
+{
+ "about": "The types of Iraq's units (contracts/places.md, section 4.1).",
+ "map": [
+  [
+   "Q841753",
+   "governorate of Iraq",
+   "place",
+   "governorate"
+  ],
+  [
+   "Q4117798",
+   "district of Iraq",
+   "place",
+   "district"
+  ],
+  [
+   "Q12249052",
+   "subdistrict of Iraq",
+   "place",
+   "subdistrict"
+  ]
+ ],
+ "skip": []
+}

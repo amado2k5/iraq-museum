@@ -27,115 +27,134 @@
    "unit": "basra",
    "kind": "governorate",
    "name": "Basra Governorate",
-   "item": "Q193551"
+   "item": "Q193551",
+   "record": "place/basra-governorate"
   },
   {
    "unit": "maysan",
    "kind": "governorate",
    "name": "Maysan Governorate",
-   "item": "Q213170"
+   "item": "Q213170",
+   "record": "place/maysan-governorate"
   },
   {
    "unit": "dhi-qar",
    "kind": "governorate",
    "name": "Dhi Qar Governorate",
-   "item": "Q215649"
+   "item": "Q215649",
+   "record": "place/dhi-qar-governorate"
   },
   {
    "unit": "al-muthanna",
    "kind": "governorate",
    "name": "Al Muthanna Governorate",
-   "item": "Q212761"
+   "item": "Q212761",
+   "record": "place/al-muthanna-governorate"
   },
   {
    "unit": "baghdad",
    "kind": "governorate",
    "name": "Baghdad Governorate",
-   "item": "Q191075"
+   "item": "Q191075",
+   "record": "place/baghdad-governorate"
   },
   {
    "unit": "salah-al-din",
    "kind": "governorate",
    "name": "Saladin Governorate",
-   "item": "Q190131"
+   "item": "Q190131",
+   "record": "place/saladin-governorate"
   },
   {
    "unit": "diyala",
    "kind": "governorate",
    "name": "Diyala Governorate",
-   "item": "Q217075"
+   "item": "Q217075",
+   "record": "place/diyala-governorate"
   },
   {
    "unit": "babylon",
    "kind": "governorate",
    "name": "Babylon Governorate",
-   "item": "Q59202"
+   "item": "Q59202",
+   "record": "place/babylon-governorate"
   },
   {
    "unit": "karbala",
    "kind": "governorate",
    "name": "Karbala Governorate",
-   "item": "Q214104"
+   "item": "Q214104",
+   "record": "place/karbala-governorate"
   },
   {
    "unit": "wasit",
    "kind": "governorate",
    "name": "Wasit Governorate",
-   "item": "Q189747"
+   "item": "Q189747",
+   "record": "place/wasit-governorate"
   },
   {
    "unit": "al-qadisiyyah",
    "kind": "governorate",
    "name": "Al-Qādisiyyah Governorate",
-   "item": "Q62987"
+   "item": "Q62987",
+   "record": "place/al-qadisiyyah-governorate"
   },
   {
    "unit": "najaf",
    "kind": "governorate",
    "name": "Najaf Governorate",
-   "item": "Q192882"
+   "item": "Q192882",
+   "record": "place/najaf-governorate"
   },
   {
    "unit": "nineveh",
    "kind": "governorate",
    "name": "Nineveh Governorate",
-   "item": "Q189352"
+   "item": "Q189352",
+   "record": "place/nineveh-governorate"
   },
   {
    "unit": "kirkuk",
    "kind": "governorate",
    "name": "Kirkuk Governorate",
-   "item": "Q193268"
+   "item": "Q193268",
+   "record": "place/kirkuk-governorate"
   },
   {
    "unit": "duhok",
    "kind": "governorate",
    "name": "Duhok Governorate",
-   "item": "Q189541"
+   "item": "Q189541",
+   "record": "place/duhok-governorate"
   },
   {
    "unit": "erbil",
    "kind": "governorate",
    "name": "Erbil Governorate",
-   "item": "Q213189"
+   "item": "Q213189",
+   "record": "place/erbil-governorate"
   },
   {
    "unit": "sulaymaniyah",
    "kind": "governorate",
    "name": "Sulaymaniyah Governorate",
-   "item": "Q213182"
+   "item": "Q213182",
+   "record": "place/sulaymaniyah-governorate"
   },
   {
    "unit": "halabja",
    "kind": "governorate",
    "name": "Halabja Governorate",
-   "item": "Q15631321"
+   "item": "Q15631321",
+   "record": "place/halabja-governorate"
   },
   {
    "unit": "al-anbar",
    "kind": "governorate",
    "name": "Al Anbar Governorate",
-   "item": "Q187334"
+   "item": "Q187334",
+   "record": "place/al-anbar-governorate"
   }
  ]
 }

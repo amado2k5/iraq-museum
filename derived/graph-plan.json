@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "iraq",
- "rev": "e9666fcb237ca886",
+ "rev": "2a3b5627e1e38b5f",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,12 +11,12 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 151,
- "nodes": 67,
- "relationships": 51,
+ "records": 1963,
+ "nodes": 1879,
+ "relationships": 1191,
  "used_percent": {
-  "nodes": 0.03,
-  "relationships": 0.01
+  "nodes": 0.94,
+  "relationships": 0.3
  },
  "labels": {
   "Area": 5,
@@ -27,7 +27,7 @@
   "Object": 3,
   "Period": 22,
   "Person": 8,
-  "Place": 6,
+  "Place": 1818,
   "State": 1,
   "Topic": 2
  },
@@ -37,8 +37,9 @@
   "FOLLOWS": 21,
   "FOUND_AT": 3,
   "HELD_BY": 3,
-  "LOCATED_IN": 1,
+  "LOCATED_IN": 1118,
   "OCCURRED_AT": 2,
+  "PART_OF": 23,
   "RELATED_TO": 3,
   "RULER_OF": 8,
   "SEAT_AT": 1
@@ -46,8 +47,8 @@
  "steps": [
   {
    "name": "first rank",
-   "records": 67,
-   "loaded": 67,
+   "records": 545,
+   "loaded": 545,
    "left_out": 0
   },
   {
@@ -64,8 +65,8 @@
   },
   {
    "name": "cities and towns",
-   "records": 0,
-   "loaded": 0,
+   "records": 132,
+   "loaded": 132,
    "left_out": 0
   },
   {
@@ -76,8 +77,8 @@
   },
   {
    "name": "other places",
-   "records": 0,
-   "loaded": 0,
+   "records": 1202,
+   "loaded": 1202,
    "left_out": 0
   },
   {
@@ -97,5 +98,7 @@
   "cut_by": null,
   "relationships": 0
  },
- "properties": {}
+ "properties": {
+  "in_area": 1121
+ }
 }

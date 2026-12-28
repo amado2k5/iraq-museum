@@ -42,6 +42,20 @@
     "arabic": [
       "Scheherazade New",
       "Noto Kufi Arabic"
+    ],
+    "scripts": [
+      {
+        "face": "Noto Sans Cuneiform",
+        "used": "when a record needs it"
+      },
+      {
+        "face": "Noto Sans Mandaic",
+        "used": "when a record needs it"
+      },
+      {
+        "face": "Noto Sans Inscriptional Pahlavi",
+        "used": "when a record needs it"
+      }
     ]
   },
   "type": {

@@ -4,33 +4,38 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "8d4e798f428efffcaa02d25c2b7eac9380bc34dc8d34febf05937d96bdf39630",
+   "inputs": "16b43f3d958ea4707ce5c006668a887a095f5b6666c739bbccf5dcc19d5a3e69",
    "after": ""
   },
   {
+   "name": "places",
+   "inputs": "778d9e079e6bb870571001b05821b9041f35fde7e04aea68fb8939a0cc22153f",
+   "after": "a134c2bddabff3c0e4e79bfdc2cbb4bcba3f048de35721b17f7c46ade56351e4"
+  },
+  {
    "name": "samarra",
-   "inputs": "662c8281f93ad9b56eb7c49732972fcee58e20e254207ab74f15d5f8949558a2",
-   "after": "9c98c3b7a3badaa9ae4b9bb182341523b7e0e47a6cf9dcffca2804b735cc1d53"
+   "inputs": "4082291501807e09cc1ae4df6c46ba2838d63d2b2f5e85da07aa3cc284e291d4",
+   "after": "724c1a6255fc71529992362a8d502f6e5634f788d8d9b98ecf2433548e992c65"
   },
   {
    "name": "flood-garden-abraham-tower",
-   "inputs": "8ec4eaded65bed0d2257af2763f9f1e1193b36f69ec797708e82dd850894dd0c",
-   "after": "e096d1227a691a2c654efd5fda519857383923d25ad7a3f47e7c35f0d9207692"
+   "inputs": "3c1347dcecdfce60dab2e382b637aa4a5f5e4968c1ffbe14235efe1d76084b12",
+   "after": "a79d5bad775181c7b6273fb30ea6e711029ccee203d6bac827a845c2c6d57799"
   },
   {
    "name": "the-bath-years-halabja-anfal",
-   "inputs": "f51fada957c7b63c35f13e57e92af54539f4beef83bb54ab6473d1b724ab3610",
-   "after": "012fdd6e1753a270322f04654f2b91dd99eea5f163a118a39adbec3a62093b35"
+   "inputs": "5cdc0a8ab9ee8194256c7a98b1b573d9a3e70b22a105fb0eb66b51bc7f331544",
+   "after": "caa3a72bfdb9b09e7c8c279d6dd7023d4ccc0bd2a58d59515b0916c08519276f"
   },
   {
    "name": "communities",
-   "inputs": "e333dc6896f6f2c62b07153ff1b8be99e8ba873c424bc45ad3530886b15b7932",
-   "after": "311d5b8224a51fa25b3f26364fc27c8190402730460a1365fbb098b1b219cb9b"
+   "inputs": "334e09193deb6798e537ce2936084f98b4aa793d6c4837420d369cddfdd3f9bc",
+   "after": "08c14041032e2702822149b7a84ae13011d92c6062d4dc8b31bea6e937646692"
   },
   {
    "name": "kirkuk-and-the-disputed-territories",
-   "inputs": "e38510a1f9782d0dcd3b9d4fe3cf410488284e6a6e37de3381cc6b887d9ad703",
-   "after": "b24f05a794866943c52fe03d57dcfb066bcc09dafee01f1e6e19451d4a181e0b"
+   "inputs": "be102300eab53e2f8d2ab773a9c344b825f1a690a7aad4983f7e3e3d5a6fc396",
+   "after": "02881719003ff3948e867ba49a0a93ad86380eeff14bcce9ed8b9030306cc1e4"
   }
  ]
 }

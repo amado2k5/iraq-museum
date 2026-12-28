@@ -1,0 +1,90 @@
+{
+ "frame": [
+  38.7,
+  29,
+  48.7,
+  37.5
+ ],
+ "units": [
+  "places/admin-divisions/geoBoundaries-IRQ-ADM1-all.zip"
+ ],
+ "pairs": [
+  {
+   "shape": "Al-Anbar",
+   "place": "place/al-anbar-governorate"
+  },
+  {
+   "shape": "Karbala",
+   "place": "place/karbala-governorate"
+  },
+  {
+   "shape": "An-Najaf",
+   "place": "place/najaf-governorate"
+  },
+  {
+   "shape": "Babil",
+   "place": "place/babylon-governorate"
+  },
+  {
+   "shape": "Baghdad",
+   "place": "place/baghdad-governorate"
+  },
+  {
+   "shape": "Al-Qadisiyah",
+   "place": "place/al-qadisiyyah-governorate"
+  },
+  {
+   "shape": "Al-Muthanna",
+   "place": "place/al-muthanna-governorate"
+  },
+  {
+   "shape": "Dhi Qar",
+   "place": "place/dhi-qar-governorate"
+  },
+  {
+   "shape": "Al-Basrah",
+   "place": "place/basra-governorate"
+  },
+  {
+   "shape": "Maysan",
+   "place": "place/maysan-governorate"
+  },
+  {
+   "shape": "Wasit",
+   "place": "place/wasit-governorate"
+  },
+  {
+   "shape": "Ninawa",
+   "place": "place/nineveh-governorate"
+  },
+  {
+   "shape": "Dohuk",
+   "place": "place/duhok-governorate"
+  },
+  {
+   "shape": "Salah al-Din",
+   "place": "place/saladin-governorate"
+  },
+  {
+   "shape": "Diyala",
+   "place": "place/diyala-governorate"
+  },
+  {
+   "shape": "Kirkuk",
+   "place": "place/kirkuk-governorate"
+  },
+  {
+   "shape": "Erbil",
+   "place": "place/erbil-governorate"
+  },
+  {
+   "shape": "Al-Sulaimaniyah",
+   "place": "place/sulaymaniyah-governorate"
+  }
+ ],
+ "notes": [
+  "This map draws no border.",
+  "Some of the places on it lie in the territories that the constitution calls disputed.",
+  "This map does not show the places of mass graves. It leaves out details that could put a damaged or unguarded site at risk."
+ ]
+}

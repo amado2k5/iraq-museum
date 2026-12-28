@@ -4,13 +4,13 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/libertinus-serif-regular-latin-8b41e5a1fc.woff2",
-  "bytes": 14676,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E4, U+00E9-00EA, U+00EE, U+00F6, U+00FB-00FC, U+0131, U+2013, U+2019, U+201C-201D, U+2212",
+  "file": "text/libertinus-serif-regular-latin-8723d4c2d0.woff2",
+  "bytes": 16100,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C5, U+00C7, U+00CA, U+00CE, U+00D6-00D7, U+00DB-00DC, U+00E0-00E2, U+00E4, U+00E6-00EB, U+00EE-00EF, U+00F3, U+00F6, U+00F9, U+00FB-00FC, U+0131, U+0331, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2212",
   "scripts": [
    "latn"
   ],
-  "source": "edfce48a02918d84",
+  "source": "9040a3e2205f40ab",
   "licence": "text/libertinus-serif-LICENSE.txt",
   "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
  },
@@ -19,13 +19,43 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/libertinus-serif-regular-latin-ext-714784d02a.woff2",
-  "bytes": 2452,
-  "range": "U+02BC",
+  "file": "text/libertinus-serif-regular-latin-ext-db0b518603.woff2",
+  "bytes": 6980,
+  "range": "U+0100-0101, U+0113, U+011D, U+011F, U+012A-012B, U+0130, U+0142, U+015B, U+015E-0161, U+0163, U+016A-016B, U+02BB-02BF, U+1E0D, U+1E20, U+1E24-1E25, U+1E28-1E2B, U+1E62-1E63, U+1E6D, U+1E93",
   "scripts": [
    "latn"
   ],
-  "source": "edfce48a02918d84",
+  "source": "9040a3e2205f40ab",
+  "licence": "text/libertinus-serif-LICENSE.txt",
+  "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
+ },
+ {
+  "family": "Libertinus Serif",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin-more",
+  "file": "text/libertinus-serif-regular-latin-more-6d1fcaba1e.woff2",
+  "bytes": 2856,
+  "range": "U+1D4F",
+  "scripts": [
+   "latn"
+  ],
+  "source": "9040a3e2205f40ab",
+  "licence": "text/libertinus-serif-LICENSE.txt",
+  "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
+ },
+ {
+  "family": "Libertinus Serif",
+  "weight": "400",
+  "style": "normal",
+  "subset": "signs",
+  "file": "text/libertinus-serif-regular-signs-600cbf7d0d.woff2",
+  "bytes": 2940,
+  "range": "U+2071, U+2087",
+  "scripts": [
+   "latn"
+  ],
+  "source": "9040a3e2205f40ab",
   "licence": "text/libertinus-serif-LICENSE.txt",
   "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
  },
@@ -34,13 +64,13 @@
   "weight": "400",
   "style": "italic",
   "subset": "latin",
-  "file": "text/libertinus-serif-italic-latin-3d9d3326c5.woff2",
-  "bytes": 15548,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E4, U+00E9-00EA, U+00EE, U+00F6, U+00FB-00FC, U+0131, U+2013, U+2019, U+201C-201D, U+2212",
+  "file": "text/libertinus-serif-italic-latin-733e1dbdfb.woff2",
+  "bytes": 17192,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C5, U+00C7, U+00CA, U+00CE, U+00D6-00D7, U+00DB-00DC, U+00E0-00E2, U+00E4, U+00E6-00EB, U+00EE-00EF, U+00F3, U+00F6, U+00F9, U+00FB-00FC, U+0131, U+0331, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2212",
   "scripts": [
    "latn"
   ],
-  "source": "76717fb301b2e580",
+  "source": "c2132f6fad80dceb",
   "licence": "text/libertinus-serif-LICENSE.txt",
   "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
  },
@@ -49,13 +79,43 @@
   "weight": "400",
   "style": "italic",
   "subset": "latin-ext",
-  "file": "text/libertinus-serif-italic-latin-ext-4a1e04f71b.woff2",
-  "bytes": 2408,
-  "range": "U+02BC",
+  "file": "text/libertinus-serif-italic-latin-ext-f875752f17.woff2",
+  "bytes": 7112,
+  "range": "U+0100-0101, U+0113, U+011D, U+011F, U+012A-012B, U+0130, U+0142, U+015B, U+015E-0161, U+0163, U+016A-016B, U+02BB-02BF, U+1E0D, U+1E20, U+1E24-1E25, U+1E28-1E2B, U+1E62-1E63, U+1E6D, U+1E93",
   "scripts": [
    "latn"
   ],
-  "source": "76717fb301b2e580",
+  "source": "c2132f6fad80dceb",
+  "licence": "text/libertinus-serif-LICENSE.txt",
+  "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
+ },
+ {
+  "family": "Libertinus Serif",
+  "weight": "400",
+  "style": "italic",
+  "subset": "latin-more",
+  "file": "text/libertinus-serif-italic-latin-more-8ca497df22.woff2",
+  "bytes": 2824,
+  "range": "U+1D4F",
+  "scripts": [
+   "latn"
+  ],
+  "source": "c2132f6fad80dceb",
+  "licence": "text/libertinus-serif-LICENSE.txt",
+  "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
+ },
+ {
+  "family": "Libertinus Serif",
+  "weight": "400",
+  "style": "italic",
+  "subset": "signs",
+  "file": "text/libertinus-serif-italic-signs-013fc2d5e3.woff2",
+  "bytes": 2904,
+  "range": "U+2071, U+2087",
+  "scripts": [
+   "latn"
+  ],
+  "source": "c2132f6fad80dceb",
   "licence": "text/libertinus-serif-LICENSE.txt",
   "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
  },
@@ -64,13 +124,13 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/libertinus-serif-bold-latin-5761b479c6.woff2",
-  "bytes": 14756,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E4, U+00E9-00EA, U+00EE, U+00F6, U+00FB-00FC, U+0131, U+2013, U+2019, U+201C-201D, U+2212",
+  "file": "text/libertinus-serif-bold-latin-83fc9a3ce7.woff2",
+  "bytes": 16192,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C5, U+00C7, U+00CA, U+00CE, U+00D6-00D7, U+00DB-00DC, U+00E0-00E2, U+00E4, U+00E6-00EB, U+00EE-00EF, U+00F3, U+00F6, U+00F9, U+00FB-00FC, U+0131, U+0331, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2212",
   "scripts": [
    "latn"
   ],
-  "source": "ecab619e45bc91fa",
+  "source": "2c3d5d9457c483b3",
   "licence": "text/libertinus-serif-LICENSE.txt",
   "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
  },
@@ -79,43 +139,13 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/libertinus-serif-bold-latin-ext-138f10a78b.woff2",
-  "bytes": 2448,
-  "range": "U+02BC",
+  "file": "text/libertinus-serif-bold-latin-ext-80995c711b.woff2",
+  "bytes": 7136,
+  "range": "U+0100-0101, U+0113, U+011D, U+011F, U+012A-012B, U+0130, U+0142, U+015B, U+015E-0161, U+0163, U+016A-016B, U+02BB-02BF, U+1E0D, U+1E20, U+1E24-1E25, U+1E28-1E2B, U+1E62-1E63, U+1E6D, U+1E93",
   "scripts": [
    "latn"
   ],
-  "source": "ecab619e45bc91fa",
-  "licence": "text/libertinus-serif-LICENSE.txt",
-  "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
- },
- {
-  "family": "Libertinus Serif",
-  "weight": "400",
-  "style": "normal",
-  "subset": "latin-ext",
-  "file": "text/libertinus-serif-regular-latin-ext-86490bb986.woff2",
-  "bytes": 3876,
-  "range": "U+0020, U+0101, U+011F, U+015E-015F, U+02BC-02BD, U+02BF",
-  "scripts": [
-   "latn"
-  ],
-  "source": "5119686c1c031991",
-  "licence": "text/libertinus-serif-LICENSE.txt",
-  "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
- },
- {
-  "family": "Libertinus Serif",
-  "weight": "400",
-  "style": "italic",
-  "subset": "latin-ext",
-  "file": "text/libertinus-serif-italic-latin-ext-a9287461e3.woff2",
-  "bytes": 3804,
-  "range": "U+0020, U+0101, U+011F, U+015E-015F, U+02BC-02BD, U+02BF",
-  "scripts": [
-   "latn"
-  ],
-  "source": "e2f8e41342ee25e6",
+  "source": "2c3d5d9457c483b3",
   "licence": "text/libertinus-serif-LICENSE.txt",
   "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
  },
@@ -123,14 +153,29 @@
   "family": "Libertinus Serif",
   "weight": "700",
   "style": "normal",
-  "subset": "latin-ext",
-  "file": "text/libertinus-serif-bold-latin-ext-fb7c984490.woff2",
-  "bytes": 3864,
-  "range": "U+0020, U+0101, U+011F, U+015E-015F, U+02BC-02BD, U+02BF",
+  "subset": "latin-more",
+  "file": "text/libertinus-serif-bold-latin-more-2dfc91ea5f.woff2",
+  "bytes": 2796,
+  "range": "U+1D4F",
   "scripts": [
    "latn"
   ],
-  "source": "c98c1cad09f126b6",
+  "source": "2c3d5d9457c483b3",
+  "licence": "text/libertinus-serif-LICENSE.txt",
+  "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
+ },
+ {
+  "family": "Libertinus Serif",
+  "weight": "700",
+  "style": "normal",
+  "subset": "signs",
+  "file": "text/libertinus-serif-bold-signs-7f685bc0ad.woff2",
+  "bytes": 2940,
+  "range": "U+2071, U+2087",
+  "scripts": [
+   "latn"
+  ],
+  "source": "2c3d5d9457c483b3",
   "licence": "text/libertinus-serif-LICENSE.txt",
   "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
  },
@@ -138,15 +183,47 @@
   "family": "Catchline Arabic",
   "weight": "400",
   "style": "normal",
+  "subset": "latin",
+  "file": "text/catchline-arabic-regular-latin-74961cd8af.woff2",
+  "bytes": 4040,
+  "range": "U+0020, U+0028-0029, U+002C-0037, U+0039-003A, U+00AB, U+00BB, U+2013-2014",
+  "scripts": [
+   "arab"
+  ],
+  "source": "2e16cf050cf48a79",
+  "cutFrom": "Scheherazade New",
+  "licence": "text/scheherazade-new-LICENSE.txt",
+  "copyright": "Copyright (c) 1994-2026, SIL Global (https://www.sil.org/), with Reserved Font Names \"Scheherazade\" and \"SIL\"."
+ },
+ {
+  "family": "Catchline Arabic",
+  "weight": "400",
+  "style": "normal",
   "subset": "arab",
-  "file": "text/catchline-arabic-regular-arab-03b1e53716.woff2",
-  "bytes": 13380,
-  "range": "U+0020, U+0621, U+0623, U+0626-062D, U+062F, U+0631-0635, U+0639-063A, U+0641-064A, U+0695, U+06A9, U+06AF, U+06B5, U+06BE, U+06CC, U+06D5, U+200C-200E, U+FDFA",
+  "file": "text/catchline-arabic-regular-arab-464ccc5ee4.woff2",
+  "bytes": 23892,
+  "range": "U+060C, U+061B, U+0621-063A, U+0640-064B, U+064E-0652, U+0660-0669, U+0671, U+067E, U+0686, U+0695, U+0698, U+06A4, U+06A9, U+06AF, U+06B5, U+06BA, U+06BE, U+06C1, U+06C6, U+06CC, U+06CE, U+06D5, U+200C-200F, U+FDFA",
   "script": "arab",
   "scripts": [
    "arab"
   ],
-  "source": "06bcad4afc884633",
+  "source": "2e16cf050cf48a79",
+  "cutFrom": "Scheherazade New",
+  "licence": "text/scheherazade-new-LICENSE.txt",
+  "copyright": "Copyright (c) 1994-2026, SIL Global (https://www.sil.org/), with Reserved Font Names \"Scheherazade\" and \"SIL\"."
+ },
+ {
+  "family": "Catchline Arabic",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/catchline-arabic-bold-latin-bfc00f1b59.woff2",
+  "bytes": 3936,
+  "range": "U+0020, U+0028-0029, U+002C-0037, U+0039-003A, U+00AB, U+00BB, U+2013-2014",
+  "scripts": [
+   "arab"
+  ],
+  "source": "6a6f06fd0f842161",
   "cutFrom": "Scheherazade New",
   "licence": "text/scheherazade-new-LICENSE.txt",
   "copyright": "Copyright (c) 1994-2026, SIL Global (https://www.sil.org/), with Reserved Font Names \"Scheherazade\" and \"SIL\"."
@@ -156,14 +233,14 @@
   "weight": "700",
   "style": "normal",
   "subset": "arab",
-  "file": "text/catchline-arabic-bold-arab-e0e6051f8e.woff2",
-  "bytes": 14808,
-  "range": "U+0020, U+0621, U+0623, U+0626-062D, U+062F, U+0631-0635, U+0639-063A, U+0641-064A, U+0695, U+06A9, U+06AF, U+06B5, U+06BE, U+06CC, U+06D5, U+200C-200E, U+FDFA",
+  "file": "text/catchline-arabic-bold-arab-1aded0b32b.woff2",
+  "bytes": 26248,
+  "range": "U+060C, U+061B, U+0621-063A, U+0640-064B, U+064E-0652, U+0660-0669, U+0671, U+067E, U+0686, U+0695, U+0698, U+06A4, U+06A9, U+06AF, U+06B5, U+06BA, U+06BE, U+06C1, U+06C6, U+06CC, U+06CE, U+06D5, U+200C-200F, U+FDFA",
   "script": "arab",
   "scripts": [
    "arab"
   ],
-  "source": "166d19c5274f9513",
+  "source": "6a6f06fd0f842161",
   "cutFrom": "Scheherazade New",
   "licence": "text/scheherazade-new-LICENSE.txt",
   "copyright": "Copyright (c) 1994-2026, SIL Global (https://www.sil.org/), with Reserved Font Names \"Scheherazade\" and \"SIL\"."
@@ -172,16 +249,78 @@
   "family": "Noto Kufi Arabic",
   "weight": "400",
   "style": "normal",
+  "subset": "latin",
+  "file": "text/noto-kufi-arabic-regular-latin-3ca2626308.woff2",
+  "bytes": 1724,
+  "range": "U+0020, U+0028-0029, U+002C-0037, U+0039-003A, U+00AB, U+00BB, U+2013-2014",
+  "scripts": [
+   "arab"
+  ],
+  "source": "1138871491cae014",
+  "licence": "text/noto-kufi-arabic-LICENSE.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)"
+ },
+ {
+  "family": "Noto Kufi Arabic",
+  "weight": "400",
+  "style": "normal",
   "subset": "arab",
-  "file": "text/noto-kufi-arabic-regular-arab-971e313ebc.woff2",
-  "bytes": 6780,
-  "range": "U+0020, U+0621, U+0623, U+0626-062D, U+062F, U+0631-0635, U+0639-063A, U+0641-064A, U+0695, U+06A9, U+06AF, U+06B5, U+06BE, U+06CC, U+06D5, U+200C-200E, U+FDFA",
+  "file": "text/noto-kufi-arabic-regular-arab-5784f40751.woff2",
+  "bytes": 9384,
+  "range": "U+060C, U+061B, U+0621-063A, U+0640-064B, U+064E-0652, U+0660-0669, U+0671, U+067E, U+0686, U+0695, U+0698, U+06A4, U+06A9, U+06AF, U+06B5, U+06BA, U+06BE, U+06C1, U+06C6, U+06CC, U+06CE, U+06D5, U+200C-200F, U+FDFA, U+FE90, U+FEA3, U+FEE0",
   "script": "arab",
   "scripts": [
    "arab"
   ],
-  "source": "4211472605cb2347",
+  "source": "1138871491cae014",
   "licence": "text/noto-kufi-arabic-LICENSE.txt",
   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)"
+ },
+ {
+  "family": "Noto Sans Hebrew",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/noto-sans-hebrew-regular-latin-027e1b95f1.woff2",
+  "bytes": 864,
+  "range": "U+0020, U+0027, U+002C-002E",
+  "scripts": [
+   "hebr"
+  ],
+  "source": "2040a3742011399a",
+  "licence": "text/noto-sans-hebrew-LICENSE.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/hebrew)"
+ },
+ {
+  "family": "Noto Sans Hebrew",
+  "weight": "400",
+  "style": "normal",
+  "subset": "hebr",
+  "file": "text/noto-sans-hebrew-regular-hebr-a2f8ebb9f7.woff2",
+  "bytes": 3572,
+  "range": "U+05B0, U+05B4-05B9, U+05BC, U+05C1-05C2, U+05D0-05EA, U+200C-200F",
+  "script": "hebr",
+  "scripts": [
+   "hebr"
+  ],
+  "source": "2040a3742011399a",
+  "licence": "text/noto-sans-hebrew-LICENSE.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/hebrew)"
+ },
+ {
+  "family": "Noto Sans Syriac",
+  "weight": "400",
+  "style": "normal",
+  "subset": "syrc",
+  "file": "text/noto-sans-syriac-regular-syrc-326488eca8.woff2",
+  "bytes": 16748,
+  "range": "U+0020, U+0710, U+0712-0713, U+0715, U+0717-071B, U+071D, U+071F-0723, U+0725-0726, U+0728-072C, U+200C-200F",
+  "script": "syrc",
+  "scripts": [
+   "syrc"
+  ],
+  "source": "518523e1b08207e8",
+  "licence": "text/OFL-notosanssyriac.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/syriac)"
  }
 ]

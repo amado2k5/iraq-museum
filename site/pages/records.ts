@@ -70,7 +70,7 @@ export function rows(store: Store, list: readonly R[], o: RowsOpts = {}): Raw | 
     const meta = [row.kind ? capital(row.kind) : '', row.when, row.where, row.doubt].filter(Boolean).join(' · ');
     const extra = o.extra?.(r) ?? '';
     return h`<li>${o.thumbs && !isQuiet(r) ? thumb(store, r) : ''}<div class="row"><span class="row-name">${link(store, r)}</span>${row.names.slice(0, 2).map((n) => h` ${name(n.text, n.lang)}`)}${
-      meta ? h` · <span class="meta">${meta}</span>` : ''}${o.lines && row.desc ? h`<span class="row-line"> ${row.desc}</span>` : ''}${extra ? h`<span class="row-line">${extra}</span>` : ''}</div></li>`;
+      meta ? h` · <span class="meta">${meta}</span>` : ''}${o.lines && row.desc ? h`<span class="row-line"> · ${row.desc}</span>` : ''}${extra ? h`<span class="row-line">${extra}</span>` : ''}</div></li>`;
   })}</ul>`;
 }
 
@@ -86,7 +86,7 @@ function inShort(view: RecordView, skip: readonly string[] = []): Raw | '' {
   for (const d of view.dates) lines.push(h`<div><dt>${d.label}</dt><dd>${d.text}${d.calendar ? ` (${d.calendar})` : ''}${d.hijri ? h` <span class="meta">${t('rec.hijri', d.hijri)}</span>` : ''}${d.remark ? h` <span class="meta">${d.remark}</span>` : ''}${cites(d.note)}</dd></div>`);
   for (const f of view.facts) {
     if (skip.includes(f.key)) continue;
-    lines.push(h`<div><dt>${capital(f.label)}</dt><dd>${f.parts.map((p, i) => h`${i ? ', ' : ''}${p.href ? h`<a href="${p.href}"${p.external ? raw(' rel="external"') : ''}>${p.text}</a>` : p.text}${cites(p.note)}`)}</dd></div>`);
+    lines.push(h`<div><dt>${capital(f.label)}</dt><dd>${f.parts.map((p, i) => h`${i ? ', ' : ''}${p.href ? h`<a href="${p.href}"${p.external ? raw(' rel="external"') : ''}>${p.text}</a>` : p.text.includes("(") && /\p{Script=Arabic}/u.test(p.text) ? name(p.text) : p.text}${cites(p.note)}`)}</dd></div>`);
   }
   return lines.length ? h`<dl class="facts">${lines}</dl>` : '';
 }

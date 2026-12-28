@@ -1,0 +1,190 @@
+{
+ "v": 1,
+ "floor": "A",
+ "max_records": 20000,
+ "expect": {
+  "records": 1327,
+  "within": 0.15
+ },
+ "nature_wikipedias": 5,
+ "pleiades_only": true,
+ "join_km": {
+  "pleiades": 25,
+  "thurayya": 10,
+  "same_name": 3
+ },
+ "units": "iraq-admin-divisions",
+ "name_languages": {
+  "en": [
+   "Latn"
+  ],
+  "ku": [
+   "Latn"
+  ],
+  "ar": [
+   "Arab"
+  ],
+  "ckb": [
+   "Arab"
+  ],
+  "he": [
+   "Hebr"
+  ],
+  "hbo": [
+   "Hebr"
+  ],
+  "syc": [
+   "Syrc"
+  ],
+  "arc": [
+   "Syrc",
+   "Hebr"
+  ],
+  "mid": [
+   "Mand"
+  ],
+  "akk": [
+   "Latn",
+   "Xsux"
+  ],
+  "sux": [
+   "Latn",
+   "Xsux"
+  ],
+  "pal": [
+   "Latn",
+   "Phli"
+  ]
+ },
+ "hold_types": [],
+ "contested": [],
+ "keep": [],
+ "leave_out": [
+  [
+   "Q588192",
+   "Tell Leilan",
+   "The site is in Syria."
+  ],
+  [
+   "Q657272",
+   "Tell Bi'a",
+   "The site is in Syria."
+  ],
+  [
+   "Q928706",
+   "Jerf al-Ahmar",
+   "The site is in Syria."
+  ],
+  [
+   "Q1147286",
+   "Tell Sabi Abyad",
+   "The site is in Syria."
+  ],
+  [
+   "Q2390471",
+   "Tall Bazi",
+   "The site is in Syria."
+  ],
+  [
+   "Q16679232",
+   "Tell Banat",
+   "The site is in Syria."
+  ],
+  [
+   "Q12198364",
+   "Bostamli",
+   "The hamlet has no mapped type in this harvest."
+  ]
+ ],
+ "hold_points": [
+  [
+   "pleiades:300354629",
+   "The approximate point also marks the Nippur survey."
+  ],
+  [
+   "pleiades:890432543",
+   "The approximate point also marks Afak."
+  ],
+  [
+   "Q6080026",
+   "The subdistrict centroid coincides with the town point."
+  ],
+  [
+   "pleiades:296101142",
+   "A coarse point shared with several ancient sites."
+  ],
+  [
+   "Q16532421",
+   "A regional centroid shared with several ancient sites."
+  ],
+  [
+   "Q1079803",
+   "The source gives the same point as several other ancient sites."
+  ],
+  [
+   "pleiades:619096570",
+   "The survey has the same approximate point as other sites."
+  ],
+  [
+   "pleiades:619096572",
+   "The approximate point is shared with other sites."
+  ],
+  [
+   "Q4704866",
+   "The district centroid coincides with the settlement point."
+  ],
+  [
+   "Q132646",
+   "The regional centroid coincides with Balkh."
+  ],
+  [
+   "Q11935295",
+   "The ancient city has the same point as the present settlement."
+  ],
+  [
+   "Q3640384",
+   "The point is identical to that of Sumaka."
+  ],
+  [
+   "pleiades:894094",
+   "The point is identical to that of Birtha."
+  ],
+  [
+   "Q6748991",
+   "The point is identical to that of Merki."
+  ],
+  [
+   "Q24883633",
+   "The point is identical to that of Mangesh."
+  ],
+  [
+   "Q337751",
+   "The point is identical to that of Perisabor."
+  ],
+  [
+   "Q60762985",
+   "The point is identical to that of Nehardea."
+  ],
+  [
+   "Q7293005",
+   "The district centroid coincides with Sulaymaniyah."
+  ],
+  [
+   "Q1378794",
+   "The ancient site has the same point as the modern town."
+  ],
+  [
+   "Q166966",
+   "The river centroid is shared with the Tigris."
+  ],
+  [
+   "Q35591",
+   "The river centroid is shared with the Shatt al-Arab."
+  ]
+ ],
+ "ocha": {
+  "ocha-populated-places-2021": "places/hdx/ocha-populated-places-2021/iraq-populated-places-2021-p-coded.xlsx",
+  "ocha-settlements-2014": "places/hdx/ocha-settlements-2014/irq_pplp_ocha_20140722.zip"
+ },
+ "about": "Coordinates of the two OCHA lists are used by code for individual places."
+}

@@ -1,0 +1,197 @@
+# Places without a published name in Latin letters
+
+Written by the importer of places (contracts/places.md, section 3.8). Each place passes the floor and has no record, because no source of the harvest gives it a name in Latin letters. After the first line each row is one line of JSON, for a tool. Cities come first, then units.
+
+- 192 places
+- {"wikidata":"Q781403","names":{},"kind":"city","must_not_miss":true,"rules":["b","d"],"at_wikidata":{"ca":"Forath","de":"Forat"}}
+- {"wikidata":"Q12185219","names":{"ar":"الثرمد"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12186515","names":{"ar":"الحفرية"},"kind":"city","geo":[34.72412,44.71103],"must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12188818","names":{"ar":"الشحمية"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12189155","names":{"ar":"الشوملي"},"kind":"city","geo":[32.32594,44.92105],"must_not_miss":false,"rules":["b","e"]}
+- {"wikidata":"Q12190362","names":{"ar":"العكيكة"},"kind":"city","geo":[30.91732,46.47641],"must_not_miss":false,"rules":["b","e"]}
+- {"wikidata":"Q12232879","names":{"ar":"قزانية"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12247006","names":{"ar":"البشائر"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12249029","names":{"ar":"نهروان"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q20396292","names":{"ar":"الشافعية"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q20419412","names":{"ar":"السنية"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q60054250","names":{},"kind":"city","geo":[34.53172,44.69252],"must_not_miss":false,"rules":["b"],"at_wikidata":{"ca":"Alth"}}
+- {"wikidata":"Q60577104","names":{},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132799600","names":{"ckb":"شارۆچکەی خەلیفان"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12247065","names":{"ar":"ناحية الصقلاوية"},"kind":"district","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q22689235","names":{"ar":"قضاء الخالدية"},"kind":"district","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12186774","names":{"ar":"ناحية الحميرية"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12188001","names":{"ar":"الريحانة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12190055","names":{"ar":"العدل"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12191065","names":{"ar":"الفيحاء"},"kind":"subdistrict","geo":[30.58056,47.78533],"must_not_miss":false,"rules":["a"],"geonames":"6999978"}
+- {"wikidata":"Q12195617","names":{"ar":"باتيل"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q22686267","names":{"ar":"النهروان"},"kind":"subdistrict","must_not_miss":false,"rules":["a","e"]}
+- {"wikidata":"Q25449929","names":{"ar":"قضاء النجمي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q25462598","names":{"ar":"سيد طالب"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q25462728","names":{"ar":"الكرامة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q26856047","names":{"ar":"ناحية سميل"},"kind":"subdistrict","geo":[36.85823,42.8464],"must_not_miss":false,"rules":["a"],"geonames":"9642748","at_wikidata":{"ceb":"Nāḩīyat Saymayl","sv":"Simele","tr":"Saymayl Nahiyesi"}}
+- {"wikidata":"Q28717555","names":{"ar":"عون"},"kind":"subdistrict","geo":[32.6877,44.10993],"must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q54874729","names":{"ar":"ناحية الخميسية"},"kind":"subdistrict","geo":[32.44028,44.81167],"must_not_miss":false,"rules":["a"],"geonames":"98948"}
+- {"wikidata":"Q100258120","names":{"ar":"ناحية الحصين"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q113517003","names":{"ar":"ناحية بني مسلم"},"kind":"subdistrict","geo":[32.22514,44.36346],"must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q115120923","names":{"ar":"ناحية الإمام القائم"},"kind":"subdistrict","geo":[31.1432,47.43908],"must_not_miss":false,"rules":["a"],"geonames":"6772420"}
+- {"wikidata":"Q125494410","names":{"ar":"ناحية الحميدات","ckb":"ناحیەی حومەیدات"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125495510","names":{"ar":"ناحية الهويدر"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125497073","names":{"ar":"ناحية الإبراهيمية"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q126710414","names":{"ckb":"ناحیەی ناوەندی قەزای شارباژێڕ"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q126710417","names":{"ar":"ناحية غرمك","ckb":"ناحیەی گەرمک"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q126710434","names":{"ckb":"ناحیەی ناوەندی قەزای پشدەر"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q126710451","names":{"ckb":"ناحیەی پردێ"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q132800604","names":{"ckb":"ناحیەی بناری سەفین"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q132800605","names":{"ar":"ناحية كانية رش","ckb":"ناحیەی کانیەڕەش"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q132800606","names":{"ar":"ناحية بستورة","ckb":"ناحیەی بەستۆڕە"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q132800608","names":{"ar":"ناحية سريشمة","ckb":"ناحیەی سرێشمە"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q132800610","names":{"ar":"ناحية كورى","ckb":"ناحیەی کۆڕێ"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q140424969","names":{"ar":"ناحية الرارنجية"},"kind":"subdistrict","geo":[32.34096,44.39032],"must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q141518947","names":{"ar":"ناحية بستانة","ckb":"ناحیەی بێستانە"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q141909579","names":{"ar":"ناحية تونس"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q141909581","names":{"ar":"ناحية بورسيبا"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q141909582","names":{"ar":"ناحية الشمس"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q141909591","names":{"ar":"ناحية الصالحية"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q141909595","names":{"ar":"ناحية الربيع"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q142179533","names":{"ar":"ناحية كلكجي","ckb":"ناحیەی کەلەکچی"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q142179547","names":{"ar":"ناحية شيلادزي","ckb":"ناحیەی شیلادزێ"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q142179560","names":{"ar":"ناحية خانكي","ckb":"ناحیەی خانکێ"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q142179562","names":{"ckb":"ناحیەی ئیلینجاغ"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q142344551","names":{"ar":"مركز قضاء بيرمام"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q5990071","names":{"ckb":"زەڕایەن"},"kind":"town","geo":[35.30444,45.68011],"must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q6766111","names":{"ar":"خلكان","ckb":"خەلەکان"},"kind":"town","geo":[36.01844,44.83708],"must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12218400","names":{"ar":"شثاثة"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q14653839","names":{"ckb":"خورماڵ"},"kind":"town","geo":[35.29917,46.03694],"must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q21084378","names":{},"kind":"town","geo":[35.13698,44.45578],"must_not_miss":false,"rules":["b"],"at_wikidata":{"ca":"Tawuk"}}
+- {"wikidata":"Q21643598","names":{"ckb":"گەرمک"},"kind":"town","geo":[35.7225,45.94982],"must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q21643727","names":{"ckb":"ناڵپارێز"},"kind":"town","geo":[35.5747,45.8579],"must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q35322177","names":{"ar":"بستانه كبير","ckb":"بێستانەی گەورە"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q110975941","names":{"ar":"عين الدبس"},"kind":"town","geo":[35.20628,43.27661],"must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q126710433","names":{},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132798958","names":{"ckb":"ئەترویش"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132799147","names":{"ckb":"بەرمیزە"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132799351","names":{"ckb":"تۆپزاوە"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132799499","names":{"ckb":"چڕە"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132799591","names":{"ckb":"خەرابە"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132799623","names":{"ckb":"دارەتوو"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132799624","names":{"ckb":"دارەتوو، بەردەڕەش"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132799694","names":{"ckb":"دینارتێ"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132799715","names":{"ckb":"زیارەت"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132799722","names":{"ckb":"زێلکان"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132799735","names":{"ckb":"ڕۆڤیا"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132799741","names":{"ckb":"ڕەشاد"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132799748","names":{"ckb":"ڕیاز، کەرکووک"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132799794","names":{"ckb":"ڕێدار"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132799952","names":{"ckb":"شەمامک"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132800101","names":{"ckb":"باقرتە"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132800111","names":{"ckb":"قەرەھەنجیر"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132800291","names":{"ckb":"کەلەکچی"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132800295","names":{"ckb":"کەڵەک"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132800341","names":{"ckb":"گردەسێن"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132800458","names":{"ckb":"لەیلان"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132800530","names":{"ckb":"مەلا عەبدوڵڵا"},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132800531","names":{"ar":"ملا قرة","ckb":"مەلا قەرە"},"kind":"town","geo":[35.94584,43.64979],"must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q132800589","names":{},"kind":"town","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q11944137","names":{},"kind":"ancient-city","must_not_miss":false,"rules":["b"],"at_wikidata":{"ca":"Qadisiyya (Tigris)"}}
+- {"wikidata":"Q21075312","names":{},"kind":"ancient-city","must_not_miss":false,"rules":["b"],"at_wikidata":{"ca":"Dayr al-Awar"}}
+- {"wikidata":"Q21082156","names":{"ar":"جبل"},"kind":"ancient-city","must_not_miss":false,"rules":["b"],"at_wikidata":{"ca":"Djabbul"}}
+- {"wikidata":"Q133864780","names":{"ar":"أبو فرفاشة"},"kind":"former-settlement","geo":[35.926,41.591],"must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q135056598","names":{"ar":"تل قصر ثامر"},"kind":"former-settlement","geo":[30.73739,46.50593],"must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q4531389","names":{"ar":"ناحية الدواية"},"kind":"settlement","geo":[31.49222,46.37667],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q5988529","names":{"ar":"سنك","ckb":"سنکێ"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q5988760","names":{"ar":"جبل قره جوخ","ckb":"قەرەچوغ"},"kind":"mountain","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q5989384","names":{"ar":"كردنازي","ckb":"گردەنازێ"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q5990197","names":{"ar":"حاجیاوة","ckb":"حاجیاوا"},"kind":"settlement","geo":[36.23579,44.79469],"must_not_miss":true,"rules":["d"],"geonames":"447022","at_wikidata":{"tr":"Hacıava"}}
+- {"wikidata":"Q6094178","names":{},"kind":"river","must_not_miss":true,"rules":["d"],"at_wikidata":{"ca":"Quebar","es":"Quebar"}}
+- {"wikidata":"Q12188213","names":{"ar":"الساجرية"},"kind":"settlement","geo":[33.44093,43.36407],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12190602","names":{"ar":"العياضية","ckb":"ئاڤگەنی"},"kind":"village","geo":[36.4838,42.4221],"must_not_miss":true,"rules":["d"],"at_wikidata":{"tr":"el-Iyadiye"}}
+- {"wikidata":"Q12191932","names":{"ar":"الكوير","ckb":"گوێڕ"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12192503","names":{"ar":"المحلبية","ckb":"موحلەبیە"},"kind":"village","geo":[36.26556,42.70389],"must_not_miss":true,"rules":["d"],"at_wikidata":{"tr":"el-Mahallebiye"}}
+- {"wikidata":"Q12198971","names":{"ar":"بلاوة","ckb":"بڵاوە"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12204177","names":{"ar":"جامانكي","ckb":"جامانکی"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12209409","names":{"ar":"حي الفضل"},"kind":"quarter","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q12213247","names":{"ar":"رحيم آوه","ckb":"ڕەحیماوا"},"kind":"quarter","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12221762","names":{"ar":"طريق بغداد"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12231937","names":{"ar":"قادرباغر","ckb":"قادرباغر"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12233191","names":{"ar":"قضاء دلة عباس"},"kind":"settlement","geo":[34.07395,44.86319],"must_not_miss":false,"rules":["e"],"geonames":"99086"}
+- {"wikidata":"Q12234629","names":{"ar":"كرادة مريم"},"kind":"quarter","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q12245662","names":{"ar":"الطوبجي"},"kind":"quarter","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q12250217","names":{"ar":"هور رجب"},"kind":"settlement","must_not_miss":true,"rules":["d","e"]}
+- {"wikidata":"Q13423694","names":{},"kind":"settlement","geo":[32.53333,44.41667],"must_not_miss":true,"rules":["d"],"at_wikidata":{"et":"Babülon","vro":"Babülon"}}
+- {"wikidata":"Q16122220","names":{"ar":"جبل زاوا"},"kind":"mountain","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q16126552","names":{"ar":"الفضيلية","ckb":"فەزیلیە"},"kind":"quarter","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q20390636","names":{"ar":"سيكانيان","ckb":"سێکانیان، کەرکووک"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q25452604","names":{"ar":"نهر الدجيل"},"kind":"river","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q25630634","names":{"ar":"إدارة رابرين","ckb":"ئیدارەی ڕاپەڕین"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513785","names":{"ar":"قرة جم","ckb":"قەرەچەم، دووبز"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513786","names":{"ar":"قرة دره","ckb":"قەرەدەرە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513787","names":{"ar":"قلعة هريت","ckb":"قەڵاھەربەت"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513788","names":{"ar":"قوشقاية","ckb":"قوشقایە، دووبز"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513789","names":{"ar":"جقماغه","ckb":"چەخماخە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513790","names":{"ar":"الصابونجي","ckb":"سابونچی"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513791","names":{"ar":"إدريس خزعل","ckb":"ئیدریس خەزعەل"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513792","names":{"ar":"إدريس خباز","ckb":"ئیدریس خەباز"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513793","names":{"ar":"إدريس عرب","ckb":"ئیدریس ھەیاس"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513794","names":{"ar":"إدريس تمر","ckb":"کێف"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513795","names":{"ar":"دورم","ckb":"دوورم"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513796","names":{"ar":"كونه ريوي","ckb":"کونەڕێوی"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513797","names":{"ar":"مامة","ckb":"مامە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513798","names":{"ar":"علي غيرو طويلعة","ckb":"عەلەغێر"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513799","names":{"ar":"ملحة","ckb":"مەڵحەی خواروو"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513801","names":{"ar":"محكور","ckb":"مەحگوڕ"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513802","names":{"ar":"قوطان خليفة","ckb":"قوتانی خەلیفە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513803","names":{"ar":"كوجك قوطان","ckb":"قوتانی بچووک"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513804","names":{"ar":"بيوك قوطان","ckb":"قوتانی گەورە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513806","names":{"ar":"باجوان","ckb":"باجوان"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513808","names":{"ar":"كمبدلر","ckb":"کومبەتلەر"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513809","names":{"ar":"الربيضة","ckb":"ڕوبێزە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513841","names":{"ar":"رجيبات","ckb":"ڕجێبات"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513842","names":{"ar":"صاري تبه","ckb":"ساری تەپەی بچووک"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513843","names":{"ar":"يارمجه","ckb":"یارمجە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513845","names":{"ar":"طوقماقلو","ckb":"تۆقماقلووی گەورە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513846","names":{"ar":"قره لو","ckb":"قەرەلووی گەورە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513851","names":{"ar":"شريخه بولاق","ckb":"شرینجەبڵاخ"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513852","names":{"ar":"تركشكان","ckb":"ترکەشکانی گەورە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513853","names":{"ar":"فرقان","ckb":"فرقان"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513854","names":{"ar":"قيصري","ckb":"قەیسەری، لەیلان"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513855","names":{"ar":"خضر بيك شيخ حسين","ckb":"خدربەگ شێخ حوسێن"},"kind":"village","geo":[35.3618,44.5831],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513856","names":{"ar":"خضر بيك شيخ محمد","ckb":"خدربەگ شێخ موحەممەد"},"kind":"village","geo":[35.3618,44.5831],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513857","names":{"ar":"تبللو","ckb":"تەپەلوو"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513858","names":{"ar":"بيانلو","ckb":"بەیانلوو"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513860","names":{"ar":"علياوة","ckb":"عەلیاوا، لەیلان"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513861","names":{"ar":"طوبخانة","ckb":"تۆپخانە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513863","names":{"ar":"صالحي","ckb":"ساڵەیی، لەیلان"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513864","names":{"ar":"شوانه","ckb":"شوانە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513865","names":{"ar":"سياه منصور","ckb":"سیامەنسوور، لەیلان"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513866","names":{"ar":"بلكانه","ckb":"پەڵکانە، لەیلان"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513867","names":{"ar":"نزراوه","ckb":"نزراوە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513869","names":{"ar":"خضر بولاق","ckb":"خدربڵاخ"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513870","names":{"ar":"تبه سوز","ckb":"تەپەسەوز، لەیلان"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513871","names":{"ar":"سلوكان","ckb":"سۆلکان"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513872","names":{"ar":"مامشه","ckb":"مامشە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513874","names":{"ar":"هفته حشمة","ckb":"حەفتاچەشمە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513875","names":{"ar":"قازان بولاق","ckb":"قازانبڵاخ"},"kind":"village","geo":[35.3758,44.5049],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513876","names":{"ar":"شورجة","ckb":"شۆرجە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513877","names":{"ar":"جيمن","ckb":"چیمەنی حاجی ئەمین"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513878","names":{"ar":"حسن خانة","ckb":"حەسەن خانە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513879","names":{"ar":"حصائر حسين إسلام","ckb":"حوسێن ئیسلام"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513880","names":{"ar":"بزله","ckb":"بزڵە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513881","names":{"ar":"ميره سور","ckb":"میرەسوورە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513882","names":{"ar":"عثمان لكه","ckb":"ئۆسمانلەکە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513981","names":{"ar":"كوبك قران","ckb":"قۆپەقران"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513982","names":{"ar":"تندور","ckb":"تەندورە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513983","names":{"ar":"قورتيان ملا محمود","ckb":"قۆریتانی عەلی مەحمود"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513984","names":{"ar":"قورتيان جوكل","ckb":"قۆریتانی جوکل"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29513985","names":{"ar":"شيراوا","ckb":"شێراوە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29514115","names":{"ar":"سيراوا","ckb":"سیراوە"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29514117","names":{"ar":"علياوا","ckb":"عەلیاوە مەردان"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29514118","names":{"ar":"قوجه بلباس","ckb":"قوچە بڵباس"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29514120","names":{"ar":"شيخ شيروان","ckb":"شێخ شێروان"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29514121","names":{"ar":"باغمره أفندي","ckb":"باغەمرە ئەفەندی"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q31077281","names":{"ar":"الرشيدية"},"kind":"settlement","geo":[36.40426,43.0878],"must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q61380762","names":{"ar":"شلال أحمد آوا","ckb":"ئەحمەداوا، خورماڵ"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q61448670","names":{"ar":"محلة خزرج"},"kind":"quarter","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q102042381","names":{"ar":"ناحية الراشدية"},"kind":"settlement","geo":[33.54287,44.3519],"must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q102045465","names":{"ar":"هنيقيا"},"kind":"village","must_not_miss":false,"rules":["e"],"at_wikidata":{"az":"Quzeyyə"}}
+- {"wikidata":"Q113572699","names":{"ar":"المنطقة الغربية"},"kind":"settlement","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q124355278","names":{"ar":"الكومل","ckb":"گۆمل"},"kind":"river","geo":[36.51471,43.51462],"must_not_miss":true,"rules":["d"],"at_wikidata":{"ceb":"Nahr Gūmal","tr":"El-Kumel"}}
